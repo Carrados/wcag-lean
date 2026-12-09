@@ -1,0 +1,5 @@
+name = "wcag-lean"
+defaultTargets = ["Wcag"]
+
+[[lean_lib]]
+name = "Wcag"

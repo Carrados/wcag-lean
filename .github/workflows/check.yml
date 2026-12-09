@@ -1,0 +1,21 @@
+name: check
+on: [push, pull_request, workflow_dispatch]
+jobs:
+  text:
+    name: Extract WCAG 2.2 and check its wiring
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: git clone --depth 1 --branch WCAG22-20241212 https://github.com/w3c/wcag.git ../wcag-src
+      - run: pip install beautifulsoup4 lxml
+      - run: python3 -I extract/extract.py ../wcag-src data
+      - run: python3 -I extract/check_wiring.py data/wcag22.json
+      - run: python3 -I extract/gen_lean.py data/wcag22.json Wcag/Data.lean
+      - name: Generated Lean matches the committed copy
+        run: git diff --exit-code
+  proofs:
+    name: Lean proofs
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: leanprover/lean-action@v1

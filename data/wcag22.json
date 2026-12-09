@@ -1,0 +1,4729 @@
+{
+ "source": {
+  "repo": "https://github.com/w3c/wcag",
+  "tag": "WCAG22-20241212"
+ },
+ "structure": [
+  {
+   "kind": "principle",
+   "id": "perceivable",
+   "num": "1",
+   "title": "perceivable"
+  },
+  {
+   "kind": "guideline",
+   "id": "text-alternatives",
+   "num": "1.1",
+   "title": "text alternatives"
+  },
+  {
+   "kind": "sc",
+   "id": "non-text-content",
+   "num": "1.1.1",
+   "title": "non-text content",
+   "level": "A",
+   "since": "20",
+   "marked_new": false
+  },
+  {
+   "kind": "guideline",
+   "id": "time-based-media",
+   "num": "1.2",
+   "title": "time-based media"
+  },
+  {
+   "kind": "sc",
+   "id": "audio-only-and-video-only-prerecorded",
+   "num": "1.2.1",
+   "title": "audio-only and video-only (prerecorded)",
+   "level": "A",
+   "since": "20",
+   "marked_new": false
+  },
+  {
+   "kind": "sc",
+   "id": "captions-prerecorded",
+   "num": "1.2.2",
+   "title": "captions (prerecorded)",
+   "level": "A",
+   "since": "20",
+   "marked_new": false
+  },
+  {
+   "kind": "sc",
+   "id": "audio-description-or-media-alternative-prerecorded",
+   "num": "1.2.3",
+   "title": "audio description or media alternative (prerecorded)",
+   "level": "A",
+   "since": "20",
+   "marked_new": false
+  },
+  {
+   "kind": "sc",
+   "id": "captions-live",
+   "num": "1.2.4",
+   "title": "captions (live)",
+   "level": "AA",
+   "since": "20",
+   "marked_new": false
+  },
+  {
+   "kind": "sc",
+   "id": "audio-description-prerecorded",
+   "num": "1.2.5",
+   "title": "audio description (prerecorded)",
+   "level": "AA",
+   "since": "20",
+   "marked_new": false
+  },
+  {
+   "kind": "sc",
+   "id": "sign-language-prerecorded",
+   "num": "1.2.6",
+   "title": "sign language (prerecorded)",
+   "level": "AAA",
+   "since": "20",
+   "marked_new": false
+  },
+  {
+   "kind": "sc",
+   "id": "extended-audio-description-prerecorded",
+   "num": "1.2.7",
+   "title": "extended audio description (prerecorded)",
+   "level": "AAA",
+   "since": "20",
+   "marked_new": false
+  },
+  {
+   "kind": "sc",
+   "id": "media-alternative-prerecorded",
+   "num": "1.2.8",
+   "title": "media alternative (prerecorded)",
+   "level": "AAA",
+   "since": "20",
+   "marked_new": false
+  },
+  {
+   "kind": "sc",
+   "id": "audio-only-live",
+   "num": "1.2.9",
+   "title": "audio-only (live)",
+   "level": "AAA",
+   "since": "20",
+   "marked_new": false
+  },
+  {
+   "kind": "guideline",
+   "id": "adaptable",
+   "num": "1.3",
+   "title": "adaptable"
+  },
+  {
+   "kind": "sc",
+   "id": "info-and-relationships",
+   "num": "1.3.1",
+   "title": "info and relationships",
+   "level": "A",
+   "since": "20",
+   "marked_new": false
+  },
+  {
+   "kind": "sc",
+   "id": "meaningful-sequence",
+   "num": "1.3.2",
+   "title": "meaningful sequence",
+   "level": "A",
+   "since": "20",
+   "marked_new": false
+  },
+  {
+   "kind": "sc",
+   "id": "sensory-characteristics",
+   "num": "1.3.3",
+   "title": "sensory characteristics",
+   "level": "A",
+   "since": "20",
+   "marked_new": false
+  },
+  {
+   "kind": "sc",
+   "id": "orientation",
+   "num": "1.3.4",
+   "title": "orientation",
+   "level": "AA",
+   "since": "21",
+   "marked_new": false
+  },
+  {
+   "kind": "sc",
+   "id": "identify-input-purpose",
+   "num": "1.3.5",
+   "title": "identify input purpose",
+   "level": "AA",
+   "since": "21",
+   "marked_new": false
+  },
+  {
+   "kind": "sc",
+   "id": "identify-purpose",
+   "num": "1.3.6",
+   "title": "identify purpose",
+   "level": "AAA",
+   "since": "21",
+   "marked_new": false
+  },
+  {
+   "kind": "guideline",
+   "id": "distinguishable",
+   "num": "1.4",
+   "title": "distinguishable"
+  },
+  {
+   "kind": "sc",
+   "id": "use-of-color",
+   "num": "1.4.1",
+   "title": "use of color",
+   "level": "A",
+   "since": "20",
+   "marked_new": false
+  },
+  {
+   "kind": "sc",
+   "id": "audio-control",
+   "num": "1.4.2",
+   "title": "audio control",
+   "level": "A",
+   "since": "20",
+   "marked_new": false
+  },
+  {
+   "kind": "sc",
+   "id": "contrast-minimum",
+   "num": "1.4.3",
+   "title": "contrast (minimum)",
+   "level": "AA",
+   "since": "20",
+   "marked_new": false
+  },
+  {
+   "kind": "sc",
+   "id": "resize-text",
+   "num": "1.4.4",
+   "title": "resize text",
+   "level": "AA",
+   "since": "20",
+   "marked_new": false
+  },
+  {
+   "kind": "sc",
+   "id": "images-of-text",
+   "num": "1.4.5",
+   "title": "images of text",
+   "level": "AA",
+   "since": "20",
+   "marked_new": false
+  },
+  {
+   "kind": "sc",
+   "id": "contrast-enhanced",
+   "num": "1.4.6",
+   "title": "contrast (enhanced)",
+   "level": "AAA",
+   "since": "20",
+   "marked_new": false
+  },
+  {
+   "kind": "sc",
+   "id": "low-or-no-background-audio",
+   "num": "1.4.7",
+   "title": "low or no background audio",
+   "level": "AAA",
+   "since": "20",
+   "marked_new": false
+  },
+  {
+   "kind": "sc",
+   "id": "visual-presentation",
+   "num": "1.4.8",
+   "title": "visual presentation",
+   "level": "AAA",
+   "since": "20",
+   "marked_new": false
+  },
+  {
+   "kind": "sc",
+   "id": "images-of-text-no-exception",
+   "num": "1.4.9",
+   "title": "images of text (no exception)",
+   "level": "AAA",
+   "since": "20",
+   "marked_new": false
+  },
+  {
+   "kind": "sc",
+   "id": "reflow",
+   "num": "1.4.10",
+   "title": "reflow",
+   "level": "AA",
+   "since": "21",
+   "marked_new": false
+  },
+  {
+   "kind": "sc",
+   "id": "non-text-contrast",
+   "num": "1.4.11",
+   "title": "non-text contrast",
+   "level": "AA",
+   "since": "21",
+   "marked_new": false
+  },
+  {
+   "kind": "sc",
+   "id": "text-spacing",
+   "num": "1.4.12",
+   "title": "text spacing",
+   "level": "AA",
+   "since": "21",
+   "marked_new": false
+  },
+  {
+   "kind": "sc",
+   "id": "content-on-hover-or-focus",
+   "num": "1.4.13",
+   "title": "content on hover or focus",
+   "level": "AA",
+   "since": "21",
+   "marked_new": false
+  },
+  {
+   "kind": "principle",
+   "id": "operable",
+   "num": "2",
+   "title": "operable"
+  },
+  {
+   "kind": "guideline",
+   "id": "keyboard-accessible",
+   "num": "2.1",
+   "title": "keyboard accessible"
+  },
+  {
+   "kind": "sc",
+   "id": "keyboard",
+   "num": "2.1.1",
+   "title": "keyboard",
+   "level": "A",
+   "since": "20",
+   "marked_new": false
+  },
+  {
+   "kind": "sc",
+   "id": "no-keyboard-trap",
+   "num": "2.1.2",
+   "title": "no keyboard trap",
+   "level": "A",
+   "since": "20",
+   "marked_new": false
+  },
+  {
+   "kind": "sc",
+   "id": "keyboard-no-exception",
+   "num": "2.1.3",
+   "title": "keyboard (no exception)",
+   "level": "AAA",
+   "since": "20",
+   "marked_new": false
+  },
+  {
+   "kind": "sc",
+   "id": "character-key-shortcuts",
+   "num": "2.1.4",
+   "title": "character key shortcuts",
+   "level": "A",
+   "since": "21",
+   "marked_new": false
+  },
+  {
+   "kind": "guideline",
+   "id": "enough-time",
+   "num": "2.2",
+   "title": "enough time"
+  },
+  {
+   "kind": "sc",
+   "id": "timing-adjustable",
+   "num": "2.2.1",
+   "title": "timing adjustable",
+   "level": "A",
+   "since": "20",
+   "marked_new": false
+  },
+  {
+   "kind": "sc",
+   "id": "pause-stop-hide",
+   "num": "2.2.2",
+   "title": "pause, stop, hide",
+   "level": "A",
+   "since": "20",
+   "marked_new": false
+  },
+  {
+   "kind": "sc",
+   "id": "no-timing",
+   "num": "2.2.3",
+   "title": "no timing",
+   "level": "AAA",
+   "since": "20",
+   "marked_new": false
+  },
+  {
+   "kind": "sc",
+   "id": "interruptions",
+   "num": "2.2.4",
+   "title": "interruptions",
+   "level": "AAA",
+   "since": "20",
+   "marked_new": false
+  },
+  {
+   "kind": "sc",
+   "id": "re-authenticating",
+   "num": "2.2.5",
+   "title": "re-authenticating",
+   "level": "AAA",
+   "since": "20",
+   "marked_new": false
+  },
+  {
+   "kind": "sc",
+   "id": "timeouts",
+   "num": "2.2.6",
+   "title": "timeouts",
+   "level": "AAA",
+   "since": "21",
+   "marked_new": false
+  },
+  {
+   "kind": "guideline",
+   "id": "seizures-and-physical-reactions",
+   "num": "2.3",
+   "title": "seizures and physical reactions"
+  },
+  {
+   "kind": "sc",
+   "id": "three-flashes-or-below-threshold",
+   "num": "2.3.1",
+   "title": "three flashes or below threshold",
+   "level": "A",
+   "since": "20",
+   "marked_new": false
+  },
+  {
+   "kind": "sc",
+   "id": "three-flashes",
+   "num": "2.3.2",
+   "title": "three flashes",
+   "level": "AAA",
+   "since": "20",
+   "marked_new": false
+  },
+  {
+   "kind": "sc",
+   "id": "animation-from-interactions",
+   "num": "2.3.3",
+   "title": "animation from interactions",
+   "level": "AAA",
+   "since": "21",
+   "marked_new": false
+  },
+  {
+   "kind": "guideline",
+   "id": "navigable",
+   "num": "2.4",
+   "title": "navigable"
+  },
+  {
+   "kind": "sc",
+   "id": "bypass-blocks",
+   "num": "2.4.1",
+   "title": "bypass blocks",
+   "level": "A",
+   "since": "20",
+   "marked_new": false
+  },
+  {
+   "kind": "sc",
+   "id": "page-titled",
+   "num": "2.4.2",
+   "title": "page titled",
+   "level": "A",
+   "since": "20",
+   "marked_new": false
+  },
+  {
+   "kind": "sc",
+   "id": "focus-order",
+   "num": "2.4.3",
+   "title": "focus order",
+   "level": "A",
+   "since": "20",
+   "marked_new": false
+  },
+  {
+   "kind": "sc",
+   "id": "link-purpose-in-context",
+   "num": "2.4.4",
+   "title": "link purpose (in context)",
+   "level": "A",
+   "since": "20",
+   "marked_new": false
+  },
+  {
+   "kind": "sc",
+   "id": "multiple-ways",
+   "num": "2.4.5",
+   "title": "multiple ways",
+   "level": "AA",
+   "since": "20",
+   "marked_new": false
+  },
+  {
+   "kind": "sc",
+   "id": "headings-and-labels",
+   "num": "2.4.6",
+   "title": "headings and labels",
+   "level": "AA",
+   "since": "20",
+   "marked_new": false
+  },
+  {
+   "kind": "sc",
+   "id": "focus-visible",
+   "num": "2.4.7",
+   "title": "focus visible",
+   "level": "AA",
+   "since": "20",
+   "marked_new": false
+  },
+  {
+   "kind": "sc",
+   "id": "location",
+   "num": "2.4.8",
+   "title": "location",
+   "level": "AAA",
+   "since": "20",
+   "marked_new": false
+  },
+  {
+   "kind": "sc",
+   "id": "link-purpose-link-only",
+   "num": "2.4.9",
+   "title": "link purpose (link only)",
+   "level": "AAA",
+   "since": "20",
+   "marked_new": false
+  },
+  {
+   "kind": "sc",
+   "id": "section-headings",
+   "num": "2.4.10",
+   "title": "section headings",
+   "level": "AAA",
+   "since": "20",
+   "marked_new": false
+  },
+  {
+   "kind": "sc",
+   "id": "focus-not-obscured-minimum",
+   "num": "2.4.11",
+   "title": "focus not obscured (minimum)",
+   "level": "AA",
+   "since": "22",
+   "marked_new": true
+  },
+  {
+   "kind": "sc",
+   "id": "focus-not-obscured-enhanced",
+   "num": "2.4.12",
+   "title": "focus not obscured (enhanced)",
+   "level": "AAA",
+   "since": "22",
+   "marked_new": true
+  },
+  {
+   "kind": "sc",
+   "id": "focus-appearance",
+   "num": "2.4.13",
+   "title": "focus appearance",
+   "level": "AAA",
+   "since": "22",
+   "marked_new": true
+  },
+  {
+   "kind": "guideline",
+   "id": "input-modalities",
+   "num": "2.5",
+   "title": "input modalities"
+  },
+  {
+   "kind": "sc",
+   "id": "pointer-gestures",
+   "num": "2.5.1",
+   "title": "pointer gestures",
+   "level": "A",
+   "since": "21",
+   "marked_new": false
+  },
+  {
+   "kind": "sc",
+   "id": "pointer-cancellation",
+   "num": "2.5.2",
+   "title": "pointer cancellation",
+   "level": "A",
+   "since": "21",
+   "marked_new": false
+  },
+  {
+   "kind": "sc",
+   "id": "label-in-name",
+   "num": "2.5.3",
+   "title": "label in name",
+   "level": "A",
+   "since": "21",
+   "marked_new": false
+  },
+  {
+   "kind": "sc",
+   "id": "motion-actuation",
+   "num": "2.5.4",
+   "title": "motion actuation",
+   "level": "A",
+   "since": "21",
+   "marked_new": false
+  },
+  {
+   "kind": "sc",
+   "id": "target-size-enhanced",
+   "num": "2.5.5",
+   "title": "target size (enhanced)",
+   "level": "AAA",
+   "since": "21",
+   "marked_new": false
+  },
+  {
+   "kind": "sc",
+   "id": "concurrent-input-mechanisms",
+   "num": "2.5.6",
+   "title": "concurrent input mechanisms",
+   "level": "AAA",
+   "since": "21",
+   "marked_new": false
+  },
+  {
+   "kind": "sc",
+   "id": "dragging-movements",
+   "num": "2.5.7",
+   "title": "dragging movements",
+   "level": "AA",
+   "since": "22",
+   "marked_new": true
+  },
+  {
+   "kind": "sc",
+   "id": "target-size-minimum",
+   "num": "2.5.8",
+   "title": "target size (minimum)",
+   "level": "AA",
+   "since": "22",
+   "marked_new": true
+  },
+  {
+   "kind": "principle",
+   "id": "understandable",
+   "num": "3",
+   "title": "understandable"
+  },
+  {
+   "kind": "guideline",
+   "id": "readable",
+   "num": "3.1",
+   "title": "readable"
+  },
+  {
+   "kind": "sc",
+   "id": "language-of-page",
+   "num": "3.1.1",
+   "title": "language of page",
+   "level": "A",
+   "since": "20",
+   "marked_new": false
+  },
+  {
+   "kind": "sc",
+   "id": "language-of-parts",
+   "num": "3.1.2",
+   "title": "language of parts",
+   "level": "AA",
+   "since": "20",
+   "marked_new": false
+  },
+  {
+   "kind": "sc",
+   "id": "unusual-words",
+   "num": "3.1.3",
+   "title": "unusual words",
+   "level": "AAA",
+   "since": "20",
+   "marked_new": false
+  },
+  {
+   "kind": "sc",
+   "id": "abbreviations",
+   "num": "3.1.4",
+   "title": "abbreviations",
+   "level": "AAA",
+   "since": "20",
+   "marked_new": false
+  },
+  {
+   "kind": "sc",
+   "id": "reading-level",
+   "num": "3.1.5",
+   "title": "reading level",
+   "level": "AAA",
+   "since": "20",
+   "marked_new": false
+  },
+  {
+   "kind": "sc",
+   "id": "pronunciation",
+   "num": "3.1.6",
+   "title": "pronunciation",
+   "level": "AAA",
+   "since": "20",
+   "marked_new": false
+  },
+  {
+   "kind": "guideline",
+   "id": "predictable",
+   "num": "3.2",
+   "title": "predictable"
+  },
+  {
+   "kind": "sc",
+   "id": "on-focus",
+   "num": "3.2.1",
+   "title": "on focus",
+   "level": "A",
+   "since": "20",
+   "marked_new": false
+  },
+  {
+   "kind": "sc",
+   "id": "on-input",
+   "num": "3.2.2",
+   "title": "on input",
+   "level": "A",
+   "since": "20",
+   "marked_new": false
+  },
+  {
+   "kind": "sc",
+   "id": "consistent-navigation",
+   "num": "3.2.3",
+   "title": "consistent navigation",
+   "level": "AA",
+   "since": "20",
+   "marked_new": false
+  },
+  {
+   "kind": "sc",
+   "id": "consistent-identification",
+   "num": "3.2.4",
+   "title": "consistent identification",
+   "level": "AA",
+   "since": "20",
+   "marked_new": false
+  },
+  {
+   "kind": "sc",
+   "id": "change-on-request",
+   "num": "3.2.5",
+   "title": "change on request",
+   "level": "AAA",
+   "since": "20",
+   "marked_new": false
+  },
+  {
+   "kind": "sc",
+   "id": "consistent-help",
+   "num": "3.2.6",
+   "title": "consistent help",
+   "level": "A",
+   "since": "22",
+   "marked_new": true
+  },
+  {
+   "kind": "guideline",
+   "id": "input-assistance",
+   "num": "3.3",
+   "title": "input assistance"
+  },
+  {
+   "kind": "sc",
+   "id": "error-identification",
+   "num": "3.3.1",
+   "title": "error identification",
+   "level": "A",
+   "since": "20",
+   "marked_new": false
+  },
+  {
+   "kind": "sc",
+   "id": "labels-or-instructions",
+   "num": "3.3.2",
+   "title": "labels or instructions",
+   "level": "A",
+   "since": "20",
+   "marked_new": false
+  },
+  {
+   "kind": "sc",
+   "id": "error-suggestion",
+   "num": "3.3.3",
+   "title": "error suggestion",
+   "level": "AA",
+   "since": "20",
+   "marked_new": false
+  },
+  {
+   "kind": "sc",
+   "id": "error-prevention-legal-financial-data",
+   "num": "3.3.4",
+   "title": "error prevention (legal, financial, data)",
+   "level": "AA",
+   "since": "20",
+   "marked_new": false
+  },
+  {
+   "kind": "sc",
+   "id": "help",
+   "num": "3.3.5",
+   "title": "help",
+   "level": "AAA",
+   "since": "20",
+   "marked_new": false
+  },
+  {
+   "kind": "sc",
+   "id": "error-prevention-all",
+   "num": "3.3.6",
+   "title": "error prevention (all)",
+   "level": "AAA",
+   "since": "20",
+   "marked_new": false
+  },
+  {
+   "kind": "sc",
+   "id": "redundant-entry",
+   "num": "3.3.7",
+   "title": "redundant entry",
+   "level": "A",
+   "since": "22",
+   "marked_new": true
+  },
+  {
+   "kind": "sc",
+   "id": "accessible-authentication-minimum",
+   "num": "3.3.8",
+   "title": "accessible authentication (minimum)",
+   "level": "AA",
+   "since": "22",
+   "marked_new": true
+  },
+  {
+   "kind": "sc",
+   "id": "accessible-authentication-enhanced",
+   "num": "3.3.9",
+   "title": "accessible authentication (enhanced)",
+   "level": "AAA",
+   "since": "22",
+   "marked_new": true
+  },
+  {
+   "kind": "principle",
+   "id": "robust",
+   "num": "4",
+   "title": "robust"
+  },
+  {
+   "kind": "guideline",
+   "id": "compatible",
+   "num": "4.1",
+   "title": "compatible"
+  },
+  {
+   "kind": "sc",
+   "id": "parsing",
+   "num": "4.1.1",
+   "title": "parsing (obsolete and removed)",
+   "level": "",
+   "since": "20",
+   "marked_new": false
+  },
+  {
+   "kind": "sc",
+   "id": "name-role-value",
+   "num": "4.1.2",
+   "title": "name, role, value",
+   "level": "A",
+   "since": "20",
+   "marked_new": false
+  },
+  {
+   "kind": "sc",
+   "id": "status-messages",
+   "num": "4.1.3",
+   "title": "status messages",
+   "level": "AA",
+   "since": "21",
+   "marked_new": false
+  }
+ ],
+ "terms": [
+  {
+   "id": "dfn-abbreviations",
+   "names": [
+    "abbreviation",
+    "abbreviations"
+   ]
+  },
+  {
+   "id": "dfn-accessibility-supported",
+   "names": [
+    "accessibility support",
+    "accessibility supported",
+    "accessibility-supported"
+   ]
+  },
+  {
+   "id": "dfn-alternative-for-time-based-media",
+   "names": [
+    "alternative for time-based media"
+   ]
+  },
+  {
+   "id": "dfn-ambiguous-to-users-in-general",
+   "names": [
+    "ambiguous to users in general"
+   ]
+  },
+  {
+   "id": "dfn-ascii-art",
+   "names": [
+    "ascii art"
+   ]
+  },
+  {
+   "id": "dfn-assistive-technologies",
+   "names": [
+    "assistive technologies",
+    "assistive technology"
+   ]
+  },
+  {
+   "id": "dfn-audio",
+   "names": [
+    "audio"
+   ]
+  },
+  {
+   "id": "dfn-audio-descriptions",
+   "names": [
+    "audio description",
+    "audio descriptions"
+   ]
+  },
+  {
+   "id": "dfn-audio-only",
+   "names": [
+    "audio-only"
+   ]
+  },
+  {
+   "id": "dfn-blinking",
+   "names": [
+    "blinking"
+   ]
+  },
+  {
+   "id": "dfn-blocks-of-text",
+   "names": [
+    "block of text",
+    "blocks of text"
+   ]
+  },
+  {
+   "id": "dfn-captcha",
+   "names": [
+    "captcha"
+   ]
+  },
+  {
+   "id": "dfn-captions",
+   "names": [
+    "captions"
+   ]
+  },
+  {
+   "id": "dfn-change-of-context",
+   "names": [
+    "change of context",
+    "changes of context"
+   ]
+  },
+  {
+   "id": "dfn-cognitive-function-test",
+   "names": [
+    "cognitive function test"
+   ]
+  },
+  {
+   "id": "dfn-conform",
+   "names": [
+    "conform",
+    "conformance"
+   ]
+  },
+  {
+   "id": "dfn-conforming-alternate-versions",
+   "names": [
+    "conforming alternate version",
+    "conforming alternate versions"
+   ]
+  },
+  {
+   "id": "dfn-content",
+   "names": [
+    "content"
+   ]
+  },
+  {
+   "id": "dfn-context-sensitive-help",
+   "names": [
+    "context-sensitive help"
+   ]
+  },
+  {
+   "id": "dfn-contrast-ratio",
+   "names": [
+    "contrast ratio"
+   ]
+  },
+  {
+   "id": "dfn-correct-reading-sequence",
+   "names": [
+    "correct reading sequence"
+   ]
+  },
+  {
+   "id": "dfn-css-pixels",
+   "names": [
+    "css pixel",
+    "css pixels"
+   ]
+  },
+  {
+   "id": "dfn-down-event",
+   "names": [
+    "down-event"
+   ]
+  },
+  {
+   "id": "dfn-dragging-movements",
+   "names": [
+    "dragging movement",
+    "dragging movements"
+   ]
+  },
+  {
+   "id": "dfn-emergency",
+   "names": [
+    "emergency"
+   ]
+  },
+  {
+   "id": "dfn-essential",
+   "names": [
+    "essential"
+   ]
+  },
+  {
+   "id": "dfn-extended-audio-description",
+   "names": [
+    "extended audio description"
+   ]
+  },
+  {
+   "id": "dfn-flashes",
+   "names": [
+    "flash",
+    "flashes"
+   ]
+  },
+  {
+   "id": "dfn-focus-indicator",
+   "names": [
+    "focus indicator"
+   ]
+  },
+  {
+   "id": "dfn-functionality",
+   "names": [
+    "functionality"
+   ]
+  },
+  {
+   "id": "dfn-general-flash-and-red-flash-thresholds",
+   "names": [
+    "general flash and red flash thresholds"
+   ]
+  },
+  {
+   "id": "dfn-human-language-s",
+   "names": [
+    "human language",
+    "human language(s)",
+    "human languages"
+   ]
+  },
+  {
+   "id": "dfn-idioms",
+   "names": [
+    "idiom",
+    "idioms"
+   ]
+  },
+  {
+   "id": "dfn-images-of-text",
+   "names": [
+    "image of text",
+    "images of text"
+   ]
+  },
+  {
+   "id": "dfn-informative",
+   "names": [
+    "informative"
+   ]
+  },
+  {
+   "id": "dfn-input-error",
+   "names": [
+    "input error",
+    "input errors"
+   ]
+  },
+  {
+   "id": "dfn-jargon",
+   "names": [
+    "jargon"
+   ]
+  },
+  {
+   "id": "dfn-keyboard-interface",
+   "names": [
+    "keyboard interface"
+   ]
+  },
+  {
+   "id": "dfn-keyboard-shortcuts",
+   "names": [
+    "keyboard shortcut",
+    "keyboard shortcuts"
+   ]
+  },
+  {
+   "id": "dfn-labels",
+   "names": [
+    "label",
+    "labels"
+   ]
+  },
+  {
+   "id": "dfn-large-scale",
+   "names": [
+    "large scale",
+    "large-scale"
+   ]
+  },
+  {
+   "id": "dfn-legal-commitments",
+   "names": [
+    "legal commitments"
+   ]
+  },
+  {
+   "id": "dfn-purpose-of-each-link",
+   "names": [
+    "link purpose",
+    "purpose of each link"
+   ]
+  },
+  {
+   "id": "dfn-live",
+   "names": [
+    "live"
+   ]
+  },
+  {
+   "id": "dfn-lower-secondary-education-level",
+   "names": [
+    "lower secondary education level"
+   ]
+  },
+  {
+   "id": "dfn-mechanism",
+   "names": [
+    "mechanism",
+    "mechanisms"
+   ]
+  },
+  {
+   "id": "dfn-media-alternative-for-text",
+   "names": [
+    "media alternative for text"
+   ]
+  },
+  {
+   "id": "dfn-motion-animation",
+   "names": [
+    "motion animation"
+   ]
+  },
+  {
+   "id": "dfn-bounding-boxes",
+   "names": [
+    "bounding box",
+    "bounding boxes",
+    "minimum bounding box"
+   ]
+  },
+  {
+   "id": "dfn-name",
+   "names": [
+    "name"
+   ]
+  },
+  {
+   "id": "dfn-navigated-sequentially",
+   "names": [
+    "navigated sequentially"
+   ]
+  },
+  {
+   "id": "dfn-non-text-content",
+   "names": [
+    "non-text content"
+   ]
+  },
+  {
+   "id": "dfn-normative",
+   "names": [
+    "normative"
+   ]
+  },
+  {
+   "id": "dfn-on-a-full-screen-window",
+   "names": [
+    "on a full-screen window"
+   ]
+  },
+  {
+   "id": "dfn-pause",
+   "names": [
+    "pause",
+    "paused"
+   ]
+  },
+  {
+   "id": "dfn-perimeter",
+   "names": [
+    "perimeter"
+   ]
+  },
+  {
+   "id": "dfn-pointer-inputs",
+   "names": [
+    "pointer input",
+    "pointer inputs"
+   ]
+  },
+  {
+   "id": "dfn-prerecorded",
+   "names": [
+    "prerecorded"
+   ]
+  },
+  {
+   "id": "dfn-presentation",
+   "names": [
+    "presentation"
+   ]
+  },
+  {
+   "id": "dfn-primary-education",
+   "names": [
+    "primary education",
+    "primary education level"
+   ]
+  },
+  {
+   "id": "dfn-processes",
+   "names": [
+    "process",
+    "processes"
+   ]
+  },
+  {
+   "id": "dfn-programmatically-determinable",
+   "names": [
+    "programmatically determinable",
+    "programmatically determined"
+   ]
+  },
+  {
+   "id": "dfn-programmatically-determined-link-context",
+   "names": [
+    "programmatically determined link context"
+   ]
+  },
+  {
+   "id": "dfn-programmatically-set",
+   "names": [
+    "programmatically set"
+   ]
+  },
+  {
+   "id": "dfn-pure-decoration",
+   "names": [
+    "pure decoration"
+   ]
+  },
+  {
+   "id": "dfn-real-time-events",
+   "names": [
+    "real-time event",
+    "real-time events"
+   ]
+  },
+  {
+   "id": "dfn-regions",
+   "names": [
+    "region",
+    "regions"
+   ]
+  },
+  {
+   "id": "dfn-relationships",
+   "names": [
+    "relationships"
+   ]
+  },
+  {
+   "id": "dfn-relative-luminance",
+   "names": [
+    "relative luminance"
+   ]
+  },
+  {
+   "id": "dfn-relied-upon",
+   "names": [
+    "relied upon"
+   ]
+  },
+  {
+   "id": "dfn-role",
+   "names": [
+    "role"
+   ]
+  },
+  {
+   "id": "dfn-same-functionality",
+   "names": [
+    "same functionality"
+   ]
+  },
+  {
+   "id": "dfn-same-relative-order",
+   "names": [
+    "same relative order"
+   ]
+  },
+  {
+   "id": "dfn-satisfies",
+   "names": [
+    "satisfies",
+    "satisfies a success criterion"
+   ]
+  },
+  {
+   "id": "dfn-section",
+   "names": [
+    "section"
+   ]
+  },
+  {
+   "id": "dfn-set-of-web-pages",
+   "names": [
+    "set of web pages"
+   ]
+  },
+  {
+   "id": "dfn-sign-language",
+   "names": [
+    "sign language"
+   ]
+  },
+  {
+   "id": "dfn-sign-language-interpretation",
+   "names": [
+    "sign language interpretation"
+   ]
+  },
+  {
+   "id": "dfn-single-pointer",
+   "names": [
+    "single pointer"
+   ]
+  },
+  {
+   "id": "dfn-specific-sensory-experience",
+   "names": [
+    "specific sensory experience"
+   ]
+  },
+  {
+   "id": "dfn-states",
+   "names": [
+    "state",
+    "states"
+   ]
+  },
+  {
+   "id": "dfn-status-messages",
+   "names": [
+    "status message",
+    "status messages"
+   ]
+  },
+  {
+   "id": "dfn-structure",
+   "names": [
+    "structure"
+   ]
+  },
+  {
+   "id": "dfn-style-properties",
+   "names": [
+    "style properties",
+    "style property"
+   ]
+  },
+  {
+   "id": "dfn-supplementary-content",
+   "names": [
+    "supplemental content",
+    "supplementary content"
+   ]
+  },
+  {
+   "id": "dfn-synchronized-media",
+   "names": [
+    "synchronized media"
+   ]
+  },
+  {
+   "id": "dfn-targets",
+   "names": [
+    "target",
+    "targets"
+   ]
+  },
+  {
+   "id": "dfn-technologies",
+   "names": [
+    "technologies",
+    "technology",
+    "web content technologies",
+    "web content technology",
+    "web technology"
+   ]
+  },
+  {
+   "id": "dfn-text",
+   "names": [
+    "text"
+   ]
+  },
+  {
+   "id": "dfn-text-alternative",
+   "names": [
+    "text alternative"
+   ]
+  },
+  {
+   "id": "dfn-up-event",
+   "names": [
+    "up-event"
+   ]
+  },
+  {
+   "id": "dfn-used-in-an-unusual-or-restricted-way",
+   "names": [
+    "used in an unusual or restricted way"
+   ]
+  },
+  {
+   "id": "dfn-user-agents",
+   "names": [
+    "user agent",
+    "user agents"
+   ]
+  },
+  {
+   "id": "dfn-user-controllable",
+   "names": [
+    "user-controllable"
+   ]
+  },
+  {
+   "id": "dfn-user-interface-components",
+   "names": [
+    "user interface component",
+    "user interface components"
+   ]
+  },
+  {
+   "id": "dfn-user-inactivity",
+   "names": [
+    "user inactivity"
+   ]
+  },
+  {
+   "id": "dfn-video",
+   "names": [
+    "video"
+   ]
+  },
+  {
+   "id": "dfn-video-only",
+   "names": [
+    "video-only"
+   ]
+  },
+  {
+   "id": "dfn-viewport",
+   "names": [
+    "viewport"
+   ]
+  },
+  {
+   "id": "dfn-visually-customized",
+   "names": [
+    "visually customized"
+   ]
+  },
+  {
+   "id": "dfn-web-page-s",
+   "names": [
+    "web page",
+    "web page(s)",
+    "web pages"
+   ]
+  }
+ ],
+ "ids": [
+  "abbreviations",
+  "abstract",
+  "accessible-authentication-enhanced",
+  "accessible-authentication-minimum",
+  "ack_participants-active",
+  "ack_participants-previous",
+  "acknowledgements",
+  "adaptable",
+  "animation-from-interactions",
+  "audio-control",
+  "audio-description-or-media-alternative-prerecorded",
+  "audio-description-prerecorded",
+  "audio-only-and-video-only-prerecorded",
+  "audio-only-live",
+  "background-on-wcag-2",
+  "bypass-blocks",
+  "captions-live",
+  "captions-prerecorded",
+  "cc1",
+  "cc1_A",
+  "cc1_AA",
+  "cc1_AAA",
+  "cc2",
+  "cc3",
+  "cc4",
+  "cc5",
+  "change-on-request",
+  "changelog",
+  "character-key-shortcuts",
+  "comparison-with-wcag-2-1",
+  "compatible",
+  "concurrent-input-mechanisms",
+  "conformance-claims",
+  "conformance-optional",
+  "conformance-partial",
+  "conformance-partial-lang",
+  "conformance-reqs",
+  "conformance-required",
+  "conformance-to-wcag-2-2",
+  "consistent-help",
+  "consistent-identification",
+  "consistent-navigation",
+  "content-on-hover-or-focus",
+  "contrast-enhanced",
+  "contrast-minimum",
+  "dfn-abbreviations",
+  "dfn-accessibility-supported",
+  "dfn-alternative-for-time-based-media",
+  "dfn-ambiguous-to-users-in-general",
+  "dfn-ascii-art",
+  "dfn-assistive-technologies",
+  "dfn-audio",
+  "dfn-audio-descriptions",
+  "dfn-audio-only",
+  "dfn-blinking",
+  "dfn-blocks-of-text",
+  "dfn-bounding-boxes",
+  "dfn-captcha",
+  "dfn-captions",
+  "dfn-change-of-context",
+  "dfn-cognitive-function-test",
+  "dfn-conform",
+  "dfn-conforming-alternate-versions",
+  "dfn-content",
+  "dfn-context-sensitive-help",
+  "dfn-contrast-ratio",
+  "dfn-correct-reading-sequence",
+  "dfn-css-pixels",
+  "dfn-down-event",
+  "dfn-dragging-movements",
+  "dfn-emergency",
+  "dfn-essential",
+  "dfn-extended-audio-description",
+  "dfn-flashes",
+  "dfn-focus-indicator",
+  "dfn-functionality",
+  "dfn-general-flash-and-red-flash-thresholds",
+  "dfn-human-language-s",
+  "dfn-idioms",
+  "dfn-images-of-text",
+  "dfn-informative",
+  "dfn-input-error",
+  "dfn-jargon",
+  "dfn-keyboard-interface",
+  "dfn-keyboard-shortcuts",
+  "dfn-labels",
+  "dfn-large-scale",
+  "dfn-legal-commitments",
+  "dfn-live",
+  "dfn-lower-secondary-education-level",
+  "dfn-mechanism",
+  "dfn-media-alternative-for-text",
+  "dfn-motion-animation",
+  "dfn-name",
+  "dfn-navigated-sequentially",
+  "dfn-non-text-content",
+  "dfn-normative",
+  "dfn-on-a-full-screen-window",
+  "dfn-pause",
+  "dfn-perimeter",
+  "dfn-pointer-inputs",
+  "dfn-prerecorded",
+  "dfn-presentation",
+  "dfn-primary-education",
+  "dfn-processes",
+  "dfn-programmatically-determinable",
+  "dfn-programmatically-determined-link-context",
+  "dfn-programmatically-set",
+  "dfn-pure-decoration",
+  "dfn-purpose-of-each-link",
+  "dfn-real-time-events",
+  "dfn-regions",
+  "dfn-relationships",
+  "dfn-relative-luminance",
+  "dfn-relied-upon",
+  "dfn-role",
+  "dfn-same-functionality",
+  "dfn-same-relative-order",
+  "dfn-satisfies",
+  "dfn-section",
+  "dfn-set-of-web-pages",
+  "dfn-sign-language",
+  "dfn-sign-language-interpretation",
+  "dfn-single-pointer",
+  "dfn-specific-sensory-experience",
+  "dfn-states",
+  "dfn-status-messages",
+  "dfn-structure",
+  "dfn-style-properties",
+  "dfn-supplementary-content",
+  "dfn-synchronized-media",
+  "dfn-targets",
+  "dfn-technologies",
+  "dfn-text",
+  "dfn-text-alternative",
+  "dfn-up-event",
+  "dfn-used-in-an-unusual-or-restricted-way",
+  "dfn-user-agents",
+  "dfn-user-controllable",
+  "dfn-user-inactivity",
+  "dfn-user-interface-components",
+  "dfn-video",
+  "dfn-video-only",
+  "dfn-viewport",
+  "dfn-visually-customized",
+  "dfn-web-page-s",
+  "distinguishable",
+  "dragging-movements",
+  "enabling-funders",
+  "enough-time",
+  "error-identification",
+  "error-prevention-all",
+  "error-prevention-legal-financial-data",
+  "error-suggestion",
+  "extended-audio-description-prerecorded",
+  "focus-appearance",
+  "focus-not-obscured-enhanced",
+  "focus-not-obscured-minimum",
+  "focus-order",
+  "focus-visible",
+  "glossary",
+  "headings-and-labels",
+  "help",
+  "identify-input-purpose",
+  "identify-purpose",
+  "images-of-text",
+  "images-of-text-no-exception",
+  "info-and-relationships",
+  "input-assistance",
+  "input-modalities",
+  "input-purposes",
+  "interpreting-normative-requirements",
+  "interruptions",
+  "intro",
+  "keyboard",
+  "keyboard-accessible",
+  "keyboard-no-exception",
+  "label-in-name",
+  "labels-or-instructions",
+  "language-of-page",
+  "language-of-parts",
+  "later-versions-of-accessibility-guidelines",
+  "link-purpose-in-context",
+  "link-purpose-link-only",
+  "location",
+  "low-or-no-background-audio",
+  "meaningful-sequence",
+  "media-alternative-prerecorded",
+  "motion-actuation",
+  "multiple-ways",
+  "name-role-value",
+  "navigable",
+  "new-features-in-wcag-2-2",
+  "no-keyboard-trap",
+  "no-timing",
+  "non-text-content",
+  "non-text-contrast",
+  "numbering-in-wcag-2-2",
+  "on-focus",
+  "on-input",
+  "operable",
+  "orientation",
+  "page-titled",
+  "parsing",
+  "pause-stop-hide",
+  "perceivable",
+  "pointer-cancellation",
+  "pointer-gestures",
+  "predictable",
+  "privacy-summary",
+  "pronunciation",
+  "re-authenticating",
+  "readable",
+  "reading-level",
+  "redundant-entry",
+  "reflow",
+  "requirements-for-wcag-2-2",
+  "resize-text",
+  "robust",
+  "section-headings",
+  "security-summary",
+  "seizures-and-physical-reactions",
+  "sensory-characteristics",
+  "sign-language-prerecorded",
+  "sotd",
+  "status-messages",
+  "target-size-enhanced",
+  "target-size-minimum",
+  "terms",
+  "text-alternatives",
+  "text-spacing",
+  "three-flashes",
+  "three-flashes-or-below-threshold",
+  "time-based-media",
+  "timeouts",
+  "timing-adjustable",
+  "understandable",
+  "unusual-words",
+  "use-of-color",
+  "visual-presentation",
+  "wcag-2-2-supporting-documents",
+  "wcag-2-layers-of-guidance"
+ ],
+ "numbered": {
+  "perceivable": "1",
+  "text-alternatives": "1.1",
+  "non-text-content": "1.1.1",
+  "time-based-media": "1.2",
+  "audio-only-and-video-only-prerecorded": "1.2.1",
+  "captions-prerecorded": "1.2.2",
+  "audio-description-or-media-alternative-prerecorded": "1.2.3",
+  "captions-live": "1.2.4",
+  "audio-description-prerecorded": "1.2.5",
+  "sign-language-prerecorded": "1.2.6",
+  "extended-audio-description-prerecorded": "1.2.7",
+  "media-alternative-prerecorded": "1.2.8",
+  "audio-only-live": "1.2.9",
+  "adaptable": "1.3",
+  "info-and-relationships": "1.3.1",
+  "meaningful-sequence": "1.3.2",
+  "sensory-characteristics": "1.3.3",
+  "orientation": "1.3.4",
+  "identify-input-purpose": "1.3.5",
+  "identify-purpose": "1.3.6",
+  "distinguishable": "1.4",
+  "use-of-color": "1.4.1",
+  "audio-control": "1.4.2",
+  "contrast-minimum": "1.4.3",
+  "resize-text": "1.4.4",
+  "images-of-text": "1.4.5",
+  "contrast-enhanced": "1.4.6",
+  "low-or-no-background-audio": "1.4.7",
+  "visual-presentation": "1.4.8",
+  "images-of-text-no-exception": "1.4.9",
+  "reflow": "1.4.10",
+  "non-text-contrast": "1.4.11",
+  "text-spacing": "1.4.12",
+  "content-on-hover-or-focus": "1.4.13",
+  "operable": "2",
+  "keyboard-accessible": "2.1",
+  "keyboard": "2.1.1",
+  "no-keyboard-trap": "2.1.2",
+  "keyboard-no-exception": "2.1.3",
+  "character-key-shortcuts": "2.1.4",
+  "enough-time": "2.2",
+  "timing-adjustable": "2.2.1",
+  "pause-stop-hide": "2.2.2",
+  "no-timing": "2.2.3",
+  "interruptions": "2.2.4",
+  "re-authenticating": "2.2.5",
+  "timeouts": "2.2.6",
+  "seizures-and-physical-reactions": "2.3",
+  "three-flashes-or-below-threshold": "2.3.1",
+  "three-flashes": "2.3.2",
+  "animation-from-interactions": "2.3.3",
+  "navigable": "2.4",
+  "bypass-blocks": "2.4.1",
+  "page-titled": "2.4.2",
+  "focus-order": "2.4.3",
+  "link-purpose-in-context": "2.4.4",
+  "multiple-ways": "2.4.5",
+  "headings-and-labels": "2.4.6",
+  "focus-visible": "2.4.7",
+  "location": "2.4.8",
+  "link-purpose-link-only": "2.4.9",
+  "section-headings": "2.4.10",
+  "focus-not-obscured-minimum": "2.4.11",
+  "focus-not-obscured-enhanced": "2.4.12",
+  "focus-appearance": "2.4.13",
+  "input-modalities": "2.5",
+  "pointer-gestures": "2.5.1",
+  "pointer-cancellation": "2.5.2",
+  "label-in-name": "2.5.3",
+  "motion-actuation": "2.5.4",
+  "target-size-enhanced": "2.5.5",
+  "concurrent-input-mechanisms": "2.5.6",
+  "dragging-movements": "2.5.7",
+  "target-size-minimum": "2.5.8",
+  "understandable": "3",
+  "readable": "3.1",
+  "language-of-page": "3.1.1",
+  "language-of-parts": "3.1.2",
+  "unusual-words": "3.1.3",
+  "abbreviations": "3.1.4",
+  "reading-level": "3.1.5",
+  "pronunciation": "3.1.6",
+  "predictable": "3.2",
+  "on-focus": "3.2.1",
+  "on-input": "3.2.2",
+  "consistent-navigation": "3.2.3",
+  "consistent-identification": "3.2.4",
+  "change-on-request": "3.2.5",
+  "consistent-help": "3.2.6",
+  "input-assistance": "3.3",
+  "error-identification": "3.3.1",
+  "labels-or-instructions": "3.3.2",
+  "error-suggestion": "3.3.3",
+  "error-prevention-legal-financial-data": "3.3.4",
+  "help": "3.3.5",
+  "error-prevention-all": "3.3.6",
+  "redundant-entry": "3.3.7",
+  "accessible-authentication-minimum": "3.3.8",
+  "accessible-authentication-enhanced": "3.3.9",
+  "robust": "4",
+  "compatible": "4.1",
+  "parsing": "4.1.1",
+  "name-role-value": "4.1.2",
+  "status-messages": "4.1.3"
+ },
+ "term_refs": [
+  {
+   "text": "non-text content",
+   "in": "non-text-content",
+   "role": "text",
+   "target": "dfn-non-text-content"
+  },
+  {
+   "text": "text alternative",
+   "in": "non-text-content",
+   "role": "text",
+   "target": "dfn-text-alternative"
+  },
+  {
+   "text": "name",
+   "in": "non-text-content",
+   "role": "text",
+   "target": "dfn-name"
+  },
+  {
+   "text": "text",
+   "in": "non-text-content",
+   "role": "text",
+   "target": "dfn-text"
+  },
+  {
+   "text": "specific sensory experience",
+   "in": "non-text-content",
+   "role": "text",
+   "target": "dfn-specific-sensory-experience"
+  },
+  {
+   "text": "captcha",
+   "in": "non-text-content",
+   "role": "text",
+   "target": "dfn-captcha"
+  },
+  {
+   "text": "pure decoration",
+   "in": "non-text-content",
+   "role": "text",
+   "target": "dfn-pure-decoration"
+  },
+  {
+   "text": "assistive technology",
+   "in": "non-text-content",
+   "role": "text",
+   "target": "dfn-assistive-technologies"
+  },
+  {
+   "text": "prerecorded",
+   "in": "audio-only-and-video-only-prerecorded",
+   "role": "text",
+   "target": "dfn-prerecorded"
+  },
+  {
+   "text": "audio-only",
+   "in": "audio-only-and-video-only-prerecorded",
+   "role": "text",
+   "target": "dfn-audio-only"
+  },
+  {
+   "text": "video-only",
+   "in": "audio-only-and-video-only-prerecorded",
+   "role": "text",
+   "target": "dfn-video-only"
+  },
+  {
+   "text": "media alternative for text",
+   "in": "audio-only-and-video-only-prerecorded",
+   "role": "text",
+   "target": "dfn-media-alternative-for-text"
+  },
+  {
+   "text": "alternative for time-based media",
+   "in": "audio-only-and-video-only-prerecorded",
+   "role": "text",
+   "target": "dfn-alternative-for-time-based-media"
+  },
+  {
+   "text": "captions",
+   "in": "captions-prerecorded",
+   "role": "text",
+   "target": "dfn-captions"
+  },
+  {
+   "text": "prerecorded",
+   "in": "captions-prerecorded",
+   "role": "text",
+   "target": "dfn-prerecorded"
+  },
+  {
+   "text": "audio",
+   "in": "captions-prerecorded",
+   "role": "text",
+   "target": "dfn-audio"
+  },
+  {
+   "text": "synchronized media",
+   "in": "captions-prerecorded",
+   "role": "text",
+   "target": "dfn-synchronized-media"
+  },
+  {
+   "text": "media alternative for text",
+   "in": "captions-prerecorded",
+   "role": "text",
+   "target": "dfn-media-alternative-for-text"
+  },
+  {
+   "text": "alternative for time-based media",
+   "in": "audio-description-or-media-alternative-prerecorded",
+   "role": "text",
+   "target": "dfn-alternative-for-time-based-media"
+  },
+  {
+   "text": "audio description",
+   "in": "audio-description-or-media-alternative-prerecorded",
+   "role": "text",
+   "target": "dfn-audio-descriptions"
+  },
+  {
+   "text": "prerecorded",
+   "in": "audio-description-or-media-alternative-prerecorded",
+   "role": "text",
+   "target": "dfn-prerecorded"
+  },
+  {
+   "text": "video",
+   "in": "audio-description-or-media-alternative-prerecorded",
+   "role": "text",
+   "target": "dfn-video"
+  },
+  {
+   "text": "synchronized media",
+   "in": "audio-description-or-media-alternative-prerecorded",
+   "role": "text",
+   "target": "dfn-synchronized-media"
+  },
+  {
+   "text": "media alternative for text",
+   "in": "audio-description-or-media-alternative-prerecorded",
+   "role": "text",
+   "target": "dfn-media-alternative-for-text"
+  },
+  {
+   "text": "captions",
+   "in": "captions-live",
+   "role": "text",
+   "target": "dfn-captions"
+  },
+  {
+   "text": "live",
+   "in": "captions-live",
+   "role": "text",
+   "target": "dfn-live"
+  },
+  {
+   "text": "audio",
+   "in": "captions-live",
+   "role": "text",
+   "target": "dfn-audio"
+  },
+  {
+   "text": "synchronized media",
+   "in": "captions-live",
+   "role": "text",
+   "target": "dfn-synchronized-media"
+  },
+  {
+   "text": "audio description",
+   "in": "audio-description-prerecorded",
+   "role": "text",
+   "target": "dfn-audio-descriptions"
+  },
+  {
+   "text": "prerecorded",
+   "in": "audio-description-prerecorded",
+   "role": "text",
+   "target": "dfn-prerecorded"
+  },
+  {
+   "text": "video",
+   "in": "audio-description-prerecorded",
+   "role": "text",
+   "target": "dfn-video"
+  },
+  {
+   "text": "synchronized media",
+   "in": "audio-description-prerecorded",
+   "role": "text",
+   "target": "dfn-synchronized-media"
+  },
+  {
+   "text": "sign language interpretation",
+   "in": "sign-language-prerecorded",
+   "role": "text",
+   "target": "dfn-sign-language-interpretation"
+  },
+  {
+   "text": "prerecorded",
+   "in": "sign-language-prerecorded",
+   "role": "text",
+   "target": "dfn-prerecorded"
+  },
+  {
+   "text": "audio",
+   "in": "sign-language-prerecorded",
+   "role": "text",
+   "target": "dfn-audio"
+  },
+  {
+   "text": "synchronized media",
+   "in": "sign-language-prerecorded",
+   "role": "text",
+   "target": "dfn-synchronized-media"
+  },
+  {
+   "text": "audio descriptions",
+   "in": "extended-audio-description-prerecorded",
+   "role": "text",
+   "target": "dfn-audio-descriptions"
+  },
+  {
+   "text": "extended audio description",
+   "in": "extended-audio-description-prerecorded",
+   "role": "text",
+   "target": "dfn-extended-audio-description"
+  },
+  {
+   "text": "prerecorded",
+   "in": "extended-audio-description-prerecorded",
+   "role": "text",
+   "target": "dfn-prerecorded"
+  },
+  {
+   "text": "video",
+   "in": "extended-audio-description-prerecorded",
+   "role": "text",
+   "target": "dfn-video"
+  },
+  {
+   "text": "synchronized media",
+   "in": "extended-audio-description-prerecorded",
+   "role": "text",
+   "target": "dfn-synchronized-media"
+  },
+  {
+   "text": "alternative for time-based media",
+   "in": "media-alternative-prerecorded",
+   "role": "text",
+   "target": "dfn-alternative-for-time-based-media"
+  },
+  {
+   "text": "prerecorded",
+   "in": "media-alternative-prerecorded",
+   "role": "text",
+   "target": "dfn-prerecorded"
+  },
+  {
+   "text": "synchronized media",
+   "in": "media-alternative-prerecorded",
+   "role": "text",
+   "target": "dfn-synchronized-media"
+  },
+  {
+   "text": "video-only",
+   "in": "media-alternative-prerecorded",
+   "role": "text",
+   "target": "dfn-video-only"
+  },
+  {
+   "text": "alternative for time-based media",
+   "in": "audio-only-live",
+   "role": "text",
+   "target": "dfn-alternative-for-time-based-media"
+  },
+  {
+   "text": "live",
+   "in": "audio-only-live",
+   "role": "text",
+   "target": "dfn-live"
+  },
+  {
+   "text": "audio-only",
+   "in": "audio-only-live",
+   "role": "text",
+   "target": "dfn-audio-only"
+  },
+  {
+   "text": "structure",
+   "in": "info-and-relationships",
+   "role": "text",
+   "target": "dfn-structure"
+  },
+  {
+   "text": "relationships",
+   "in": "info-and-relationships",
+   "role": "text",
+   "target": "dfn-relationships"
+  },
+  {
+   "text": "presentation",
+   "in": "info-and-relationships",
+   "role": "text",
+   "target": "dfn-presentation"
+  },
+  {
+   "text": "programmatically determined",
+   "in": "info-and-relationships",
+   "role": "text",
+   "target": "dfn-programmatically-determinable"
+  },
+  {
+   "text": "correct reading sequence",
+   "in": "meaningful-sequence",
+   "role": "text",
+   "target": "dfn-correct-reading-sequence"
+  },
+  {
+   "text": "programmatically determined",
+   "in": "meaningful-sequence",
+   "role": "text",
+   "target": "dfn-programmatically-determinable"
+  },
+  {
+   "text": "essential",
+   "in": "orientation",
+   "role": "text",
+   "target": "dfn-essential"
+  },
+  {
+   "text": "programmatically determined",
+   "in": "identify-input-purpose",
+   "role": "text",
+   "target": "dfn-programmatically-determinable"
+  },
+  {
+   "text": "user interface components",
+   "in": "identify-purpose",
+   "role": "text",
+   "target": "dfn-user-interface-components"
+  },
+  {
+   "text": "regions",
+   "in": "identify-purpose",
+   "role": "text",
+   "target": "dfn-regions"
+  },
+  {
+   "text": "programmatically determined",
+   "in": "identify-purpose",
+   "role": "text",
+   "target": "dfn-programmatically-determinable"
+  },
+  {
+   "text": "mechanism",
+   "in": "audio-control",
+   "role": "text",
+   "target": "dfn-mechanism"
+  },
+  {
+   "text": "pause",
+   "in": "audio-control",
+   "role": "text",
+   "target": "dfn-pause"
+  },
+  {
+   "text": "text",
+   "in": "contrast-minimum",
+   "role": "text",
+   "target": "dfn-text"
+  },
+  {
+   "text": "images of text",
+   "in": "contrast-minimum",
+   "role": "text",
+   "target": "dfn-images-of-text"
+  },
+  {
+   "text": "contrast ratio",
+   "in": "contrast-minimum",
+   "role": "text",
+   "target": "dfn-contrast-ratio"
+  },
+  {
+   "text": "large-scale",
+   "in": "contrast-minimum",
+   "role": "text",
+   "target": "dfn-large-scale"
+  },
+  {
+   "text": "user interface component",
+   "in": "contrast-minimum",
+   "role": "text",
+   "target": "dfn-user-interface-components"
+  },
+  {
+   "text": "pure decoration",
+   "in": "contrast-minimum",
+   "role": "text",
+   "target": "dfn-pure-decoration"
+  },
+  {
+   "text": "captions",
+   "in": "resize-text",
+   "role": "text",
+   "target": "dfn-captions"
+  },
+  {
+   "text": "images of text",
+   "in": "resize-text",
+   "role": "text",
+   "target": "dfn-images-of-text"
+  },
+  {
+   "text": "text",
+   "in": "resize-text",
+   "role": "text",
+   "target": "dfn-text"
+  },
+  {
+   "text": "assistive technology",
+   "in": "resize-text",
+   "role": "text",
+   "target": "dfn-assistive-technologies"
+  },
+  {
+   "text": "text",
+   "in": "images-of-text",
+   "role": "text",
+   "target": "dfn-text"
+  },
+  {
+   "text": "images of text",
+   "in": "images-of-text",
+   "role": "text",
+   "target": "dfn-images-of-text"
+  },
+  {
+   "text": "visually customized",
+   "in": "images-of-text",
+   "role": "text",
+   "target": "dfn-visually-customized"
+  },
+  {
+   "text": "essential",
+   "in": "images-of-text",
+   "role": "text",
+   "target": "dfn-essential"
+  },
+  {
+   "text": "text",
+   "in": "contrast-enhanced",
+   "role": "text",
+   "target": "dfn-text"
+  },
+  {
+   "text": "images of text",
+   "in": "contrast-enhanced",
+   "role": "text",
+   "target": "dfn-images-of-text"
+  },
+  {
+   "text": "contrast ratio",
+   "in": "contrast-enhanced",
+   "role": "text",
+   "target": "dfn-contrast-ratio"
+  },
+  {
+   "text": "large-scale",
+   "in": "contrast-enhanced",
+   "role": "text",
+   "target": "dfn-large-scale"
+  },
+  {
+   "text": "user interface component",
+   "in": "contrast-enhanced",
+   "role": "text",
+   "target": "dfn-user-interface-components"
+  },
+  {
+   "text": "pure decoration",
+   "in": "contrast-enhanced",
+   "role": "text",
+   "target": "dfn-pure-decoration"
+  },
+  {
+   "text": "prerecorded",
+   "in": "low-or-no-background-audio",
+   "role": "text",
+   "target": "dfn-prerecorded"
+  },
+  {
+   "text": "audio-only",
+   "in": "low-or-no-background-audio",
+   "role": "text",
+   "target": "dfn-audio-only"
+  },
+  {
+   "text": "captcha",
+   "in": "low-or-no-background-audio",
+   "role": "text",
+   "target": "dfn-captcha"
+  },
+  {
+   "text": "blocks of text",
+   "in": "visual-presentation",
+   "role": "text",
+   "target": "dfn-blocks-of-text"
+  },
+  {
+   "text": "mechanism",
+   "in": "visual-presentation",
+   "role": "text",
+   "target": "dfn-mechanism"
+  },
+  {
+   "text": "assistive technology",
+   "in": "visual-presentation",
+   "role": "text",
+   "target": "dfn-assistive-technologies"
+  },
+  {
+   "text": "on a full-screen window",
+   "in": "visual-presentation",
+   "role": "text",
+   "target": "dfn-on-a-full-screen-window"
+  },
+  {
+   "text": "images of text",
+   "in": "images-of-text-no-exception",
+   "role": "text",
+   "target": "dfn-images-of-text"
+  },
+  {
+   "text": "pure decoration",
+   "in": "images-of-text-no-exception",
+   "role": "text",
+   "target": "dfn-pure-decoration"
+  },
+  {
+   "text": "text",
+   "in": "images-of-text-no-exception",
+   "role": "text",
+   "target": "dfn-text"
+  },
+  {
+   "text": "essential",
+   "in": "images-of-text-no-exception",
+   "role": "text",
+   "target": "dfn-essential"
+  },
+  {
+   "text": "css pixels",
+   "in": "reflow",
+   "role": "text",
+   "target": "dfn-css-pixels"
+  },
+  {
+   "text": "css pixels",
+   "in": "reflow",
+   "role": "text",
+   "target": "dfn-css-pixels"
+  },
+  {
+   "text": "viewport",
+   "in": "reflow",
+   "role": "note",
+   "target": "dfn-viewport"
+  },
+  {
+   "text": "presentation",
+   "in": "non-text-contrast",
+   "role": "text",
+   "target": "dfn-presentation"
+  },
+  {
+   "text": "contrast ratio",
+   "in": "non-text-contrast",
+   "role": "text",
+   "target": "dfn-contrast-ratio"
+  },
+  {
+   "text": "user interface components",
+   "in": "non-text-contrast",
+   "role": "text",
+   "target": "dfn-user-interface-components"
+  },
+  {
+   "text": "states",
+   "in": "non-text-contrast",
+   "role": "text",
+   "target": "dfn-states"
+  },
+  {
+   "text": "user agent",
+   "in": "non-text-contrast",
+   "role": "text",
+   "target": "dfn-user-agents"
+  },
+  {
+   "text": "essential",
+   "in": "non-text-contrast",
+   "role": "text",
+   "target": "dfn-essential"
+  },
+  {
+   "text": "text",
+   "in": "text-spacing",
+   "role": "text",
+   "target": "dfn-text"
+  },
+  {
+   "text": "style properties",
+   "in": "text-spacing",
+   "role": "text",
+   "target": "dfn-style-properties"
+  },
+  {
+   "text": "human languages",
+   "in": "text-spacing",
+   "role": "text",
+   "target": "dfn-human-language-s"
+  },
+  {
+   "text": "mechanism",
+   "in": "content-on-hover-or-focus",
+   "role": "text",
+   "target": "dfn-mechanism"
+  },
+  {
+   "text": "input error",
+   "in": "content-on-hover-or-focus",
+   "role": "text",
+   "target": "dfn-input-error"
+  },
+  {
+   "text": "user agent",
+   "in": "content-on-hover-or-focus",
+   "role": "text",
+   "target": "dfn-user-agents"
+  },
+  {
+   "text": "functionality",
+   "in": "keyboard",
+   "role": "text",
+   "target": "dfn-functionality"
+  },
+  {
+   "text": "keyboard interface",
+   "in": "keyboard",
+   "role": "text",
+   "target": "dfn-keyboard-interface"
+  },
+  {
+   "text": "keyboard interface",
+   "in": "no-keyboard-trap",
+   "role": "text",
+   "target": "dfn-keyboard-interface"
+  },
+  {
+   "text": "functionality",
+   "in": "keyboard-no-exception",
+   "role": "text",
+   "target": "dfn-functionality"
+  },
+  {
+   "text": "keyboard interface",
+   "in": "keyboard-no-exception",
+   "role": "text",
+   "target": "dfn-keyboard-interface"
+  },
+  {
+   "text": "keyboard shortcut",
+   "in": "character-key-shortcuts",
+   "role": "text",
+   "target": "dfn-keyboard-shortcuts"
+  },
+  {
+   "text": "mechanism",
+   "in": "character-key-shortcuts",
+   "role": "text",
+   "target": "dfn-mechanism"
+  },
+  {
+   "text": "user interface component",
+   "in": "character-key-shortcuts",
+   "role": "text",
+   "target": "dfn-user-interface-components"
+  },
+  {
+   "text": "real-time event",
+   "in": "timing-adjustable",
+   "role": "text",
+   "target": "dfn-real-time-events"
+  },
+  {
+   "text": "essential",
+   "in": "timing-adjustable",
+   "role": "text",
+   "target": "dfn-essential"
+  },
+  {
+   "text": "blinking",
+   "in": "pause-stop-hide",
+   "role": "text",
+   "target": "dfn-blinking"
+  },
+  {
+   "text": "mechanism",
+   "in": "pause-stop-hide",
+   "role": "text",
+   "target": "dfn-mechanism"
+  },
+  {
+   "text": "pause",
+   "in": "pause-stop-hide",
+   "role": "text",
+   "target": "dfn-pause"
+  },
+  {
+   "text": "essential",
+   "in": "pause-stop-hide",
+   "role": "text",
+   "target": "dfn-essential"
+  },
+  {
+   "text": "essential",
+   "in": "no-timing",
+   "role": "text",
+   "target": "dfn-essential"
+  },
+  {
+   "text": "synchronized media",
+   "in": "no-timing",
+   "role": "text",
+   "target": "dfn-synchronized-media"
+  },
+  {
+   "text": "real-time events",
+   "in": "no-timing",
+   "role": "text",
+   "target": "dfn-real-time-events"
+  },
+  {
+   "text": "emergency",
+   "in": "interruptions",
+   "role": "text",
+   "target": "dfn-emergency"
+  },
+  {
+   "text": "user inactivity",
+   "in": "timeouts",
+   "role": "text",
+   "target": "dfn-user-inactivity"
+  },
+  {
+   "text": "web pages",
+   "in": "three-flashes-or-below-threshold",
+   "role": "text",
+   "target": "dfn-web-page-s"
+  },
+  {
+   "text": "flash",
+   "in": "three-flashes-or-below-threshold",
+   "role": "text",
+   "target": "dfn-flashes"
+  },
+  {
+   "text": "general flash and red flash thresholds",
+   "in": "three-flashes-or-below-threshold",
+   "role": "text",
+   "target": "dfn-general-flash-and-red-flash-thresholds"
+  },
+  {
+   "text": "web pages",
+   "in": "three-flashes",
+   "role": "text",
+   "target": "dfn-web-page-s"
+  },
+  {
+   "text": "flashes",
+   "in": "three-flashes",
+   "role": "text",
+   "target": "dfn-flashes"
+  },
+  {
+   "text": "motion animation",
+   "in": "animation-from-interactions",
+   "role": "text",
+   "target": "dfn-motion-animation"
+  },
+  {
+   "text": "essential",
+   "in": "animation-from-interactions",
+   "role": "text",
+   "target": "dfn-essential"
+  },
+  {
+   "text": "mechanism",
+   "in": "bypass-blocks",
+   "role": "text",
+   "target": "dfn-mechanism"
+  },
+  {
+   "text": "web pages",
+   "in": "bypass-blocks",
+   "role": "text",
+   "target": "dfn-web-page-s"
+  },
+  {
+   "text": "web pages",
+   "in": "page-titled",
+   "role": "text",
+   "target": "dfn-web-page-s"
+  },
+  {
+   "text": "web page",
+   "in": "focus-order",
+   "role": "text",
+   "target": "dfn-web-page-s"
+  },
+  {
+   "text": "navigated sequentially",
+   "in": "focus-order",
+   "role": "text",
+   "target": "dfn-navigated-sequentially"
+  },
+  {
+   "text": "purpose of each link",
+   "in": "link-purpose-in-context",
+   "role": "text",
+   "target": "dfn-purpose-of-each-link"
+  },
+  {
+   "text": "programmatically determined link context",
+   "in": "link-purpose-in-context",
+   "role": "text",
+   "target": "dfn-programmatically-determined-link-context"
+  },
+  {
+   "text": "ambiguous to users in general",
+   "in": "link-purpose-in-context",
+   "role": "text",
+   "target": "dfn-ambiguous-to-users-in-general"
+  },
+  {
+   "text": "web page",
+   "in": "multiple-ways",
+   "role": "text",
+   "target": "dfn-web-page-s"
+  },
+  {
+   "text": "set of web pages",
+   "in": "multiple-ways",
+   "role": "text",
+   "target": "dfn-set-of-web-pages"
+  },
+  {
+   "text": "process",
+   "in": "multiple-ways",
+   "role": "text",
+   "target": "dfn-processes"
+  },
+  {
+   "text": "labels",
+   "in": "headings-and-labels",
+   "role": "text",
+   "target": "dfn-labels"
+  },
+  {
+   "text": "focus indicator",
+   "in": "focus-visible",
+   "role": "text",
+   "target": "dfn-focus-indicator"
+  },
+  {
+   "text": "set of web pages",
+   "in": "location",
+   "role": "text",
+   "target": "dfn-set-of-web-pages"
+  },
+  {
+   "text": "mechanism",
+   "in": "link-purpose-link-only",
+   "role": "text",
+   "target": "dfn-mechanism"
+  },
+  {
+   "text": "purpose of each link",
+   "in": "link-purpose-link-only",
+   "role": "text",
+   "target": "dfn-purpose-of-each-link"
+  },
+  {
+   "text": "ambiguous to users in general",
+   "in": "link-purpose-link-only",
+   "role": "text",
+   "target": "dfn-ambiguous-to-users-in-general"
+  },
+  {
+   "text": "section",
+   "in": "section-headings",
+   "role": "text",
+   "target": "dfn-section"
+  },
+  {
+   "text": "user interface components",
+   "in": "section-headings",
+   "role": "note",
+   "target": "dfn-user-interface-components"
+  },
+  {
+   "text": "user interface component",
+   "in": "focus-not-obscured-minimum",
+   "role": "text",
+   "target": "dfn-user-interface-components"
+  },
+  {
+   "text": "user interface component",
+   "in": "focus-not-obscured-enhanced",
+   "role": "text",
+   "target": "dfn-user-interface-components"
+  },
+  {
+   "text": "focus indicator",
+   "in": "focus-appearance",
+   "role": "text",
+   "target": "dfn-focus-indicator"
+  },
+  {
+   "text": "css pixel",
+   "in": "focus-appearance",
+   "role": "text",
+   "target": "dfn-css-pixels"
+  },
+  {
+   "text": "perimeter",
+   "in": "focus-appearance",
+   "role": "text",
+   "target": "dfn-perimeter"
+  },
+  {
+   "text": "user agent",
+   "in": "focus-appearance",
+   "role": "text",
+   "target": "dfn-user-agents"
+  },
+  {
+   "text": "presentation",
+   "in": "focus-appearance",
+   "role": "note",
+   "target": "dfn-presentation"
+  },
+  {
+   "text": "content",
+   "in": "focus-appearance",
+   "role": "note",
+   "target": "dfn-content"
+  },
+  {
+   "text": "technology",
+   "in": "focus-appearance",
+   "role": "note",
+   "target": "dfn-technologies"
+  },
+  {
+   "text": "functionality",
+   "in": "pointer-gestures",
+   "role": "text",
+   "target": "dfn-functionality"
+  },
+  {
+   "text": "single pointer",
+   "in": "pointer-gestures",
+   "role": "text",
+   "target": "dfn-single-pointer"
+  },
+  {
+   "text": "essential",
+   "in": "pointer-gestures",
+   "role": "text",
+   "target": "dfn-essential"
+  },
+  {
+   "text": "functionality",
+   "in": "pointer-cancellation",
+   "role": "text",
+   "target": "dfn-functionality"
+  },
+  {
+   "text": "single pointer",
+   "in": "pointer-cancellation",
+   "role": "text",
+   "target": "dfn-single-pointer"
+  },
+  {
+   "text": "down-event",
+   "in": "pointer-cancellation",
+   "role": "text",
+   "target": "dfn-down-event"
+  },
+  {
+   "text": "up-event",
+   "in": "pointer-cancellation",
+   "role": "text",
+   "target": "dfn-up-event"
+  },
+  {
+   "text": "mechanism",
+   "in": "pointer-cancellation",
+   "role": "text",
+   "target": "dfn-mechanism"
+  },
+  {
+   "text": "essential",
+   "in": "pointer-cancellation",
+   "role": "text",
+   "target": "dfn-essential"
+  },
+  {
+   "text": "user interface components",
+   "in": "label-in-name",
+   "role": "text",
+   "target": "dfn-user-interface-components"
+  },
+  {
+   "text": "labels",
+   "in": "label-in-name",
+   "role": "text",
+   "target": "dfn-labels"
+  },
+  {
+   "text": "text",
+   "in": "label-in-name",
+   "role": "text",
+   "target": "dfn-text"
+  },
+  {
+   "text": "images of text",
+   "in": "label-in-name",
+   "role": "text",
+   "target": "dfn-images-of-text"
+  },
+  {
+   "text": "name",
+   "in": "label-in-name",
+   "role": "text",
+   "target": "dfn-name"
+  },
+  {
+   "text": "functionality",
+   "in": "motion-actuation",
+   "role": "text",
+   "target": "dfn-functionality"
+  },
+  {
+   "text": "user interface components",
+   "in": "motion-actuation",
+   "role": "text",
+   "target": "dfn-user-interface-components"
+  },
+  {
+   "text": "accessibility supported",
+   "in": "motion-actuation",
+   "role": "text",
+   "target": "dfn-accessibility-supported"
+  },
+  {
+   "text": "essential",
+   "in": "motion-actuation",
+   "role": "text",
+   "target": "dfn-essential"
+  },
+  {
+   "text": "target",
+   "in": "target-size-enhanced",
+   "role": "text",
+   "target": "dfn-targets"
+  },
+  {
+   "text": "pointer inputs",
+   "in": "target-size-enhanced",
+   "role": "text",
+   "target": "dfn-pointer-inputs"
+  },
+  {
+   "text": "css pixels",
+   "in": "target-size-enhanced",
+   "role": "text",
+   "target": "dfn-css-pixels"
+  },
+  {
+   "text": "block of text",
+   "in": "target-size-enhanced",
+   "role": "text",
+   "target": "dfn-blocks-of-text"
+  },
+  {
+   "text": "user agent",
+   "in": "target-size-enhanced",
+   "role": "text",
+   "target": "dfn-user-agents"
+  },
+  {
+   "text": "presentation",
+   "in": "target-size-enhanced",
+   "role": "text",
+   "target": "dfn-presentation"
+  },
+  {
+   "text": "essential",
+   "in": "target-size-enhanced",
+   "role": "text",
+   "target": "dfn-essential"
+  },
+  {
+   "text": "essential",
+   "in": "concurrent-input-mechanisms",
+   "role": "text",
+   "target": "dfn-essential"
+  },
+  {
+   "text": "functionality",
+   "in": "dragging-movements",
+   "role": "text",
+   "target": "dfn-functionality"
+  },
+  {
+   "text": "dragging movement",
+   "in": "dragging-movements",
+   "role": "text",
+   "target": "dfn-dragging-movements"
+  },
+  {
+   "text": "single pointer",
+   "in": "dragging-movements",
+   "role": "text",
+   "target": "dfn-single-pointer"
+  },
+  {
+   "text": "essential",
+   "in": "dragging-movements",
+   "role": "text",
+   "target": "dfn-essential"
+  },
+  {
+   "text": "user agent",
+   "in": "dragging-movements",
+   "role": "text",
+   "target": "dfn-user-agents"
+  },
+  {
+   "text": "target",
+   "in": "target-size-minimum",
+   "role": "text",
+   "target": "dfn-targets"
+  },
+  {
+   "text": "pointer inputs",
+   "in": "target-size-minimum",
+   "role": "text",
+   "target": "dfn-pointer-inputs"
+  },
+  {
+   "text": "css pixels",
+   "in": "target-size-minimum",
+   "role": "text",
+   "target": "dfn-css-pixels"
+  },
+  {
+   "text": "bounding box",
+   "in": "target-size-minimum",
+   "role": "text",
+   "target": "dfn-bounding-boxes"
+  },
+  {
+   "text": "user agent",
+   "in": "target-size-minimum",
+   "role": "text",
+   "target": "dfn-user-agents"
+  },
+  {
+   "text": "presentation",
+   "in": "target-size-minimum",
+   "role": "text",
+   "target": "dfn-presentation"
+  },
+  {
+   "text": "essential",
+   "in": "target-size-minimum",
+   "role": "text",
+   "target": "dfn-essential"
+  },
+  {
+   "text": "human language",
+   "in": "language-of-page",
+   "role": "text",
+   "target": "dfn-human-language-s"
+  },
+  {
+   "text": "web page",
+   "in": "language-of-page",
+   "role": "text",
+   "target": "dfn-web-page-s"
+  },
+  {
+   "text": "programmatically determined",
+   "in": "language-of-page",
+   "role": "text",
+   "target": "dfn-programmatically-determinable"
+  },
+  {
+   "text": "human language",
+   "in": "language-of-parts",
+   "role": "text",
+   "target": "dfn-human-language-s"
+  },
+  {
+   "text": "programmatically determined",
+   "in": "language-of-parts",
+   "role": "text",
+   "target": "dfn-programmatically-determinable"
+  },
+  {
+   "text": "text",
+   "in": "language-of-parts",
+   "role": "text",
+   "target": "dfn-text"
+  },
+  {
+   "text": "mechanism",
+   "in": "unusual-words",
+   "role": "text",
+   "target": "dfn-mechanism"
+  },
+  {
+   "text": "used in an unusual or restricted way",
+   "in": "unusual-words",
+   "role": "text",
+   "target": "dfn-used-in-an-unusual-or-restricted-way"
+  },
+  {
+   "text": "idioms",
+   "in": "unusual-words",
+   "role": "text",
+   "target": "dfn-idioms"
+  },
+  {
+   "text": "jargon",
+   "in": "unusual-words",
+   "role": "text",
+   "target": "dfn-jargon"
+  },
+  {
+   "text": "mechanism",
+   "in": "abbreviations",
+   "role": "text",
+   "target": "dfn-mechanism"
+  },
+  {
+   "text": "abbreviations",
+   "in": "abbreviations",
+   "role": "text",
+   "target": "dfn-abbreviations"
+  },
+  {
+   "text": "lower secondary education level",
+   "in": "reading-level",
+   "role": "text",
+   "target": "dfn-lower-secondary-education-level"
+  },
+  {
+   "text": "supplemental content",
+   "in": "reading-level",
+   "role": "text",
+   "target": "dfn-supplementary-content"
+  },
+  {
+   "text": "mechanism",
+   "in": "pronunciation",
+   "role": "text",
+   "target": "dfn-mechanism"
+  },
+  {
+   "text": "user interface component",
+   "in": "on-focus",
+   "role": "text",
+   "target": "dfn-user-interface-components"
+  },
+  {
+   "text": "change of context",
+   "in": "on-focus",
+   "role": "text",
+   "target": "dfn-change-of-context"
+  },
+  {
+   "text": "user interface component",
+   "in": "on-input",
+   "role": "text",
+   "target": "dfn-user-interface-components"
+  },
+  {
+   "text": "change of context",
+   "in": "on-input",
+   "role": "text",
+   "target": "dfn-change-of-context"
+  },
+  {
+   "text": "web pages",
+   "in": "consistent-navigation",
+   "role": "text",
+   "target": "dfn-web-page-s"
+  },
+  {
+   "text": "set of web pages",
+   "in": "consistent-navigation",
+   "role": "text",
+   "target": "dfn-set-of-web-pages"
+  },
+  {
+   "text": "same relative order",
+   "in": "consistent-navigation",
+   "role": "text",
+   "target": "dfn-same-relative-order"
+  },
+  {
+   "text": "same functionality",
+   "in": "consistent-identification",
+   "role": "text",
+   "target": "dfn-same-functionality"
+  },
+  {
+   "text": "set of web pages",
+   "in": "consistent-identification",
+   "role": "text",
+   "target": "dfn-set-of-web-pages"
+  },
+  {
+   "text": "changes of context",
+   "in": "change-on-request",
+   "role": "text",
+   "target": "dfn-change-of-context"
+  },
+  {
+   "text": "mechanism",
+   "in": "change-on-request",
+   "role": "text",
+   "target": "dfn-mechanism"
+  },
+  {
+   "text": "web page",
+   "in": "consistent-help",
+   "role": "text",
+   "target": "dfn-web-page-s"
+  },
+  {
+   "text": "mechanisms",
+   "in": "consistent-help",
+   "role": "text",
+   "target": "dfn-mechanism"
+  },
+  {
+   "text": "set of web pages",
+   "in": "consistent-help",
+   "role": "text",
+   "target": "dfn-set-of-web-pages"
+  },
+  {
+   "text": "input error",
+   "in": "error-identification",
+   "role": "text",
+   "target": "dfn-input-error"
+  },
+  {
+   "text": "labels",
+   "in": "labels-or-instructions",
+   "role": "text",
+   "target": "dfn-labels"
+  },
+  {
+   "text": "input error",
+   "in": "error-suggestion",
+   "role": "text",
+   "target": "dfn-input-error"
+  },
+  {
+   "text": "web pages",
+   "in": "error-prevention-legal-financial-data",
+   "role": "text",
+   "target": "dfn-web-page-s"
+  },
+  {
+   "text": "legal commitments",
+   "in": "error-prevention-legal-financial-data",
+   "role": "text",
+   "target": "dfn-legal-commitments"
+  },
+  {
+   "text": "user-controllable",
+   "in": "error-prevention-legal-financial-data",
+   "role": "text",
+   "target": "dfn-user-controllable"
+  },
+  {
+   "text": "input errors",
+   "in": "error-prevention-legal-financial-data",
+   "role": "text",
+   "target": "dfn-input-error"
+  },
+  {
+   "text": "mechanism",
+   "in": "error-prevention-legal-financial-data",
+   "role": "text",
+   "target": "dfn-mechanism"
+  },
+  {
+   "text": "context-sensitive help",
+   "in": "help",
+   "role": "text",
+   "target": "dfn-context-sensitive-help"
+  },
+  {
+   "text": "web pages",
+   "in": "error-prevention-all",
+   "role": "text",
+   "target": "dfn-web-page-s"
+  },
+  {
+   "text": "input errors",
+   "in": "error-prevention-all",
+   "role": "text",
+   "target": "dfn-input-error"
+  },
+  {
+   "text": "mechanism",
+   "in": "error-prevention-all",
+   "role": "text",
+   "target": "dfn-mechanism"
+  },
+  {
+   "text": "process",
+   "in": "redundant-entry",
+   "role": "text",
+   "target": "dfn-processes"
+  },
+  {
+   "text": "essential",
+   "in": "redundant-entry",
+   "role": "text",
+   "target": "dfn-essential"
+  },
+  {
+   "text": "cognitive function test",
+   "in": "accessible-authentication-minimum",
+   "role": "text",
+   "target": "dfn-cognitive-function-test"
+  },
+  {
+   "text": "process",
+   "in": "accessible-authentication-minimum",
+   "role": "text",
+   "target": "dfn-processes"
+  },
+  {
+   "text": "mechanism",
+   "in": "accessible-authentication-minimum",
+   "role": "text",
+   "target": "dfn-mechanism"
+  },
+  {
+   "text": "non-text content",
+   "in": "accessible-authentication-minimum",
+   "role": "text",
+   "target": "dfn-non-text-content"
+  },
+  {
+   "text": "cognitive function test",
+   "in": "accessible-authentication-enhanced",
+   "role": "text",
+   "target": "dfn-cognitive-function-test"
+  },
+  {
+   "text": "process",
+   "in": "accessible-authentication-enhanced",
+   "role": "text",
+   "target": "dfn-processes"
+  },
+  {
+   "text": "mechanism",
+   "in": "accessible-authentication-enhanced",
+   "role": "text",
+   "target": "dfn-mechanism"
+  },
+  {
+   "text": "user interface components",
+   "in": "name-role-value",
+   "role": "text",
+   "target": "dfn-user-interface-components"
+  },
+  {
+   "text": "name",
+   "in": "name-role-value",
+   "role": "text",
+   "target": "dfn-name"
+  },
+  {
+   "text": "role",
+   "in": "name-role-value",
+   "role": "text",
+   "target": "dfn-role"
+  },
+  {
+   "text": "programmatically determined",
+   "in": "name-role-value",
+   "role": "text",
+   "target": "dfn-programmatically-determinable"
+  },
+  {
+   "text": "states",
+   "in": "name-role-value",
+   "role": "text",
+   "target": "dfn-states"
+  },
+  {
+   "text": "programmatically set",
+   "in": "name-role-value",
+   "role": "text",
+   "target": "dfn-programmatically-set"
+  },
+  {
+   "text": "user agents",
+   "in": "name-role-value",
+   "role": "text",
+   "target": "dfn-user-agents"
+  },
+  {
+   "text": "assistive technologies",
+   "in": "name-role-value",
+   "role": "text",
+   "target": "dfn-assistive-technologies"
+  },
+  {
+   "text": "status messages",
+   "in": "status-messages",
+   "role": "text",
+   "target": "dfn-status-messages"
+  },
+  {
+   "text": "programmatically determined",
+   "in": "status-messages",
+   "role": "text",
+   "target": "dfn-programmatically-determinable"
+  },
+  {
+   "text": "role",
+   "in": "status-messages",
+   "role": "text",
+   "target": "dfn-role"
+  },
+  {
+   "text": "assistive technologies",
+   "in": "status-messages",
+   "role": "text",
+   "target": "dfn-assistive-technologies"
+  },
+  {
+   "text": "conformance",
+   "in": "?",
+   "role": "text",
+   "target": "dfn-conform"
+  },
+  {
+   "text": "accessibility supported",
+   "in": "?",
+   "role": "text",
+   "target": "dfn-accessibility-supported"
+  },
+  {
+   "text": "relied upon",
+   "in": "?",
+   "role": "text",
+   "target": "dfn-relied-upon"
+  },
+  {
+   "text": "normative",
+   "in": "interpreting-normative-requirements",
+   "role": "text",
+   "target": "dfn-normative"
+  },
+  {
+   "text": "informative",
+   "in": "interpreting-normative-requirements",
+   "role": "text",
+   "target": "dfn-informative"
+  },
+  {
+   "text": "web page",
+   "in": "cc1",
+   "role": "text",
+   "target": "dfn-web-page-s"
+  },
+  {
+   "text": "satisfies",
+   "in": "cc1",
+   "role": "text",
+   "target": "dfn-satisfies"
+  },
+  {
+   "text": "conforming alternate version",
+   "in": "cc1",
+   "role": "text",
+   "target": "dfn-conforming-alternate-versions"
+  },
+  {
+   "text": "conformance",
+   "in": "cc2",
+   "role": "text",
+   "target": "dfn-conform"
+  },
+  {
+   "text": "web page(s)",
+   "in": "cc2",
+   "role": "text",
+   "target": "dfn-web-page-s"
+  },
+  {
+   "text": "web page",
+   "in": "cc3",
+   "role": "text",
+   "target": "dfn-web-page-s"
+  },
+  {
+   "text": "process",
+   "in": "cc3",
+   "role": "text",
+   "target": "dfn-processes"
+  },
+  {
+   "text": "accessibility-supported",
+   "in": "cc4",
+   "role": "text",
+   "target": "dfn-accessibility-supported"
+  },
+  {
+   "text": "technologies",
+   "in": "cc4",
+   "role": "text",
+   "target": "dfn-technologies"
+  },
+  {
+   "text": "relied upon",
+   "in": "cc4",
+   "role": "text",
+   "target": "dfn-relied-upon"
+  },
+  {
+   "text": "technologies",
+   "in": "cc5",
+   "role": "text",
+   "target": "dfn-technologies"
+  },
+  {
+   "text": "accessibility supported",
+   "in": "cc5",
+   "role": "text",
+   "target": "dfn-accessibility-supported"
+  },
+  {
+   "text": "web page",
+   "in": "cc5",
+   "role": "text",
+   "target": "dfn-web-page-s"
+  },
+  {
+   "text": "relied upon",
+   "in": "cc5",
+   "role": "text",
+   "target": "dfn-relied-upon"
+  },
+  {
+   "text": "web pages",
+   "in": "conformance-claims",
+   "role": "text",
+   "target": "dfn-web-page-s"
+  },
+  {
+   "text": "web content technologies",
+   "in": "conformance-required",
+   "role": "text",
+   "target": "dfn-technologies"
+  },
+  {
+   "text": "relied upon",
+   "in": "conformance-required",
+   "role": "text",
+   "target": "dfn-relied-upon"
+  },
+  {
+   "text": "relied upon",
+   "in": "conformance-optional",
+   "role": "text",
+   "target": "dfn-relied-upon"
+  },
+  {
+   "text": "relied upon",
+   "in": "conformance-optional",
+   "role": "text",
+   "target": "dfn-relied-upon"
+  },
+  {
+   "text": "accessibility support",
+   "in": "conformance-partial-lang",
+   "role": "text",
+   "target": "dfn-accessibility-supported"
+  },
+  {
+   "text": "assistive technologies",
+   "in": "term:dfn-accessibility-supported",
+   "role": "text",
+   "target": "dfn-assistive-technologies"
+  },
+  {
+   "text": "user agents",
+   "in": "term:dfn-accessibility-supported",
+   "role": "text",
+   "target": "dfn-user-agents"
+  },
+  {
+   "text": "web content technology",
+   "in": "term:dfn-accessibility-supported",
+   "role": "text",
+   "target": "dfn-technologies"
+  },
+  {
+   "text": "human language(s)",
+   "in": "term:dfn-accessibility-supported",
+   "role": "text",
+   "target": "dfn-human-language-s"
+  },
+  {
+   "text": "relied upon",
+   "in": "term:dfn-accessibility-supported",
+   "role": "note",
+   "target": "dfn-relied-upon"
+  },
+  {
+   "text": "web technology",
+   "in": "term:dfn-accessibility-supported",
+   "role": "note",
+   "target": "dfn-technologies"
+  },
+  {
+   "text": "user agent",
+   "in": "term:dfn-assistive-technologies",
+   "role": "text",
+   "target": "dfn-user-agents"
+  },
+  {
+   "text": "video",
+   "in": "term:dfn-audio-descriptions",
+   "role": "note",
+   "target": "dfn-video"
+  },
+  {
+   "text": "extended audio description",
+   "in": "term:dfn-audio-descriptions",
+   "role": "note",
+   "target": "dfn-extended-audio-description"
+  },
+  {
+   "text": "video",
+   "in": "term:dfn-audio-descriptions",
+   "role": "note",
+   "target": "dfn-video"
+  },
+  {
+   "text": "audio",
+   "in": "term:dfn-audio-descriptions",
+   "role": "note",
+   "target": "dfn-audio"
+  },
+  {
+   "text": "audio",
+   "in": "term:dfn-audio-only",
+   "role": "text",
+   "target": "dfn-audio"
+  },
+  {
+   "text": "video",
+   "in": "term:dfn-audio-only",
+   "role": "text",
+   "target": "dfn-video"
+  },
+  {
+   "text": "flash",
+   "in": "term:dfn-blinking",
+   "role": "note",
+   "target": "dfn-flashes"
+  },
+  {
+   "text": "text alternative",
+   "in": "term:dfn-captions",
+   "role": "text",
+   "target": "dfn-text-alternative"
+  },
+  {
+   "text": "images of text",
+   "in": "term:dfn-captions",
+   "role": "note",
+   "target": "dfn-images-of-text"
+  },
+  {
+   "text": "video",
+   "in": "term:dfn-captions",
+   "role": "note",
+   "target": "dfn-video"
+  },
+  {
+   "text": "audio descriptions",
+   "in": "term:dfn-captions",
+   "role": "note",
+   "target": "dfn-audio-descriptions"
+  },
+  {
+   "text": "user agent",
+   "in": "term:dfn-change-of-context",
+   "role": "text",
+   "target": "dfn-user-agents"
+  },
+  {
+   "text": "viewport",
+   "in": "term:dfn-change-of-context",
+   "role": "text",
+   "target": "dfn-viewport"
+  },
+  {
+   "text": "content",
+   "in": "term:dfn-change-of-context",
+   "role": "text",
+   "target": "dfn-content"
+  },
+  {
+   "text": "web page",
+   "in": "term:dfn-change-of-context",
+   "role": "text",
+   "target": "dfn-web-page-s"
+  },
+  {
+   "text": "functionality",
+   "in": "term:dfn-conforming-alternate-versions",
+   "role": "text",
+   "target": "dfn-functionality"
+  },
+  {
+   "text": "human language",
+   "in": "term:dfn-conforming-alternate-versions",
+   "role": "text",
+   "target": "dfn-human-language-s"
+  },
+  {
+   "text": "accessibility-supported",
+   "in": "term:dfn-conforming-alternate-versions",
+   "role": "text",
+   "target": "dfn-accessibility-supported"
+  },
+  {
+   "text": "mechanism",
+   "in": "term:dfn-conforming-alternate-versions",
+   "role": "text",
+   "target": "dfn-mechanism"
+  },
+  {
+   "text": "supplementary content",
+   "in": "term:dfn-conforming-alternate-versions",
+   "role": "note",
+   "target": "dfn-supplementary-content"
+  },
+  {
+   "text": "user agent",
+   "in": "term:dfn-content",
+   "role": "text",
+   "target": "dfn-user-agents"
+  },
+  {
+   "text": "structure",
+   "in": "term:dfn-content",
+   "role": "text",
+   "target": "dfn-structure"
+  },
+  {
+   "text": "presentation",
+   "in": "term:dfn-content",
+   "role": "text",
+   "target": "dfn-presentation"
+  },
+  {
+   "text": "relative luminance",
+   "in": "term:dfn-contrast-ratio",
+   "role": "text",
+   "target": "dfn-relative-luminance"
+  },
+  {
+   "text": "relative luminance",
+   "in": "term:dfn-contrast-ratio",
+   "role": "text",
+   "target": "dfn-relative-luminance"
+  },
+  {
+   "text": "down-event",
+   "in": "term:dfn-dragging-movements",
+   "role": "text",
+   "target": "dfn-down-event"
+  },
+  {
+   "text": "up-event",
+   "in": "term:dfn-dragging-movements",
+   "role": "text",
+   "target": "dfn-up-event"
+  },
+  {
+   "text": "video",
+   "in": "term:dfn-extended-audio-description",
+   "role": "text",
+   "target": "dfn-video"
+  },
+  {
+   "text": "video",
+   "in": "term:dfn-extended-audio-description",
+   "role": "note",
+   "target": "dfn-video"
+  },
+  {
+   "text": "audio description",
+   "in": "term:dfn-extended-audio-description",
+   "role": "note",
+   "target": "dfn-audio-descriptions"
+  },
+  {
+   "text": "relative luminance",
+   "in": "term:dfn-flashes",
+   "role": "text",
+   "target": "dfn-relative-luminance"
+  },
+  {
+   "text": "general flash and red flash thresholds",
+   "in": "term:dfn-flashes",
+   "role": "note",
+   "target": "dfn-general-flash-and-red-flash-thresholds"
+  },
+  {
+   "text": "blinking",
+   "in": "term:dfn-flashes",
+   "role": "note",
+   "target": "dfn-blinking"
+  },
+  {
+   "text": "user interface component",
+   "in": "term:dfn-focus-indicator",
+   "role": "text",
+   "target": "dfn-user-interface-components"
+  },
+  {
+   "text": "state",
+   "in": "term:dfn-focus-indicator",
+   "role": "text",
+   "target": "dfn-states"
+  },
+  {
+   "text": "processes",
+   "in": "term:dfn-functionality",
+   "role": "text",
+   "target": "dfn-processes"
+  },
+  {
+   "text": "flash",
+   "in": "term:dfn-general-flash-and-red-flash-thresholds",
+   "role": "text",
+   "target": "dfn-flashes"
+  },
+  {
+   "text": "relative luminance",
+   "in": "term:dfn-general-flash-and-red-flash-thresholds",
+   "role": "text",
+   "target": "dfn-relative-luminance"
+  },
+  {
+   "text": "sign language",
+   "in": "term:dfn-human-language-s",
+   "role": "note",
+   "target": "dfn-sign-language"
+  },
+  {
+   "text": "conformance",
+   "in": "term:dfn-informative",
+   "role": "note",
+   "target": "dfn-conform"
+  },
+  {
+   "text": "normative",
+   "in": "term:dfn-informative",
+   "role": "note",
+   "target": "dfn-normative"
+  },
+  {
+   "text": "web page",
+   "in": "term:dfn-input-error",
+   "role": "note",
+   "target": "dfn-web-page-s"
+  },
+  {
+   "text": "text",
+   "in": "term:dfn-labels",
+   "role": "text",
+   "target": "dfn-text"
+  },
+  {
+   "text": "text alternative",
+   "in": "term:dfn-labels",
+   "role": "text",
+   "target": "dfn-text-alternative"
+  },
+  {
+   "text": "content",
+   "in": "term:dfn-labels",
+   "role": "text",
+   "target": "dfn-content"
+  },
+  {
+   "text": "name",
+   "in": "term:dfn-labels",
+   "role": "note",
+   "target": "dfn-name"
+  },
+  {
+   "text": "primary education",
+   "in": "term:dfn-lower-secondary-education-level",
+   "role": "text",
+   "target": "dfn-primary-education"
+  },
+  {
+   "text": "process",
+   "in": "term:dfn-mechanism",
+   "role": "text",
+   "target": "dfn-processes"
+  },
+  {
+   "text": "relied upon",
+   "in": "term:dfn-mechanism",
+   "role": "note",
+   "target": "dfn-relied-upon"
+  },
+  {
+   "text": "user agents",
+   "in": "term:dfn-mechanism",
+   "role": "note",
+   "target": "dfn-user-agents"
+  },
+  {
+   "text": "assistive technologies",
+   "in": "term:dfn-mechanism",
+   "role": "note",
+   "target": "dfn-assistive-technologies"
+  },
+  {
+   "text": "block of text",
+   "in": "term:dfn-bounding-boxes",
+   "role": "text",
+   "target": "dfn-blocks-of-text"
+  },
+  {
+   "text": "label",
+   "in": "term:dfn-name",
+   "role": "note",
+   "target": "dfn-labels"
+  },
+  {
+   "text": "keyboard interface",
+   "in": "term:dfn-navigated-sequentially",
+   "role": "text",
+   "target": "dfn-keyboard-interface"
+  },
+  {
+   "text": "programmatically determined",
+   "in": "term:dfn-non-text-content",
+   "role": "text",
+   "target": "dfn-programmatically-determinable"
+  },
+  {
+   "text": "human language",
+   "in": "term:dfn-non-text-content",
+   "role": "text",
+   "target": "dfn-human-language-s"
+  },
+  {
+   "text": "ascii art",
+   "in": "term:dfn-non-text-content",
+   "role": "note",
+   "target": "dfn-ascii-art"
+  },
+  {
+   "text": "informative",
+   "in": "term:dfn-normative",
+   "role": "note",
+   "target": "dfn-informative"
+  },
+  {
+   "text": "conformance",
+   "in": "term:dfn-normative",
+   "role": "note",
+   "target": "dfn-conform"
+  },
+  {
+   "text": "viewport",
+   "in": "term:dfn-on-a-full-screen-window",
+   "role": "text",
+   "target": "dfn-viewport"
+  },
+  {
+   "text": "minimum bounding box",
+   "in": "term:dfn-perimeter",
+   "role": "text",
+   "target": "dfn-bounding-boxes"
+  },
+  {
+   "text": "live",
+   "in": "term:dfn-prerecorded",
+   "role": "text",
+   "target": "dfn-live"
+  },
+  {
+   "text": "content",
+   "in": "term:dfn-presentation",
+   "role": "text",
+   "target": "dfn-content"
+  },
+  {
+   "text": "user agents",
+   "in": "term:dfn-programmatically-determinable",
+   "role": "text",
+   "target": "dfn-user-agents"
+  },
+  {
+   "text": "assistive technologies",
+   "in": "term:dfn-programmatically-determinable",
+   "role": "text",
+   "target": "dfn-assistive-technologies"
+  },
+  {
+   "text": "programmatically determined",
+   "in": "term:dfn-programmatically-determined-link-context",
+   "role": "text",
+   "target": "dfn-programmatically-determinable"
+  },
+  {
+   "text": "relationships",
+   "in": "term:dfn-programmatically-determined-link-context",
+   "role": "text",
+   "target": "dfn-relationships"
+  },
+  {
+   "text": "user agents",
+   "in": "term:dfn-programmatically-set",
+   "role": "text",
+   "target": "dfn-user-agents"
+  },
+  {
+   "text": "assistive technologies",
+   "in": "term:dfn-programmatically-set",
+   "role": "text",
+   "target": "dfn-assistive-technologies"
+  },
+  {
+   "text": "programmatically determined",
+   "in": "term:dfn-regions",
+   "role": "text",
+   "target": "dfn-programmatically-determinable"
+  },
+  {
+   "text": "section",
+   "in": "term:dfn-regions",
+   "role": "text",
+   "target": "dfn-section"
+  },
+  {
+   "text": "conform",
+   "in": "term:dfn-relied-upon",
+   "role": "text",
+   "target": "dfn-conform"
+  },
+  {
+   "text": "technology",
+   "in": "term:dfn-relied-upon",
+   "role": "text",
+   "target": "dfn-technologies"
+  },
+  {
+   "text": "web pages",
+   "in": "term:dfn-set-of-web-pages",
+   "role": "text",
+   "target": "dfn-web-page-s"
+  },
+  {
+   "text": "sign language",
+   "in": "term:dfn-sign-language-interpretation",
+   "role": "text",
+   "target": "dfn-sign-language"
+  },
+  {
+   "text": "user interface component",
+   "in": "term:dfn-states",
+   "role": "text",
+   "target": "dfn-user-interface-components"
+  },
+  {
+   "text": "change of context",
+   "in": "term:dfn-status-messages",
+   "role": "text",
+   "target": "dfn-change-of-context"
+  },
+  {
+   "text": "process",
+   "in": "term:dfn-status-messages",
+   "role": "text",
+   "target": "dfn-processes"
+  },
+  {
+   "text": "web page",
+   "in": "term:dfn-structure",
+   "role": "text",
+   "target": "dfn-web-page-s"
+  },
+  {
+   "text": "web pages",
+   "in": "term:dfn-structure",
+   "role": "text",
+   "target": "dfn-web-page-s"
+  },
+  {
+   "text": "content",
+   "in": "term:dfn-supplementary-content",
+   "role": "text",
+   "target": "dfn-content"
+  },
+  {
+   "text": "web page",
+   "in": "term:dfn-supplementary-content",
+   "role": "example",
+   "target": "dfn-web-page-s"
+  },
+  {
+   "text": "process",
+   "in": "term:dfn-supplementary-content",
+   "role": "example",
+   "target": "dfn-processes"
+  },
+  {
+   "text": "audio",
+   "in": "term:dfn-synchronized-media",
+   "role": "text",
+   "target": "dfn-audio"
+  },
+  {
+   "text": "video",
+   "in": "term:dfn-synchronized-media",
+   "role": "text",
+   "target": "dfn-video"
+  },
+  {
+   "text": "media alternative for text",
+   "in": "term:dfn-synchronized-media",
+   "role": "text",
+   "target": "dfn-media-alternative-for-text"
+  },
+  {
+   "text": "user interface component",
+   "in": "term:dfn-targets",
+   "role": "text",
+   "target": "dfn-user-interface-components"
+  },
+  {
+   "text": "mechanism",
+   "in": "term:dfn-technologies",
+   "role": "text",
+   "target": "dfn-mechanism"
+  },
+  {
+   "text": "user agents",
+   "in": "term:dfn-technologies",
+   "role": "text",
+   "target": "dfn-user-agents"
+  },
+  {
+   "text": "programmatically determined",
+   "in": "term:dfn-text",
+   "role": "text",
+   "target": "dfn-programmatically-determinable"
+  },
+  {
+   "text": "human language",
+   "in": "term:dfn-text",
+   "role": "text",
+   "target": "dfn-human-language-s"
+  },
+  {
+   "text": "text",
+   "in": "term:dfn-text-alternative",
+   "role": "text",
+   "target": "dfn-text"
+  },
+  {
+   "text": "non-text content",
+   "in": "term:dfn-text-alternative",
+   "role": "text",
+   "target": "dfn-non-text-content"
+  },
+  {
+   "text": "programmatically determined",
+   "in": "term:dfn-text-alternative",
+   "role": "text",
+   "target": "dfn-programmatically-determinable"
+  },
+  {
+   "text": "assistive technologies",
+   "in": "term:dfn-user-agents",
+   "role": "example",
+   "target": "dfn-assistive-technologies"
+  },
+  {
+   "text": "video",
+   "in": "term:dfn-video-only",
+   "role": "text",
+   "target": "dfn-video"
+  },
+  {
+   "text": "audio",
+   "in": "term:dfn-video-only",
+   "role": "text",
+   "target": "dfn-audio"
+  },
+  {
+   "text": "user agent",
+   "in": "term:dfn-viewport",
+   "role": "text",
+   "target": "dfn-user-agents"
+  },
+  {
+   "text": "user agent",
+   "in": "term:dfn-web-page-s",
+   "role": "text",
+   "target": "dfn-user-agents"
+  },
+  {
+   "text": "user interface component",
+   "in": "input-purposes",
+   "role": "text",
+   "target": "dfn-user-interface-components"
+  },
+  {
+   "text": "single pointer",
+   "in": "changelog",
+   "role": "text",
+   "target": "dfn-single-pointer"
+  },
+  {
+   "text": "used in an unusual or restricted way",
+   "in": "changelog",
+   "role": "text",
+   "target": "dfn-used-in-an-unusual-or-restricted-way"
+  },
+  {
+   "text": "motion animation",
+   "in": "changelog",
+   "role": "text",
+   "target": "dfn-motion-animation"
+  },
+  {
+   "text": "programmatically determined",
+   "in": "changelog",
+   "role": "text",
+   "target": "dfn-programmatically-determinable"
+  },
+  {
+   "text": "changes of context",
+   "in": "changelog",
+   "role": "text",
+   "target": "dfn-change-of-context"
+  },
+  {
+   "text": "general flash and red flash thresholds",
+   "in": "changelog",
+   "role": "text",
+   "target": "dfn-general-flash-and-red-flash-thresholds"
+  },
+  {
+   "text": "cognitive function test",
+   "in": "changelog",
+   "role": "text",
+   "target": "dfn-cognitive-function-test"
+  },
+  {
+   "text": "structure",
+   "in": "changelog",
+   "role": "text",
+   "target": "dfn-structure"
+  }
+ ],
+ "id_refs": [
+  {
+   "target": "parsing",
+   "text": "4.1.1 parsing",
+   "in": "comparison-with-wcag-2-1",
+   "role": "text"
+  },
+  {
+   "target": "focus-not-obscured-minimum",
+   "text": "focus not obscured (minimum)",
+   "in": "new-features-in-wcag-2-2",
+   "role": "text"
+  },
+  {
+   "target": "focus-not-obscured-enhanced",
+   "text": "focus not obscured (enhanced)",
+   "in": "new-features-in-wcag-2-2",
+   "role": "text"
+  },
+  {
+   "target": "focus-appearance",
+   "text": "focus appearance",
+   "in": "new-features-in-wcag-2-2",
+   "role": "text"
+  },
+  {
+   "target": "dragging-movements",
+   "text": "dragging movements",
+   "in": "new-features-in-wcag-2-2",
+   "role": "text"
+  },
+  {
+   "target": "target-size-minimum",
+   "text": "target size (minimum)",
+   "in": "new-features-in-wcag-2-2",
+   "role": "text"
+  },
+  {
+   "target": "consistent-help",
+   "text": "consistent help",
+   "in": "new-features-in-wcag-2-2",
+   "role": "text"
+  },
+  {
+   "target": "redundant-entry",
+   "text": "redundant entry",
+   "in": "new-features-in-wcag-2-2",
+   "role": "text"
+  },
+  {
+   "target": "accessible-authentication-minimum",
+   "text": "accessible authentication (minimum)",
+   "in": "new-features-in-wcag-2-2",
+   "role": "text"
+  },
+  {
+   "target": "accessible-authentication-enhanced",
+   "text": "accessible authentication (enhanced)",
+   "in": "new-features-in-wcag-2-2",
+   "role": "text"
+  },
+  {
+   "target": "privacy-summary",
+   "text": "privacy",
+   "in": "new-features-in-wcag-2-2",
+   "role": "text"
+  },
+  {
+   "target": "security-summary",
+   "text": "security",
+   "in": "new-features-in-wcag-2-2",
+   "role": "text"
+  },
+  {
+   "target": "name-role-value",
+   "text": "success criterion 4.1.2",
+   "in": "non-text-content",
+   "role": "text"
+  },
+  {
+   "target": "time-based-media",
+   "text": "guideline 1.2",
+   "in": "non-text-content",
+   "role": "text"
+  },
+  {
+   "target": "distinguishable",
+   "text": "guideline 1.4",
+   "in": "sensory-characteristics",
+   "role": "note"
+  },
+  {
+   "target": "input-purposes",
+   "text": "input purposes for user interface components section",
+   "in": "identify-input-purpose",
+   "role": "text"
+  },
+  {
+   "target": "adaptable",
+   "text": "guideline 1.3",
+   "in": "use-of-color",
+   "role": "note"
+  },
+  {
+   "target": "cc5",
+   "text": "conformance requirement 5: non-interference",
+   "in": "audio-control",
+   "role": "note"
+  },
+  {
+   "target": "cc5",
+   "text": "conformance requirement 5: non-interference",
+   "in": "no-keyboard-trap",
+   "role": "note"
+  },
+  {
+   "target": "on-focus",
+   "text": "success criterion 3.2.1",
+   "in": "timing-adjustable",
+   "role": "note"
+  },
+  {
+   "target": "seizures-and-physical-reactions",
+   "text": "guideline 2.3",
+   "in": "pause-stop-hide",
+   "role": "note"
+  },
+  {
+   "target": "cc5",
+   "text": "conformance requirement 5: non-interference",
+   "in": "pause-stop-hide",
+   "role": "note"
+  },
+  {
+   "target": "cc5",
+   "text": "conformance requirement 5: non-interference",
+   "in": "three-flashes-or-below-threshold",
+   "role": "note"
+  },
+  {
+   "target": "name-role-value",
+   "text": "success criterion 4.1.2",
+   "in": "section-headings",
+   "role": "note"
+  },
+  {
+   "target": "conformance-partial",
+   "text": "statement of partial conformance",
+   "in": "cc2",
+   "role": "note"
+  },
+  {
+   "target": "timeouts",
+   "text": "2.2.6 timeouts (aaa)",
+   "in": "privacy-summary",
+   "role": "text"
+  },
+  {
+   "target": "redundant-entry",
+   "text": "3.3.7 redundant entry (a)",
+   "in": "privacy-summary",
+   "role": "text"
+  },
+  {
+   "target": "non-text-content",
+   "text": "1.1.1 non-text content (a)",
+   "in": "security-summary",
+   "role": "text"
+  },
+  {
+   "target": "identify-input-purpose",
+   "text": "1.3.5 identify input purpose (aa)",
+   "in": "security-summary",
+   "role": "text"
+  },
+  {
+   "target": "low-or-no-background-audio",
+   "text": "1.4.7 low or no background audio (aaa)",
+   "in": "security-summary",
+   "role": "text"
+  },
+  {
+   "target": "timing-adjustable",
+   "text": "2.2.1 timing adjustable (a)",
+   "in": "security-summary",
+   "role": "text"
+  },
+  {
+   "target": "re-authenticating",
+   "text": "2.2.5 re-authenticating (aaa)",
+   "in": "security-summary",
+   "role": "text"
+  },
+  {
+   "target": "timeouts",
+   "text": "2.2.6 timeouts (aaa)",
+   "in": "security-summary",
+   "role": "text"
+  },
+  {
+   "target": "concurrent-input-mechanisms",
+   "text": "2.5.6 concurrent input mechanisms (aaa)",
+   "in": "security-summary",
+   "role": "text"
+  },
+  {
+   "target": "error-suggestion",
+   "text": "3.3.3 error suggestion (aa)",
+   "in": "security-summary",
+   "role": "text"
+  },
+  {
+   "target": "redundant-entry",
+   "text": "3.3.7 redundant entry (a)",
+   "in": "security-summary",
+   "role": "text"
+  },
+  {
+   "target": "accessible-authentication-minimum",
+   "text": "3.3.8 accessible authentication (minimum) (aa)",
+   "in": "security-summary",
+   "role": "text"
+  },
+  {
+   "target": "accessible-authentication-enhanced",
+   "text": "3.3.9 accessible authentication (enhanced) (aaa)",
+   "in": "security-summary",
+   "role": "text"
+  },
+  {
+   "target": "cc4",
+   "text": "conformance requirement 4",
+   "in": "term:dfn-accessibility-supported",
+   "role": "note"
+  },
+  {
+   "target": "cc5",
+   "text": "conformance requirement 5",
+   "in": "term:dfn-accessibility-supported",
+   "role": "note"
+  },
+  {
+   "target": "cc1",
+   "text": "conformance requirement 1",
+   "in": "term:dfn-conforming-alternate-versions",
+   "role": "note"
+  },
+  {
+   "target": "accessible-authentication-minimum",
+   "text": "accessible authentication (minimum)",
+   "in": "changelog",
+   "role": "text"
+  },
+  {
+   "target": "dragging-movements",
+   "text": "dragging movements",
+   "in": "changelog",
+   "role": "text"
+  },
+  {
+   "target": "consistent-help",
+   "text": "consistent help",
+   "in": "changelog",
+   "role": "text"
+  },
+  {
+   "target": "target-size-minimum",
+   "text": "target size (minimum)",
+   "in": "changelog",
+   "role": "text"
+  },
+  {
+   "target": "redundant-entry",
+   "text": "redundant entry",
+   "in": "changelog",
+   "role": "text"
+  },
+  {
+   "target": "focus-appearance",
+   "text": "focus appearance",
+   "in": "changelog",
+   "role": "text"
+  },
+  {
+   "target": "accessible-authentication-enhanced",
+   "text": "accessible authentication (enhanced))",
+   "in": "changelog",
+   "role": "text"
+  },
+  {
+   "target": "focus-not-obscured-minimum",
+   "text": "focus not obscured (minimum)",
+   "in": "changelog",
+   "role": "text"
+  },
+  {
+   "target": "focus-not-obscured-enhanced",
+   "text": "focus not obscured (enhanced)",
+   "in": "changelog",
+   "role": "text"
+  },
+  {
+   "target": "input-purposes",
+   "text": "input purposes",
+   "in": "changelog",
+   "role": "text"
+  },
+  {
+   "target": "abstract",
+   "text": "abstract",
+   "in": "changelog",
+   "role": "text"
+  }
+ ],
+ "citations": [
+  {
+   "cited": "4.1.2",
+   "target": "name-role-value",
+   "text": "success criterion 4.1.2",
+   "in": "non-text-content"
+  },
+  {
+   "cited": "1.2",
+   "target": "time-based-media",
+   "text": "guideline 1.2",
+   "in": "non-text-content"
+  },
+  {
+   "cited": "1.4",
+   "target": "distinguishable",
+   "text": "guideline 1.4",
+   "in": "sensory-characteristics"
+  },
+  {
+   "cited": "1.3",
+   "target": "adaptable",
+   "text": "guideline 1.3",
+   "in": "use-of-color"
+  },
+  {
+   "cited": "3.2.1",
+   "target": "on-focus",
+   "text": "success criterion 3.2.1",
+   "in": "timing-adjustable"
+  },
+  {
+   "cited": "2.3",
+   "target": "seizures-and-physical-reactions",
+   "text": "guideline 2.3",
+   "in": "pause-stop-hide"
+  },
+  {
+   "cited": "4.1.2",
+   "target": "name-role-value",
+   "text": "success criterion 4.1.2",
+   "in": "section-headings"
+  }
+ ],
+ "claimed_new": [
+  {
+   "num": "2.4.11",
+   "target": "focus-not-obscured-minimum",
+   "title": "focus not obscured (minimum)",
+   "level": "AA"
+  },
+  {
+   "num": "2.4.12",
+   "target": "focus-not-obscured-enhanced",
+   "title": "focus not obscured (enhanced)",
+   "level": "AAA"
+  },
+  {
+   "num": "2.4.13",
+   "target": "focus-appearance",
+   "title": "focus appearance",
+   "level": "AAA"
+  },
+  {
+   "num": "2.5.7",
+   "target": "dragging-movements",
+   "title": "dragging movements",
+   "level": "AA"
+  },
+  {
+   "num": "2.5.8",
+   "target": "target-size-minimum",
+   "title": "target size (minimum)",
+   "level": "AA"
+  },
+  {
+   "num": "3.2.6",
+   "target": "consistent-help",
+   "title": "consistent help",
+   "level": "A"
+  },
+  {
+   "num": "3.3.7",
+   "target": "redundant-entry",
+   "title": "redundant entry",
+   "level": "A"
+  },
+  {
+   "num": "3.3.8",
+   "target": "accessible-authentication-minimum",
+   "title": "accessible authentication (minimum)",
+   "level": "AA"
+  },
+  {
+   "num": "3.3.9",
+   "target": "accessible-authentication-enhanced",
+   "title": "accessible authentication (enhanced)",
+   "level": "AAA"
+  }
+ ],
+ "claimed_removed": [
+  {
+   "num": "4.1.1",
+   "target": "parsing",
+   "title": "parsing"
+  }
+ ],
+ "missing_includes": [],
+ "duplicate_ids": [],
+ "duplicate_term_names": [],
+ "unused_terms": []
+}
