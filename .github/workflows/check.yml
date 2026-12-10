@@ -10,10 +10,16 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
-      - run: python3 -m pip install beautifulsoup4 lxml
+      - run: python3 -m pip install beautifulsoup4 lxml pyyaml
       - run: python3 -I extract/extract.py ../wcag-src data
       - run: python3 -I extract/check_wiring.py data/wcag22.json
       - run: python3 -I extract/gen_lean.py data/wcag22.json Wcag/Data.lean
+      - name: Fetch W3C ACT Rules data at the pinned commit
+        run: |
+          git init -q ../act-src
+          git -C ../act-src fetch -q --depth 1 https://github.com/w3c/wcag-act-rules.git "$(cat obligations/act-commit.txt)"
+          git -C ../act-src checkout -q FETCH_HEAD
+      - run: python3 -I extract/measure.py data/wcag22.json obligations/obligations.yaml ../act-src reports
       - name: Generated Lean matches the committed copy
         run: git diff --exit-code
   proofs:

@@ -1,0 +1,558 @@
+# Verification obligations for each WCAG 2.2 success criterion.
+#
+# An obligation is one thing that has to be established for the criterion to
+# hold: a requirement, a condition that decides whether the criterion applies,
+# or a condition that decides whether an exception applies. Deciding scope and
+# exceptions is verification work too, so it is counted, not hidden.
+#
+# This file is an editorial decomposition, made by reading the normative text.
+# Every obligation quotes the words it comes from (`span`). measure.py checks
+# each quote against the WCAG 2.2 source, so every line traces to the text.
+#
+# kind:  req  requirement
+#        app  applicability: decides whether the criterion applies at all
+#        exc  exception: decides whether an exception applies
+#
+# mode (what sort of verification, not who or what performs it):
+#        det-tree       deterministic, given a model of the accessibility tree
+#        det-render     deterministic, given a model of the rendering
+#        det-behaviour  deterministic, given a model of time, input and state
+#        sem-component  semantic, decidable once per reusable component or pattern
+#        sem-instance   semantic, decided for each authored item
+#        empirical      depends on facts observed about the world or its users
+#        experiential   established only through a person's experience in use
+#
+# act:   W3C ACT Rules that test this obligation. measure.py checks that each
+#        rule exists and is mapped by ACT to this criterion.
+# group: obligations sharing a group are alternatives: any one of them
+#        satisfies the requirement ("at least one of the following").
+# composes: what Lean has proved about whether the obligation survives
+#        putting passing parts together (proved, counterexample, condition).
+# gap:   Lean theorems showing the criterion as written can be met while the
+#        problem it targets remains.
+# lean:  Lean definitions or theorems that formalise this obligation.
+#        measure.py checks each name exists in the Lean sources.
+
+- sc: 1.1.1
+  obligations:
+  - {id: a, kind: app, mode: det-tree, span: "all non-text content that is presented to the user"}
+  - {id: b, kind: req, mode: det-tree, span: "has a text alternative", act: [23a2a8, 8fc3b6, 7d6734, 59796f], lean: [textAlternativesPresent]}
+  - {id: c, kind: req, mode: sem-instance, span: "serves the equivalent purpose", act: [qt1vmo]}
+  - {id: d, kind: exc, mode: det-tree, span: "if non-text content is a control or accepts user input"}
+  - {id: e, kind: req, mode: sem-instance, span: "it has a name that describes its purpose"}
+  - {id: f, kind: exc, mode: sem-instance, span: "a test or exercise that would be invalid if presented in text"}
+  - {id: g, kind: exc, mode: sem-instance, span: "primarily intended to create a specific sensory experience"}
+  - {id: h, kind: req, mode: sem-instance, span: "text alternatives at least provide descriptive identification of the non-text content"}
+  - {id: i, kind: exc, mode: sem-component, span: "to confirm that content is being accessed by a person rather than a computer"}
+  - {id: j, kind: req, mode: det-tree, span: "alternative forms of captcha using output modes for different types of sensory perception are provided"}
+  - {id: k, kind: exc, mode: sem-instance, span: "if non-text content is pure decoration, is used only for visual formatting, or is not presented to users", act: [e88epe]}
+  - {id: l, kind: req, mode: det-tree, span: "implemented in a way that it can be ignored by assistive technology"}
+
+- sc: 1.2.1
+  obligations:
+  - {id: a, kind: app, mode: det-tree, span: "for prerecorded audio-only and prerecorded video-only media"}
+  - {id: b, kind: exc, mode: sem-instance, span: "except when the audio or video is a media alternative for text and is clearly labeled as such"}
+  - {id: c, kind: req, mode: det-tree, span: "an alternative for time-based media is provided", act: [e7aa44, c3232f]}
+  - {id: f, kind: req, mode: det-tree, span: "either an alternative for time-based media or an audio track is provided"}
+  - {id: d, kind: req, mode: sem-instance, span: "presents equivalent information for prerecorded audio-only content"}
+  - {id: e, kind: req, mode: sem-instance, span: "presents equivalent information for prerecorded video-only content"}
+
+- sc: 1.2.2
+  obligations:
+  - {id: a, kind: app, mode: det-tree, span: "prerecorded audio content in synchronized media"}
+  - {id: b, kind: exc, mode: sem-instance, span: "except when the media is a media alternative for text and is clearly labeled as such"}
+  - {id: c, kind: req, mode: det-tree, span: "captions are provided", act: [eac66b]}
+  - {id: d, kind: req, mode: sem-instance, span: "captions are provided for all prerecorded audio content", note: "captions must cover the speech and non-speech audio needed to understand the content"}
+
+- sc: 1.2.3
+  obligations:
+  - {id: a, kind: app, mode: det-tree, span: "is provided for synchronized media"}
+  - {id: b, kind: exc, mode: sem-instance, span: "except when the media is a media alternative for text and is clearly labeled as such"}
+  - {id: c, kind: req, mode: det-tree, span: "an alternative for time-based media or audio description of the prerecorded video content is provided", act: [c5a4ea]}
+  - {id: d, kind: req, mode: sem-instance, span: "audio description of the prerecorded video content", note: "that the description or alternative conveys the important visual information"}
+
+- sc: 1.2.4
+  obligations:
+  - {id: a, kind: app, mode: det-tree, span: "live audio content in synchronized media"}
+  - {id: b, kind: req, mode: det-behaviour, span: "captions are provided for all live audio content"}
+  - {id: c, kind: req, mode: sem-instance, span: "captions are provided for all live audio content", note: "that live captions are accurate and complete"}
+
+- sc: 1.2.5
+  obligations:
+  - {id: a, kind: app, mode: det-tree, span: "prerecorded video content in synchronized media"}
+  - {id: b, kind: req, mode: det-tree, span: "audio description is provided", act: [1ec09b]}
+  - {id: c, kind: req, mode: sem-instance, span: "audio description is provided for all prerecorded video content", note: "that the description conveys the important visual details"}
+
+- sc: 1.2.6
+  obligations:
+  - {id: a, kind: req, mode: det-tree, span: "sign language interpretation is provided"}
+  - {id: b, kind: req, mode: sem-instance, span: "sign language interpretation is provided for all prerecorded audio content", note: "that the interpretation is complete and correct"}
+
+- sc: 1.2.7
+  obligations:
+  - {id: a, kind: app, mode: sem-instance, span: "where pauses in foreground audio are insufficient to allow audio descriptions to convey the sense of the video"}
+  - {id: b, kind: req, mode: det-tree, span: "extended audio description is provided"}
+  - {id: c, kind: req, mode: sem-instance, span: "extended audio description is provided for all prerecorded video content"}
+
+- sc: 1.2.8
+  obligations:
+  - {id: a, kind: req, mode: det-tree, span: "an alternative for time-based media is provided", act: [1a02b0]}
+  - {id: b, kind: req, mode: sem-instance, span: "for all prerecorded synchronized media and for all prerecorded video-only media", note: "that the alternative is complete"}
+
+- sc: 1.2.9
+  obligations:
+  - {id: a, kind: req, mode: det-tree, span: "an alternative for time-based media"}
+  - {id: b, kind: req, mode: sem-instance, span: "presents equivalent information for live audio-only content"}
+
+- sc: 1.3.1
+  obligations:
+  - {id: a, kind: req, mode: det-tree, span: "can be programmatically determined", act: [a25f45, ff89c9, bc4a75, d0f69e], note: "the structure that is exposed is well formed"}
+  - {id: b, kind: req, mode: det-render, span: "information, structure, and relationships conveyed through presentation", note: "every relationship the rendering conveys is also in the tree: a rendering-to-tree comparison"}
+  - {id: c, kind: req, mode: sem-instance, span: "are available in text", note: "where a relationship is given in text instead, that the text conveys it"}
+
+- sc: 1.3.2
+  obligations:
+  - {id: a, kind: app, mode: sem-instance, span: "when the sequence in which content is presented affects its meaning"}
+  - {id: b, kind: req, mode: sem-instance, span: "a correct reading sequence can be programmatically determined"}
+
+- sc: 1.3.3
+  obligations:
+  - {id: a, kind: app, mode: sem-instance, span: "instructions provided for understanding and operating content"}
+  - {id: b, kind: req, mode: sem-instance, span: "do not rely solely on sensory characteristics of components", act: [9bd38c]}
+
+- sc: 1.3.4
+  obligations:
+  - {id: a, kind: req, mode: det-render, span: "does not restrict its view and operation to a single display orientation", act: [b33eff]}
+  - {id: b, kind: exc, mode: sem-component, span: "unless a specific display orientation is essential"}
+
+- sc: 1.3.5
+  obligations:
+  - {id: a, kind: app, mode: sem-component, span: "each input field collecting information about the user"}
+  - {id: b, kind: app, mode: sem-component, span: "the input field serves a purpose identified in the input purposes for user interface components section"}
+  - {id: c, kind: req, mode: det-tree, span: "the purpose of each input field collecting information about the user can be programmatically determined", act: [73f2c2]}
+  - {id: d, kind: req, mode: sem-component, span: "the purpose of each input field", note: "that the declared purpose is the right one for the field"}
+
+- sc: 1.3.6
+  obligations:
+  - {id: a, kind: req, mode: det-tree, span: "the purpose of user interface components, icons, and regions can be programmatically determined"}
+  - {id: b, kind: req, mode: sem-component, span: "the purpose of user interface components, icons, and regions", note: "that the exposed purpose is the right one"}
+
+- sc: 1.4.1
+  obligations:
+  - {id: a, kind: app, mode: sem-component, span: "conveying information, indicating an action, prompting a response, or distinguishing a visual element"}
+  - {id: b, kind: req, mode: det-render, span: "color is not used as the only visual means"}
+
+- sc: 1.4.2
+  obligations:
+  - {id: a, kind: app, mode: det-behaviour, span: "plays automatically for more than 3 seconds", act: [80f0bf]}
+  - {id: b, kind: req, mode: det-behaviour, group: 1, span: "a mechanism is available to pause or stop the audio"}
+  - {id: c, kind: req, mode: det-behaviour, group: 1, span: "a mechanism is available to control audio volume independently from the overall system volume level"}
+
+- sc: 1.4.3
+  obligations:
+  - {id: a, kind: req, mode: det-render, span: "has a contrast ratio of at least 4.5:1", act: [afw4f7]}
+  - {id: b, kind: req, mode: det-render, span: "large-scale text and images of large-scale text have a contrast ratio of at least 3:1"}
+  - {id: c, kind: app, mode: sem-instance, span: "text and images of text", note: "finding text inside images"}
+  - {id: d, kind: exc, mode: det-tree, span: "part of an inactive user interface component"}
+  - {id: e, kind: exc, mode: sem-instance, span: "that are pure decoration"}
+  - {id: f, kind: exc, mode: det-render, span: "that are not visible to anyone"}
+  - {id: g, kind: exc, mode: sem-instance, span: "part of a picture that contains significant other visual content"}
+  - {id: h, kind: exc, mode: sem-component, span: "text that is part of a logo or brand name"}
+
+- sc: 1.4.4
+  obligations:
+  - {id: a, kind: req, mode: det-render, span: "text can be resized without assistive technology up to 200 percent", act: [b4f0c3]}
+  - {id: b, kind: req, mode: det-render, span: "without loss of content or functionality", act: [59br37]}
+  - {id: c, kind: exc, mode: sem-instance, span: "except for captions and images of text"}
+
+- sc: 1.4.5
+  obligations:
+  - {id: a, kind: app, mode: sem-instance, span: "text is used to convey information rather than images of text", act: [0va7u6]}
+  - {id: b, kind: exc, mode: det-render, span: "the image of text can be visually customized to the user's requirements"}
+  - {id: c, kind: exc, mode: sem-instance, span: "a particular presentation of text is essential to the information being conveyed"}
+
+- sc: 1.4.6
+  obligations:
+  - {id: a, kind: req, mode: det-render, span: "has a contrast ratio of at least 7:1", act: [09o5cg]}
+  - {id: b, kind: req, mode: det-render, span: "large-scale text and images of large-scale text have a contrast ratio of at least 4.5:1"}
+  - {id: c, kind: app, mode: sem-instance, span: "text and images of text", note: "finding text inside images"}
+  - {id: d, kind: exc, mode: det-tree, span: "part of an inactive user interface component"}
+  - {id: e, kind: exc, mode: sem-instance, span: "that are pure decoration"}
+  - {id: f, kind: exc, mode: det-render, span: "that are not visible to anyone"}
+  - {id: g, kind: exc, mode: sem-instance, span: "part of a picture that contains significant other visual content"}
+  - {id: h, kind: exc, mode: sem-component, span: "text that is part of a logo or brand name"}
+
+- sc: 1.4.7
+  obligations:
+  - {id: a, kind: app, mode: sem-instance, span: "contains primarily speech in the foreground"}
+  - {id: b, kind: exc, mode: sem-instance, span: "is not an audio captcha or audio logo"}
+  - {id: c, kind: exc, mode: sem-instance, span: "is not vocalization intended to be primarily musical expression"}
+  - {id: d, kind: req, mode: det-render, group: 1, span: "the audio does not contain background sounds"}
+  - {id: e, kind: req, mode: det-behaviour, group: 1, span: "the background sounds can be turned off"}
+  - {id: f, kind: req, mode: det-render, group: 1, span: "the background sounds are at least 20 decibels lower than the foreground speech content", note: "an audio measurement, once speech and background are separated"}
+
+- sc: 1.4.8
+  obligations:
+  - {id: a, kind: app, mode: sem-instance, span: "for the visual presentation of blocks of text"}
+  - {id: b, kind: req, mode: det-behaviour, span: "foreground and background colors can be selected by the user"}
+  - {id: c, kind: req, mode: det-render, span: "width is no more than 80 characters or glyphs"}
+  - {id: d, kind: req, mode: det-render, span: "text is not justified"}
+  - {id: e, kind: req, mode: det-render, span: "line spacing (leading) is at least space-and-a-half within paragraphs"}
+  - {id: f, kind: req, mode: det-render, span: "text can be resized without assistive technology up to 200 percent in a way that does not require the user to scroll horizontally"}
+  - {id: g, kind: app, mode: empirical, span: "on a full-screen window", note: "defined as the most common sized display"}
+
+- sc: 1.4.9
+  obligations:
+  - {id: a, kind: req, mode: sem-instance, span: "images of text are only used for pure decoration"}
+  - {id: b, kind: exc, mode: sem-instance, span: "a particular presentation of text is essential to the information being conveyed"}
+
+- sc: 1.4.10
+  obligations:
+  - {id: a, kind: req, mode: det-render, span: "without requiring scrolling in two dimensions"}
+  - {id: b, kind: req, mode: det-render, span: "can be presented without loss of information or functionality"}
+  - {id: c, kind: exc, mode: sem-component, span: "except for parts of the content which require two-dimensional layout for usage or meaning"}
+
+- sc: 1.4.11
+  obligations:
+  - {id: a, kind: req, mode: det-render, span: "have a contrast ratio of at least 3:1 against adjacent color(s)"}
+  - {id: b, kind: app, mode: sem-component, span: "visual information required to identify user interface components and states"}
+  - {id: c, kind: app, mode: sem-instance, span: "parts of graphics required to understand the content"}
+  - {id: d, kind: exc, mode: det-tree, span: "except for inactive components"}
+  - {id: e, kind: exc, mode: det-render, span: "the appearance of the component is determined by the user agent and not modified by the author"}
+  - {id: f, kind: exc, mode: sem-instance, span: "a particular presentation of graphics is essential to the information being conveyed"}
+
+- sc: 1.4.12
+  obligations:
+  - {id: a, kind: req, mode: det-render, span: "no loss of content or functionality occurs by setting all of the following", act: [24afc2, 78fd32, 9e45ec]}
+  - {id: b, kind: exc, mode: det-tree, span: "human languages and scripts that do not make use of one or more of these text style properties"}
+
+- sc: 1.4.13
+  obligations:
+  - {id: a, kind: app, mode: det-behaviour, span: "receiving and then removing pointer hover or keyboard focus triggers additional content to become visible and then hidden"}
+  - {id: b, kind: req, mode: det-behaviour, span: "a mechanism is available to dismiss the additional content without moving pointer hover or keyboard focus"}
+  - {id: c, kind: exc, mode: det-render, span: "does not obscure or replace other content"}
+  - {id: d, kind: exc, mode: sem-instance, span: "unless the additional content communicates an input error"}
+  - {id: e, kind: req, mode: det-behaviour, span: "the pointer can be moved over the additional content without the additional content disappearing"}
+  - {id: f, kind: req, mode: det-behaviour, span: "the additional content remains visible until the hover or focus trigger is removed"}
+  - {id: g, kind: exc, mode: sem-instance, span: "its information is no longer valid"}
+
+- sc: 2.1.1
+  obligations:
+  - {id: a, kind: req, mode: det-behaviour, span: "all functionality of the content is operable through a keyboard interface", act: [akn7bn, 0ssw9k]}
+  - {id: b, kind: app, mode: sem-component, span: "all functionality of the content", note: "enumerating the functions a page offers"}
+  - {id: c, kind: req, mode: det-behaviour, span: "without requiring specific timings for individual keystrokes"}
+  - {id: d, kind: exc, mode: sem-component, span: "the underlying function requires input that depends on the path of the user's movement"}
+
+- sc: 2.1.2
+  obligations:
+  - {id: a, kind: req, mode: det-behaviour, span: "focus can be moved away from that component using only a keyboard interface", act: [80af7b], lean: [NoKeyboardTrap, escape_certificate_sound, trap_certificate_sound], gap: [cyclePage_satisfies_2_1_2, cyclePage_z_unreachable]}
+  - {id: b, kind: req, mode: det-behaviour, span: "if it requires more than unmodified arrow or tab keys or other standard exit methods"}
+  - {id: c, kind: req, mode: sem-component, span: "the user is advised of the method for moving focus away"}
+
+- sc: 2.1.3
+  obligations:
+  - {id: a, kind: req, mode: det-behaviour, span: "all functionality of the content is operable through a keyboard interface without requiring specific timings for individual keystrokes", act: [akn7bn, 0ssw9k]}
+  - {id: b, kind: app, mode: sem-component, span: "all functionality of the content", note: "enumerating the functions a page offers"}
+
+- sc: 2.1.4
+  obligations:
+  - {id: a, kind: app, mode: det-behaviour, span: "a keyboard shortcut is implemented in content using only letter", act: [ffbc54]}
+  - {id: b, kind: req, mode: det-behaviour, group: 1, span: "a mechanism is available to turn the shortcut off"}
+  - {id: c, kind: req, mode: det-behaviour, group: 1, span: "a mechanism is available to remap the shortcut"}
+  - {id: d, kind: req, mode: det-behaviour, group: 1, span: "the keyboard shortcut for a user interface component is only active when that component has focus"}
+
+- sc: 2.2.1
+  obligations:
+  - {id: a, kind: app, mode: det-behaviour, span: "for each time limit that is set by the content", act: [bc659a]}
+  - {id: b, kind: req, mode: det-behaviour, group: 1, span: "the user is allowed to turn off the time limit before encountering it"}
+  - {id: f, kind: req, mode: det-behaviour, group: 1, span: "at least ten times the length of the default setting"}
+  - {id: g, kind: req, mode: det-behaviour, group: 1, span: "given at least 20 seconds to extend the time limit with a simple action"}
+  - {id: c, kind: exc, mode: sem-component, span: "the time limit is a required part of a real-time event"}
+  - {id: d, kind: exc, mode: sem-component, span: "the time limit is essential and extending it would invalidate the activity"}
+  - {id: e, kind: exc, mode: det-behaviour, span: "the time limit is longer than 20 hours"}
+
+- sc: 2.2.2
+  obligations:
+  - {id: a, kind: app, mode: det-behaviour, span: "starts automatically, (2) lasts more than five seconds, and (3) is presented in parallel with other content", act: [efbfc7]}
+  - {id: b, kind: req, mode: det-behaviour, span: "there is a mechanism for the user to pause, stop, or hide it"}
+  - {id: e, kind: req, mode: det-behaviour, span: "or to control the frequency of the update"}
+  - {id: c, kind: exc, mode: sem-component, span: "part of an activity where it is essential"}
+  - {id: d, kind: app, mode: det-behaviour, span: "for any auto-updating information that (1) starts automatically and (2) is presented in parallel with other content"}
+
+- sc: 2.2.3
+  obligations:
+  - {id: a, kind: req, mode: sem-component, span: "timing is not an essential part of the event or activity presented by the content"}
+  - {id: b, kind: exc, mode: det-tree, span: "except for non-interactive synchronized media and real-time events"}
+
+- sc: 2.2.4
+  obligations:
+  - {id: a, kind: req, mode: det-behaviour, span: "interruptions can be postponed or suppressed by the user", act: [bisz58]}
+  - {id: b, kind: exc, mode: sem-instance, span: "except interruptions involving an emergency"}
+
+- sc: 2.2.5
+  obligations:
+  - {id: a, kind: req, mode: det-behaviour, span: "the user can continue the activity without loss of data after re-authenticating"}
+
+- sc: 2.2.6
+  obligations:
+  - {id: a, kind: app, mode: det-behaviour, span: "any user inactivity that could cause data loss"}
+  - {id: b, kind: req, mode: sem-component, span: "users are warned of the duration of any user inactivity that could cause data loss"}
+  - {id: c, kind: exc, mode: det-behaviour, span: "the data is preserved for more than 20 hours"}
+
+- sc: 2.3.1
+  obligations:
+  - {id: a, kind: req, mode: det-render, span: "do not contain anything that flashes more than three times in any one second period"}
+  - {id: b, kind: exc, mode: det-render, span: "the flash is below the general flash and red flash thresholds"}
+
+- sc: 2.3.2
+  obligations:
+  - {id: a, kind: req, mode: det-render, span: "do not contain anything that flashes more than three times in any one second period"}
+
+- sc: 2.3.3
+  obligations:
+  - {id: a, kind: app, mode: det-behaviour, span: "motion animation triggered by interaction"}
+  - {id: b, kind: req, mode: det-behaviour, span: "can be disabled"}
+  - {id: c, kind: exc, mode: sem-component, span: "unless the animation is essential to the functionality or the information being conveyed"}
+
+- sc: 2.4.1
+  obligations:
+  - {id: a, kind: app, mode: det-tree, span: "blocks of content that are repeated on multiple web pages", note: "a comparison across pages"}
+  - {id: b, kind: req, mode: det-tree, span: "a mechanism is available to bypass blocks of content", act: [cf77f2]}
+
+- sc: 2.4.2
+  obligations:
+  - {id: a, kind: req, mode: det-tree, span: "web pages have titles", act: [2779a5]}
+  - {id: b, kind: req, mode: sem-instance, span: "that describe topic or purpose", act: [c4a8a4]}
+
+- sc: 2.4.3
+  obligations:
+  - {id: a, kind: app, mode: sem-component, span: "the navigation sequences affect meaning or operation"}
+  - {id: b, kind: req, mode: sem-component, span: "focusable components receive focus in an order that preserves meaning and operability", lean: [focusOrder]}
+
+- sc: 2.4.4
+  obligations:
+  - {id: a, kind: req, mode: det-tree, span: "link text together with its programmatically determined link context", act: [c487ae], note: "that link text or context exists"}
+  - {id: b, kind: req, mode: sem-instance, span: "the purpose of each link can be determined", act: [5effbb, fd3a94]}
+  - {id: c, kind: exc, mode: sem-instance, span: "except where the purpose of the link would be ambiguous to users in general"}
+
+- sc: 2.4.5
+  obligations:
+  - {id: a, kind: req, mode: det-tree, span: "more than one way is available to locate a web page within a set of web pages"}
+  - {id: b, kind: exc, mode: sem-component, span: "the web page is the result of, or a step in, a process"}
+
+- sc: 2.4.6
+  obligations:
+  - {id: a, kind: req, mode: sem-instance, span: "headings and labels describe topic or purpose", act: [b49b2e, cc0f0a]}
+
+- sc: 2.4.7
+  obligations:
+  - {id: a, kind: req, mode: det-render, span: "the keyboard focus indicator is visible", act: [oj04fd]}
+
+- sc: 2.4.8
+  obligations:
+  - {id: a, kind: req, mode: sem-component, span: "information about the user's location within a set of web pages is available"}
+
+- sc: 2.4.9
+  obligations:
+  - {id: a, kind: req, mode: det-tree, span: "a mechanism is available to allow the purpose of each link to be identified from link text alone", act: [c487ae]}
+  - {id: b, kind: req, mode: sem-instance, span: "the purpose of each link to be identified from link text alone", act: [aizyf1, b20e66]}
+  - {id: c, kind: exc, mode: sem-instance, span: "except where the purpose of the link would be ambiguous to users in general"}
+
+- sc: 2.4.10
+  obligations:
+  - {id: a, kind: app, mode: sem-instance, span: "section headings", note: "identifying the sections of the content"}
+  - {id: b, kind: req, mode: sem-instance, span: "are used to organize the content"}
+
+- sc: 2.4.11
+  obligations:
+  - {id: a, kind: req, mode: det-render, span: "the component is not entirely hidden due to author-created content"}
+
+- sc: 2.4.12
+  obligations:
+  - {id: a, kind: req, mode: det-render, span: "no part of the component is hidden by author-created content"}
+
+- sc: 2.4.13
+  obligations:
+  - {id: a, kind: req, mode: det-render, span: "is at least as large as the area of a 2 css pixel thick perimeter"}
+  - {id: b, kind: req, mode: det-render, span: "has a contrast ratio of at least 3:1 between the same pixels in the focused and unfocused states"}
+  - {id: c, kind: exc, mode: det-render, span: "the focus indicator and the indicator's background color are not modified by the author"}
+
+- sc: 2.5.1
+  obligations:
+  - {id: a, kind: app, mode: det-behaviour, span: "all functionality that uses multipoint or path-based gestures for operation"}
+  - {id: b, kind: req, mode: det-behaviour, span: "can be operated with a single pointer without a path-based gesture"}
+  - {id: c, kind: exc, mode: sem-component, span: "unless a multipoint or path-based gesture is essential"}
+
+- sc: 2.5.2
+  obligations:
+  - {id: a, kind: req, mode: det-behaviour, group: 1, span: "the down-event of the pointer is not used to execute any part of the function"}
+  - {id: c, kind: req, mode: det-behaviour, group: 1, span: "a mechanism is available to abort the function before completion or to undo the function after completion"}
+  - {id: d, kind: req, mode: det-behaviour, group: 1, span: "the up-event reverses any outcome of the preceding down-event"}
+  - {id: b, kind: exc, mode: sem-component, span: "completing the function on the down-event is essential"}
+
+- sc: 2.5.3
+  obligations:
+  - {id: a, kind: app, mode: det-render, span: "for user interface components with labels that include text or images of text"}
+  - {id: b, kind: req, mode: det-tree, span: "the name contains the text that is presented visually", act: [2ee8b8]}
+
+- sc: 2.5.4
+  obligations:
+  - {id: a, kind: app, mode: det-behaviour, span: "functionality that can be operated by device motion or user motion"}
+  - {id: b, kind: req, mode: det-behaviour, span: "can also be operated by user interface components", act: [7677a9]}
+  - {id: c, kind: req, mode: det-behaviour, span: "responding to the motion can be disabled to prevent accidental actuation", act: [c249d5]}
+  - {id: d, kind: exc, mode: sem-component, span: "the motion is essential for the function and doing so would invalidate the activity"}
+
+- sc: 2.5.5
+  obligations:
+  - {id: a, kind: req, mode: det-render, span: "the size of the target for pointer inputs is at least 44 by 44 css pixels"}
+  - {id: b, kind: exc, mode: sem-component, span: "the target is available through an equivalent link or control on the same page"}
+  - {id: c, kind: exc, mode: det-tree, span: "the target is in a sentence or block of text"}
+  - {id: d, kind: exc, mode: sem-instance, span: "a particular presentation of the target is essential to the information being conveyed"}
+
+- sc: 2.5.6
+  obligations:
+  - {id: a, kind: req, mode: det-behaviour, span: "web content does not restrict use of input modalities available on a platform"}
+  - {id: b, kind: exc, mode: sem-component, span: "except where the restriction is essential, required to ensure the security of the content, or required to respect user settings"}
+
+- sc: 2.5.7
+  obligations:
+  - {id: a, kind: app, mode: det-behaviour, span: "all functionality that uses a dragging movement for operation"}
+  - {id: b, kind: req, mode: det-behaviour, span: "can be achieved by a single pointer without dragging"}
+  - {id: c, kind: exc, mode: sem-component, span: "unless dragging is essential"}
+
+- sc: 2.5.8
+  obligations:
+  - {id: a, kind: req, mode: det-render, span: "the size of the target for pointer inputs is at least 24 by 24 css pixels"}
+  - {id: b, kind: exc, mode: det-render, span: "if a 24 css pixel diameter circle is centered on the bounding box of each, the circles do not intersect another target"}
+  - {id: c, kind: exc, mode: sem-component, span: "the function can be achieved through a different control on the same page that meets this criterion"}
+  - {id: d, kind: exc, mode: det-render, span: "the target is in a sentence or its size is otherwise constrained by the line-height of non-target text"}
+  - {id: e, kind: exc, mode: sem-instance, span: "a particular presentation of the target is essential or is legally required"}
+
+- sc: 3.1.1
+  obligations:
+  - {id: a, kind: req, mode: det-tree, span: "the default human language of each web page can be programmatically determined", act: [b5c3f8, bf051a]}
+  - {id: b, kind: req, mode: sem-instance, span: "the default human language of each web page", act: [ucwvc8], note: "that the declared language is the page's language"}
+
+- sc: 3.1.2
+  obligations:
+  - {id: a, kind: req, mode: det-tree, span: "the human language of each passage or phrase in the content can be programmatically determined", act: [de46e4]}
+  - {id: b, kind: req, mode: sem-instance, span: "the human language of each passage or phrase", act: [off6ek], note: "finding passages in another language, and that the declared language is right"}
+  - {id: c, kind: exc, mode: sem-instance, span: "except for proper names, technical terms, words of indeterminate language"}
+
+- sc: 3.1.3
+  obligations:
+  - {id: a, kind: app, mode: sem-instance, span: "words or phrases used in an unusual or restricted way, including idioms and jargon"}
+  - {id: b, kind: req, mode: det-tree, span: "a mechanism is available for identifying specific definitions"}
+
+- sc: 3.1.4
+  obligations:
+  - {id: a, kind: app, mode: sem-instance, span: "abbreviations"}
+  - {id: b, kind: req, mode: det-tree, span: "a mechanism for identifying the expanded form or meaning of abbreviations is available"}
+
+- sc: 3.1.5
+  obligations:
+  - {id: a, kind: app, mode: empirical, span: "requires reading ability more advanced than the lower secondary education level"}
+  - {id: b, kind: req, mode: det-tree, span: "supplemental content, or a version that does not require reading ability more advanced than the lower secondary education level, is available"}
+
+- sc: 3.1.6
+  obligations:
+  - {id: a, kind: app, mode: sem-instance, span: "where meaning of the words, in context, is ambiguous without knowing the pronunciation"}
+  - {id: b, kind: req, mode: det-tree, span: "a mechanism is available for identifying specific pronunciation of words"}
+
+- sc: 3.2.1
+  obligations:
+  - {id: a, kind: req, mode: det-behaviour, span: "when any user interface component receives focus, it does not initiate a change of context"}
+
+- sc: 3.2.2
+  obligations:
+  - {id: a, kind: req, mode: det-behaviour, span: "changing the setting of any user interface component does not automatically cause a change of context"}
+  - {id: b, kind: exc, mode: sem-component, span: "unless the user has been advised of the behavior before using the component"}
+
+- sc: 3.2.3
+  obligations:
+  - {id: a, kind: app, mode: det-tree, span: "navigational mechanisms that are repeated on multiple web pages within a set of web pages"}
+  - {id: b, kind: req, mode: det-tree, span: "occur in the same relative order each time they are repeated"}
+
+- sc: 3.2.4
+  obligations:
+  - {id: a, kind: app, mode: sem-component, span: "components that have the same functionality within a set of web pages"}
+  - {id: b, kind: req, mode: det-tree, span: "are identified consistently"}
+
+- sc: 3.2.5
+  obligations:
+  - {id: a, kind: req, mode: det-behaviour, group: 1, span: "changes of context are initiated only by user request", act: [bisz58]}
+  - {id: b, kind: req, mode: det-behaviour, group: 1, span: "a mechanism is available to turn off such changes"}
+
+- sc: 3.2.6
+  obligations:
+  - {id: a, kind: app, mode: sem-component, span: "human contact details; human contact mechanism; self-help option; a fully automated contact mechanism"}
+  - {id: b, kind: req, mode: det-tree, span: "they occur in the same order relative to other page content"}
+
+- sc: 3.3.1
+  obligations:
+  - {id: a, kind: app, mode: det-behaviour, span: "if an input error is automatically detected"}
+  - {id: b, kind: req, mode: det-tree, span: "the item that is in error is identified"}
+  - {id: c, kind: req, mode: sem-component, span: "the error is described to the user in text", act: [36b590]}
+
+- sc: 3.3.2
+  obligations:
+  - {id: a, kind: app, mode: det-tree, span: "when content requires user input"}
+  - {id: b, kind: req, mode: det-tree, span: "labels or instructions are provided"}
+  - {id: c, kind: req, mode: sem-instance, span: "labels or instructions", note: "that they are enough to complete the input"}
+
+- sc: 3.3.3
+  obligations:
+  - {id: a, kind: app, mode: sem-component, span: "suggestions for correction are known"}
+  - {id: b, kind: req, mode: det-behaviour, span: "the suggestions are provided to the user"}
+  - {id: c, kind: exc, mode: sem-component, span: "unless it would jeopardize the security or purpose of the content"}
+
+- sc: 3.3.4
+  obligations:
+  - {id: a, kind: app, mode: sem-component, span: "cause legal commitments or financial transactions for the user to occur"}
+  - {id: b, kind: req, mode: det-behaviour, group: 1, span: "submissions are reversible"}
+  - {id: c, kind: req, mode: det-behaviour, group: 1, span: "data entered by the user is checked for input errors and the user is provided an opportunity to correct them"}
+  - {id: d, kind: req, mode: det-behaviour, group: 1, span: "a mechanism is available for reviewing, confirming, and correcting information before finalizing the submission"}
+
+- sc: 3.3.5
+  obligations:
+  - {id: a, kind: req, mode: sem-component, span: "context-sensitive help is available"}
+
+- sc: 3.3.6
+  obligations:
+  - {id: a, kind: app, mode: det-tree, span: "for web pages that require the user to submit information"}
+  - {id: b, kind: req, mode: det-behaviour, group: 1, span: "submissions are reversible"}
+  - {id: c, kind: req, mode: det-behaviour, group: 1, span: "data entered by the user is checked for input errors and the user is provided an opportunity to correct them"}
+  - {id: d, kind: req, mode: det-behaviour, group: 1, span: "a mechanism is available for reviewing, confirming, and correcting information before finalizing the submission"}
+
+- sc: 3.3.7
+  obligations:
+  - {id: a, kind: app, mode: det-behaviour, span: "information previously entered by or provided to the user that is required to be entered again in the same process"}
+  - {id: b, kind: req, mode: det-behaviour, span: "auto-populated, or available for the user to select"}
+  - {id: c, kind: exc, mode: sem-component, span: "re-entering the information is essential"}
+
+- sc: 3.3.8
+  obligations:
+  - {id: a, kind: app, mode: sem-component, span: "a cognitive function test (such as remembering a password or solving a puzzle) is not required for any step in an authentication process"}
+  - {id: b, kind: req, mode: det-behaviour, group: 1, span: "another authentication method that does not rely on a cognitive function test"}
+  - {id: d, kind: req, mode: det-behaviour, group: 1, span: "a mechanism is available to assist the user in completing the cognitive function test"}
+  - {id: c, kind: exc, mode: sem-component, span: "the cognitive function test is to recognize objects"}
+  - {id: e, kind: exc, mode: sem-component, span: "the cognitive function test is to identify non-text content the user provided to the website"}
+
+- sc: 3.3.9
+  obligations:
+  - {id: a, kind: app, mode: sem-component, span: "a cognitive function test (such as remembering a password or solving a puzzle) is not required for any step in an authentication process"}
+  - {id: b, kind: req, mode: det-behaviour, group: 1, span: "another authentication method that does not rely on a cognitive function test"}
+  - {id: c, kind: req, mode: det-behaviour, group: 1, span: "a mechanism is available to assist the user in completing the cognitive function test"}
+
+- sc: 4.1.2
+  obligations:
+  - {id: a, kind: app, mode: det-tree, span: "for all user interface components", note: "as the tree exposes them; controls it fails to expose need the rendering"}
+  - {id: b, kind: req, mode: det-tree, span: "the name and role can be programmatically determined", act: [97a4e1, e086e5, c487ae, m6b1q3, 2t702h, cae760, 59796f, 4b1c6c], lean: [namesAndRoles], composes: {proved: [namesAndRoles_compose], counterexample: [composition_can_fail], condition: "no id the added part relies on identifies anything in the existing page"}}
+  - {id: c, kind: req, mode: det-tree, span: "states, properties, and values that can be set by the user can be programmatically set", act: [6cfa84, 307n5z]}
+  - {id: d, kind: req, mode: det-behaviour, span: "notification of changes to these items is available to user agents"}
+
+- sc: 4.1.3
+  obligations:
+  - {id: a, kind: app, mode: sem-component, span: "status messages", note: "deciding which changes are status messages"}
+  - {id: b, kind: req, mode: det-tree, span: "can be programmatically determined through role or properties"}
+  - {id: c, kind: req, mode: det-behaviour, span: "presented to the user by assistive technologies without receiving focus"}

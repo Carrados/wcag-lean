@@ -51,6 +51,15 @@ def assemble() -> BeautifulSoup:
     return soup, missing
 
 
+def normative_text(sc) -> str:
+    """The criterion's normative wording: its section, less the heading,
+    the level marker, notes and change markers."""
+    frag = BeautifulSoup(str(sc), "lxml")
+    for el in frag.select("h4, p.conformance-level, .note, .change"):
+        el.decompose()
+    return re.sub(r"\s+", " ", frag.get_text(" ")).strip()
+
+
 def plural_forms(term: str) -> set:
     """ReSpec's default pluralisation, approximated generously so that we
     never report a link as broken when ReSpec would have resolved it."""
@@ -87,6 +96,7 @@ def main():
                                   "title": norm(sc.find("h4").get_text()),
                                   "level": level.get_text(strip=True) if level else "",
                                   "since": m.group(1) if m else "",
+                                  "text": normative_text(sc),
                                   "marked_new": "new" in (sc.get("class") or [])})
 
     # ---- glossary -----------------------------------------------------
