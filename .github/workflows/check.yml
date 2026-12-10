@@ -7,7 +7,10 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - run: git clone --depth 1 --branch WCAG22-20241212 https://github.com/w3c/wcag.git ../wcag-src
-      - run: pip install beautifulsoup4 lxml
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python3 -m pip install beautifulsoup4 lxml
       - run: python3 -I extract/extract.py ../wcag-src data
       - run: python3 -I extract/check_wiring.py data/wcag22.json
       - run: python3 -I extract/gen_lean.py data/wcag22.json Wcag/Data.lean
