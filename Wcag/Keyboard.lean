@@ -203,7 +203,7 @@ theorem oneWay_satisfies_2_1_1 : AllReachable oneWayPage := by
   | 0, _ => exact ⟨[], by decide +kernel⟩
   | 1, _ => exact ⟨[.tab], by decide +kernel⟩
   | 2, _ => exact ⟨[.tab, .tab], by decide +kernel⟩
-  | n + 3, h => simp [oneWayPage] at h
+  | n + 3, h => simp [oneWayPage] at h <;> omega
 
 /-- **Proved.** Once focus has left A, no keys bring it back. -/
 theorem oneWay_no_return : ∀ ks, run oneWayPage 1 ks ≠ 0 := by

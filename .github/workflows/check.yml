@@ -19,7 +19,14 @@ jobs:
           git init -q ../act-src
           git -C ../act-src fetch -q --depth 1 https://github.com/w3c/wcag-act-rules.git "$(cat obligations/act-commit.txt)"
           git -C ../act-src checkout -q FETCH_HEAD
-      - run: python3 -I extract/measure.py data/wcag22.json obligations/obligations.yaml ../act-src reports
+      - name: Fetch axe-core at the pinned commit
+        run: |
+          git init -q ../axe-src
+          git -C ../axe-src fetch -q --depth 1 https://github.com/dequelabs/axe-core.git "$(cat obligations/axe-core-commit.txt)"
+          git -C ../axe-src checkout -q FETCH_HEAD
+      - run: python3 -I extract/measure.py data/wcag22.json obligations ../act-src ../axe-src reports
+      - name: Adversarial regression tests
+        run: python3 -I tests/adversarial.py data/wcag22.json ../act-src ../axe-src
       - name: Generated Lean matches the committed copy
         run: git diff --exit-code
   proofs:
