@@ -1,4 +1,4 @@
-name = "wcag-lean"
+name = "wcagLean"
 defaultTargets = ["Wcag"]
 
 [[lean_lib]]
