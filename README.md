@@ -82,32 +82,34 @@ About the measurement (`Wcag/Obligations.lean`): the headline counts below match
 
 Each criterion is broken down into its **verification obligations** (`obligations/obligations.yaml`): requirements, plus the conditions that decide whether the criterion, a case, or an exception applies. Each criterion also has a **logic formula** (`obligations/logic.yaml`) saying how its obligations combine. Every obligation quotes the normative words it comes from. `extract/measure.py` checks quotations, formulas, polarity, exception and alternative keywords, ACT rule mappings and Lean names, and fails on any defect. `tests/adversarial.py` introduces 20 deliberate defects to show what the checks catch and what they miss.
 
-The full report is in [`reports/measurement.md`](reports/measurement.md). These are the Level A and AA figures (version 2.1: 209 obligations across 55 criteria):
+The full report is in [`reports/measurement.md`](reports/measurement.md). These are the Level A and AA figures (version 2.2, after the glossary sweep: 234 obligations across 55 criteria):
 
 | | Obligations | Criteria |
 |---|---|---|
 | **1. Automated testing** | | |
-| ACT-evidenced: some failures detected | 25 of 209 (12.0%) | at least one obligation: 19 of 55 |
-| ACT-evidenced: being met established | 3 of 209 (1.4%) | |
+| ACT-evidenced: some failures detected | 25 of 234 (10.7%) | at least one obligation: 19 of 55 |
+| ACT-evidenced: being met established | 3 of 234 (1.3%) | |
 | axe-core claims a rule (claims, not evidence) | | 22 of 55 |
 | **2. Formal verification** | | |
-| Classified deterministic, given a sufficient model (**unsupported**: see Experiment 1) | 132 of 209 (63.2%) | every obligation: 11 of 55 |
-| Lean: fully specified | 0 of 209 | |
-| Lean: a narrowed part specified | 6 of 209 | |
+| Classified deterministic, given a sufficient model (**unsupported**: see Experiment 1) | 137 of 234 (58.5%) | every obligation: 5 of 55 |
+| Lean: fully specified | 0 of 234 | |
+| Lean: a narrowed part specified | 6 of 234 | |
 | **3. Accessibility by construction** | | |
-| Hypothesis, not a bound: construction candidates | 169 of 209 (80.9%) | |
-| Composition proved, under a stated construction rule | 4 of 209 | |
+| Hypothesis, not a bound: construction candidates | 183 of 234 (78.2%) | |
+| Composition proved, under a stated construction rule | 4 of 234 | |
 | **4. Evidence called for, by classification** | | |
-| Semantic, once per component | 37 of 209 | |
-| Semantic, per authored item | 40 of 209 | |
-| Empirical or experiential | 0 of 209 | |
+| Semantic, once per component | 46 of 234 | |
+| Semantic, per authored item | 50 of 234 | |
+| Empirical | 1 of 234 (2.5.4, via "accessibility supported") |
+| Experiential | 0 of 234 | |
 
 How to read this:
 
 - **Detection is not establishment.** When an automated rule fails, the criterion isn't met. When it passes, ACT almost always says only "further testing needed". By ACT's data, automated tools can establish 3 of the 294 obligations at all levels, and all 3 are *semantic*: whether a title is descriptive, and whether a declared language is right. Semantic doesn't mean human.
 - **ACT-evidenced isn't the same as tool capability.** Tools have rules with no ACT counterpart, and consistency on test cases isn't accuracy on real pages. What tools actually catch on real pages isn't measured here.
-- **The deterministic share rests on one assumption above all.** Disputed readings of individual obligations move it about 2 points (60.8% to 64.1% across all 131,072 combinations). Splitting the text more coarsely moves it about 14 points. But if faithful models of rendering and behaviour can't be built, it falls to 22.0%. **Experiment 1 tested that assumption on contrast, the easiest rendering criterion, and the model failed** (below). Until a rendering model passes such a test, the 63% figure is unsupported.
-- **Under this reading, no Level A or AA obligation calls for empirical or experiential evidence.** That's a claim about WCAG's text, not about accessibility in general.
+- **The deterministic share rests on one assumption above all.** Disputed readings of individual obligations move it about 2 points (56.4% to 59.4% across all contested combinations). Splitting the text more coarsely moves it about 17 points. But if faithful models of rendering and behaviour can't be built, it falls to 20.1%. **Experiment 1 tested that assumption on contrast, the easiest rendering criterion, and the model failed** (below). Until a rendering model passes such a test, the deterministic figure is unsupported.
+- **Under this reading, one Level A or AA obligation calls for empirical evidence, and none for experiential.** Version 2 said none called for empirical evidence. The glossary sweep found the exception: 2.5.4's exception relies on "accessibility supported", which WCAG defines by testing with users' assistive technology. The claim is about WCAG's text, not about accessibility in general.
+- **Requirements hide in definitions.** The glossary sweep examined 88 terms and found 33 conditions that the criteria's own wording doesn't show. 26 of the 234 Level A and AA obligations now come from definitions ([`obligations/GLOSSARY-SWEEP.md`](obligations/GLOSSARY-SWEEP.md)).
 
 ## Experiment 1: is a rendering model faithful? (failed)
 

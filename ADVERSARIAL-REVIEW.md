@@ -144,3 +144,10 @@ The first experiment's results were reviewed by an independent agent that saw no
 - **Fixed:** the hidden glossary condition on "text" is now an obligation for 1.4.3 and 1.4.6, and CI checks that the experiment's generated files haven't drifted.
 
 **Consequence for the project:** the 63% "deterministic" figure is downgraded from conditional to **unsupported** until a rendering model passes a pre-registered test.
+
+## Glossary sweep, 10 December 2026
+
+Prompted by Experiment 1, which found a condition hidden in WCAG's definition of "text". An agent examined every glossary term used by a criterion in force: 88 terms, 255 uses. It found 33 conditions hidden in 12 definitions, now recorded as obligations that quote the definition, with the pipeline checking the quote and that the criterion uses the term. Every decision is in [`obligations/GLOSSARY-SWEEP.md`](obligations/GLOSSARY-SWEEP.md).
+
+- Level A and AA obligations rose from 209 to 234. The deterministic share fell from 63.2% to 58.5%; criteria deterministic in every obligation fell from 11 to 5.
+- **Withdrawn:** "no Level A or AA obligation calls for empirical evidence". 2.5.4's exception depends on "accessibility supported", which is empirical by definition.
