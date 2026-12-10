@@ -1,0 +1,9042 @@
+{
+ "model": "M2",
+ "sc": "1.4.3",
+ "results": [
+  {
+   "file": "/home/claude/wcag-lean/experiments/contrast2/holdout/01-dark-scheme.html",
+   "url": "file:///home/claude/wcag-lean/experiments/contrast2/holdout/01-dark-scheme.html",
+   "sc": "1.4.3",
+   "texts": [
+    {
+     "text": "Some text in a human language",
+     "parent": "p",
+     "applicable": true,
+     "color": "rgb(255, 255, 255)",
+     "fg_srgb": [
+      255.0,
+      255.0,
+      255.0
+     ],
+     "fg_alpha": 1.0,
+     "group_opacity": [],
+     "font_px": 16,
+     "font_weight": 400,
+     "large_scale": false,
+     "threshold": "4.5:1",
+     "visible": true,
+     "glyph_pixels_off_blend": 0.0,
+     "flags": [],
+     "semantic": [],
+     "verdict": "pass",
+     "worst_char": {
+      "ch": "S",
+      "hpc": 18.734,
+      "pair": [
+       [
+        255,
+        255,
+        255
+       ],
+       [
+        18,
+        18,
+        18
+       ]
+      ],
+      "verdict": "pass"
+     },
+     "chars": [
+      {
+       "ch": "S",
+       "box": [
+        8,
+        18,
+        19,
+        32
+       ],
+       "hpc": 18.734,
+       "pair": [
+        [
+         255,
+         255,
+         255
+        ],
+        [
+         18,
+         18,
+         18
+        ]
+       ],
+       "n_bg_colours": 1,
+       "verdict": "pass"
+      },
+      {
+       "ch": "o",
+       "box": [
+        14,
+        18,
+        27,
+        32
+       ],
+       "hpc": 18.734,
+       "pair": [
+        [
+         255,
+         255,
+         255
+        ],
+        [
+         18,
+         18,
+         18
+        ]
+       ],
+       "n_bg_colours": 1,
+       "verdict": "pass"
+      },
+      {
+       "ch": "m",
+       "box": [
+        22,
+        21,
+        40,
+        31
+       ],
+       "hpc": 18.734,
+       "pair": [
+        [
+         255,
+         255,
+         255
+        ],
+        [
+         18,
+         18,
+         18
+        ]
+       ],
+       "n_bg_colours": 1,
+       "verdict": "pass"
+      },
+      {
+       "ch": "e",
+       "box": [
+        35,
+        21,
+        45,
+        32
+       ],
+       "hpc": 18.734,
+       "pair": [
+        [
+         255,
+         255,
+         255
+        ],
+        [
+         18,
+         18,
+         18
+        ]
+       ],
+       "n_bg_colours": 1,
+       "verdict": "pass"
+      },
+      {
+       "ch": "t",
+       "box": [
+        47,
+        20,
+        55,
+        32
+       ],
+       "hpc": 18.734,
+       "pair": [
+        [
+         255,
+         255,
+         255
+        ],
+        [
+         18,
+         18,
+         18
+        ]
+       ],
+       "n_bg_colours": 1,
+       "verdict": "pass"
+      },
+      {
+       "ch": "e",
+       "box": [
+        50,
+        21,
+        62,
+        32
+       ],
+       "hpc": 18.734,
+       "pair": [
+        [
+         255,
+         255,
+         255
+        ],
+        [
+         18,
+         18,
+         18
+        ]
+       ],
+       "n_bg_colours": 1,
+       "verdict": "pass"
+      },
+      {
+       "ch": "x",
+       "box": [
+        57,
+        21,
+        70,
+        32
+       ],
+       "hpc": 18.734,
+       "pair": [
+        [
+         255,
+         255,
+         255
+        ],
+        [
+         18,
+         18,
+         18
+        ]
+       ],
+       "n_bg_colours": 1,
+       "verdict": "pass"
+      },
+      {
+       "ch": "t",
+       "box": [
+        65,
+        20,
+        74,
+        32
+       ],
+       "hpc": 18.734,
+       "pair": [
+        [
+         255,
+         255,
+         255
+        ],
+        [
+         18,
+         18,
+         18
+        ]
+       ],
+       "n_bg_colours": 1,
+       "verdict": "pass"
+      },
+      {
+       "ch": "i",
+       "box": [
+        75,
+        18,
+        83,
+        31
+       ],
+       "hpc": 18.734,
+       "pair": [
+        [
+         255,
+         255,
+         255
+        ],
+        [
+         18,
+         18,
+         18
+        ]
+       ],
+       "n_bg_colours": 1,
+       "verdict": "pass"
+      },
+      {
+       "ch": "n",
+       "box": [
+        78,
+        18,
+        90,
+        31
+       ],
+       "hpc": 18.734,
+       "pair": [
+        [
+         255,
+         255,
+         255
+        ],
+        [
+         18,
+         18,
+         18
+        ]
+       ],
+       "n_bg_colours": 1,
+       "verdict": "pass"
+      },
+      {
+       "ch": "a",
+       "box": [
+        92,
+        21,
+        101,
+        32
+       ],
+       "hpc": 18.734,
+       "pair": [
+        [
+         255,
+         255,
+         255
+        ],
+        [
+         18,
+         18,
+         18
+        ]
+       ],
+       "n_bg_colours": 1,
+       "verdict": "pass"
+      },
+      {
+       "ch": "h",
+       "box": [
+        103,
+        18,
+        114,
+        31
+       ],
+       "hpc": 18.734,
+       "pair": [
+        [
+         255,
+         255,
+         255
+        ],
+        [
+         18,
+         18,
+         18
+        ]
+       ],
+       "n_bg_colours": 1,
+       "verdict": "pass"
+      },
+      {
+       "ch": "u",
+       "box": [
+        109,
+        21,
+        122,
+        32
+       ],
+       "hpc": 18.734,
+       "pair": [
+        [
+         255,
+         255,
+         255
+        ],
+        [
+         18,
+         18,
+         18
+        ]
+       ],
+       "n_bg_colours": 1,
+       "verdict": "pass"
+      },
+      {
+       "ch": "m",
+       "box": [
+        117,
+        21,
+        135,
+        31
+       ],
+       "hpc": 18.734,
+       "pair": [
+        [
+         255,
+         255,
+         255
+        ],
+        [
+         18,
+         18,
+         18
+        ]
+       ],
+       "n_bg_colours": 1,
+       "verdict": "pass"
+      },
+      {
+       "ch": "a",
+       "box": [
+        130,
+        21,
+        142,
+        32
+       ],
+       "hpc": 18.734,
+       "pair": [
+        [
+         255,
+         255,
+         255
+        ],
+        [
+         18,
+         18,
+         18
+        ]
+       ],
+       "n_bg_colours": 1,
+       "verdict": "pass"
+      },
+      {
+       "ch": "n",
+       "box": [
+        137,
+        21,
+        149,
+        31
+       ],
+       "hpc": 18.734,
+       "pair": [
+        [
+         255,
+         255,
+         255
+        ],
+        [
+         18,
+         18,
+         18
+        ]
+       ],
+       "n_bg_colours": 1,
+       "verdict": "pass"
+      },
+      {
+       "ch": "l",
+       "box": [
+        150,
+        18,
+        158,
+        31
+       ],
+       "hpc": 18.734,
+       "pair": [
+        [
+         255,
+         255,
+         255
+        ],
+        [
+         18,
+         18,
+         18
+        ]
+       ],
+       "n_bg_colours": 1,
+       "verdict": "pass"
+      },
+      {
+       "ch": "a",
+       "box": [
+        153,
+        18,
+        166,
+        32
+       ],
+       "hpc": 18.734,
+       "pair": [
+        [
+         255,
+         255,
+         255
+        ],
+        [
+         18,
+         18,
+         18
+        ]
+       ],
+       "n_bg_colours": 1,
+       "verdict": "pass"
+      },
+      {
+       "ch": "n",
+       "box": [
+        161,
+        21,
+        174,
+        35
+       ],
+       "hpc": 18.734,
+       "pair": [
+        [
+         255,
+         255,
+         255
+        ],
+        [
+         18,
+         18,
+         18
+        ]
+       ],
+       "n_bg_colours": 1,
+       "verdict": "pass"
+      },
+      {
+       "ch": "g",
+       "box": [
+        169,
+        20,
+        182,
+        35
+       ],
+       "hpc": 18.734,
+       "pair": [
+        [
+         255,
+         255,
+         255
+        ],
+        [
+         18,
+         18,
+         18
+        ]
+       ],
+       "n_bg_colours": 1,
+       "verdict": "pass"
+      },
+      {
+       "ch": "u",
+       "box": [
+        177,
+        20,
+        190,
+        34
+       ],
+       "hpc": 18.734,
+       "pair": [
+        [
+         255,
+         255,
+         255
+        ],
+        [
+         18,
+         18,
+         18
+        ]
+       ],
+       "n_bg_colours": 1,
+       "verdict": "pass"
+      },
+      {
+       "ch": "a",
+       "box": [
+        185,
+        21,
+        197,
+        35
+       ],
+       "hpc": 18.734,
+       "pair": [
+        [
+         255,
+         255,
+         255
+        ],
+        [
+         18,
+         18,
+         18
+        ]
+       ],
+       "n_bg_colours": 1,
+       "verdict": "pass"
+      },
+      {
+       "ch": "g",
+       "box": [
+        192,
+        20,
+        205,
+        35
+       ],
+       "hpc": 18.734,
+       "pair": [
+        [
+         255,
+         255,
+         255
+        ],
+        [
+         18,
+         18,
+         18
+        ]
+       ],
+       "n_bg_colours": 1,
+       "verdict": "pass"
+      },
+      {
+       "ch": "e",
+       "box": [
+        200,
+        20,
+        210,
+        34
+       ],
+       "hpc": 18.734,
+       "pair": [
+        [
+         255,
+         255,
+         255
+        ],
+        [
+         18,
+         18,
+         18
+        ]
+       ],
+       "n_bg_colours": 1,
+       "verdict": "pass"
+      }
+     ]
+    }
+   ],
+   "page_flags": [],
+   "notes": [
+    "color-scheme: normal"
+   ],
+   "verdict": "passed",
+   "reasons": [],
+   "semantic_condition": [],
+   "n_targets": 24
+  },
+  {
+   "file": "/home/claude/wcag-lean/experiments/contrast2/holdout/02-pseudo-bg.html",
+   "url": "file:///home/claude/wcag-lean/experiments/contrast2/holdout/02-pseudo-bg.html",
+   "sc": "1.4.3",
+   "texts": [
+    {
+     "text": "Some text in a human language",
+     "parent": "p",
+     "applicable": true,
+     "color": "rgb(255, 255, 255)",
+     "fg_srgb": [
+      255.0,
+      255.0,
+      255.0
+     ],
+     "fg_alpha": 1.0,
+     "group_opacity": [],
+     "font_px": 16,
+     "font_weight": 400,
+     "large_scale": false,
+     "threshold": "4.5:1",
+     "visible": true,
+     "glyph_pixels_off_blend": 0.0,
+     "flags": [],
+     "semantic": [],
+     "verdict": "pass",
+     "worst_char": {
+      "ch": "S",
+      "hpc": 21.0,
+      "pair": [
+       [
+        255,
+        255,
+        255
+       ],
+       [
+        0,
+        0,
+        0
+       ]
+      ],
+      "verdict": "pass"
+     },
+     "chars": [
+      {
+       "ch": "S",
+       "box": [
+        12,
+        22,
+        23,
+        36
+       ],
+       "hpc": 21.0,
+       "pair": [
+        [
+         255,
+         255,
+         255
+        ],
+        [
+         0,
+         0,
+         0
+        ]
+       ],
+       "n_bg_colours": 1,
+       "verdict": "pass"
+      },
+      {
+       "ch": "o",
+       "box": [
+        18,
+        22,
+        31,
+        36
+       ],
+       "hpc": 21.0,
+       "pair": [
+        [
+         255,
+         255,
+         255
+        ],
+        [
+         0,
+         0,
+         0
+        ]
+       ],
+       "n_bg_colours": 1,
+       "verdict": "pass"
+      },
+      {
+       "ch": "m",
+       "box": [
+        26,
+        25,
+        44,
+        35
+       ],
+       "hpc": 21.0,
+       "pair": [
+        [
+         255,
+         255,
+         255
+        ],
+        [
+         0,
+         0,
+         0
+        ]
+       ],
+       "n_bg_colours": 1,
+       "verdict": "pass"
+      },
+      {
+       "ch": "e",
+       "box": [
+        39,
+        25,
+        49,
+        36
+       ],
+       "hpc": 21.0,
+       "pair": [
+        [
+         255,
+         255,
+         255
+        ],
+        [
+         0,
+         0,
+         0
+        ]
+       ],
+       "n_bg_colours": 1,
+       "verdict": "pass"
+      },
+      {
+       "ch": "t",
+       "box": [
+        51,
+        24,
+        59,
+        36
+       ],
+       "hpc": 21.0,
+       "pair": [
+        [
+         255,
+         255,
+         255
+        ],
+        [
+         0,
+         0,
+         0
+        ]
+       ],
+       "n_bg_colours": 1,
+       "verdict": "pass"
+      },
+      {
+       "ch": "e",
+       "box": [
+        54,
+        25,
+        66,
+        36
+       ],
+       "hpc": 21.0,
+       "pair": [
+        [
+         255,
+         255,
+         255
+        ],
+        [
+         0,
+         0,
+         0
+        ]
+       ],
+       "n_bg_colours": 1,
+       "verdict": "pass"
+      },
+      {
+       "ch": "x",
+       "box": [
+        61,
+        25,
+        74,
+        36
+       ],
+       "hpc": 21.0,
+       "pair": [
+        [
+         255,
+         255,
+         255
+        ],
+        [
+         0,
+         0,
+         0
+        ]
+       ],
+       "n_bg_colours": 1,
+       "verdict": "pass"
+      },
+      {
+       "ch": "t",
+       "box": [
+        69,
+        24,
+        78,
+        36
+       ],
+       "hpc": 21.0,
+       "pair": [
+        [
+         255,
+         255,
+         255
+        ],
+        [
+         0,
+         0,
+         0
+        ]
+       ],
+       "n_bg_colours": 1,
+       "verdict": "pass"
+      },
+      {
+       "ch": "i",
+       "box": [
+        79,
+        22,
+        87,
+        35
+       ],
+       "hpc": 21.0,
+       "pair": [
+        [
+         255,
+         255,
+         255
+        ],
+        [
+         0,
+         0,
+         0
+        ]
+       ],
+       "n_bg_colours": 1,
+       "verdict": "pass"
+      },
+      {
+       "ch": "n",
+       "box": [
+        82,
+        22,
+        94,
+        35
+       ],
+       "hpc": 21.0,
+       "pair": [
+        [
+         255,
+         255,
+         255
+        ],
+        [
+         0,
+         0,
+         0
+        ]
+       ],
+       "n_bg_colours": 1,
+       "verdict": "pass"
+      },
+      {
+       "ch": "a",
+       "box": [
+        96,
+        25,
+        105,
+        36
+       ],
+       "hpc": 21.0,
+       "pair": [
+        [
+         255,
+         255,
+         255
+        ],
+        [
+         0,
+         0,
+         0
+        ]
+       ],
+       "n_bg_colours": 1,
+       "verdict": "pass"
+      },
+      {
+       "ch": "h",
+       "box": [
+        107,
+        22,
+        118,
+        35
+       ],
+       "hpc": 21.0,
+       "pair": [
+        [
+         255,
+         255,
+         255
+        ],
+        [
+         0,
+         0,
+         0
+        ]
+       ],
+       "n_bg_colours": 1,
+       "verdict": "pass"
+      },
+      {
+       "ch": "u",
+       "box": [
+        113,
+        25,
+        126,
+        36
+       ],
+       "hpc": 21.0,
+       "pair": [
+        [
+         255,
+         255,
+         255
+        ],
+        [
+         0,
+         0,
+         0
+        ]
+       ],
+       "n_bg_colours": 1,
+       "verdict": "pass"
+      },
+      {
+       "ch": "m",
+       "box": [
+        121,
+        25,
+        139,
+        35
+       ],
+       "hpc": 21.0,
+       "pair": [
+        [
+         255,
+         255,
+         255
+        ],
+        [
+         0,
+         0,
+         0
+        ]
+       ],
+       "n_bg_colours": 1,
+       "verdict": "pass"
+      },
+      {
+       "ch": "a",
+       "box": [
+        134,
+        25,
+        146,
+        36
+       ],
+       "hpc": 21.0,
+       "pair": [
+        [
+         255,
+         255,
+         255
+        ],
+        [
+         0,
+         0,
+         0
+        ]
+       ],
+       "n_bg_colours": 1,
+       "verdict": "pass"
+      },
+      {
+       "ch": "n",
+       "box": [
+        141,
+        25,
+        153,
+        35
+       ],
+       "hpc": 21.0,
+       "pair": [
+        [
+         255,
+         255,
+         255
+        ],
+        [
+         0,
+         0,
+         0
+        ]
+       ],
+       "n_bg_colours": 1,
+       "verdict": "pass"
+      },
+      {
+       "ch": "l",
+       "box": [
+        154,
+        22,
+        162,
+        35
+       ],
+       "hpc": 21.0,
+       "pair": [
+        [
+         255,
+         255,
+         255
+        ],
+        [
+         0,
+         0,
+         0
+        ]
+       ],
+       "n_bg_colours": 1,
+       "verdict": "pass"
+      },
+      {
+       "ch": "a",
+       "box": [
+        157,
+        22,
+        170,
+        36
+       ],
+       "hpc": 21.0,
+       "pair": [
+        [
+         255,
+         255,
+         255
+        ],
+        [
+         0,
+         0,
+         0
+        ]
+       ],
+       "n_bg_colours": 1,
+       "verdict": "pass"
+      },
+      {
+       "ch": "n",
+       "box": [
+        165,
+        25,
+        178,
+        39
+       ],
+       "hpc": 21.0,
+       "pair": [
+        [
+         255,
+         255,
+         255
+        ],
+        [
+         0,
+         0,
+         0
+        ]
+       ],
+       "n_bg_colours": 1,
+       "verdict": "pass"
+      },
+      {
+       "ch": "g",
+       "box": [
+        173,
+        24,
+        186,
+        39
+       ],
+       "hpc": 21.0,
+       "pair": [
+        [
+         255,
+         255,
+         255
+        ],
+        [
+         0,
+         0,
+         0
+        ]
+       ],
+       "n_bg_colours": 1,
+       "verdict": "pass"
+      },
+      {
+       "ch": "u",
+       "box": [
+        181,
+        24,
+        194,
+        38
+       ],
+       "hpc": 21.0,
+       "pair": [
+        [
+         255,
+         255,
+         255
+        ],
+        [
+         0,
+         0,
+         0
+        ]
+       ],
+       "n_bg_colours": 1,
+       "verdict": "pass"
+      },
+      {
+       "ch": "a",
+       "box": [
+        189,
+        25,
+        201,
+        39
+       ],
+       "hpc": 21.0,
+       "pair": [
+        [
+         255,
+         255,
+         255
+        ],
+        [
+         0,
+         0,
+         0
+        ]
+       ],
+       "n_bg_colours": 1,
+       "verdict": "pass"
+      },
+      {
+       "ch": "g",
+       "box": [
+        196,
+        24,
+        209,
+        39
+       ],
+       "hpc": 21.0,
+       "pair": [
+        [
+         255,
+         255,
+         255
+        ],
+        [
+         0,
+         0,
+         0
+        ]
+       ],
+       "n_bg_colours": 1,
+       "verdict": "pass"
+      },
+      {
+       "ch": "e",
+       "box": [
+        204,
+        24,
+        214,
+        38
+       ],
+       "hpc": 21.0,
+       "pair": [
+        [
+         255,
+         255,
+         255
+        ],
+        [
+         0,
+         0,
+         0
+        ]
+       ],
+       "n_bg_colours": 1,
+       "verdict": "pass"
+      }
+     ]
+    }
+   ],
+   "page_flags": [],
+   "notes": [
+    "color-scheme: normal"
+   ],
+   "verdict": "passed",
+   "reasons": [],
+   "semantic_condition": [],
+   "n_targets": 24
+  },
+  {
+   "file": "/home/claude/wcag-lean/experiments/contrast2/holdout/03-partial-sibling.html",
+   "url": "file:///home/claude/wcag-lean/experiments/contrast2/holdout/03-partial-sibling.html",
+   "sc": "1.4.3",
+   "texts": [
+    {
+     "text": "Some text in a human language",
+     "parent": "p",
+     "applicable": true,
+     "color": "rgb(119, 119, 119)",
+     "fg_srgb": [
+      119.0,
+      119.0,
+      119.0
+     ],
+     "fg_alpha": 1.0,
+     "group_opacity": [],
+     "font_px": 16,
+     "font_weight": 400,
+     "large_scale": false,
+     "threshold": "4.5:1",
+     "visible": true,
+     "glyph_pixels_off_blend": 0.0,
+     "flags": [],
+     "semantic": [],
+     "verdict": "fail",
+     "worst_char": {
+      "ch": "h",
+      "hpc": 4.478,
+      "pair": [
+       [
+        119,
+        119,
+        119
+       ],
+       [
+        255,
+        255,
+        255
+       ]
+      ],
+      "verdict": "fail"
+     },
+     "chars": [
+      {
+       "ch": "S",
+       "box": [
+        8,
+        21,
+        19,
+        35
+       ],
+       "hpc": 4.689,
+       "pair": [
+        [
+         119,
+         119,
+         119
+        ],
+        [
+         0,
+         0,
+         0
+        ]
+       ],
+       "n_bg_colours": 1,
+       "verdict": "pass"
+      },
+      {
+       "ch": "o",
+       "box": [
+        14,
+        21,
+        27,
+        35
+       ],
+       "hpc": 4.689,
+       "pair": [
+        [
+         119,
+         119,
+         119
+        ],
+        [
+         0,
+         0,
+         0
+        ]
+       ],
+       "n_bg_colours": 1,
+       "verdict": "pass"
+      },
+      {
+       "ch": "m",
+       "box": [
+        22,
+        24,
+        40,
+        34
+       ],
+       "hpc": 4.689,
+       "pair": [
+        [
+         119,
+         119,
+         119
+        ],
+        [
+         0,
+         0,
+         0
+        ]
+       ],
+       "n_bg_colours": 1,
+       "verdict": "pass"
+      },
+      {
+       "ch": "e",
+       "box": [
+        35,
+        24,
+        45,
+        35
+       ],
+       "hpc": 4.689,
+       "pair": [
+        [
+         119,
+         119,
+         119
+        ],
+        [
+         0,
+         0,
+         0
+        ]
+       ],
+       "n_bg_colours": 1,
+       "verdict": "pass"
+      },
+      {
+       "ch": "t",
+       "box": [
+        47,
+        23,
+        55,
+        35
+       ],
+       "hpc": 4.689,
+       "pair": [
+        [
+         119,
+         119,
+         119
+        ],
+        [
+         0,
+         0,
+         0
+        ]
+       ],
+       "n_bg_colours": 1,
+       "verdict": "pass"
+      },
+      {
+       "ch": "e",
+       "box": [
+        50,
+        24,
+        62,
+        35
+       ],
+       "hpc": 4.689,
+       "pair": [
+        [
+         119,
+         119,
+         119
+        ],
+        [
+         0,
+         0,
+         0
+        ]
+       ],
+       "n_bg_colours": 1,
+       "verdict": "pass"
+      },
+      {
+       "ch": "x",
+       "box": [
+        57,
+        24,
+        70,
+        35
+       ],
+       "hpc": 4.689,
+       "pair": [
+        [
+         119,
+         119,
+         119
+        ],
+        [
+         0,
+         0,
+         0
+        ]
+       ],
+       "n_bg_colours": 1,
+       "verdict": "pass"
+      },
+      {
+       "ch": "t",
+       "box": [
+        65,
+        23,
+        74,
+        35
+       ],
+       "hpc": 4.689,
+       "pair": [
+        [
+         119,
+         119,
+         119
+        ],
+        [
+         0,
+         0,
+         0
+        ]
+       ],
+       "n_bg_colours": 1,
+       "verdict": "pass"
+      },
+      {
+       "ch": "i",
+       "box": [
+        75,
+        21,
+        83,
+        34
+       ],
+       "hpc": 4.689,
+       "pair": [
+        [
+         119,
+         119,
+         119
+        ],
+        [
+         0,
+         0,
+         0
+        ]
+       ],
+       "n_bg_colours": 1,
+       "verdict": "pass"
+      },
+      {
+       "ch": "n",
+       "box": [
+        78,
+        21,
+        90,
+        34
+       ],
+       "hpc": 4.689,
+       "pair": [
+        [
+         119,
+         119,
+         119
+        ],
+        [
+         0,
+         0,
+         0
+        ]
+       ],
+       "n_bg_colours": 1,
+       "verdict": "pass"
+      },
+      {
+       "ch": "a",
+       "box": [
+        92,
+        24,
+        101,
+        35
+       ],
+       "hpc": 4.689,
+       "pair": [
+        [
+         119,
+         119,
+         119
+        ],
+        [
+         0,
+         0,
+         0
+        ]
+       ],
+       "n_bg_colours": 2,
+       "verdict": "pass"
+      },
+      {
+       "ch": "h",
+       "box": [
+        103,
+        21,
+        114,
+        34
+       ],
+       "hpc": 4.478,
+       "pair": [
+        [
+         119,
+         119,
+         119
+        ],
+        [
+         255,
+         255,
+         255
+        ]
+       ],
+       "n_bg_colours": 1,
+       "verdict": "fail"
+      },
+      {
+       "ch": "u",
+       "box": [
+        109,
+        24,
+        122,
+        35
+       ],
+       "hpc": 4.478,
+       "pair": [
+        [
+         119,
+         119,
+         119
+        ],
+        [
+         255,
+         255,
+         255
+        ]
+       ],
+       "n_bg_colours": 1,
+       "verdict": "fail"
+      },
+      {
+       "ch": "m",
+       "box": [
+        117,
+        24,
+        135,
+        34
+       ],
+       "hpc": 4.478,
+       "pair": [
+        [
+         119,
+         119,
+         119
+        ],
+        [
+         255,
+         255,
+         255
+        ]
+       ],
+       "n_bg_colours": 1,
+       "verdict": "fail"
+      },
+      {
+       "ch": "a",
+       "box": [
+        130,
+        24,
+        142,
+        35
+       ],
+       "hpc": 4.478,
+       "pair": [
+        [
+         119,
+         119,
+         119
+        ],
+        [
+         255,
+         255,
+         255
+        ]
+       ],
+       "n_bg_colours": 1,
+       "verdict": "fail"
+      },
+      {
+       "ch": "n",
+       "box": [
+        137,
+        24,
+        149,
+        34
+       ],
+       "hpc": 4.478,
+       "pair": [
+        [
+         119,
+         119,
+         119
+        ],
+        [
+         255,
+         255,
+         255
+        ]
+       ],
+       "n_bg_colours": 1,
+       "verdict": "fail"
+      },
+      {
+       "ch": "l",
+       "box": [
+        150,
+        21,
+        158,
+        34
+       ],
+       "hpc": 4.478,
+       "pair": [
+        [
+         119,
+         119,
+         119
+        ],
+        [
+         255,
+         255,
+         255
+        ]
+       ],
+       "n_bg_colours": 1,
+       "verdict": "fail"
+      },
+      {
+       "ch": "a",
+       "box": [
+        153,
+        21,
+        166,
+        35
+       ],
+       "hpc": 4.478,
+       "pair": [
+        [
+         119,
+         119,
+         119
+        ],
+        [
+         255,
+         255,
+         255
+        ]
+       ],
+       "n_bg_colours": 1,
+       "verdict": "fail"
+      },
+      {
+       "ch": "n",
+       "box": [
+        161,
+        24,
+        174,
+        38
+       ],
+       "hpc": 4.478,
+       "pair": [
+        [
+         119,
+         119,
+         119
+        ],
+        [
+         255,
+         255,
+         255
+        ]
+       ],
+       "n_bg_colours": 1,
+       "verdict": "fail"
+      },
+      {
+       "ch": "g",
+       "box": [
+        169,
+        23,
+        182,
+        38
+       ],
+       "hpc": 4.478,
+       "pair": [
+        [
+         119,
+         119,
+         119
+        ],
+        [
+         255,
+         255,
+         255
+        ]
+       ],
+       "n_bg_colours": 1,
+       "verdict": "fail"
+      },
+      {
+       "ch": "u",
+       "box": [
+        177,
+        23,
+        190,
+        37
+       ],
+       "hpc": 4.478,
+       "pair": [
+        [
+         119,
+         119,
+         119
+        ],
+        [
+         255,
+         255,
+         255
+        ]
+       ],
+       "n_bg_colours": 1,
+       "verdict": "fail"
+      },
+      {
+       "ch": "a",
+       "box": [
+        185,
+        24,
+        197,
+        38
+       ],
+       "hpc": 4.478,
+       "pair": [
+        [
+         119,
+         119,
+         119
+        ],
+        [
+         255,
+         255,
+         255
+        ]
+       ],
+       "n_bg_colours": 1,
+       "verdict": "fail"
+      },
+      {
+       "ch": "g",
+       "box": [
+        192,
+        23,
+        205,
+        38
+       ],
+       "hpc": 4.478,
+       "pair": [
+        [
+         119,
+         119,
+         119
+        ],
+        [
+         255,
+         255,
+         255
+        ]
+       ],
+       "n_bg_colours": 1,
+       "verdict": "fail"
+      },
+      {
+       "ch": "e",
+       "box": [
+        200,
+        23,
+        210,
+        37
+       ],
+       "hpc": 4.478,
+       "pair": [
+        [
+         119,
+         119,
+         119
+        ],
+        [
+         255,
+         255,
+         255
+        ]
+       ],
+       "n_bg_colours": 1,
+       "verdict": "fail"
+      }
+     ]
+    }
+   ],
+   "page_flags": [],
+   "notes": [
+    "color-scheme: normal"
+   ],
+   "verdict": "failed",
+   "reasons": [],
+   "semantic_condition": [],
+   "n_targets": 24
+  },
+  {
+   "file": "/home/claude/wcag-lean/experiments/contrast2/holdout/04-oklch.html",
+   "url": "file:///home/claude/wcag-lean/experiments/contrast2/holdout/04-oklch.html",
+   "sc": "1.4.3",
+   "texts": [
+    {
+     "text": "Some text in a human language",
+     "parent": "p",
+     "applicable": true,
+     "color": "oklch(0.5 0 0)",
+     "fg_srgb": [
+      99.086,
+      99.086,
+      99.086
+     ],
+     "fg_alpha": 1.0,
+     "group_opacity": [],
+     "font_px": 16,
+     "font_weight": 400,
+     "large_scale": false,
+     "threshold": "4.5:1",
+     "swatch": {
+      "painted": [
+       99,
+       99,
+       99
+      ],
+      "predicted": [
+       99,
+       99,
+       99
+      ]
+     },
+     "visible": true,
+     "glyph_pixels_off_blend": 0.0,
+     "flags": [],
+     "semantic": [],
+     "verdict": "pass",
+     "worst_char": {
+      "ch": "S",
+      "hpc": 6.008,
+      "pair": [
+       [
+        99,
+        99,
+        99
+       ],
+       [
+        255,
+        255,
+        255
+       ]
+      ],
+      "verdict": "pass"
+     },
+     "chars": [
+      {
+       "ch": "S",
+       "box": [
+        8,
+        18,
+        19,
+        32
+       ],
+       "hpc": 6.008,
+       "pair": [
+        [
+         99,
+         99,
+         99
+        ],
+        [
+         255,
+         255,
+         255
+        ]
+       ],
+       "n_bg_colours": 1,
+       "verdict": "pass"
+      },
+      {
+       "ch": "o",
+       "box": [
+        14,
+        18,
+        27,
+        32
+       ],
+       "hpc": 6.008,
+       "pair": [
+        [
+         99,
+         99,
+         99
+        ],
+        [
+         255,
+         255,
+         255
+        ]
+       ],
+       "n_bg_colours": 1,
+       "verdict": "pass"
+      },
+      {
+       "ch": "m",
+       "box": [
+        22,
+        21,
+        40,
+        31
+       ],
+       "hpc": 6.008,
+       "pair": [
+        [
+         99,
+         99,
+         99
+        ],
+        [
+         255,
+         255,
+         255
+        ]
+       ],
+       "n_bg_colours": 1,
+       "verdict": "pass"
+      },
+      {
+       "ch": "e",
+       "box": [
+        35,
+        21,
+        45,
+        32
+       ],
+       "hpc": 6.008,
+       "pair": [
+        [
+         99,
+         99,
+         99
+        ],
+        [
+         255,
+         255,
+         255
+        ]
+       ],
+       "n_bg_colours": 1,
+       "verdict": "pass"
+      },
+      {
+       "ch": "t",
+       "box": [
+        47,
+        20,
+        55,
+        32
+       ],
+       "hpc": 6.008,
+       "pair": [
+        [
+         99,
+         99,
+         99
+        ],
+        [
+         255,
+         255,
+         255
+        ]
+       ],
+       "n_bg_colours": 1,
+       "verdict": "pass"
+      },
+      {
+       "ch": "e",
+       "box": [
+        50,
+        21,
+        62,
+        32
+       ],
+       "hpc": 6.008,
+       "pair": [
+        [
+         99,
+         99,
+         99
+        ],
+        [
+         255,
+         255,
+         255
+        ]
+       ],
+       "n_bg_colours": 1,
+       "verdict": "pass"
+      },
+      {
+       "ch": "x",
+       "box": [
+        57,
+        21,
+        70,
+        32
+       ],
+       "hpc": 6.008,
+       "pair": [
+        [
+         99,
+         99,
+         99
+        ],
+        [
+         255,
+         255,
+         255
+        ]
+       ],
+       "n_bg_colours": 1,
+       "verdict": "pass"
+      },
+      {
+       "ch": "t",
+       "box": [
+        65,
+        20,
+        74,
+        32
+       ],
+       "hpc": 6.008,
+       "pair": [
+        [
+         99,
+         99,
+         99
+        ],
+        [
+         255,
+         255,
+         255
+        ]
+       ],
+       "n_bg_colours": 1,
+       "verdict": "pass"
+      },
+      {
+       "ch": "i",
+       "box": [
+        75,
+        18,
+        83,
+        31
+       ],
+       "hpc": 6.008,
+       "pair": [
+        [
+         99,
+         99,
+         99
+        ],
+        [
+         255,
+         255,
+         255
+        ]
+       ],
+       "n_bg_colours": 1,
+       "verdict": "pass"
+      },
+      {
+       "ch": "n",
+       "box": [
+        78,
+        18,
+        90,
+        31
+       ],
+       "hpc": 6.008,
+       "pair": [
+        [
+         99,
+         99,
+         99
+        ],
+        [
+         255,
+         255,
+         255
+        ]
+       ],
+       "n_bg_colours": 1,
+       "verdict": "pass"
+      },
+      {
+       "ch": "a",
+       "box": [
+        92,
+        21,
+        101,
+        32
+       ],
+       "hpc": 6.008,
+       "pair": [
+        [
+         99,
+         99,
+         99
+        ],
+        [
+         255,
+         255,
+         255
+        ]
+       ],
+       "n_bg_colours": 1,
+       "verdict": "pass"
+      },
+      {
+       "ch": "h",
+       "box": [
+        103,
+        18,
+        114,
+        31
+       ],
+       "hpc": 6.008,
+       "pair": [
+        [
+         99,
+         99,
+         99
+        ],
+        [
+         255,
+         255,
+         255
+        ]
+       ],
+       "n_bg_colours": 1,
+       "verdict": "pass"
+      },
+      {
+       "ch": "u",
+       "box": [
+        109,
+        21,
+        122,
+        32
+       ],
+       "hpc": 6.008,
+       "pair": [
+        [
+         99,
+         99,
+         99
+        ],
+        [
+         255,
+         255,
+         255
+        ]
+       ],
+       "n_bg_colours": 1,
+       "verdict": "pass"
+      },
+      {
+       "ch": "m",
+       "box": [
+        117,
+        21,
+        135,
+        31
+       ],
+       "hpc": 6.008,
+       "pair": [
+        [
+         99,
+         99,
+         99
+        ],
+        [
+         255,
+         255,
+         255
+        ]
+       ],
+       "n_bg_colours": 1,
+       "verdict": "pass"
+      },
+      {
+       "ch": "a",
+       "box": [
+        130,
+        21,
+        142,
+        32
+       ],
+       "hpc": 6.008,
+       "pair": [
+        [
+         99,
+         99,
+         99
+        ],
+        [
+         255,
+         255,
+         255
+        ]
+       ],
+       "n_bg_colours": 1,
+       "verdict": "pass"
+      },
+      {
+       "ch": "n",
+       "box": [
+        137,
+        21,
+        149,
+        31
+       ],
+       "hpc": 6.008,
+       "pair": [
+        [
+         99,
+         99,
+         99
+        ],
+        [
+         255,
+         255,
+         255
+        ]
+       ],
+       "n_bg_colours": 1,
+       "verdict": "pass"
+      },
+      {
+       "ch": "l",
+       "box": [
+        150,
+        18,
+        158,
+        31
+       ],
+       "hpc": 6.008,
+       "pair": [
+        [
+         99,
+         99,
+         99
+        ],
+        [
+         255,
+         255,
+         255
+        ]
+       ],
+       "n_bg_colours": 1,
+       "verdict": "pass"
+      },
+      {
+       "ch": "a",
+       "box": [
+        153,
+        18,
+        166,
+        32
+       ],
+       "hpc": 6.008,
+       "pair": [
+        [
+         99,
+         99,
+         99
+        ],
+        [
+         255,
+         255,
+         255
+        ]
+       ],
+       "n_bg_colours": 1,
+       "verdict": "pass"
+      },
+      {
+       "ch": "n",
+       "box": [
+        161,
+        21,
+        174,
+        35
+       ],
+       "hpc": 6.008,
+       "pair": [
+        [
+         99,
+         99,
+         99
+        ],
+        [
+         255,
+         255,
+         255
+        ]
+       ],
+       "n_bg_colours": 1,
+       "verdict": "pass"
+      },
+      {
+       "ch": "g",
+       "box": [
+        169,
+        20,
+        182,
+        35
+       ],
+       "hpc": 6.008,
+       "pair": [
+        [
+         99,
+         99,
+         99
+        ],
+        [
+         255,
+         255,
+         255
+        ]
+       ],
+       "n_bg_colours": 1,
+       "verdict": "pass"
+      },
+      {
+       "ch": "u",
+       "box": [
+        177,
+        20,
+        190,
+        34
+       ],
+       "hpc": 6.008,
+       "pair": [
+        [
+         99,
+         99,
+         99
+        ],
+        [
+         255,
+         255,
+         255
+        ]
+       ],
+       "n_bg_colours": 1,
+       "verdict": "pass"
+      },
+      {
+       "ch": "a",
+       "box": [
+        185,
+        21,
+        197,
+        35
+       ],
+       "hpc": 6.008,
+       "pair": [
+        [
+         99,
+         99,
+         99
+        ],
+        [
+         255,
+         255,
+         255
+        ]
+       ],
+       "n_bg_colours": 1,
+       "verdict": "pass"
+      },
+      {
+       "ch": "g",
+       "box": [
+        192,
+        20,
+        205,
+        35
+       ],
+       "hpc": 6.008,
+       "pair": [
+        [
+         99,
+         99,
+         99
+        ],
+        [
+         255,
+         255,
+         255
+        ]
+       ],
+       "n_bg_colours": 1,
+       "verdict": "pass"
+      },
+      {
+       "ch": "e",
+       "box": [
+        200,
+        20,
+        210,
+        34
+       ],
+       "hpc": 6.008,
+       "pair": [
+        [
+         99,
+         99,
+         99
+        ],
+        [
+         255,
+         255,
+         255
+        ]
+       ],
+       "n_bg_colours": 1,
+       "verdict": "pass"
+      }
+     ]
+    }
+   ],
+   "page_flags": [],
+   "notes": [
+    "color-scheme: normal"
+   ],
+   "verdict": "passed",
+   "reasons": [],
+   "semantic_condition": [],
+   "n_targets": 24
+  },
+  {
+   "file": "/home/claude/wcag-lean/experiments/contrast2/holdout/05-thin.html",
+   "url": "file:///home/claude/wcag-lean/experiments/contrast2/holdout/05-thin.html",
+   "sc": "1.4.3",
+   "texts": [
+    {
+     "text": "Some text in a human language il1 ...",
+     "parent": "p",
+     "applicable": true,
+     "color": "rgb(89, 89, 89)",
+     "fg_srgb": [
+      89.0,
+      89.0,
+      89.0
+     ],
+     "fg_alpha": 1.0,
+     "group_opacity": [],
+     "font_px": 9,
+     "font_weight": 100,
+     "large_scale": false,
+     "threshold": "4.5:1",
+     "visible": true,
+     "glyph_pixels_off_blend": 0.0,
+     "flags": [],
+     "semantic": [],
+     "verdict": "pass",
+     "worst_char": {
+      "ch": "S",
+      "hpc": 7.005,
+      "pair": [
+       [
+        89,
+        89,
+        89
+       ],
+       [
+        255,
+        255,
+        255
+       ]
+      ],
+      "verdict": "pass"
+     },
+     "chars": [
+      {
+       "ch": "S",
+       "box": [
+        7,
+        9,
+        17,
+        18
+       ],
+       "hpc": 7.005,
+       "pair": [
+        [
+         89,
+         89,
+         89
+        ],
+        [
+         255,
+         255,
+         255
+        ]
+       ],
+       "n_bg_colours": 1,
+       "verdict": "pass"
+      },
+      {
+       "ch": "o",
+       "box": [
+        12,
+        10,
+        22,
+        18
+       ],
+       "hpc": 7.005,
+       "pair": [
+        [
+         89,
+         89,
+         89
+        ],
+        [
+         255,
+         255,
+         255
+        ]
+       ],
+       "n_bg_colours": 1,
+       "verdict": "pass"
+      },
+      {
+       "ch": "m",
+       "box": [
+        17,
+        11,
+        29,
+        18
+       ],
+       "hpc": 7.005,
+       "pair": [
+        [
+         89,
+         89,
+         89
+        ],
+        [
+         255,
+         255,
+         255
+        ]
+       ],
+       "n_bg_colours": 1,
+       "verdict": "pass"
+      },
+      {
+       "ch": "e",
+       "box": [
+        24,
+        11,
+        33,
+        18
+       ],
+       "hpc": 7.005,
+       "pair": [
+        [
+         89,
+         89,
+         89
+        ],
+        [
+         255,
+         255,
+         255
+        ]
+       ],
+       "n_bg_colours": 1,
+       "verdict": "pass"
+      },
+      {
+       "ch": "t",
+       "box": [
+        33,
+        10,
+        39,
+        18
+       ],
+       "hpc": 7.005,
+       "pair": [
+        [
+         89,
+         89,
+         89
+        ],
+        [
+         255,
+         255,
+         255
+        ]
+       ],
+       "n_bg_colours": 1,
+       "verdict": "pass"
+      },
+      {
+       "ch": "e",
+       "box": [
+        34,
+        10,
+        44,
+        18
+       ],
+       "hpc": 7.005,
+       "pair": [
+        [
+         89,
+         89,
+         89
+        ],
+        [
+         255,
+         255,
+         255
+        ]
+       ],
+       "n_bg_colours": 1,
+       "verdict": "pass"
+      },
+      {
+       "ch": "x",
+       "box": [
+        39,
+        10,
+        49,
+        18
+       ],
+       "hpc": 7.005,
+       "pair": [
+        [
+         89,
+         89,
+         89
+        ],
+        [
+         255,
+         255,
+         255
+        ]
+       ],
+       "n_bg_colours": 1,
+       "verdict": "pass"
+      },
+      {
+       "ch": "t",
+       "box": [
+        44,
+        10,
+        50,
+        18
+       ],
+       "hpc": 7.005,
+       "pair": [
+        [
+         89,
+         89,
+         89
+        ],
+        [
+         255,
+         255,
+         255
+        ]
+       ],
+       "n_bg_colours": 1,
+       "verdict": "pass"
+      },
+      {
+       "ch": "i",
+       "box": [
+        50,
+        9,
+        56,
+        18
+       ],
+       "hpc": 7.005,
+       "pair": [
+        [
+         89,
+         89,
+         89
+        ],
+        [
+         255,
+         255,
+         255
+        ]
+       ],
+       "n_bg_colours": 1,
+       "verdict": "pass"
+      },
+      {
+       "ch": "n",
+       "box": [
+        51,
+        9,
+        59,
+        18
+       ],
+       "hpc": 7.005,
+       "pair": [
+        [
+         89,
+         89,
+         89
+        ],
+        [
+         255,
+         255,
+         255
+        ]
+       ],
+       "n_bg_colours": 1,
+       "verdict": "pass"
+      },
+      {
+       "ch": "a",
+       "box": [
+        59,
+        11,
+        67,
+        18
+       ],
+       "hpc": 7.005,
+       "pair": [
+        [
+         89,
+         89,
+         89
+        ],
+        [
+         255,
+         255,
+         255
+        ]
+       ],
+       "n_bg_colours": 1,
+       "verdict": "pass"
+      },
+      {
+       "ch": "h",
+       "box": [
+        67,
+        9,
+        76,
+        18
+       ],
+       "hpc": 7.005,
+       "pair": [
+        [
+         89,
+         89,
+         89
+        ],
+        [
+         255,
+         255,
+         255
+        ]
+       ],
+       "n_bg_colours": 1,
+       "verdict": "pass"
+      },
+      {
+       "ch": "u",
+       "box": [
+        71,
+        11,
+        81,
+        18
+       ],
+       "hpc": 7.005,
+       "pair": [
+        [
+         89,
+         89,
+         89
+        ],
+        [
+         255,
+         255,
+         255
+        ]
+       ],
+       "n_bg_colours": 1,
+       "verdict": "pass"
+      },
+      {
+       "ch": "m",
+       "box": [
+        76,
+        11,
+        88,
+        18
+       ],
+       "hpc": 7.005,
+       "pair": [
+        [
+         89,
+         89,
+         89
+        ],
+        [
+         255,
+         255,
+         255
+        ]
+       ],
+       "n_bg_colours": 1,
+       "verdict": "pass"
+      },
+      {
+       "ch": "a",
+       "box": [
+        83,
+        11,
+        93,
+        18
+       ],
+       "hpc": 7.005,
+       "pair": [
+        [
+         89,
+         89,
+         89
+        ],
+        [
+         255,
+         255,
+         255
+        ]
+       ],
+       "n_bg_colours": 1,
+       "verdict": "pass"
+      },
+      {
+       "ch": "n",
+       "box": [
+        88,
+        11,
+        96,
+        18
+       ],
+       "hpc": 7.005,
+       "pair": [
+        [
+         89,
+         89,
+         89
+        ],
+        [
+         255,
+         255,
+         255
+        ]
+       ],
+       "n_bg_colours": 1,
+       "verdict": "pass"
+      },
+      {
+       "ch": "l",
+       "box": [
+        97,
+        9,
+        103,
+        18
+       ],
+       "hpc": 7.005,
+       "pair": [
+        [
+         89,
+         89,
+         89
+        ],
+        [
+         255,
+         255,
+         255
+        ]
+       ],
+       "n_bg_colours": 1,
+       "verdict": "pass"
+      },
+      {
+       "ch": "a",
+       "box": [
+        98,
+        9,
+        108,
+        18
+       ],
+       "hpc": 7.005,
+       "pair": [
+        [
+         89,
+         89,
+         89
+        ],
+        [
+         255,
+         255,
+         255
+        ]
+       ],
+       "n_bg_colours": 1,
+       "verdict": "pass"
+      },
+      {
+       "ch": "n",
+       "box": [
+        103,
+        11,
+        113,
+        20
+       ],
+       "hpc": 7.005,
+       "pair": [
+        [
+         89,
+         89,
+         89
+        ],
+        [
+         255,
+         255,
+         255
+        ]
+       ],
+       "n_bg_colours": 1,
+       "verdict": "pass"
+      },
+      {
+       "ch": "g",
+       "box": [
+        108,
+        11,
+        118,
+        20
+       ],
+       "hpc": 7.005,
+       "pair": [
+        [
+         89,
+         89,
+         89
+        ],
+        [
+         255,
+         255,
+         255
+        ]
+       ],
+       "n_bg_colours": 1,
+       "verdict": "pass"
+      },
+      {
+       "ch": "u",
+       "box": [
+        113,
+        11,
+        123,
+        19
+       ],
+       "hpc": 7.005,
+       "pair": [
+        [
+         89,
+         89,
+         89
+        ],
+        [
+         255,
+         255,
+         255
+        ]
+       ],
+       "n_bg_colours": 1,
+       "verdict": "pass"
+      },
+      {
+       "ch": "a",
+       "box": [
+        118,
+        11,
+        128,
+        20
+       ],
+       "hpc": 7.005,
+       "pair": [
+        [
+         89,
+         89,
+         89
+        ],
+        [
+         255,
+         255,
+         255
+        ]
+       ],
+       "n_bg_colours": 1,
+       "verdict": "pass"
+      },
+      {
+       "ch": "g",
+       "box": [
+        123,
+        11,
+        133,
+        20
+       ],
+       "hpc": 7.005,
+       "pair": [
+        [
+         89,
+         89,
+         89
+        ],
+        [
+         255,
+         255,
+         255
+        ]
+       ],
+       "n_bg_colours": 1,
+       "verdict": "pass"
+      },
+      {
+       "ch": "e",
+       "box": [
+        128,
+        11,
+        136,
+        19
+       ],
+       "hpc": 7.005,
+       "pair": [
+        [
+         89,
+         89,
+         89
+        ],
+        [
+         255,
+         255,
+         255
+        ]
+       ],
+       "n_bg_colours": 1,
+       "verdict": "pass"
+      },
+      {
+       "ch": "i",
+       "box": [
+        137,
+        9,
+        142,
+        18
+       ],
+       "hpc": 7.005,
+       "pair": [
+        [
+         89,
+         89,
+         89
+        ],
+        [
+         255,
+         255,
+         255
+        ]
+       ],
+       "n_bg_colours": 1,
+       "verdict": "pass"
+      },
+      {
+       "ch": "l",
+       "box": [
+        137,
+        9,
+        144,
+        18
+       ],
+       "hpc": 7.005,
+       "pair": [
+        [
+         89,
+         89,
+         89
+        ],
+        [
+         255,
+         255,
+         255
+        ]
+       ],
+       "n_bg_colours": 1,
+       "verdict": "pass"
+      },
+      {
+       "ch": "1",
+       "box": [
+        139,
+        9,
+        148,
+        18
+       ],
+       "hpc": 7.005,
+       "pair": [
+        [
+         89,
+         89,
+         89
+        ],
+        [
+         255,
+         255,
+         255
+        ]
+       ],
+       "n_bg_colours": 1,
+       "verdict": "pass"
+      },
+      {
+       "ch": ".",
+       "box": [
+        148,
+        15,
+        154,
+        18
+       ],
+       "hpc": 7.005,
+       "pair": [
+        [
+         89,
+         89,
+         89
+        ],
+        [
+         255,
+         255,
+         255
+        ]
+       ],
+       "n_bg_colours": 1,
+       "verdict": "pass"
+      },
+      {
+       "ch": ".",
+       "box": [
+        149,
+        15,
+        157,
+        18
+       ],
+       "hpc": 7.005,
+       "pair": [
+        [
+         89,
+         89,
+         89
+        ],
+        [
+         255,
+         255,
+         255
+        ]
+       ],
+       "n_bg_colours": 1,
+       "verdict": "pass"
+      },
+      {
+       "ch": ".",
+       "box": [
+        152,
+        15,
+        157,
+        18
+       ],
+       "hpc": 7.005,
+       "pair": [
+        [
+         89,
+         89,
+         89
+        ],
+        [
+         255,
+         255,
+         255
+        ]
+       ],
+       "n_bg_colours": 1,
+       "verdict": "pass"
+      }
+     ]
+    }
+   ],
+   "page_flags": [],
+   "notes": [
+    "color-scheme: normal"
+   ],
+   "verdict": "passed",
+   "reasons": [],
+   "semantic_condition": [],
+   "n_targets": 30
+  },
+  {
+   "file": "/home/claude/wcag-lean/experiments/contrast2/holdout/06-clip.html",
+   "url": "file:///home/claude/wcag-lean/experiments/contrast2/holdout/06-clip.html",
+   "sc": "1.4.3",
+   "texts": [
+    {
+     "text": "Some text in a human language",
+     "parent": "p",
+     "applicable": true,
+     "color": "rgb(255, 255, 255)",
+     "fg_srgb": [
+      255.0,
+      255.0,
+      255.0
+     ],
+     "fg_alpha": 1.0,
+     "group_opacity": [],
+     "font_px": 16,
+     "font_weight": 400,
+     "large_scale": false,
+     "threshold": "4.5:1",
+     "visible": false,
+     "reason": "not visible: making it transparent changes no pixel"
+    }
+   ],
+   "page_flags": [],
+   "notes": [
+    "color-scheme: normal"
+   ],
+   "verdict": "inapplicable",
+   "reasons": [],
+   "semantic_condition": [],
+   "n_targets": 0
+  },
+  {
+   "file": "/home/claude/wcag-lean/experiments/contrast2/holdout/07-near-threshold.html",
+   "url": "file:///home/claude/wcag-lean/experiments/contrast2/holdout/07-near-threshold.html",
+   "sc": "1.4.3",
+   "texts": [
+    {
+     "text": "Some text in a human language",
+     "parent": "p",
+     "applicable": true,
+     "color": "rgb(118, 118, 118)",
+     "fg_srgb": [
+      118.0,
+      118.0,
+      118.0
+     ],
+     "fg_alpha": 1.0,
+     "group_opacity": [],
+     "font_px": 16,
+     "font_weight": 400,
+     "large_scale": false,
+     "threshold": "4.5:1",
+     "visible": true,
+     "glyph_pixels_off_blend": 0.0,
+     "flags": [],
+     "semantic": [],
+     "verdict": "pass",
+     "worst_char": {
+      "ch": "S",
+      "hpc": 4.542,
+      "pair": [
+       [
+        118,
+        118,
+        118
+       ],
+       [
+        255,
+        255,
+        255
+       ]
+      ],
+      "verdict": "pass"
+     },
+     "chars": [
+      {
+       "ch": "S",
+       "box": [
+        8,
+        18,
+        19,
+        32
+       ],
+       "hpc": 4.542,
+       "pair": [
+        [
+         118,
+         118,
+         118
+        ],
+        [
+         255,
+         255,
+         255
+        ]
+       ],
+       "n_bg_colours": 1,
+       "verdict": "pass"
+      },
+      {
+       "ch": "o",
+       "box": [
+        14,
+        18,
+        27,
+        32
+       ],
+       "hpc": 4.542,
+       "pair": [
+        [
+         118,
+         118,
+         118
+        ],
+        [
+         255,
+         255,
+         255
+        ]
+       ],
+       "n_bg_colours": 1,
+       "verdict": "pass"
+      },
+      {
+       "ch": "m",
+       "box": [
+        22,
+        21,
+        40,
+        31
+       ],
+       "hpc": 4.542,
+       "pair": [
+        [
+         118,
+         118,
+         118
+        ],
+        [
+         255,
+         255,
+         255
+        ]
+       ],
+       "n_bg_colours": 1,
+       "verdict": "pass"
+      },
+      {
+       "ch": "e",
+       "box": [
+        35,
+        21,
+        45,
+        32
+       ],
+       "hpc": 4.542,
+       "pair": [
+        [
+         118,
+         118,
+         118
+        ],
+        [
+         255,
+         255,
+         255
+        ]
+       ],
+       "n_bg_colours": 1,
+       "verdict": "pass"
+      },
+      {
+       "ch": "t",
+       "box": [
+        47,
+        20,
+        55,
+        32
+       ],
+       "hpc": 4.542,
+       "pair": [
+        [
+         118,
+         118,
+         118
+        ],
+        [
+         255,
+         255,
+         255
+        ]
+       ],
+       "n_bg_colours": 1,
+       "verdict": "pass"
+      },
+      {
+       "ch": "e",
+       "box": [
+        50,
+        21,
+        62,
+        32
+       ],
+       "hpc": 4.542,
+       "pair": [
+        [
+         118,
+         118,
+         118
+        ],
+        [
+         255,
+         255,
+         255
+        ]
+       ],
+       "n_bg_colours": 1,
+       "verdict": "pass"
+      },
+      {
+       "ch": "x",
+       "box": [
+        57,
+        21,
+        70,
+        32
+       ],
+       "hpc": 4.542,
+       "pair": [
+        [
+         118,
+         118,
+         118
+        ],
+        [
+         255,
+         255,
+         255
+        ]
+       ],
+       "n_bg_colours": 1,
+       "verdict": "pass"
+      },
+      {
+       "ch": "t",
+       "box": [
+        65,
+        20,
+        74,
+        32
+       ],
+       "hpc": 4.542,
+       "pair": [
+        [
+         118,
+         118,
+         118
+        ],
+        [
+         255,
+         255,
+         255
+        ]
+       ],
+       "n_bg_colours": 1,
+       "verdict": "pass"
+      },
+      {
+       "ch": "i",
+       "box": [
+        75,
+        18,
+        83,
+        31
+       ],
+       "hpc": 4.542,
+       "pair": [
+        [
+         118,
+         118,
+         118
+        ],
+        [
+         255,
+         255,
+         255
+        ]
+       ],
+       "n_bg_colours": 1,
+       "verdict": "pass"
+      },
+      {
+       "ch": "n",
+       "box": [
+        78,
+        18,
+        90,
+        31
+       ],
+       "hpc": 4.542,
+       "pair": [
+        [
+         118,
+         118,
+         118
+        ],
+        [
+         255,
+         255,
+         255
+        ]
+       ],
+       "n_bg_colours": 1,
+       "verdict": "pass"
+      },
+      {
+       "ch": "a",
+       "box": [
+        92,
+        21,
+        101,
+        32
+       ],
+       "hpc": 4.542,
+       "pair": [
+        [
+         118,
+         118,
+         118
+        ],
+        [
+         255,
+         255,
+         255
+        ]
+       ],
+       "n_bg_colours": 1,
+       "verdict": "pass"
+      },
+      {
+       "ch": "h",
+       "box": [
+        103,
+        18,
+        114,
+        31
+       ],
+       "hpc": 4.542,
+       "pair": [
+        [
+         118,
+         118,
+         118
+        ],
+        [
+         255,
+         255,
+         255
+        ]
+       ],
+       "n_bg_colours": 1,
+       "verdict": "pass"
+      },
+      {
+       "ch": "u",
+       "box": [
+        109,
+        21,
+        122,
+        32
+       ],
+       "hpc": 4.542,
+       "pair": [
+        [
+         118,
+         118,
+         118
+        ],
+        [
+         255,
+         255,
+         255
+        ]
+       ],
+       "n_bg_colours": 1,
+       "verdict": "pass"
+      },
+      {
+       "ch": "m",
+       "box": [
+        117,
+        21,
+        135,
+        31
+       ],
+       "hpc": 4.542,
+       "pair": [
+        [
+         118,
+         118,
+         118
+        ],
+        [
+         255,
+         255,
+         255
+        ]
+       ],
+       "n_bg_colours": 1,
+       "verdict": "pass"
+      },
+      {
+       "ch": "a",
+       "box": [
+        130,
+        21,
+        142,
+        32
+       ],
+       "hpc": 4.542,
+       "pair": [
+        [
+         118,
+         118,
+         118
+        ],
+        [
+         255,
+         255,
+         255
+        ]
+       ],
+       "n_bg_colours": 1,
+       "verdict": "pass"
+      },
+      {
+       "ch": "n",
+       "box": [
+        137,
+        21,
+        149,
+        31
+       ],
+       "hpc": 4.542,
+       "pair": [
+        [
+         118,
+         118,
+         118
+        ],
+        [
+         255,
+         255,
+         255
+        ]
+       ],
+       "n_bg_colours": 1,
+       "verdict": "pass"
+      },
+      {
+       "ch": "l",
+       "box": [
+        150,
+        18,
+        158,
+        31
+       ],
+       "hpc": 4.542,
+       "pair": [
+        [
+         118,
+         118,
+         118
+        ],
+        [
+         255,
+         255,
+         255
+        ]
+       ],
+       "n_bg_colours": 1,
+       "verdict": "pass"
+      },
+      {
+       "ch": "a",
+       "box": [
+        153,
+        18,
+        166,
+        32
+       ],
+       "hpc": 4.542,
+       "pair": [
+        [
+         118,
+         118,
+         118
+        ],
+        [
+         255,
+         255,
+         255
+        ]
+       ],
+       "n_bg_colours": 1,
+       "verdict": "pass"
+      },
+      {
+       "ch": "n",
+       "box": [
+        161,
+        21,
+        174,
+        35
+       ],
+       "hpc": 4.542,
+       "pair": [
+        [
+         118,
+         118,
+         118
+        ],
+        [
+         255,
+         255,
+         255
+        ]
+       ],
+       "n_bg_colours": 1,
+       "verdict": "pass"
+      },
+      {
+       "ch": "g",
+       "box": [
+        169,
+        20,
+        182,
+        35
+       ],
+       "hpc": 4.542,
+       "pair": [
+        [
+         118,
+         118,
+         118
+        ],
+        [
+         255,
+         255,
+         255
+        ]
+       ],
+       "n_bg_colours": 1,
+       "verdict": "pass"
+      },
+      {
+       "ch": "u",
+       "box": [
+        177,
+        20,
+        190,
+        34
+       ],
+       "hpc": 4.542,
+       "pair": [
+        [
+         118,
+         118,
+         118
+        ],
+        [
+         255,
+         255,
+         255
+        ]
+       ],
+       "n_bg_colours": 1,
+       "verdict": "pass"
+      },
+      {
+       "ch": "a",
+       "box": [
+        185,
+        21,
+        197,
+        35
+       ],
+       "hpc": 4.542,
+       "pair": [
+        [
+         118,
+         118,
+         118
+        ],
+        [
+         255,
+         255,
+         255
+        ]
+       ],
+       "n_bg_colours": 1,
+       "verdict": "pass"
+      },
+      {
+       "ch": "g",
+       "box": [
+        192,
+        20,
+        205,
+        35
+       ],
+       "hpc": 4.542,
+       "pair": [
+        [
+         118,
+         118,
+         118
+        ],
+        [
+         255,
+         255,
+         255
+        ]
+       ],
+       "n_bg_colours": 1,
+       "verdict": "pass"
+      },
+      {
+       "ch": "e",
+       "box": [
+        200,
+        20,
+        210,
+        34
+       ],
+       "hpc": 4.542,
+       "pair": [
+        [
+         118,
+         118,
+         118
+        ],
+        [
+         255,
+         255,
+         255
+        ]
+       ],
+       "n_bg_colours": 1,
+       "verdict": "pass"
+      }
+     ]
+    },
+    {
+     "text": "Some text in a human language",
+     "parent": "p",
+     "applicable": true,
+     "color": "rgb(119, 119, 119)",
+     "fg_srgb": [
+      119.0,
+      119.0,
+      119.0
+     ],
+     "fg_alpha": 1.0,
+     "group_opacity": [],
+     "font_px": 16,
+     "font_weight": 400,
+     "large_scale": false,
+     "threshold": "4.5:1",
+     "visible": true,
+     "glyph_pixels_off_blend": 0.0,
+     "flags": [],
+     "semantic": [],
+     "verdict": "fail",
+     "worst_char": {
+      "ch": "S",
+      "hpc": 4.478,
+      "pair": [
+       [
+        119,
+        119,
+        119
+       ],
+       [
+        255,
+        255,
+        255
+       ]
+      ],
+      "verdict": "fail"
+     },
+     "chars": [
+      {
+       "ch": "S",
+       "box": [
+        8,
+        52,
+        19,
+        66
+       ],
+       "hpc": 4.478,
+       "pair": [
+        [
+         119,
+         119,
+         119
+        ],
+        [
+         255,
+         255,
+         255
+        ]
+       ],
+       "n_bg_colours": 1,
+       "verdict": "fail"
+      },
+      {
+       "ch": "o",
+       "box": [
+        14,
+        52,
+        27,
+        66
+       ],
+       "hpc": 4.478,
+       "pair": [
+        [
+         119,
+         119,
+         119
+        ],
+        [
+         255,
+         255,
+         255
+        ]
+       ],
+       "n_bg_colours": 1,
+       "verdict": "fail"
+      },
+      {
+       "ch": "m",
+       "box": [
+        22,
+        55,
+        40,
+        65
+       ],
+       "hpc": 4.478,
+       "pair": [
+        [
+         119,
+         119,
+         119
+        ],
+        [
+         255,
+         255,
+         255
+        ]
+       ],
+       "n_bg_colours": 1,
+       "verdict": "fail"
+      },
+      {
+       "ch": "e",
+       "box": [
+        35,
+        55,
+        45,
+        66
+       ],
+       "hpc": 4.478,
+       "pair": [
+        [
+         119,
+         119,
+         119
+        ],
+        [
+         255,
+         255,
+         255
+        ]
+       ],
+       "n_bg_colours": 1,
+       "verdict": "fail"
+      },
+      {
+       "ch": "t",
+       "box": [
+        47,
+        54,
+        55,
+        66
+       ],
+       "hpc": 4.478,
+       "pair": [
+        [
+         119,
+         119,
+         119
+        ],
+        [
+         255,
+         255,
+         255
+        ]
+       ],
+       "n_bg_colours": 1,
+       "verdict": "fail"
+      },
+      {
+       "ch": "e",
+       "box": [
+        50,
+        55,
+        62,
+        66
+       ],
+       "hpc": 4.478,
+       "pair": [
+        [
+         119,
+         119,
+         119
+        ],
+        [
+         255,
+         255,
+         255
+        ]
+       ],
+       "n_bg_colours": 1,
+       "verdict": "fail"
+      },
+      {
+       "ch": "x",
+       "box": [
+        57,
+        55,
+        70,
+        66
+       ],
+       "hpc": 4.478,
+       "pair": [
+        [
+         119,
+         119,
+         119
+        ],
+        [
+         255,
+         255,
+         255
+        ]
+       ],
+       "n_bg_colours": 1,
+       "verdict": "fail"
+      },
+      {
+       "ch": "t",
+       "box": [
+        65,
+        54,
+        74,
+        66
+       ],
+       "hpc": 4.478,
+       "pair": [
+        [
+         119,
+         119,
+         119
+        ],
+        [
+         255,
+         255,
+         255
+        ]
+       ],
+       "n_bg_colours": 1,
+       "verdict": "fail"
+      },
+      {
+       "ch": "i",
+       "box": [
+        75,
+        52,
+        83,
+        65
+       ],
+       "hpc": 4.478,
+       "pair": [
+        [
+         119,
+         119,
+         119
+        ],
+        [
+         255,
+         255,
+         255
+        ]
+       ],
+       "n_bg_colours": 1,
+       "verdict": "fail"
+      },
+      {
+       "ch": "n",
+       "box": [
+        78,
+        52,
+        90,
+        65
+       ],
+       "hpc": 4.478,
+       "pair": [
+        [
+         119,
+         119,
+         119
+        ],
+        [
+         255,
+         255,
+         255
+        ]
+       ],
+       "n_bg_colours": 1,
+       "verdict": "fail"
+      },
+      {
+       "ch": "a",
+       "box": [
+        92,
+        55,
+        101,
+        66
+       ],
+       "hpc": 4.478,
+       "pair": [
+        [
+         119,
+         119,
+         119
+        ],
+        [
+         255,
+         255,
+         255
+        ]
+       ],
+       "n_bg_colours": 1,
+       "verdict": "fail"
+      },
+      {
+       "ch": "h",
+       "box": [
+        103,
+        52,
+        114,
+        65
+       ],
+       "hpc": 4.478,
+       "pair": [
+        [
+         119,
+         119,
+         119
+        ],
+        [
+         255,
+         255,
+         255
+        ]
+       ],
+       "n_bg_colours": 1,
+       "verdict": "fail"
+      },
+      {
+       "ch": "u",
+       "box": [
+        109,
+        55,
+        122,
+        66
+       ],
+       "hpc": 4.478,
+       "pair": [
+        [
+         119,
+         119,
+         119
+        ],
+        [
+         255,
+         255,
+         255
+        ]
+       ],
+       "n_bg_colours": 1,
+       "verdict": "fail"
+      },
+      {
+       "ch": "m",
+       "box": [
+        117,
+        55,
+        135,
+        65
+       ],
+       "hpc": 4.478,
+       "pair": [
+        [
+         119,
+         119,
+         119
+        ],
+        [
+         255,
+         255,
+         255
+        ]
+       ],
+       "n_bg_colours": 1,
+       "verdict": "fail"
+      },
+      {
+       "ch": "a",
+       "box": [
+        130,
+        55,
+        142,
+        66
+       ],
+       "hpc": 4.478,
+       "pair": [
+        [
+         119,
+         119,
+         119
+        ],
+        [
+         255,
+         255,
+         255
+        ]
+       ],
+       "n_bg_colours": 1,
+       "verdict": "fail"
+      },
+      {
+       "ch": "n",
+       "box": [
+        137,
+        55,
+        149,
+        65
+       ],
+       "hpc": 4.478,
+       "pair": [
+        [
+         119,
+         119,
+         119
+        ],
+        [
+         255,
+         255,
+         255
+        ]
+       ],
+       "n_bg_colours": 1,
+       "verdict": "fail"
+      },
+      {
+       "ch": "l",
+       "box": [
+        150,
+        52,
+        158,
+        65
+       ],
+       "hpc": 4.478,
+       "pair": [
+        [
+         119,
+         119,
+         119
+        ],
+        [
+         255,
+         255,
+         255
+        ]
+       ],
+       "n_bg_colours": 1,
+       "verdict": "fail"
+      },
+      {
+       "ch": "a",
+       "box": [
+        153,
+        52,
+        166,
+        66
+       ],
+       "hpc": 4.478,
+       "pair": [
+        [
+         119,
+         119,
+         119
+        ],
+        [
+         255,
+         255,
+         255
+        ]
+       ],
+       "n_bg_colours": 1,
+       "verdict": "fail"
+      },
+      {
+       "ch": "n",
+       "box": [
+        161,
+        55,
+        174,
+        69
+       ],
+       "hpc": 4.478,
+       "pair": [
+        [
+         119,
+         119,
+         119
+        ],
+        [
+         255,
+         255,
+         255
+        ]
+       ],
+       "n_bg_colours": 1,
+       "verdict": "fail"
+      },
+      {
+       "ch": "g",
+       "box": [
+        169,
+        54,
+        182,
+        69
+       ],
+       "hpc": 4.478,
+       "pair": [
+        [
+         119,
+         119,
+         119
+        ],
+        [
+         255,
+         255,
+         255
+        ]
+       ],
+       "n_bg_colours": 1,
+       "verdict": "fail"
+      },
+      {
+       "ch": "u",
+       "box": [
+        177,
+        54,
+        190,
+        68
+       ],
+       "hpc": 4.478,
+       "pair": [
+        [
+         119,
+         119,
+         119
+        ],
+        [
+         255,
+         255,
+         255
+        ]
+       ],
+       "n_bg_colours": 1,
+       "verdict": "fail"
+      },
+      {
+       "ch": "a",
+       "box": [
+        185,
+        55,
+        197,
+        69
+       ],
+       "hpc": 4.478,
+       "pair": [
+        [
+         119,
+         119,
+         119
+        ],
+        [
+         255,
+         255,
+         255
+        ]
+       ],
+       "n_bg_colours": 1,
+       "verdict": "fail"
+      },
+      {
+       "ch": "g",
+       "box": [
+        192,
+        54,
+        205,
+        69
+       ],
+       "hpc": 4.478,
+       "pair": [
+        [
+         119,
+         119,
+         119
+        ],
+        [
+         255,
+         255,
+         255
+        ]
+       ],
+       "n_bg_colours": 1,
+       "verdict": "fail"
+      },
+      {
+       "ch": "e",
+       "box": [
+        200,
+        54,
+        210,
+        68
+       ],
+       "hpc": 4.478,
+       "pair": [
+        [
+         119,
+         119,
+         119
+        ],
+        [
+         255,
+         255,
+         255
+        ]
+       ],
+       "n_bg_colours": 1,
+       "verdict": "fail"
+      }
+     ]
+    }
+   ],
+   "page_flags": [],
+   "notes": [
+    "color-scheme: normal"
+   ],
+   "verdict": "failed",
+   "reasons": [],
+   "semantic_condition": [],
+   "n_targets": 48
+  },
+  {
+   "file": "/home/claude/wcag-lean/experiments/contrast2/holdout/08-semibold.html",
+   "url": "file:///home/claude/wcag-lean/experiments/contrast2/holdout/08-semibold.html",
+   "sc": "1.4.3",
+   "texts": [
+    {
+     "text": "Some text in a human language",
+     "parent": "p",
+     "applicable": true,
+     "color": "rgb(148, 148, 148)",
+     "fg_srgb": [
+      148.0,
+      148.0,
+      148.0
+     ],
+     "fg_alpha": 1.0,
+     "group_opacity": [],
+     "font_px": 18.66,
+     "font_weight": 700,
+     "large_scale": true,
+     "threshold": "3:1",
+     "visible": true,
+     "glyph_pixels_off_blend": 0.0,
+     "flags": [],
+     "semantic": [],
+     "verdict": "pass",
+     "worst_char": {
+      "ch": "S",
+      "hpc": 3.033,
+      "pair": [
+       [
+        148,
+        148,
+        148
+       ],
+       [
+        255,
+        255,
+        255
+       ]
+      ],
+      "verdict": "pass"
+     },
+     "chars": [
+      {
+       "ch": "S",
+       "box": [
+        8,
+        22,
+        21,
+        38
+       ],
+       "hpc": 3.033,
+       "pair": [
+        [
+         148,
+         148,
+         148
+        ],
+        [
+         255,
+         255,
+         255
+        ]
+       ],
+       "n_bg_colours": 1,
+       "verdict": "pass"
+      },
+      {
+       "ch": "o",
+       "box": [
+        16,
+        26,
+        30,
+        38
+       ],
+       "hpc": 3.033,
+       "pair": [
+        [
+         148,
+         148,
+         148
+        ],
+        [
+         255,
+         255,
+         255
+        ]
+       ],
+       "n_bg_colours": 1,
+       "verdict": "pass"
+      },
+      {
+       "ch": "m",
+       "box": [
+        25,
+        26,
+        46,
+        37
+       ],
+       "hpc": 3.033,
+       "pair": [
+        [
+         148,
+         148,
+         148
+        ],
+        [
+         255,
+         255,
+         255
+        ]
+       ],
+       "n_bg_colours": 1,
+       "verdict": "pass"
+      },
+      {
+       "ch": "e",
+       "box": [
+        41,
+        26,
+        53,
+        38
+       ],
+       "hpc": 3.033,
+       "pair": [
+        [
+         148,
+         148,
+         148
+        ],
+        [
+         255,
+         255,
+         255
+        ]
+       ],
+       "n_bg_colours": 1,
+       "verdict": "pass"
+      },
+      {
+       "ch": "t",
+       "box": [
+        55,
+        24,
+        65,
+        38
+       ],
+       "hpc": 3.033,
+       "pair": [
+        [
+         148,
+         148,
+         148
+        ],
+        [
+         255,
+         255,
+         255
+        ]
+       ],
+       "n_bg_colours": 1,
+       "verdict": "pass"
+      },
+      {
+       "ch": "e",
+       "box": [
+        60,
+        26,
+        73,
+        38
+       ],
+       "hpc": 3.033,
+       "pair": [
+        [
+         148,
+         148,
+         148
+        ],
+        [
+         255,
+         255,
+         255
+        ]
+       ],
+       "n_bg_colours": 1,
+       "verdict": "pass"
+      },
+      {
+       "ch": "x",
+       "box": [
+        68,
+        25,
+        83,
+        37
+       ],
+       "hpc": 3.033,
+       "pair": [
+        [
+         148,
+         148,
+         148
+        ],
+        [
+         255,
+         255,
+         255
+        ]
+       ],
+       "n_bg_colours": 1,
+       "verdict": "pass"
+      },
+      {
+       "ch": "t",
+       "box": [
+        78,
+        24,
+        88,
+        38
+       ],
+       "hpc": 3.033,
+       "pair": [
+        [
+         148,
+         148,
+         148
+        ],
+        [
+         255,
+         255,
+         255
+        ]
+       ],
+       "n_bg_colours": 1,
+       "verdict": "pass"
+      },
+      {
+       "ch": "i",
+       "box": [
+        90,
+        22,
+        99,
+        37
+       ],
+       "hpc": 3.033,
+       "pair": [
+        [
+         148,
+         148,
+         148
+        ],
+        [
+         255,
+         255,
+         255
+        ]
+       ],
+       "n_bg_colours": 1,
+       "verdict": "pass"
+      },
+      {
+       "ch": "n",
+       "box": [
+        94,
+        26,
+        108,
+        37
+       ],
+       "hpc": 3.033,
+       "pair": [
+        [
+         148,
+         148,
+         148
+        ],
+        [
+         255,
+         255,
+         255
+        ]
+       ],
+       "n_bg_colours": 1,
+       "verdict": "pass"
+      },
+      {
+       "ch": "a",
+       "box": [
+        110,
+        26,
+        122,
+        38
+       ],
+       "hpc": 3.033,
+       "pair": [
+        [
+         148,
+         148,
+         148
+        ],
+        [
+         255,
+         255,
+         255
+        ]
+       ],
+       "n_bg_colours": 1,
+       "verdict": "pass"
+      },
+      {
+       "ch": "h",
+       "box": [
+        124,
+        22,
+        138,
+        37
+       ],
+       "hpc": 3.033,
+       "pair": [
+        [
+         148,
+         148,
+         148
+        ],
+        [
+         255,
+         255,
+         255
+        ]
+       ],
+       "n_bg_colours": 1,
+       "verdict": "pass"
+      },
+      {
+       "ch": "u",
+       "box": [
+        133,
+        26,
+        148,
+        38
+       ],
+       "hpc": 3.033,
+       "pair": [
+        [
+         148,
+         148,
+         148
+        ],
+        [
+         255,
+         255,
+         255
+        ]
+       ],
+       "n_bg_colours": 1,
+       "verdict": "pass"
+      },
+      {
+       "ch": "m",
+       "box": [
+        143,
+        26,
+        164,
+        37
+       ],
+       "hpc": 3.033,
+       "pair": [
+        [
+         148,
+         148,
+         148
+        ],
+        [
+         255,
+         255,
+         255
+        ]
+       ],
+       "n_bg_colours": 1,
+       "verdict": "pass"
+      },
+      {
+       "ch": "a",
+       "box": [
+        159,
+        26,
+        173,
+        38
+       ],
+       "hpc": 3.033,
+       "pair": [
+        [
+         148,
+         148,
+         148
+        ],
+        [
+         255,
+         255,
+         255
+        ]
+       ],
+       "n_bg_colours": 1,
+       "verdict": "pass"
+      },
+      {
+       "ch": "n",
+       "box": [
+        168,
+        26,
+        182,
+        37
+       ],
+       "hpc": 3.033,
+       "pair": [
+        [
+         148,
+         148,
+         148
+        ],
+        [
+         255,
+         255,
+         255
+        ]
+       ],
+       "n_bg_colours": 1,
+       "verdict": "pass"
+      },
+      {
+       "ch": "l",
+       "box": [
+        185,
+        22,
+        193,
+        37
+       ],
+       "hpc": 3.033,
+       "pair": [
+        [
+         148,
+         148,
+         148
+        ],
+        [
+         255,
+         255,
+         255
+        ]
+       ],
+       "n_bg_colours": 1,
+       "verdict": "pass"
+      },
+      {
+       "ch": "a",
+       "box": [
+        188,
+        22,
+        203,
+        38
+       ],
+       "hpc": 3.033,
+       "pair": [
+        [
+         148,
+         148,
+         148
+        ],
+        [
+         255,
+         255,
+         255
+        ]
+       ],
+       "n_bg_colours": 1,
+       "verdict": "pass"
+      },
+      {
+       "ch": "n",
+       "box": [
+        198,
+        26,
+        213,
+        41
+       ],
+       "hpc": 3.033,
+       "pair": [
+        [
+         148,
+         148,
+         148
+        ],
+        [
+         255,
+         255,
+         255
+        ]
+       ],
+       "n_bg_colours": 1,
+       "verdict": "pass"
+      },
+      {
+       "ch": "g",
+       "box": [
+        208,
+        25,
+        222,
+        42
+       ],
+       "hpc": 3.033,
+       "pair": [
+        [
+         148,
+         148,
+         148
+        ],
+        [
+         255,
+         255,
+         255
+        ]
+       ],
+       "n_bg_colours": 1,
+       "verdict": "pass"
+      },
+      {
+       "ch": "u",
+       "box": [
+        217,
+        25,
+        233,
+        41
+       ],
+       "hpc": 3.033,
+       "pair": [
+        [
+         148,
+         148,
+         148
+        ],
+        [
+         255,
+         255,
+         255
+        ]
+       ],
+       "n_bg_colours": 1,
+       "verdict": "pass"
+      },
+      {
+       "ch": "a",
+       "box": [
+        228,
+        26,
+        242,
+        41
+       ],
+       "hpc": 3.033,
+       "pair": [
+        [
+         148,
+         148,
+         148
+        ],
+        [
+         255,
+         255,
+         255
+        ]
+       ],
+       "n_bg_colours": 1,
+       "verdict": "pass"
+      },
+      {
+       "ch": "g",
+       "box": [
+        237,
+        25,
+        252,
+        42
+       ],
+       "hpc": 3.033,
+       "pair": [
+        [
+         148,
+         148,
+         148
+        ],
+        [
+         255,
+         255,
+         255
+        ]
+       ],
+       "n_bg_colours": 1,
+       "verdict": "pass"
+      },
+      {
+       "ch": "e",
+       "box": [
+        247,
+        25,
+        258,
+        40
+       ],
+       "hpc": 3.033,
+       "pair": [
+        [
+         148,
+         148,
+         148
+        ],
+        [
+         255,
+         255,
+         255
+        ]
+       ],
+       "n_bg_colours": 1,
+       "verdict": "pass"
+      }
+     ]
+    }
+   ],
+   "page_flags": [],
+   "notes": [
+    "color-scheme: normal"
+   ],
+   "verdict": "passed",
+   "reasons": [],
+   "semantic_condition": [],
+   "n_targets": 24
+  },
+  {
+   "file": "/home/claude/wcag-lean/experiments/contrast2/holdout/09-gradient.html",
+   "url": "file:///home/claude/wcag-lean/experiments/contrast2/holdout/09-gradient.html",
+   "sc": "1.4.3",
+   "texts": [
+    {
+     "text": "Some text in a human language",
+     "parent": "p",
+     "applicable": true,
+     "color": "rgb(255, 255, 255)",
+     "fg_srgb": [
+      255.0,
+      255.0,
+      255.0
+     ],
+     "fg_alpha": 1.0,
+     "group_opacity": [],
+     "font_px": 16,
+     "font_weight": 400,
+     "large_scale": false,
+     "threshold": "4.5:1",
+     "visible": true,
+     "glyph_pixels_off_blend": 0.0,
+     "flags": [],
+     "semantic": [],
+     "verdict": "fail",
+     "worst_char": {
+      "ch": "l",
+      "hpc": 2.323,
+      "pair": [
+       [
+        255,
+        255,
+        255
+       ],
+       [
+        170,
+        170,
+        170
+       ]
+      ],
+      "verdict": "fail"
+     },
+     "chars": [
+      {
+       "ch": "S",
+       "box": [
+        12,
+        30,
+        23,
+        44
+       ],
+       "hpc": 21.0,
+       "pair": [
+        [
+         255,
+         255,
+         255
+        ],
+        [
+         0,
+         0,
+         0
+        ]
+       ],
+       "n_bg_colours": 1,
+       "verdict": "pass"
+      },
+      {
+       "ch": "o",
+       "box": [
+        18,
+        30,
+        31,
+        44
+       ],
+       "hpc": 21.0,
+       "pair": [
+        [
+         255,
+         255,
+         255
+        ],
+        [
+         0,
+         0,
+         0
+        ]
+       ],
+       "n_bg_colours": 1,
+       "verdict": "pass"
+      },
+      {
+       "ch": "m",
+       "box": [
+        26,
+        33,
+        44,
+        43
+       ],
+       "hpc": 21.0,
+       "pair": [
+        [
+         255,
+         255,
+         255
+        ],
+        [
+         0,
+         0,
+         0
+        ]
+       ],
+       "n_bg_colours": 1,
+       "verdict": "pass"
+      },
+      {
+       "ch": "e",
+       "box": [
+        39,
+        33,
+        49,
+        44
+       ],
+       "hpc": 21.0,
+       "pair": [
+        [
+         255,
+         255,
+         255
+        ],
+        [
+         0,
+         0,
+         0
+        ]
+       ],
+       "n_bg_colours": 1,
+       "verdict": "pass"
+      },
+      {
+       "ch": "t",
+       "box": [
+        51,
+        32,
+        59,
+        44
+       ],
+       "hpc": 21.0,
+       "pair": [
+        [
+         255,
+         255,
+         255
+        ],
+        [
+         0,
+         0,
+         0
+        ]
+       ],
+       "n_bg_colours": 1,
+       "verdict": "pass"
+      },
+      {
+       "ch": "e",
+       "box": [
+        54,
+        33,
+        66,
+        44
+       ],
+       "hpc": 21.0,
+       "pair": [
+        [
+         255,
+         255,
+         255
+        ],
+        [
+         0,
+         0,
+         0
+        ]
+       ],
+       "n_bg_colours": 1,
+       "verdict": "pass"
+      },
+      {
+       "ch": "x",
+       "box": [
+        61,
+        33,
+        74,
+        44
+       ],
+       "hpc": 21.0,
+       "pair": [
+        [
+         255,
+         255,
+         255
+        ],
+        [
+         0,
+         0,
+         0
+        ]
+       ],
+       "n_bg_colours": 7,
+       "verdict": "pass"
+      },
+      {
+       "ch": "t",
+       "box": [
+        69,
+        32,
+        78,
+        44
+       ],
+       "hpc": 21.0,
+       "pair": [
+        [
+         255,
+         255,
+         255
+        ],
+        [
+         0,
+         0,
+         0
+        ]
+       ],
+       "n_bg_colours": 13,
+       "verdict": "pass"
+      },
+      {
+       "ch": "i",
+       "box": [
+        79,
+        30,
+        87,
+        43
+       ],
+       "hpc": 18.734,
+       "pair": [
+        [
+         255,
+         255,
+         255
+        ],
+        [
+         18,
+         18,
+         18
+        ]
+       ],
+       "n_bg_colours": 11,
+       "verdict": "pass"
+      },
+      {
+       "ch": "n",
+       "box": [
+        82,
+        30,
+        94,
+        43
+       ],
+       "hpc": 17.756,
+       "pair": [
+        [
+         255,
+         255,
+         255
+        ],
+        [
+         24,
+         24,
+         24
+        ]
+       ],
+       "n_bg_colours": 19,
+       "verdict": "pass"
+      },
+      {
+       "ch": "a",
+       "box": [
+        96,
+        33,
+        105,
+        44
+       ],
+       "hpc": 12.45,
+       "pair": [
+        [
+         255,
+         255,
+         255
+        ],
+        [
+         52,
+         52,
+         52
+        ]
+       ],
+       "n_bg_colours": 17,
+       "verdict": "pass"
+      },
+      {
+       "ch": "h",
+       "box": [
+        107,
+        30,
+        118,
+        43
+       ],
+       "hpc": 8.724,
+       "pair": [
+        [
+         255,
+         255,
+         255
+        ],
+        [
+         75,
+         75,
+         75
+        ]
+       ],
+       "n_bg_colours": 14,
+       "verdict": "pass"
+      },
+      {
+       "ch": "u",
+       "box": [
+        113,
+        33,
+        126,
+        44
+       ],
+       "hpc": 7.226,
+       "pair": [
+        [
+         255,
+         255,
+         255
+        ],
+        [
+         87,
+         87,
+         87
+        ]
+       ],
+       "n_bg_colours": 21,
+       "verdict": "pass"
+      },
+      {
+       "ch": "m",
+       "box": [
+        121,
+        33,
+        139,
+        43
+       ],
+       "hpc": 5.656,
+       "pair": [
+        [
+         255,
+         255,
+         255
+        ],
+        [
+         103,
+         103,
+         103
+        ]
+       ],
+       "n_bg_colours": 34,
+       "verdict": "pass"
+      },
+      {
+       "ch": "a",
+       "box": [
+        134,
+        33,
+        146,
+        44
+       ],
+       "hpc": 3.896,
+       "pair": [
+        [
+         255,
+         255,
+         255
+        ],
+        [
+         129,
+         129,
+         129
+        ]
+       ],
+       "n_bg_colours": 18,
+       "verdict": "fail"
+      },
+      {
+       "ch": "n",
+       "box": [
+        141,
+        33,
+        153,
+        43
+       ],
+       "hpc": 3.193,
+       "pair": [
+        [
+         255,
+         255,
+         255
+        ],
+        [
+         144,
+         144,
+         144
+        ]
+       ],
+       "n_bg_colours": 19,
+       "verdict": "fail"
+      },
+      {
+       "ch": "l",
+       "box": [
+        154,
+        30,
+        162,
+        43
+       ],
+       "hpc": 2.323,
+       "pair": [
+        [
+         255,
+         255,
+         255
+        ],
+        [
+         170,
+         170,
+         170
+        ]
+       ],
+       "n_bg_colours": 1,
+       "verdict": "fail"
+      },
+      {
+       "ch": "a",
+       "box": [
+        157,
+        30,
+        170,
+        44
+       ],
+       "hpc": 2.323,
+       "pair": [
+        [
+         255,
+         255,
+         255
+        ],
+        [
+         170,
+         170,
+         170
+        ]
+       ],
+       "n_bg_colours": 1,
+       "verdict": "fail"
+      },
+      {
+       "ch": "n",
+       "box": [
+        165,
+        33,
+        178,
+        47
+       ],
+       "hpc": 2.323,
+       "pair": [
+        [
+         255,
+         255,
+         255
+        ],
+        [
+         170,
+         170,
+         170
+        ]
+       ],
+       "n_bg_colours": 1,
+       "verdict": "fail"
+      },
+      {
+       "ch": "g",
+       "box": [
+        173,
+        32,
+        186,
+        47
+       ],
+       "hpc": 2.323,
+       "pair": [
+        [
+         255,
+         255,
+         255
+        ],
+        [
+         170,
+         170,
+         170
+        ]
+       ],
+       "n_bg_colours": 1,
+       "verdict": "fail"
+      },
+      {
+       "ch": "u",
+       "box": [
+        181,
+        32,
+        194,
+        46
+       ],
+       "hpc": 2.323,
+       "pair": [
+        [
+         255,
+         255,
+         255
+        ],
+        [
+         170,
+         170,
+         170
+        ]
+       ],
+       "n_bg_colours": 1,
+       "verdict": "fail"
+      },
+      {
+       "ch": "a",
+       "box": [
+        189,
+        33,
+        201,
+        47
+       ],
+       "hpc": 2.323,
+       "pair": [
+        [
+         255,
+         255,
+         255
+        ],
+        [
+         170,
+         170,
+         170
+        ]
+       ],
+       "n_bg_colours": 1,
+       "verdict": "fail"
+      },
+      {
+       "ch": "g",
+       "box": [
+        196,
+        32,
+        209,
+        47
+       ],
+       "hpc": 2.323,
+       "pair": [
+        [
+         255,
+         255,
+         255
+        ],
+        [
+         170,
+         170,
+         170
+        ]
+       ],
+       "n_bg_colours": 1,
+       "verdict": "fail"
+      },
+      {
+       "ch": "e",
+       "box": [
+        204,
+        32,
+        214,
+        46
+       ],
+       "hpc": 2.323,
+       "pair": [
+        [
+         255,
+         255,
+         255
+        ],
+        [
+         170,
+         170,
+         170
+        ]
+       ],
+       "n_bg_colours": 1,
+       "verdict": "fail"
+      }
+     ]
+    }
+   ],
+   "page_flags": [],
+   "notes": [
+    "color-scheme: normal"
+   ],
+   "verdict": "failed",
+   "reasons": [],
+   "semantic_condition": [],
+   "n_targets": 24
+  },
+  {
+   "file": "/home/claude/wcag-lean/experiments/contrast2/holdout/10-bg-image.html",
+   "url": "file:///home/claude/wcag-lean/experiments/contrast2/holdout/10-bg-image.html",
+   "sc": "1.4.3",
+   "texts": [
+    {
+     "text": "Some text in a human language",
+     "parent": "p",
+     "applicable": true,
+     "color": "rgb(255, 255, 255)",
+     "fg_srgb": [
+      255.0,
+      255.0,
+      255.0
+     ],
+     "fg_alpha": 1.0,
+     "group_opacity": [],
+     "font_px": 16,
+     "font_weight": 400,
+     "large_scale": false,
+     "threshold": "4.5:1",
+     "visible": true,
+     "glyph_pixels_off_blend": 0.0,
+     "flags": [],
+     "semantic": [],
+     "verdict": "pass",
+     "worst_char": {
+      "ch": "S",
+      "hpc": 15.91,
+      "pair": [
+       [
+        255,
+        255,
+        255
+       ],
+       [
+        34,
+        34,
+        34
+       ]
+      ],
+      "verdict": "pass"
+     },
+     "chars": [
+      {
+       "ch": "S",
+       "box": [
+        12,
+        22,
+        23,
+        36
+       ],
+       "hpc": 15.91,
+       "pair": [
+        [
+         255,
+         255,
+         255
+        ],
+        [
+         34,
+         34,
+         34
+        ]
+       ],
+       "n_bg_colours": 1,
+       "verdict": "pass"
+      },
+      {
+       "ch": "o",
+       "box": [
+        18,
+        22,
+        31,
+        36
+       ],
+       "hpc": 15.91,
+       "pair": [
+        [
+         255,
+         255,
+         255
+        ],
+        [
+         34,
+         34,
+         34
+        ]
+       ],
+       "n_bg_colours": 1,
+       "verdict": "pass"
+      },
+      {
+       "ch": "m",
+       "box": [
+        26,
+        25,
+        44,
+        35
+       ],
+       "hpc": 15.91,
+       "pair": [
+        [
+         255,
+         255,
+         255
+        ],
+        [
+         34,
+         34,
+         34
+        ]
+       ],
+       "n_bg_colours": 1,
+       "verdict": "pass"
+      },
+      {
+       "ch": "e",
+       "box": [
+        39,
+        25,
+        49,
+        36
+       ],
+       "hpc": 15.91,
+       "pair": [
+        [
+         255,
+         255,
+         255
+        ],
+        [
+         34,
+         34,
+         34
+        ]
+       ],
+       "n_bg_colours": 1,
+       "verdict": "pass"
+      },
+      {
+       "ch": "t",
+       "box": [
+        51,
+        24,
+        59,
+        36
+       ],
+       "hpc": 15.91,
+       "pair": [
+        [
+         255,
+         255,
+         255
+        ],
+        [
+         34,
+         34,
+         34
+        ]
+       ],
+       "n_bg_colours": 1,
+       "verdict": "pass"
+      },
+      {
+       "ch": "e",
+       "box": [
+        54,
+        25,
+        66,
+        36
+       ],
+       "hpc": 15.91,
+       "pair": [
+        [
+         255,
+         255,
+         255
+        ],
+        [
+         34,
+         34,
+         34
+        ]
+       ],
+       "n_bg_colours": 1,
+       "verdict": "pass"
+      },
+      {
+       "ch": "x",
+       "box": [
+        61,
+        25,
+        74,
+        36
+       ],
+       "hpc": 15.91,
+       "pair": [
+        [
+         255,
+         255,
+         255
+        ],
+        [
+         34,
+         34,
+         34
+        ]
+       ],
+       "n_bg_colours": 1,
+       "verdict": "pass"
+      },
+      {
+       "ch": "t",
+       "box": [
+        69,
+        24,
+        78,
+        36
+       ],
+       "hpc": 15.91,
+       "pair": [
+        [
+         255,
+         255,
+         255
+        ],
+        [
+         34,
+         34,
+         34
+        ]
+       ],
+       "n_bg_colours": 1,
+       "verdict": "pass"
+      },
+      {
+       "ch": "i",
+       "box": [
+        79,
+        22,
+        87,
+        35
+       ],
+       "hpc": 15.91,
+       "pair": [
+        [
+         255,
+         255,
+         255
+        ],
+        [
+         34,
+         34,
+         34
+        ]
+       ],
+       "n_bg_colours": 1,
+       "verdict": "pass"
+      },
+      {
+       "ch": "n",
+       "box": [
+        82,
+        22,
+        94,
+        35
+       ],
+       "hpc": 15.91,
+       "pair": [
+        [
+         255,
+         255,
+         255
+        ],
+        [
+         34,
+         34,
+         34
+        ]
+       ],
+       "n_bg_colours": 1,
+       "verdict": "pass"
+      },
+      {
+       "ch": "a",
+       "box": [
+        96,
+        25,
+        105,
+        36
+       ],
+       "hpc": 15.91,
+       "pair": [
+        [
+         255,
+         255,
+         255
+        ],
+        [
+         34,
+         34,
+         34
+        ]
+       ],
+       "n_bg_colours": 1,
+       "verdict": "pass"
+      },
+      {
+       "ch": "h",
+       "box": [
+        107,
+        22,
+        118,
+        35
+       ],
+       "hpc": 15.91,
+       "pair": [
+        [
+         255,
+         255,
+         255
+        ],
+        [
+         34,
+         34,
+         34
+        ]
+       ],
+       "n_bg_colours": 1,
+       "verdict": "pass"
+      },
+      {
+       "ch": "u",
+       "box": [
+        113,
+        25,
+        126,
+        36
+       ],
+       "hpc": 15.91,
+       "pair": [
+        [
+         255,
+         255,
+         255
+        ],
+        [
+         34,
+         34,
+         34
+        ]
+       ],
+       "n_bg_colours": 1,
+       "verdict": "pass"
+      },
+      {
+       "ch": "m",
+       "box": [
+        121,
+        25,
+        139,
+        35
+       ],
+       "hpc": 15.91,
+       "pair": [
+        [
+         255,
+         255,
+         255
+        ],
+        [
+         34,
+         34,
+         34
+        ]
+       ],
+       "n_bg_colours": 1,
+       "verdict": "pass"
+      },
+      {
+       "ch": "a",
+       "box": [
+        134,
+        25,
+        146,
+        36
+       ],
+       "hpc": 15.91,
+       "pair": [
+        [
+         255,
+         255,
+         255
+        ],
+        [
+         34,
+         34,
+         34
+        ]
+       ],
+       "n_bg_colours": 1,
+       "verdict": "pass"
+      },
+      {
+       "ch": "n",
+       "box": [
+        141,
+        25,
+        153,
+        35
+       ],
+       "hpc": 15.91,
+       "pair": [
+        [
+         255,
+         255,
+         255
+        ],
+        [
+         34,
+         34,
+         34
+        ]
+       ],
+       "n_bg_colours": 1,
+       "verdict": "pass"
+      },
+      {
+       "ch": "l",
+       "box": [
+        154,
+        22,
+        162,
+        35
+       ],
+       "hpc": 15.91,
+       "pair": [
+        [
+         255,
+         255,
+         255
+        ],
+        [
+         34,
+         34,
+         34
+        ]
+       ],
+       "n_bg_colours": 1,
+       "verdict": "pass"
+      },
+      {
+       "ch": "a",
+       "box": [
+        157,
+        22,
+        170,
+        36
+       ],
+       "hpc": 15.91,
+       "pair": [
+        [
+         255,
+         255,
+         255
+        ],
+        [
+         34,
+         34,
+         34
+        ]
+       ],
+       "n_bg_colours": 1,
+       "verdict": "pass"
+      },
+      {
+       "ch": "n",
+       "box": [
+        165,
+        25,
+        178,
+        39
+       ],
+       "hpc": 15.91,
+       "pair": [
+        [
+         255,
+         255,
+         255
+        ],
+        [
+         34,
+         34,
+         34
+        ]
+       ],
+       "n_bg_colours": 1,
+       "verdict": "pass"
+      },
+      {
+       "ch": "g",
+       "box": [
+        173,
+        24,
+        186,
+        39
+       ],
+       "hpc": 15.91,
+       "pair": [
+        [
+         255,
+         255,
+         255
+        ],
+        [
+         34,
+         34,
+         34
+        ]
+       ],
+       "n_bg_colours": 1,
+       "verdict": "pass"
+      },
+      {
+       "ch": "u",
+       "box": [
+        181,
+        24,
+        194,
+        38
+       ],
+       "hpc": 15.91,
+       "pair": [
+        [
+         255,
+         255,
+         255
+        ],
+        [
+         34,
+         34,
+         34
+        ]
+       ],
+       "n_bg_colours": 1,
+       "verdict": "pass"
+      },
+      {
+       "ch": "a",
+       "box": [
+        189,
+        25,
+        201,
+        39
+       ],
+       "hpc": 15.91,
+       "pair": [
+        [
+         255,
+         255,
+         255
+        ],
+        [
+         34,
+         34,
+         34
+        ]
+       ],
+       "n_bg_colours": 1,
+       "verdict": "pass"
+      },
+      {
+       "ch": "g",
+       "box": [
+        196,
+        24,
+        209,
+        39
+       ],
+       "hpc": 15.91,
+       "pair": [
+        [
+         255,
+         255,
+         255
+        ],
+        [
+         34,
+         34,
+         34
+        ]
+       ],
+       "n_bg_colours": 1,
+       "verdict": "pass"
+      },
+      {
+       "ch": "e",
+       "box": [
+        204,
+        24,
+        214,
+        38
+       ],
+       "hpc": 15.91,
+       "pair": [
+        [
+         255,
+         255,
+         255
+        ],
+        [
+         34,
+         34,
+         34
+        ]
+       ],
+       "n_bg_colours": 1,
+       "verdict": "pass"
+      }
+     ]
+    }
+   ],
+   "page_flags": [],
+   "notes": [
+    "color-scheme: normal",
+    "1 element(s) with CSS background images: painted pixels used as background; any text inside those images is not assessed"
+   ],
+   "verdict": "passed",
+   "reasons": [],
+   "semantic_condition": [],
+   "n_targets": 24
+  },
+  {
+   "file": "/home/claude/wcag-lean/experiments/contrast2/holdout/11-near-pass.html",
+   "url": "file:///home/claude/wcag-lean/experiments/contrast2/holdout/11-near-pass.html",
+   "sc": "1.4.3",
+   "texts": [
+    {
+     "text": "Some text in a human language",
+     "parent": "p",
+     "applicable": true,
+     "color": "rgb(118, 118, 118)",
+     "fg_srgb": [
+      118.0,
+      118.0,
+      118.0
+     ],
+     "fg_alpha": 1.0,
+     "group_opacity": [],
+     "font_px": 16,
+     "font_weight": 400,
+     "large_scale": false,
+     "threshold": "4.5:1",
+     "visible": true,
+     "glyph_pixels_off_blend": 0.0,
+     "flags": [],
+     "semantic": [],
+     "verdict": "pass",
+     "worst_char": {
+      "ch": "S",
+      "hpc": 4.542,
+      "pair": [
+       [
+        118,
+        118,
+        118
+       ],
+       [
+        255,
+        255,
+        255
+       ]
+      ],
+      "verdict": "pass"
+     },
+     "chars": [
+      {
+       "ch": "S",
+       "box": [
+        8,
+        18,
+        19,
+        32
+       ],
+       "hpc": 4.542,
+       "pair": [
+        [
+         118,
+         118,
+         118
+        ],
+        [
+         255,
+         255,
+         255
+        ]
+       ],
+       "n_bg_colours": 1,
+       "verdict": "pass"
+      },
+      {
+       "ch": "o",
+       "box": [
+        14,
+        18,
+        27,
+        32
+       ],
+       "hpc": 4.542,
+       "pair": [
+        [
+         118,
+         118,
+         118
+        ],
+        [
+         255,
+         255,
+         255
+        ]
+       ],
+       "n_bg_colours": 1,
+       "verdict": "pass"
+      },
+      {
+       "ch": "m",
+       "box": [
+        22,
+        21,
+        40,
+        31
+       ],
+       "hpc": 4.542,
+       "pair": [
+        [
+         118,
+         118,
+         118
+        ],
+        [
+         255,
+         255,
+         255
+        ]
+       ],
+       "n_bg_colours": 1,
+       "verdict": "pass"
+      },
+      {
+       "ch": "e",
+       "box": [
+        35,
+        21,
+        45,
+        32
+       ],
+       "hpc": 4.542,
+       "pair": [
+        [
+         118,
+         118,
+         118
+        ],
+        [
+         255,
+         255,
+         255
+        ]
+       ],
+       "n_bg_colours": 1,
+       "verdict": "pass"
+      },
+      {
+       "ch": "t",
+       "box": [
+        47,
+        20,
+        55,
+        32
+       ],
+       "hpc": 4.542,
+       "pair": [
+        [
+         118,
+         118,
+         118
+        ],
+        [
+         255,
+         255,
+         255
+        ]
+       ],
+       "n_bg_colours": 1,
+       "verdict": "pass"
+      },
+      {
+       "ch": "e",
+       "box": [
+        50,
+        21,
+        62,
+        32
+       ],
+       "hpc": 4.542,
+       "pair": [
+        [
+         118,
+         118,
+         118
+        ],
+        [
+         255,
+         255,
+         255
+        ]
+       ],
+       "n_bg_colours": 1,
+       "verdict": "pass"
+      },
+      {
+       "ch": "x",
+       "box": [
+        57,
+        21,
+        70,
+        32
+       ],
+       "hpc": 4.542,
+       "pair": [
+        [
+         118,
+         118,
+         118
+        ],
+        [
+         255,
+         255,
+         255
+        ]
+       ],
+       "n_bg_colours": 1,
+       "verdict": "pass"
+      },
+      {
+       "ch": "t",
+       "box": [
+        65,
+        20,
+        74,
+        32
+       ],
+       "hpc": 4.542,
+       "pair": [
+        [
+         118,
+         118,
+         118
+        ],
+        [
+         255,
+         255,
+         255
+        ]
+       ],
+       "n_bg_colours": 1,
+       "verdict": "pass"
+      },
+      {
+       "ch": "i",
+       "box": [
+        75,
+        18,
+        83,
+        31
+       ],
+       "hpc": 4.542,
+       "pair": [
+        [
+         118,
+         118,
+         118
+        ],
+        [
+         255,
+         255,
+         255
+        ]
+       ],
+       "n_bg_colours": 1,
+       "verdict": "pass"
+      },
+      {
+       "ch": "n",
+       "box": [
+        78,
+        18,
+        90,
+        31
+       ],
+       "hpc": 4.542,
+       "pair": [
+        [
+         118,
+         118,
+         118
+        ],
+        [
+         255,
+         255,
+         255
+        ]
+       ],
+       "n_bg_colours": 1,
+       "verdict": "pass"
+      },
+      {
+       "ch": "a",
+       "box": [
+        92,
+        21,
+        101,
+        32
+       ],
+       "hpc": 4.542,
+       "pair": [
+        [
+         118,
+         118,
+         118
+        ],
+        [
+         255,
+         255,
+         255
+        ]
+       ],
+       "n_bg_colours": 1,
+       "verdict": "pass"
+      },
+      {
+       "ch": "h",
+       "box": [
+        103,
+        18,
+        114,
+        31
+       ],
+       "hpc": 4.542,
+       "pair": [
+        [
+         118,
+         118,
+         118
+        ],
+        [
+         255,
+         255,
+         255
+        ]
+       ],
+       "n_bg_colours": 1,
+       "verdict": "pass"
+      },
+      {
+       "ch": "u",
+       "box": [
+        109,
+        21,
+        122,
+        32
+       ],
+       "hpc": 4.542,
+       "pair": [
+        [
+         118,
+         118,
+         118
+        ],
+        [
+         255,
+         255,
+         255
+        ]
+       ],
+       "n_bg_colours": 1,
+       "verdict": "pass"
+      },
+      {
+       "ch": "m",
+       "box": [
+        117,
+        21,
+        135,
+        31
+       ],
+       "hpc": 4.542,
+       "pair": [
+        [
+         118,
+         118,
+         118
+        ],
+        [
+         255,
+         255,
+         255
+        ]
+       ],
+       "n_bg_colours": 1,
+       "verdict": "pass"
+      },
+      {
+       "ch": "a",
+       "box": [
+        130,
+        21,
+        142,
+        32
+       ],
+       "hpc": 4.542,
+       "pair": [
+        [
+         118,
+         118,
+         118
+        ],
+        [
+         255,
+         255,
+         255
+        ]
+       ],
+       "n_bg_colours": 1,
+       "verdict": "pass"
+      },
+      {
+       "ch": "n",
+       "box": [
+        137,
+        21,
+        149,
+        31
+       ],
+       "hpc": 4.542,
+       "pair": [
+        [
+         118,
+         118,
+         118
+        ],
+        [
+         255,
+         255,
+         255
+        ]
+       ],
+       "n_bg_colours": 1,
+       "verdict": "pass"
+      },
+      {
+       "ch": "l",
+       "box": [
+        150,
+        18,
+        158,
+        31
+       ],
+       "hpc": 4.542,
+       "pair": [
+        [
+         118,
+         118,
+         118
+        ],
+        [
+         255,
+         255,
+         255
+        ]
+       ],
+       "n_bg_colours": 1,
+       "verdict": "pass"
+      },
+      {
+       "ch": "a",
+       "box": [
+        153,
+        18,
+        166,
+        32
+       ],
+       "hpc": 4.542,
+       "pair": [
+        [
+         118,
+         118,
+         118
+        ],
+        [
+         255,
+         255,
+         255
+        ]
+       ],
+       "n_bg_colours": 1,
+       "verdict": "pass"
+      },
+      {
+       "ch": "n",
+       "box": [
+        161,
+        21,
+        174,
+        35
+       ],
+       "hpc": 4.542,
+       "pair": [
+        [
+         118,
+         118,
+         118
+        ],
+        [
+         255,
+         255,
+         255
+        ]
+       ],
+       "n_bg_colours": 1,
+       "verdict": "pass"
+      },
+      {
+       "ch": "g",
+       "box": [
+        169,
+        20,
+        182,
+        35
+       ],
+       "hpc": 4.542,
+       "pair": [
+        [
+         118,
+         118,
+         118
+        ],
+        [
+         255,
+         255,
+         255
+        ]
+       ],
+       "n_bg_colours": 1,
+       "verdict": "pass"
+      },
+      {
+       "ch": "u",
+       "box": [
+        177,
+        20,
+        190,
+        34
+       ],
+       "hpc": 4.542,
+       "pair": [
+        [
+         118,
+         118,
+         118
+        ],
+        [
+         255,
+         255,
+         255
+        ]
+       ],
+       "n_bg_colours": 1,
+       "verdict": "pass"
+      },
+      {
+       "ch": "a",
+       "box": [
+        185,
+        21,
+        197,
+        35
+       ],
+       "hpc": 4.542,
+       "pair": [
+        [
+         118,
+         118,
+         118
+        ],
+        [
+         255,
+         255,
+         255
+        ]
+       ],
+       "n_bg_colours": 1,
+       "verdict": "pass"
+      },
+      {
+       "ch": "g",
+       "box": [
+        192,
+        20,
+        205,
+        35
+       ],
+       "hpc": 4.542,
+       "pair": [
+        [
+         118,
+         118,
+         118
+        ],
+        [
+         255,
+         255,
+         255
+        ]
+       ],
+       "n_bg_colours": 1,
+       "verdict": "pass"
+      },
+      {
+       "ch": "e",
+       "box": [
+        200,
+        20,
+        210,
+        34
+       ],
+       "hpc": 4.542,
+       "pair": [
+        [
+         118,
+         118,
+         118
+        ],
+        [
+         255,
+         255,
+         255
+        ]
+       ],
+       "n_bg_colours": 1,
+       "verdict": "pass"
+      }
+     ]
+    }
+   ],
+   "page_flags": [],
+   "notes": [
+    "color-scheme: normal"
+   ],
+   "verdict": "passed",
+   "reasons": [],
+   "semantic_condition": [],
+   "n_targets": 24
+  },
+  {
+   "file": "/home/claude/wcag-lean/experiments/contrast2/holdout/12-large-24px.html",
+   "url": "file:///home/claude/wcag-lean/experiments/contrast2/holdout/12-large-24px.html",
+   "sc": "1.4.3",
+   "texts": [
+    {
+     "text": "Some text in a human language",
+     "parent": "p",
+     "applicable": true,
+     "color": "rgb(148, 148, 148)",
+     "fg_srgb": [
+      148.0,
+      148.0,
+      148.0
+     ],
+     "fg_alpha": 1.0,
+     "group_opacity": [],
+     "font_px": 24,
+     "font_weight": 400,
+     "large_scale": true,
+     "threshold": "3:1",
+     "visible": true,
+     "glyph_pixels_off_blend": 0.0,
+     "flags": [],
+     "semantic": [],
+     "verdict": "pass",
+     "worst_char": {
+      "ch": "S",
+      "hpc": 3.033,
+      "pair": [
+       [
+        148,
+        148,
+        148
+       ],
+       [
+        255,
+        255,
+        255
+       ]
+      ],
+      "verdict": "pass"
+     },
+     "chars": [
+      {
+       "ch": "S",
+       "box": [
+        8,
+        28,
+        24,
+        47
+       ],
+       "hpc": 3.033,
+       "pair": [
+        [
+         148,
+         148,
+         148
+        ],
+        [
+         255,
+         255,
+         255
+        ]
+       ],
+       "n_bg_colours": 1,
+       "verdict": "pass"
+      },
+      {
+       "ch": "o",
+       "box": [
+        21,
+        32,
+        36,
+        47
+       ],
+       "hpc": 3.033,
+       "pair": [
+        [
+         148,
+         148,
+         148
+        ],
+        [
+         255,
+         255,
+         255
+        ]
+       ],
+       "n_bg_colours": 1,
+       "verdict": "pass"
+      },
+      {
+       "ch": "m",
+       "box": [
+        31,
+        32,
+        55,
+        46
+       ],
+       "hpc": 3.033,
+       "pair": [
+        [
+         148,
+         148,
+         148
+        ],
+        [
+         255,
+         255,
+         255
+        ]
+       ],
+       "n_bg_colours": 1,
+       "verdict": "pass"
+      },
+      {
+       "ch": "e",
+       "box": [
+        50,
+        32,
+        63,
+        47
+       ],
+       "hpc": 3.033,
+       "pair": [
+        [
+         148,
+         148,
+         148
+        ],
+        [
+         255,
+         255,
+         255
+        ]
+       ],
+       "n_bg_colours": 1,
+       "verdict": "pass"
+      },
+      {
+       "ch": "t",
+       "box": [
+        67,
+        30,
+        78,
+        47
+       ],
+       "hpc": 3.033,
+       "pair": [
+        [
+         148,
+         148,
+         148
+        ],
+        [
+         255,
+         255,
+         255
+        ]
+       ],
+       "n_bg_colours": 1,
+       "verdict": "pass"
+      },
+      {
+       "ch": "e",
+       "box": [
+        73,
+        32,
+        88,
+        47
+       ],
+       "hpc": 3.033,
+       "pair": [
+        [
+         148,
+         148,
+         148
+        ],
+        [
+         255,
+         255,
+         255
+        ]
+       ],
+       "n_bg_colours": 1,
+       "verdict": "pass"
+      },
+      {
+       "ch": "x",
+       "box": [
+        83,
+        33,
+        100,
+        46
+       ],
+       "hpc": 3.033,
+       "pair": [
+        [
+         148,
+         148,
+         148
+        ],
+        [
+         255,
+         255,
+         255
+        ]
+       ],
+       "n_bg_colours": 1,
+       "verdict": "pass"
+      },
+      {
+       "ch": "t",
+       "box": [
+        95,
+        30,
+        106,
+        47
+       ],
+       "hpc": 3.033,
+       "pair": [
+        [
+         148,
+         148,
+         148
+        ],
+        [
+         255,
+         255,
+         255
+        ]
+       ],
+       "n_bg_colours": 1,
+       "verdict": "pass"
+      },
+      {
+       "ch": "i",
+       "box": [
+        110,
+        28,
+        120,
+        46
+       ],
+       "hpc": 3.033,
+       "pair": [
+        [
+         148,
+         148,
+         148
+        ],
+        [
+         255,
+         255,
+         255
+        ]
+       ],
+       "n_bg_colours": 1,
+       "verdict": "pass"
+      },
+      {
+       "ch": "n",
+       "box": [
+        115,
+        32,
+        130,
+        46
+       ],
+       "hpc": 3.033,
+       "pair": [
+        [
+         148,
+         148,
+         148
+        ],
+        [
+         255,
+         255,
+         255
+        ]
+       ],
+       "n_bg_colours": 1,
+       "verdict": "pass"
+      },
+      {
+       "ch": "a",
+       "box": [
+        135,
+        32,
+        147,
+        47
+       ],
+       "hpc": 3.033,
+       "pair": [
+        [
+         148,
+         148,
+         148
+        ],
+        [
+         255,
+         255,
+         255
+        ]
+       ],
+       "n_bg_colours": 1,
+       "verdict": "pass"
+      },
+      {
+       "ch": "h",
+       "box": [
+        151,
+        27,
+        166,
+        46
+       ],
+       "hpc": 3.033,
+       "pair": [
+        [
+         148,
+         148,
+         148
+        ],
+        [
+         255,
+         255,
+         255
+        ]
+       ],
+       "n_bg_colours": 1,
+       "verdict": "pass"
+      },
+      {
+       "ch": "u",
+       "box": [
+        161,
+        33,
+        178,
+        47
+       ],
+       "hpc": 3.033,
+       "pair": [
+        [
+         148,
+         148,
+         148
+        ],
+        [
+         255,
+         255,
+         255
+        ]
+       ],
+       "n_bg_colours": 1,
+       "verdict": "pass"
+      },
+      {
+       "ch": "m",
+       "box": [
+        173,
+        32,
+        197,
+        46
+       ],
+       "hpc": 3.033,
+       "pair": [
+        [
+         148,
+         148,
+         148
+        ],
+        [
+         255,
+         255,
+         255
+        ]
+       ],
+       "n_bg_colours": 1,
+       "verdict": "pass"
+      },
+      {
+       "ch": "a",
+       "box": [
+        192,
+        32,
+        208,
+        47
+       ],
+       "hpc": 3.033,
+       "pair": [
+        [
+         148,
+         148,
+         148
+        ],
+        [
+         255,
+         255,
+         255
+        ]
+       ],
+       "n_bg_colours": 1,
+       "verdict": "pass"
+      },
+      {
+       "ch": "n",
+       "box": [
+        203,
+        32,
+        218,
+        46
+       ],
+       "hpc": 3.033,
+       "pair": [
+        [
+         148,
+         148,
+         148
+        ],
+        [
+         255,
+         255,
+         255
+        ]
+       ],
+       "n_bg_colours": 1,
+       "verdict": "pass"
+      },
+      {
+       "ch": "l",
+       "box": [
+        222,
+        27,
+        232,
+        46
+       ],
+       "hpc": 3.033,
+       "pair": [
+        [
+         148,
+         148,
+         148
+        ],
+        [
+         255,
+         255,
+         255
+        ]
+       ],
+       "n_bg_colours": 1,
+       "verdict": "pass"
+      },
+      {
+       "ch": "a",
+       "box": [
+        227,
+        32,
+        243,
+        47
+       ],
+       "hpc": 3.033,
+       "pair": [
+        [
+         148,
+         148,
+         148
+        ],
+        [
+         255,
+         255,
+         255
+        ]
+       ],
+       "n_bg_colours": 1,
+       "verdict": "pass"
+      },
+      {
+       "ch": "n",
+       "box": [
+        238,
+        32,
+        255,
+        50
+       ],
+       "hpc": 3.033,
+       "pair": [
+        [
+         148,
+         148,
+         148
+        ],
+        [
+         255,
+         255,
+         255
+        ]
+       ],
+       "n_bg_colours": 1,
+       "verdict": "pass"
+      },
+      {
+       "ch": "g",
+       "box": [
+        250,
+        31,
+        267,
+        52
+       ],
+       "hpc": 3.033,
+       "pair": [
+        [
+         148,
+         148,
+         148
+        ],
+        [
+         255,
+         255,
+         255
+        ]
+       ],
+       "n_bg_colours": 1,
+       "verdict": "pass"
+      },
+      {
+       "ch": "u",
+       "box": [
+        262,
+        31,
+        279,
+        50
+       ],
+       "hpc": 3.033,
+       "pair": [
+        [
+         148,
+         148,
+         148
+        ],
+        [
+         255,
+         255,
+         255
+        ]
+       ],
+       "n_bg_colours": 1,
+       "verdict": "pass"
+      },
+      {
+       "ch": "a",
+       "box": [
+        274,
+        32,
+        290,
+        50
+       ],
+       "hpc": 3.033,
+       "pair": [
+        [
+         148,
+         148,
+         148
+        ],
+        [
+         255,
+         255,
+         255
+        ]
+       ],
+       "n_bg_colours": 1,
+       "verdict": "pass"
+      },
+      {
+       "ch": "g",
+       "box": [
+        285,
+        31,
+        302,
+        52
+       ],
+       "hpc": 3.033,
+       "pair": [
+        [
+         148,
+         148,
+         148
+        ],
+        [
+         255,
+         255,
+         255
+        ]
+       ],
+       "n_bg_colours": 1,
+       "verdict": "pass"
+      },
+      {
+       "ch": "e",
+       "box": [
+        297,
+        32,
+        311,
+        50
+       ],
+       "hpc": 3.033,
+       "pair": [
+        [
+         148,
+         148,
+         148
+        ],
+        [
+         255,
+         255,
+         255
+        ]
+       ],
+       "n_bg_colours": 1,
+       "verdict": "pass"
+      }
+     ]
+    }
+   ],
+   "page_flags": [],
+   "notes": [
+    "color-scheme: normal"
+   ],
+   "verdict": "passed",
+   "reasons": [],
+   "semantic_condition": [],
+   "n_targets": 24
+  },
+  {
+   "file": "/home/claude/wcag-lean/experiments/contrast2/holdout/13-large-23_99px.html",
+   "url": "file:///home/claude/wcag-lean/experiments/contrast2/holdout/13-large-23_99px.html",
+   "sc": "1.4.3",
+   "texts": [
+    {
+     "text": "Some text in a human language",
+     "parent": "p",
+     "applicable": true,
+     "color": "rgb(148, 148, 148)",
+     "fg_srgb": [
+      148.0,
+      148.0,
+      148.0
+     ],
+     "fg_alpha": 1.0,
+     "group_opacity": [],
+     "font_px": 23.99,
+     "font_weight": 400,
+     "large_scale": false,
+     "threshold": "4.5:1",
+     "visible": true,
+     "glyph_pixels_off_blend": 0.0,
+     "flags": [],
+     "semantic": [],
+     "verdict": "fail",
+     "worst_char": {
+      "ch": "S",
+      "hpc": 3.033,
+      "pair": [
+       [
+        148,
+        148,
+        148
+       ],
+       [
+        255,
+        255,
+        255
+       ]
+      ],
+      "verdict": "fail"
+     },
+     "chars": [
+      {
+       "ch": "S",
+       "box": [
+        8,
+        28,
+        24,
+        47
+       ],
+       "hpc": 3.033,
+       "pair": [
+        [
+         148,
+         148,
+         148
+        ],
+        [
+         255,
+         255,
+         255
+        ]
+       ],
+       "n_bg_colours": 1,
+       "verdict": "fail"
+      },
+      {
+       "ch": "o",
+       "box": [
+        21,
+        32,
+        36,
+        47
+       ],
+       "hpc": 3.033,
+       "pair": [
+        [
+         148,
+         148,
+         148
+        ],
+        [
+         255,
+         255,
+         255
+        ]
+       ],
+       "n_bg_colours": 1,
+       "verdict": "fail"
+      },
+      {
+       "ch": "m",
+       "box": [
+        31,
+        32,
+        54,
+        46
+       ],
+       "hpc": 3.033,
+       "pair": [
+        [
+         148,
+         148,
+         148
+        ],
+        [
+         255,
+         255,
+         255
+        ]
+       ],
+       "n_bg_colours": 1,
+       "verdict": "fail"
+      },
+      {
+       "ch": "e",
+       "box": [
+        49,
+        32,
+        63,
+        47
+       ],
+       "hpc": 3.033,
+       "pair": [
+        [
+         148,
+         148,
+         148
+        ],
+        [
+         255,
+         255,
+         255
+        ]
+       ],
+       "n_bg_colours": 1,
+       "verdict": "fail"
+      },
+      {
+       "ch": "t",
+       "box": [
+        67,
+        30,
+        78,
+        47
+       ],
+       "hpc": 3.033,
+       "pair": [
+        [
+         148,
+         148,
+         148
+        ],
+        [
+         255,
+         255,
+         255
+        ]
+       ],
+       "n_bg_colours": 1,
+       "verdict": "fail"
+      },
+      {
+       "ch": "e",
+       "box": [
+        73,
+        32,
+        88,
+        47
+       ],
+       "hpc": 3.033,
+       "pair": [
+        [
+         148,
+         148,
+         148
+        ],
+        [
+         255,
+         255,
+         255
+        ]
+       ],
+       "n_bg_colours": 1,
+       "verdict": "fail"
+      },
+      {
+       "ch": "x",
+       "box": [
+        83,
+        33,
+        100,
+        46
+       ],
+       "hpc": 3.033,
+       "pair": [
+        [
+         148,
+         148,
+         148
+        ],
+        [
+         255,
+         255,
+         255
+        ]
+       ],
+       "n_bg_colours": 1,
+       "verdict": "fail"
+      },
+      {
+       "ch": "t",
+       "box": [
+        95,
+        30,
+        106,
+        47
+       ],
+       "hpc": 3.033,
+       "pair": [
+        [
+         148,
+         148,
+         148
+        ],
+        [
+         255,
+         255,
+         255
+        ]
+       ],
+       "n_bg_colours": 1,
+       "verdict": "fail"
+      },
+      {
+       "ch": "i",
+       "box": [
+        110,
+        28,
+        120,
+        46
+       ],
+       "hpc": 3.033,
+       "pair": [
+        [
+         148,
+         148,
+         148
+        ],
+        [
+         255,
+         255,
+         255
+        ]
+       ],
+       "n_bg_colours": 1,
+       "verdict": "fail"
+      },
+      {
+       "ch": "n",
+       "box": [
+        115,
+        32,
+        130,
+        46
+       ],
+       "hpc": 3.033,
+       "pair": [
+        [
+         148,
+         148,
+         148
+        ],
+        [
+         255,
+         255,
+         255
+        ]
+       ],
+       "n_bg_colours": 1,
+       "verdict": "fail"
+      },
+      {
+       "ch": "a",
+       "box": [
+        135,
+        32,
+        147,
+        47
+       ],
+       "hpc": 3.033,
+       "pair": [
+        [
+         148,
+         148,
+         148
+        ],
+        [
+         255,
+         255,
+         255
+        ]
+       ],
+       "n_bg_colours": 1,
+       "verdict": "fail"
+      },
+      {
+       "ch": "h",
+       "box": [
+        151,
+        27,
+        166,
+        46
+       ],
+       "hpc": 3.033,
+       "pair": [
+        [
+         148,
+         148,
+         148
+        ],
+        [
+         255,
+         255,
+         255
+        ]
+       ],
+       "n_bg_colours": 1,
+       "verdict": "fail"
+      },
+      {
+       "ch": "u",
+       "box": [
+        161,
+        33,
+        178,
+        47
+       ],
+       "hpc": 3.033,
+       "pair": [
+        [
+         148,
+         148,
+         148
+        ],
+        [
+         255,
+         255,
+         255
+        ]
+       ],
+       "n_bg_colours": 1,
+       "verdict": "fail"
+      },
+      {
+       "ch": "m",
+       "box": [
+        173,
+        32,
+        197,
+        46
+       ],
+       "hpc": 3.033,
+       "pair": [
+        [
+         148,
+         148,
+         148
+        ],
+        [
+         255,
+         255,
+         255
+        ]
+       ],
+       "n_bg_colours": 1,
+       "verdict": "fail"
+      },
+      {
+       "ch": "a",
+       "box": [
+        192,
+        32,
+        208,
+        47
+       ],
+       "hpc": 3.033,
+       "pair": [
+        [
+         148,
+         148,
+         148
+        ],
+        [
+         255,
+         255,
+         255
+        ]
+       ],
+       "n_bg_colours": 1,
+       "verdict": "fail"
+      },
+      {
+       "ch": "n",
+       "box": [
+        203,
+        32,
+        218,
+        46
+       ],
+       "hpc": 3.033,
+       "pair": [
+        [
+         148,
+         148,
+         148
+        ],
+        [
+         255,
+         255,
+         255
+        ]
+       ],
+       "n_bg_colours": 1,
+       "verdict": "fail"
+      },
+      {
+       "ch": "l",
+       "box": [
+        222,
+        27,
+        232,
+        46
+       ],
+       "hpc": 3.033,
+       "pair": [
+        [
+         148,
+         148,
+         148
+        ],
+        [
+         255,
+         255,
+         255
+        ]
+       ],
+       "n_bg_colours": 1,
+       "verdict": "fail"
+      },
+      {
+       "ch": "a",
+       "box": [
+        227,
+        32,
+        243,
+        47
+       ],
+       "hpc": 3.033,
+       "pair": [
+        [
+         148,
+         148,
+         148
+        ],
+        [
+         255,
+         255,
+         255
+        ]
+       ],
+       "n_bg_colours": 1,
+       "verdict": "fail"
+      },
+      {
+       "ch": "n",
+       "box": [
+        238,
+        32,
+        255,
+        50
+       ],
+       "hpc": 3.033,
+       "pair": [
+        [
+         148,
+         148,
+         148
+        ],
+        [
+         255,
+         255,
+         255
+        ]
+       ],
+       "n_bg_colours": 1,
+       "verdict": "fail"
+      },
+      {
+       "ch": "g",
+       "box": [
+        250,
+        31,
+        267,
+        52
+       ],
+       "hpc": 3.033,
+       "pair": [
+        [
+         148,
+         148,
+         148
+        ],
+        [
+         255,
+         255,
+         255
+        ]
+       ],
+       "n_bg_colours": 1,
+       "verdict": "fail"
+      },
+      {
+       "ch": "u",
+       "box": [
+        262,
+        31,
+        279,
+        50
+       ],
+       "hpc": 3.033,
+       "pair": [
+        [
+         148,
+         148,
+         148
+        ],
+        [
+         255,
+         255,
+         255
+        ]
+       ],
+       "n_bg_colours": 1,
+       "verdict": "fail"
+      },
+      {
+       "ch": "a",
+       "box": [
+        274,
+        32,
+        290,
+        51
+       ],
+       "hpc": 3.033,
+       "pair": [
+        [
+         148,
+         148,
+         148
+        ],
+        [
+         255,
+         255,
+         255
+        ]
+       ],
+       "n_bg_colours": 1,
+       "verdict": "fail"
+      },
+      {
+       "ch": "g",
+       "box": [
+        285,
+        31,
+        302,
+        52
+       ],
+       "hpc": 3.033,
+       "pair": [
+        [
+         148,
+         148,
+         148
+        ],
+        [
+         255,
+         255,
+         255
+        ]
+       ],
+       "n_bg_colours": 1,
+       "verdict": "fail"
+      },
+      {
+       "ch": "e",
+       "box": [
+        297,
+        32,
+        310,
+        49
+       ],
+       "hpc": 3.033,
+       "pair": [
+        [
+         148,
+         148,
+         148
+        ],
+        [
+         255,
+         255,
+         255
+        ]
+       ],
+       "n_bg_colours": 1,
+       "verdict": "fail"
+      }
+     ]
+    }
+   ],
+   "page_flags": [],
+   "notes": [
+    "color-scheme: normal"
+   ],
+   "verdict": "failed",
+   "reasons": [],
+   "semantic_condition": [],
+   "n_targets": 24
+  },
+  {
+   "file": "/home/claude/wcag-lean/experiments/contrast2/holdout/14-lab.html",
+   "url": "file:///home/claude/wcag-lean/experiments/contrast2/holdout/14-lab.html",
+   "sc": "1.4.3",
+   "texts": [
+    {
+     "text": "Some text in a human language",
+     "parent": "p",
+     "applicable": true,
+     "color": "lab(40 0 0)",
+     "fg_srgb": [
+      94.232,
+      94.232,
+      94.232
+     ],
+     "fg_alpha": 1.0,
+     "group_opacity": [],
+     "font_px": 16,
+     "font_weight": 400,
+     "large_scale": false,
+     "threshold": "4.5:1",
+     "swatch": {
+      "painted": [
+       94,
+       94,
+       94
+      ],
+      "predicted": [
+       94,
+       94,
+       94
+      ]
+     },
+     "visible": true,
+     "glyph_pixels_off_blend": 0.0,
+     "flags": [],
+     "semantic": [],
+     "verdict": "pass",
+     "worst_char": {
+      "ch": "S",
+      "hpc": 6.484,
+      "pair": [
+       [
+        94,
+        94,
+        94
+       ],
+       [
+        255,
+        255,
+        255
+       ]
+      ],
+      "verdict": "pass"
+     },
+     "chars": [
+      {
+       "ch": "S",
+       "box": [
+        8,
+        18,
+        19,
+        32
+       ],
+       "hpc": 6.484,
+       "pair": [
+        [
+         94,
+         94,
+         94
+        ],
+        [
+         255,
+         255,
+         255
+        ]
+       ],
+       "n_bg_colours": 1,
+       "verdict": "pass"
+      },
+      {
+       "ch": "o",
+       "box": [
+        14,
+        18,
+        27,
+        32
+       ],
+       "hpc": 6.484,
+       "pair": [
+        [
+         94,
+         94,
+         94
+        ],
+        [
+         255,
+         255,
+         255
+        ]
+       ],
+       "n_bg_colours": 1,
+       "verdict": "pass"
+      },
+      {
+       "ch": "m",
+       "box": [
+        22,
+        21,
+        40,
+        31
+       ],
+       "hpc": 6.484,
+       "pair": [
+        [
+         94,
+         94,
+         94
+        ],
+        [
+         255,
+         255,
+         255
+        ]
+       ],
+       "n_bg_colours": 1,
+       "verdict": "pass"
+      },
+      {
+       "ch": "e",
+       "box": [
+        35,
+        21,
+        45,
+        32
+       ],
+       "hpc": 6.484,
+       "pair": [
+        [
+         94,
+         94,
+         94
+        ],
+        [
+         255,
+         255,
+         255
+        ]
+       ],
+       "n_bg_colours": 1,
+       "verdict": "pass"
+      },
+      {
+       "ch": "t",
+       "box": [
+        47,
+        20,
+        55,
+        32
+       ],
+       "hpc": 6.484,
+       "pair": [
+        [
+         94,
+         94,
+         94
+        ],
+        [
+         255,
+         255,
+         255
+        ]
+       ],
+       "n_bg_colours": 1,
+       "verdict": "pass"
+      },
+      {
+       "ch": "e",
+       "box": [
+        50,
+        21,
+        62,
+        32
+       ],
+       "hpc": 6.484,
+       "pair": [
+        [
+         94,
+         94,
+         94
+        ],
+        [
+         255,
+         255,
+         255
+        ]
+       ],
+       "n_bg_colours": 1,
+       "verdict": "pass"
+      },
+      {
+       "ch": "x",
+       "box": [
+        57,
+        21,
+        70,
+        32
+       ],
+       "hpc": 6.484,
+       "pair": [
+        [
+         94,
+         94,
+         94
+        ],
+        [
+         255,
+         255,
+         255
+        ]
+       ],
+       "n_bg_colours": 1,
+       "verdict": "pass"
+      },
+      {
+       "ch": "t",
+       "box": [
+        65,
+        20,
+        74,
+        32
+       ],
+       "hpc": 6.484,
+       "pair": [
+        [
+         94,
+         94,
+         94
+        ],
+        [
+         255,
+         255,
+         255
+        ]
+       ],
+       "n_bg_colours": 1,
+       "verdict": "pass"
+      },
+      {
+       "ch": "i",
+       "box": [
+        75,
+        18,
+        83,
+        31
+       ],
+       "hpc": 6.484,
+       "pair": [
+        [
+         94,
+         94,
+         94
+        ],
+        [
+         255,
+         255,
+         255
+        ]
+       ],
+       "n_bg_colours": 1,
+       "verdict": "pass"
+      },
+      {
+       "ch": "n",
+       "box": [
+        78,
+        18,
+        90,
+        31
+       ],
+       "hpc": 6.484,
+       "pair": [
+        [
+         94,
+         94,
+         94
+        ],
+        [
+         255,
+         255,
+         255
+        ]
+       ],
+       "n_bg_colours": 1,
+       "verdict": "pass"
+      },
+      {
+       "ch": "a",
+       "box": [
+        92,
+        21,
+        101,
+        32
+       ],
+       "hpc": 6.484,
+       "pair": [
+        [
+         94,
+         94,
+         94
+        ],
+        [
+         255,
+         255,
+         255
+        ]
+       ],
+       "n_bg_colours": 1,
+       "verdict": "pass"
+      },
+      {
+       "ch": "h",
+       "box": [
+        103,
+        18,
+        114,
+        31
+       ],
+       "hpc": 6.484,
+       "pair": [
+        [
+         94,
+         94,
+         94
+        ],
+        [
+         255,
+         255,
+         255
+        ]
+       ],
+       "n_bg_colours": 1,
+       "verdict": "pass"
+      },
+      {
+       "ch": "u",
+       "box": [
+        109,
+        21,
+        122,
+        32
+       ],
+       "hpc": 6.484,
+       "pair": [
+        [
+         94,
+         94,
+         94
+        ],
+        [
+         255,
+         255,
+         255
+        ]
+       ],
+       "n_bg_colours": 1,
+       "verdict": "pass"
+      },
+      {
+       "ch": "m",
+       "box": [
+        117,
+        21,
+        135,
+        31
+       ],
+       "hpc": 6.484,
+       "pair": [
+        [
+         94,
+         94,
+         94
+        ],
+        [
+         255,
+         255,
+         255
+        ]
+       ],
+       "n_bg_colours": 1,
+       "verdict": "pass"
+      },
+      {
+       "ch": "a",
+       "box": [
+        130,
+        21,
+        142,
+        32
+       ],
+       "hpc": 6.484,
+       "pair": [
+        [
+         94,
+         94,
+         94
+        ],
+        [
+         255,
+         255,
+         255
+        ]
+       ],
+       "n_bg_colours": 1,
+       "verdict": "pass"
+      },
+      {
+       "ch": "n",
+       "box": [
+        137,
+        21,
+        149,
+        31
+       ],
+       "hpc": 6.484,
+       "pair": [
+        [
+         94,
+         94,
+         94
+        ],
+        [
+         255,
+         255,
+         255
+        ]
+       ],
+       "n_bg_colours": 1,
+       "verdict": "pass"
+      },
+      {
+       "ch": "l",
+       "box": [
+        150,
+        18,
+        158,
+        31
+       ],
+       "hpc": 6.484,
+       "pair": [
+        [
+         94,
+         94,
+         94
+        ],
+        [
+         255,
+         255,
+         255
+        ]
+       ],
+       "n_bg_colours": 1,
+       "verdict": "pass"
+      },
+      {
+       "ch": "a",
+       "box": [
+        153,
+        18,
+        166,
+        32
+       ],
+       "hpc": 6.484,
+       "pair": [
+        [
+         94,
+         94,
+         94
+        ],
+        [
+         255,
+         255,
+         255
+        ]
+       ],
+       "n_bg_colours": 1,
+       "verdict": "pass"
+      },
+      {
+       "ch": "n",
+       "box": [
+        161,
+        21,
+        174,
+        35
+       ],
+       "hpc": 6.484,
+       "pair": [
+        [
+         94,
+         94,
+         94
+        ],
+        [
+         255,
+         255,
+         255
+        ]
+       ],
+       "n_bg_colours": 1,
+       "verdict": "pass"
+      },
+      {
+       "ch": "g",
+       "box": [
+        169,
+        20,
+        182,
+        35
+       ],
+       "hpc": 6.484,
+       "pair": [
+        [
+         94,
+         94,
+         94
+        ],
+        [
+         255,
+         255,
+         255
+        ]
+       ],
+       "n_bg_colours": 1,
+       "verdict": "pass"
+      },
+      {
+       "ch": "u",
+       "box": [
+        177,
+        20,
+        190,
+        34
+       ],
+       "hpc": 6.484,
+       "pair": [
+        [
+         94,
+         94,
+         94
+        ],
+        [
+         255,
+         255,
+         255
+        ]
+       ],
+       "n_bg_colours": 1,
+       "verdict": "pass"
+      },
+      {
+       "ch": "a",
+       "box": [
+        185,
+        21,
+        197,
+        35
+       ],
+       "hpc": 6.484,
+       "pair": [
+        [
+         94,
+         94,
+         94
+        ],
+        [
+         255,
+         255,
+         255
+        ]
+       ],
+       "n_bg_colours": 1,
+       "verdict": "pass"
+      },
+      {
+       "ch": "g",
+       "box": [
+        192,
+        20,
+        205,
+        35
+       ],
+       "hpc": 6.484,
+       "pair": [
+        [
+         94,
+         94,
+         94
+        ],
+        [
+         255,
+         255,
+         255
+        ]
+       ],
+       "n_bg_colours": 1,
+       "verdict": "pass"
+      },
+      {
+       "ch": "e",
+       "box": [
+        200,
+        20,
+        210,
+        34
+       ],
+       "hpc": 6.484,
+       "pair": [
+        [
+         94,
+         94,
+         94
+        ],
+        [
+         255,
+         255,
+         255
+        ]
+       ],
+       "n_bg_colours": 1,
+       "verdict": "pass"
+      }
+     ]
+    }
+   ],
+   "page_flags": [],
+   "notes": [
+    "color-scheme: normal"
+   ],
+   "verdict": "passed",
+   "reasons": [],
+   "semantic_condition": [],
+   "n_targets": 24
+  }
+ ]
+}
