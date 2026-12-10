@@ -873,14 +873,14 @@
       "percent": 26.1
      },
      "construction_candidate": {
-      "n": 96,
+      "n": 50,
       "of": 119,
-      "percent": 80.7
+      "percent": 42.0
      },
      "per_item_semantic_or_beyond": {
-      "n": 23,
+      "n": 69,
       "of": 119,
-      "percent": 19.3
+      "percent": 58.0
      }
     },
     "coarser_requirements_only": {
@@ -1205,14 +1205,14 @@
       "percent": 22.1
      },
      "construction_candidate": {
-      "n": 169,
+      "n": 83,
       "of": 208,
-      "percent": 81.2
+      "percent": 39.9
      },
      "per_item_semantic_or_beyond": {
-      "n": 39,
+      "n": 125,
       "of": 208,
-      "percent": 18.8
+      "percent": 60.1
      }
     },
     "coarser_requirements_only": {
@@ -1537,14 +1537,14 @@
       "percent": 20.4
      },
      "construction_candidate": {
-      "n": 230,
+      "n": 108,
       "of": 294,
-      "percent": 78.2
+      "percent": 36.7
      },
      "per_item_semantic_or_beyond": {
-      "n": 64,
+      "n": 186,
       "of": 294,
-      "percent": 21.8
+      "percent": 63.3
      }
     },
     "coarser_requirements_only": {

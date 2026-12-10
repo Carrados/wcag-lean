@@ -80,7 +80,7 @@ Claimed by axe-core's own rule tags (claims, at criterion level):
 |---|---|---|---|---|---|
 | baseline | 119 | 13.4% | 64.7% | 80.7% | 19.3% |
 | contested readings all taken | 119 | 13.4% | 63.0% | 76.5% | 23.5% |
-| only tree models count as deterministic | 119 | 13.4% | 26.1% | 80.7% | 19.3% |
+| only tree models count as deterministic | 119 | 13.4% | 26.1% | 42.0% | 58.0% |
 | coarser requirements only | 65 | 20.0% | 73.8% | 78.5% | 21.5% |
 | alternatives counted once | 111 | 14.4% | 62.2% | 79.3% | 20.7% |
 
@@ -142,7 +142,7 @@ Claimed by axe-core's own rule tags (claims, at criterion level):
 |---|---|---|---|---|---|
 | baseline | 208 | 12.0% | 63.5% | 81.2% | 18.8% |
 | contested readings all taken | 208 | 12.0% | 62.0% | 77.4% | 22.6% |
-| only tree models count as deterministic | 208 | 12.0% | 22.1% | 81.2% | 18.8% |
+| only tree models count as deterministic | 208 | 12.0% | 22.1% | 39.9% | 60.1% |
 | coarser requirements only | 103 | 21.4% | 77.7% | 81.6% | 18.4% |
 | alternatives counted once | 197 | 12.7% | 61.4% | 80.2% | 19.8% |
 
@@ -204,7 +204,7 @@ Claimed by axe-core's own rule tags (claims, at criterion level):
 |---|---|---|---|---|---|
 | baseline | 294 | 10.5% | 61.9% | 78.2% | 21.8% |
 | contested readings all taken | 294 | 10.5% | 61.2% | 75.5% | 24.5% |
-| only tree models count as deterministic | 294 | 10.5% | 20.4% | 78.2% | 21.8% |
+| only tree models count as deterministic | 294 | 10.5% | 20.4% | 36.7% | 63.3% |
 | coarser requirements only | 153 | 18.3% | 77.1% | 83.0% | 17.0% |
 | alternatives counted once | 277 | 11.2% | 59.6% | 76.9% | 23.1% |
 

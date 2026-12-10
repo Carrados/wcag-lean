@@ -14,6 +14,8 @@ Formalising WCAG in the Lean proof assistant is a first step. This repository as
 
 Started by Charli-Jo Tyrer, December 2026. Inspired by Lexifina's formalisation of the US tax code.
 
+**Review:** this project's results have been through an adversarial review. Every objection, what it found, and what changed are in [`ADVERSARIAL-REVIEW.md`](ADVERSARIAL-REVIEW.md). Version 1 is kept in `reports/history/`.
+
 **Status:** every proof compiles with no gaps. GitHub Actions re-extracts WCAG 2.2 and the W3C ACT Rules data, re-checks everything, regenerates every figure and rebuilds every proof on each push.
 
 ## Research principles
@@ -46,7 +48,11 @@ One side note: WCAG 2.2 removed 4.1.1 Parsing, which used to forbid duplicate id
 
 About SC 2.1.2 No Keyboard Trap (`Wcag/Keyboard.lean`):
 - Two certificate checkers, each proved sound: one establishes "no trap", the other establishes "trap".
-- **A gap in the criterion.** A page can satisfy 2.1.2 as written while two components pass focus back and forth forever, so the rest of the page can never be reached. (`cyclePage_satisfies_2_1_2`, `cyclePage_z_unreachable`)
+- 2.1.2 *on its own* does not guarantee escape: two components can pass focus back and forth forever (`cyclePage_satisfies_2_1_2`). That page fails 2.1.1 (`cyclePage_fails_2_1_1`), so WCAG as a whole catches it. *Version 1 overstated this as a gap in the criterion; see the review.*
+- **An open question about WCAG.** A page can pass 2.1.1 and 2.1.2 in the model, yet once focus leaves the first component it never returns (`oneWay_no_return`). Whether that's a trap depends on the word "component" in 2.1.2, which WCAG doesn't define. Read two components as one, and the page fails (`oneWay_coarse_traps`).
+
+About the fidelity of the name model (`Wcag/Model.lean`):
+- The version 1 name check accepts a blank name and a made-up role (`namesAndRoles_accepts_blank`, `namesAndRoles_accepts_bogus_role`). The strengthened check rejects both, and still composes (`namesAndRolesStrict_compose`).
 
 About the measurement (`Wcag/Obligations.lean`): the headline counts below match the obligation table.
 
@@ -64,44 +70,49 @@ About the measurement (`Wcag/Obligations.lean`): the headline counts below match
 
 ### Unknown
 
-- Whether the other 262 obligations compose. Composition has been investigated for four so far: 1.1.1 alternatives, 4.1.2 names and roles, 4.1.2 hidden focusable content, and 3.1.2 language of parts.
+- Whether the decomposition into obligations is complete. It's checked, not proved; see the review.
+- Whether the other 204 Level A and AA obligations compose. Composition has been investigated for four so far: 1.1.1 alternatives, 4.1.2 names and roles, 4.1.2 hidden focusable content, and 3.1.2 language of parts.
+- Whether the "component" in 2.1.2 means each widget or a group of them.
 - Whether "no trap per component" can be strengthened into a checkable page-level property that composes.
 - How far semantic obligations can be established once per component or pattern and then carried forward.
 
 ## Measurement: how verifiable is WCAG 2.2?
 
-Each criterion is broken down into its **verification obligations** (`obligations/obligations.yaml`): requirements, plus the conditions that decide whether the criterion or an exception applies. Deciding scope is verification work too, so it's counted, not hidden. Every obligation quotes the normative words it comes from, and the script fails if a quote doesn't match the WCAG 2.2 source.
+Each criterion is broken down into its **verification obligations** (`obligations/obligations.yaml`): requirements, plus the conditions that decide whether the criterion, a case, or an exception applies. Each criterion also has a **logic formula** (`obligations/logic.yaml`) saying how its obligations combine. Every obligation quotes the normative words it comes from. `extract/measure.py` checks quotations, formulas, polarity, exception and alternative keywords, ACT rule mappings and Lean names, and fails on any defect. `tests/adversarial.py` introduces 20 deliberate defects to show what the checks catch and what they miss.
 
-`extract/measure.py` turns that into figures, and the full report is in [`reports/measurement.md`](reports/measurement.md). These are the Level A and AA figures (184 obligations across 55 criteria):
+The full report is in [`reports/measurement.md`](reports/measurement.md). These are the Level A and AA figures (version 2: 208 obligations across 55 criteria):
 
 | | Obligations | Criteria |
 |---|---|---|
-| **1. Current automated testing** (W3C ACT data) | | |
-| Some failures can be detected | 25 of 184 (13.6%) | at least one obligation: 19 of 55 |
-| Being met can be established | 3 of 184 (1.6%) | every obligation: 0 of 55 |
-| **2. Theoretical formal verification** | | |
-| Deterministic, given a sufficient model | 110 of 184 (59.8%) | every obligation: 11 of 55 |
-| Formalised in Lean today | 4 of 184 | |
+| **1. Automated testing** | | |
+| ACT-evidenced: some failures detected | 25 of 208 (12.0%) | at least one obligation: 19 of 55 |
+| ACT-evidenced: being met established | 3 of 208 (1.4%) | |
+| axe-core claims a rule (claims, not evidence) | | 22 of 55 |
+| **2. Formal verification** | | |
+| Classified deterministic, given a sufficient model | 132 of 208 (63.5%) | every obligation: 11 of 55 |
+| Lean: fully specified | 0 of 208 | |
+| Lean: a narrowed part specified | 6 of 208 | |
 | **3. Accessibility by construction** | | |
-| Upper bound: deterministic, or decidable once per component | 145 of 184 (78.8%) | |
-| Composition proved, under a stated construction rule | 4 of 184 | |
-| **4. Evidence called for** | | |
-| Semantic, once per component | 35 of 184 | |
-| Semantic, per authored item | 39 of 184 | |
-| Empirical or experiential | 0 of 184 | |
+| Hypothesis, not a bound: construction candidates | 169 of 208 (81.2%) | |
+| Composition proved, under a stated construction rule | 4 of 208 | |
+| **4. Evidence called for, by classification** | | |
+| Semantic, once per component | 37 of 208 | |
+| Semantic, per authored item | 39 of 208 | |
+| Empirical or experiential | 0 of 208 | |
 
 How to read this:
 
-- **Detection is not establishment.** An automated rule that finds a failure shows the criterion isn't met. When it passes, ACT almost always says only "further testing needed". Of the 266 obligations at all levels, automated tools can establish 3, and all 3 are *semantic* (whether a title is descriptive, and whether a declared language is right). That last point already shows semantic doesn't mean human.
-- **The gap between 13.6% and 59.8% is tooling, not theory.** It's the deterministic obligations nobody has automated yet. Behaviour is the biggest gap: 48 obligations, automated detection for 4.
-- **Under this reading, no Level A or AA obligation calls for empirical or experiential evidence.** WCAG writes its criteria as testable statements. That's a claim about WCAG's text, not about accessibility in general, which is wider than WCAG.
-- The figures depend on how the text is split into obligations. That's why criterion counts are given alongside them.
+- **Detection is not establishment.** When an automated rule fails, the criterion isn't met. When it passes, ACT almost always says only "further testing needed". By ACT's data, automated tools can establish 3 of the 294 obligations at all levels, and all 3 are *semantic*: whether a title is descriptive, and whether a declared language is right. Semantic doesn't mean human.
+- **ACT-evidenced isn't the same as tool capability.** Tools have rules with no ACT counterpart, and consistency on test cases isn't accuracy on real pages. What tools actually catch on real pages isn't measured here.
+- **The deterministic share rests on one assumption above all.** Disputed readings of individual obligations move it about 2 points (61.1% to 64.4% across all 131,072 combinations). Splitting the text more coarsely moves it about 14 points. But if faithful models of rendering and behaviour can't be built, it falls from 63.5% to 22.1%. Testing that assumption is the next most important piece of work.
+- **Under this reading, no Level A or AA obligation calls for empirical or experiential evidence.** That's a claim about WCAG's text, not about accessibility in general.
 
 ## Files
 
 - `extract/`: the pipeline. `extract.py` reads WCAG; `check_wiring.py` checks its links; `gen_lean.py` writes `Wcag/Data.lean`; `measure.py` writes the measurement and `Wcag/Obligations.lean`.
-- `obligations/`: the obligation decomposition, and the pinned ACT Rules commit.
-- `reports/`: generated figures.
+- `obligations/`: the obligation decomposition, the logic formulas, and the pinned ACT Rules and axe-core commits.
+- `tests/`: adversarial regression tests for the pipeline.
+- `reports/`: generated figures, adversarial test results, and `history/` (earlier versions).
 - `Wcag/`: Lean. `Checks` (the text), `Kinds` (glossary terms by verification mode), `Criteria` (criteria by mode), `Model` (page model), `Compose` (composition), `Keyboard` (2.1.2), `Obligations` (measurement).
 
 ## Run it
@@ -109,15 +120,19 @@ How to read this:
 ```
 git clone --depth 1 --branch WCAG22-20241212 https://github.com/w3c/wcag.git ../wcag-src
 git init ../act-src && git -C ../act-src fetch --depth 1 https://github.com/w3c/wcag-act-rules.git $(cat obligations/act-commit.txt) && git -C ../act-src checkout FETCH_HEAD
+git init ../axe-src && git -C ../axe-src fetch --depth 1 https://github.com/dequelabs/axe-core.git $(cat obligations/axe-core-commit.txt) && git -C ../axe-src checkout FETCH_HEAD
 pip install beautifulsoup4 lxml pyyaml
 python3 -I extract/extract.py ../wcag-src data
 python3 -I extract/check_wiring.py data/wcag22.json
 python3 -I extract/gen_lean.py data/wcag22.json Wcag/Data.lean
-python3 -I extract/measure.py data/wcag22.json obligations/obligations.yaml ../act-src reports
+python3 -I extract/measure.py data/wcag22.json obligations ../act-src ../axe-src reports
+python3 -I tests/adversarial.py data/wcag22.json ../act-src ../axe-src
 lake build
 ```
 
 ## Next
+
+- Test the rendering and behaviour assumption: build a rendering model for one criterion (contrast or target size) and validate it against real browser output.
 
 - Test whether the remaining obligations compose, starting with the deterministic tree obligations. Look for counterexamples first.
 - Validate the page model against the W3C ACT test cases.
