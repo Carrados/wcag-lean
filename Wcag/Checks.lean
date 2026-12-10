@@ -60,12 +60,17 @@ WCAG 2.2, "Numbering in WCAG 2.2": new success criteria "have been appended
 to the end of the set of success criteria within their guideline". We check
 the promise for 2.1 additions too. -/
 
-/-- Within a guideline, criteria never step back to an older WCAG version. -/
-def appendOnly : List SCInfo → Bool
-  | x :: tl@(y :: _) =>
+/-- Walks the list remembering the previous criterion. Within a guideline,
+criteria never step back to an older WCAG version. -/
+def appendOnlyFrom : SCInfo → List SCInfo → Bool
+  | _, [] => true
+  | x, y :: rest =>
       (if x.principle = y.principle ∧ x.guideline = y.guideline then
-        decide (x.since ≤ y.since) else true) && appendOnly tl
-  | _ => true
+        decide (x.since ≤ y.since) else true) && appendOnlyFrom y rest
+
+def appendOnly : List SCInfo → Bool
+  | [] => true
+  | x :: rest => appendOnlyFrom x rest
 
 theorem numbering_promise_kept : appendOnly criteria = true := by
   decide +kernel
