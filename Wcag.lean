@@ -6,3 +6,4 @@ import Wcag.Compose
 import Wcag.Criteria
 import Wcag.Keyboard
 import Wcag.Obligations
+import Wcag.Contrast
