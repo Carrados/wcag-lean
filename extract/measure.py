@@ -206,7 +206,7 @@ for scope, levels in SCOPES.items():
             sum(r["mode"] in DET | {"sem-component"} for r in rs), D),
         "establishable_before_use_incl_per_item_authoring": frac(
             sum(r["mode"] not in {"empirical", "experiential"} for r in rs), D),
-        "composition_proved_in_lean": frac(sum(bool(r["composes_proved"]) for r in rs), D),
+        "composition_proved_under_a_stated_condition": frac(sum(bool(r["composes_proved"]) for r in rs), D),
         "naive_composition_refuted_in_lean": frac(sum(bool(r["composes_counterexample"]) for r in rs), D),
         "composition_unknown": frac(sum(not r["composes_proved"] and not r["composes_counterexample"]
                                         for r in rs), D),
@@ -287,7 +287,7 @@ for scope, m in measures.items():
     w("### 3. Accessibility by construction\n")
     w(f"- Upper bound, deterministic or decidable once per component: {pct(c['upper_bound_deterministic_or_once_per_component'])}")
     w(f"- Establishable before use, including per-item authoring: {pct(c['establishable_before_use_incl_per_item_authoring'])}")
-    w(f"- Composition proved in Lean: {pct(c['composition_proved_in_lean'])}")
+    w(f"- Composition proved in Lean, under a stated construction rule: {pct(c['composition_proved_under_a_stated_condition'])}")
     w(f"- Naive composition refuted in Lean: {pct(c['naive_composition_refuted_in_lean'])}")
     w(f"- Composition unknown: {pct(c['composition_unknown'])}\n")
     w("### 4. Evidence each obligation calls for\n")
@@ -300,12 +300,12 @@ for t, n in tools.items():
     w(f"- {t}: {n}")
 w("")
 w("## Every obligation\n")
-w("| Obligation | Level | Kind | Mode | Automated detection | Lean | Source words |")
-w("|---|---|---|---|---|---|---|")
+w("| Obligation | Level | Kind | Mode | Automated detection | Lean | Composes when | Source words |")
+w("|---|---|---|---|---|---|---|---|")
 for r in rows:
     det = "establishes" if r["auto_establish_any"] else ("detects" if r["auto_detect_any"] else "")
     w(f"| {r['id']} | {r['level']} | {r['kind']} | {r['mode']} | {det} | "
-      f"{', '.join(r['lean'])} | {r['span']} |")
+      f"{', '.join(r['lean'])} | {r['composes_condition']} | {r['span']} |")
 (OUT / "measurement.md").write_text("\n".join(L) + "\n")
 
 # ---- Lean ---------------------------------------------------------------------
@@ -341,7 +341,7 @@ ln += [
     f"    count (·.autoEstablish) = {m['1_current_automated']['establishes_satisfaction_incl_proposed_rules']['n']} ∧",
     f"    count (·.mode.isDeterministic) = {m['2_formal_verification']['deterministic_given_a_model']['n']} ∧",
     f"    count (·.formalised) = {m['2_formal_verification']['formalised_in_lean_today']['n']} ∧",
-    f"    count (·.composesProved) = {m['3_by_construction']['composition_proved_in_lean']['n']} := by",
+    f"    count (·.composesProved) = {m['3_by_construction']['composition_proved_under_a_stated_condition']['n']} := by",
     "  decide +kernel", "",
     "/-- Automated establishment implies automated detection, as the definitions require. -/",
     "theorem establish_implies_detect : ∀ o ∈ all, o.autoEstablish = true → o.autoDetect = true := by",

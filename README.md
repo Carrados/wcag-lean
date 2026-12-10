@@ -35,6 +35,15 @@ About composition, in the page model (`Wcag/Model.lean`):
 - **Counterexample.** Two parts that each pass 4.1.2 (names and roles) combine into a page that fails. A duplicate `id` steals an `aria-labelledby` target, and a form field loses its name. (`composition_can_fail`)
 - **Condition.** Passing parts combine into a passing page provided no id the added part relies on also identifies something in the existing page. (`namesAndRoles_compose`)
 
+About composition in general (`Wcag/Compose.lean`). Parts can be combined in three ways, and each was attacked before anything was proved:
+- **Appending.** Checks that look only at the node itself compose with no condition. Checks that look up other nodes by id compose provided ids don't collide, and only if they're *stable*, meaning a pass survives more ids becoming findable. That's proved once, for every stable check (`compose`). The name checks for 4.1.2 and 1.1.1 are proved stable. A check that needs something *not* to exist is not stable, and isn't covered.
+- **Wrapping.** A passing button fails once it's wrapped in an `aria-hidden` container (`wrapping_can_fail`). Wrapping is safe *exactly* when the wrapped content has nothing focusable (`wrap_safe_iff`).
+- **Embedding.** A French fragment that passes on its own page is read as English once embedded in an English page (`embedding_can_fail`). It stays correct if every text node in it declares its own language (`embed_preserves`).
+
+So far, every composition result is conditional, and the conditions are construction rules: don't reuse ids across parts; don't hide focusable content; components declare their own language. Construction rules like these are what accessibility by construction would be made of.
+
+One side note: WCAG 2.2 removed 4.1.1 Parsing, which used to forbid duplicate ids. The first counterexample shows duplicate ids can still break 4.1.2 once parts are combined.
+
 About SC 2.1.2 No Keyboard Trap (`Wcag/Keyboard.lean`):
 - Two certificate checkers, each proved sound: one establishes "no trap", the other establishes "trap".
 - **A gap in the criterion.** A page can satisfy 2.1.2 as written while two components pass focus back and forth forever, so the rest of the page can never be reached. (`cyclePage_satisfies_2_1_2`, `cyclePage_z_unreachable`)
@@ -55,7 +64,7 @@ About the measurement (`Wcag/Obligations.lean`): the headline counts below match
 
 ### Unknown
 
-- Whether the other 265 obligations compose. Composition has been investigated for one so far.
+- Whether the other 262 obligations compose. Composition has been investigated for four so far: 1.1.1 alternatives, 4.1.2 names and roles, 4.1.2 hidden focusable content, and 3.1.2 language of parts.
 - Whether "no trap per component" can be strengthened into a checkable page-level property that composes.
 - How far semantic obligations can be established once per component or pattern and then carried forward.
 
@@ -75,7 +84,7 @@ Each criterion is broken down into its **verification obligations** (`obligation
 | Formalised in Lean today | 4 of 184 | |
 | **3. Accessibility by construction** | | |
 | Upper bound: deterministic, or decidable once per component | 145 of 184 (78.8%) | |
-| Composition proved | 1 of 184 | |
+| Composition proved, under a stated construction rule | 4 of 184 | |
 | **4. Evidence called for** | | |
 | Semantic, once per component | 35 of 184 | |
 | Semantic, per authored item | 39 of 184 | |
@@ -93,7 +102,7 @@ How to read this:
 - `extract/`: the pipeline. `extract.py` reads WCAG; `check_wiring.py` checks its links; `gen_lean.py` writes `Wcag/Data.lean`; `measure.py` writes the measurement and `Wcag/Obligations.lean`.
 - `obligations/`: the obligation decomposition, and the pinned ACT Rules commit.
 - `reports/`: generated figures.
-- `Wcag/`: Lean. `Checks` (the text), `Kinds` (glossary terms by verification mode), `Criteria` (criteria by mode), `Model` (page model and composition), `Keyboard` (2.1.2), `Obligations` (measurement).
+- `Wcag/`: Lean. `Checks` (the text), `Kinds` (glossary terms by verification mode), `Criteria` (criteria by mode), `Model` (page model), `Compose` (composition), `Keyboard` (2.1.2), `Obligations` (measurement).
 
 ## Run it
 

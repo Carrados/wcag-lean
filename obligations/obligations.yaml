@@ -36,7 +36,7 @@
 - sc: 1.1.1
   obligations:
   - {id: a, kind: app, mode: det-tree, span: "all non-text content that is presented to the user"}
-  - {id: b, kind: req, mode: det-tree, span: "has a text alternative", act: [23a2a8, 8fc3b6, 7d6734, 59796f], lean: [textAlternativesPresent]}
+  - {id: b, kind: req, mode: det-tree, span: "has a text alternative", act: [23a2a8, 8fc3b6, 7d6734, 59796f], lean: [textAlternativesPresent], composes: {proved: [textAlternatives_compose], counterexample: [textAlternatives_can_fail], condition: "appending: no id the added part relies on identifies anything in the existing page"}}
   - {id: c, kind: req, mode: sem-instance, span: "serves the equivalent purpose", act: [qt1vmo]}
   - {id: d, kind: exc, mode: det-tree, span: "if non-text content is a control or accepts user input"}
   - {id: e, kind: req, mode: sem-instance, span: "it has a name that describes its purpose"}
@@ -435,7 +435,7 @@
 
 - sc: 3.1.2
   obligations:
-  - {id: a, kind: req, mode: det-tree, span: "the human language of each passage or phrase in the content can be programmatically determined", act: [de46e4]}
+  - {id: a, kind: req, mode: det-tree, span: "the human language of each passage or phrase in the content can be programmatically determined", act: [de46e4], lean: [langsCorrect], composes: {proved: [embed_preserves], counterexample: [embedding_can_fail], condition: "embedding: every text node in the fragment declares its own language"}}
   - {id: b, kind: req, mode: sem-instance, span: "the human language of each passage or phrase", act: [off6ek], note: "finding passages in another language, and that the declared language is right"}
   - {id: c, kind: exc, mode: sem-instance, span: "except for proper names, technical terms, words of indeterminate language"}
 
@@ -547,8 +547,8 @@
 - sc: 4.1.2
   obligations:
   - {id: a, kind: app, mode: det-tree, span: "for all user interface components", note: "as the tree exposes them; controls it fails to expose need the rendering"}
-  - {id: b, kind: req, mode: det-tree, span: "the name and role can be programmatically determined", act: [97a4e1, e086e5, c487ae, m6b1q3, 2t702h, cae760, 59796f, 4b1c6c], lean: [namesAndRoles], composes: {proved: [namesAndRoles_compose], counterexample: [composition_can_fail], condition: "no id the added part relies on identifies anything in the existing page"}}
-  - {id: c, kind: req, mode: det-tree, span: "states, properties, and values that can be set by the user can be programmatically set", act: [6cfa84, 307n5z]}
+  - {id: b, kind: req, mode: det-tree, span: "the name and role can be programmatically determined", act: [97a4e1, e086e5, c487ae, m6b1q3, 2t702h, cae760, 59796f, 4b1c6c], lean: [namesAndRoles], composes: {proved: [namesAndRoles_compose, compose], counterexample: [composition_can_fail], condition: "appending: no id the added part relies on identifies anything in the existing page"}}
+  - {id: c, kind: req, mode: det-tree, span: "states, properties, and values that can be set by the user can be programmatically set", act: [6cfa84, 307n5z], lean: [focusableNotHidden], composes: {proved: [wrap_safe_iff], counterexample: [wrapping_can_fail], condition: "wrapping in aria-hidden: safe exactly when the wrapped content has nothing focusable"}}
   - {id: d, kind: req, mode: det-behaviour, span: "notification of changes to these items is available to user agents"}
 
 - sc: 4.1.3

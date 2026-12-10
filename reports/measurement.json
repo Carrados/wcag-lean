@@ -108,9 +108,9 @@
      "percent": 22.6
     },
     "formalised_in_lean_today": {
-     "n": 4,
+     "n": 5,
      "of": 105,
-     "percent": 3.8
+     "percent": 4.8
     }
    },
    "3_by_construction": {
@@ -124,20 +124,20 @@
      "of": 105,
      "percent": 100.0
     },
-    "composition_proved_in_lean": {
-     "n": 1,
+    "composition_proved_under_a_stated_condition": {
+     "n": 3,
      "of": 105,
-     "percent": 1.0
+     "percent": 2.9
     },
     "naive_composition_refuted_in_lean": {
-     "n": 1,
+     "n": 3,
      "of": 105,
-     "percent": 1.0
+     "percent": 2.9
     },
     "composition_unknown": {
-     "n": 104,
+     "n": 102,
      "of": 105,
-     "percent": 99.0
+     "percent": 97.1
     }
    },
    "4_evidence_required": {
@@ -289,9 +289,9 @@
      "percent": 20.0
     },
     "formalised_in_lean_today": {
-     "n": 4,
+     "n": 6,
      "of": 184,
-     "percent": 2.2
+     "percent": 3.3
     }
    },
    "3_by_construction": {
@@ -305,20 +305,20 @@
      "of": 184,
      "percent": 100.0
     },
-    "composition_proved_in_lean": {
-     "n": 1,
+    "composition_proved_under_a_stated_condition": {
+     "n": 4,
      "of": 184,
-     "percent": 0.5
+     "percent": 2.2
     },
     "naive_composition_refuted_in_lean": {
-     "n": 1,
+     "n": 4,
      "of": 184,
-     "percent": 0.5
+     "percent": 2.2
     },
     "composition_unknown": {
-     "n": 183,
+     "n": 180,
      "of": 184,
-     "percent": 99.5
+     "percent": 97.8
     }
    },
    "4_evidence_required": {
@@ -470,9 +470,9 @@
      "percent": 19.8
     },
     "formalised_in_lean_today": {
-     "n": 4,
+     "n": 6,
      "of": 266,
-     "percent": 1.5
+     "percent": 2.3
     }
    },
    "3_by_construction": {
@@ -486,20 +486,20 @@
      "of": 266,
      "percent": 99.2
     },
-    "composition_proved_in_lean": {
-     "n": 1,
+    "composition_proved_under_a_stated_condition": {
+     "n": 4,
      "of": 266,
-     "percent": 0.4
+     "percent": 1.5
     },
     "naive_composition_refuted_in_lean": {
-     "n": 1,
+     "n": 4,
      "of": 266,
-     "percent": 0.4
+     "percent": 1.5
     },
     "composition_unknown": {
-     "n": 265,
+     "n": 262,
      "of": 266,
-     "percent": 99.6
+     "percent": 98.5
     }
    },
    "4_evidence_required": {
@@ -642,9 +642,13 @@
    "lean": [
     "textAlternativesPresent"
    ],
-   "composes_proved": [],
-   "composes_counterexample": [],
-   "composes_condition": "",
+   "composes_proved": [
+    "textAlternatives_compose"
+   ],
+   "composes_counterexample": [
+    "textAlternatives_can_fail"
+   ],
+   "composes_condition": "appending: no id the added part relies on identifies anything in the existing page",
    "gap": []
   },
   {
@@ -5241,10 +5245,16 @@
     "usablenet-aqa-auto",
     "webmate-accessibility-workbench"
    ],
-   "lean": [],
-   "composes_proved": [],
-   "composes_counterexample": [],
-   "composes_condition": "",
+   "lean": [
+    "langsCorrect"
+   ],
+   "composes_proved": [
+    "embed_preserves"
+   ],
+   "composes_counterexample": [
+    "embedding_can_fail"
+   ],
+   "composes_condition": "embedding: every text node in the fragment declares its own language",
    "gap": []
   },
   {
@@ -6371,12 +6381,13 @@
     "namesAndRoles"
    ],
    "composes_proved": [
-    "namesAndRoles_compose"
+    "namesAndRoles_compose",
+    "compose"
    ],
    "composes_counterexample": [
     "composition_can_fail"
    ],
-   "composes_condition": "no id the added part relies on identifies anything in the existing page",
+   "composes_condition": "appending: no id the added part relies on identifies anything in the existing page",
    "gap": []
   },
   {
@@ -6406,10 +6417,16 @@
     "usablenet-aqa-auto",
     "webmate-accessibility-workbench"
    ],
-   "lean": [],
-   "composes_proved": [],
-   "composes_counterexample": [],
-   "composes_condition": "",
+   "lean": [
+    "focusableNotHidden"
+   ],
+   "composes_proved": [
+    "wrap_safe_iff"
+   ],
+   "composes_counterexample": [
+    "wrapping_can_fail"
+   ],
+   "composes_condition": "wrapping in aria-hidden: safe exactly when the wrapped content has nothing focusable",
    "gap": []
   },
   {

@@ -28,7 +28,7 @@ structure Obligation where
 
 def all : List Obligation := [
   ⟨"1.1.1a", .A, .detTree, false, false, false, false⟩,
-  ⟨"1.1.1b", .A, .detTree, true, false, true, false⟩,
+  ⟨"1.1.1b", .A, .detTree, true, false, true, true⟩,
   ⟨"1.1.1c", .A, .semInstance, false, false, false, false⟩,
   ⟨"1.1.1d", .A, .detTree, false, false, false, false⟩,
   ⟨"1.1.1e", .A, .semInstance, false, false, false, false⟩,
@@ -235,7 +235,7 @@ def all : List Obligation := [
   ⟨"2.5.8e", .AA, .semInstance, false, false, false, false⟩,
   ⟨"3.1.1a", .A, .detTree, true, false, false, false⟩,
   ⟨"3.1.1b", .A, .semInstance, true, true, false, false⟩,
-  ⟨"3.1.2a", .AA, .detTree, true, false, false, false⟩,
+  ⟨"3.1.2a", .AA, .detTree, true, false, true, true⟩,
   ⟨"3.1.2b", .AA, .semInstance, true, true, false, false⟩,
   ⟨"3.1.2c", .AA, .semInstance, false, false, false, false⟩,
   ⟨"3.1.3a", .AAA, .semInstance, false, false, false, false⟩,
@@ -288,7 +288,7 @@ def all : List Obligation := [
   ⟨"3.3.9c", .AAA, .detBehaviour, false, false, false, false⟩,
   ⟨"4.1.2a", .A, .detTree, false, false, false, false⟩,
   ⟨"4.1.2b", .A, .detTree, true, false, true, true⟩,
-  ⟨"4.1.2c", .A, .detTree, true, false, false, false⟩,
+  ⟨"4.1.2c", .A, .detTree, true, false, true, true⟩,
   ⟨"4.1.2d", .A, .detBehaviour, false, false, false, false⟩,
   ⟨"4.1.3a", .AA, .semComponent, false, false, false, false⟩,
   ⟨"4.1.3b", .AA, .detTree, false, false, false, false⟩,
@@ -304,8 +304,8 @@ theorem headline_counts :
     count (·.autoDetect) = 31 ∧
     count (·.autoEstablish) = 3 ∧
     count (·.mode.isDeterministic) = 156 ∧
-    count (·.formalised) = 4 ∧
-    count (·.composesProved) = 1 := by
+    count (·.formalised) = 6 ∧
+    count (·.composesProved) = 4 := by
   decide +kernel
 
 /-- Automated establishment implies automated detection, as the definitions require. -/
