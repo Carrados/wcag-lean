@@ -6,7 +6,7 @@ Lexifina did this for the US tax code (Title 26). This project starts the same w
 
 Started by Charli-Jo Tyrer, December 2026.
 
-**Status:** the Lean proofs are written but haven't been compiled yet. The first build runs in this repo's GitHub Actions, and this line will change once it passes.
+**Status:** every theorem compiles with no gaps. GitHub Actions re-extracts WCAG 2.2, re-checks it and rebuilds the proofs on every push.
 
 ## Source
 
