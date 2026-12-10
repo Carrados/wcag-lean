@@ -45,28 +45,28 @@
  },
  "measures": {
   "A": {
-   "obligations": 105,
+   "obligations": 114,
    "criteria": 31,
    "1_current_automated": {
     "detects_failures_approved_rules": {
      "n": 10,
-     "of": 105,
-     "percent": 9.5
+     "of": 114,
+     "percent": 8.8
     },
     "detects_failures_incl_proposed_rules": {
      "n": 16,
-     "of": 105,
-     "percent": 15.2
+     "of": 114,
+     "percent": 14.0
     },
     "establishes_satisfaction_approved_rules": {
      "n": 1,
-     "of": 105,
-     "percent": 1.0
+     "of": 114,
+     "percent": 0.9
     },
     "establishes_satisfaction_incl_proposed_rules": {
      "n": 2,
-     "of": 105,
-     "percent": 1.9
+     "of": 114,
+     "percent": 1.8
     },
     "criteria_with_any_obligation_detectable": {
      "n": 11,
@@ -81,25 +81,25 @@
    },
    "2_formal_verification": {
     "deterministic_given_a_model": {
-     "n": 65,
-     "of": 105,
-     "percent": 61.9
+     "n": 72,
+     "of": 114,
+     "percent": 63.2
     },
     "by_model": {
      "det-behaviour": {
-      "n": 34,
-      "of": 105,
-      "percent": 32.4
+      "n": 39,
+      "of": 114,
+      "percent": 34.2
      },
      "det-render": {
       "n": 5,
-      "of": 105,
-      "percent": 4.8
+      "of": 114,
+      "percent": 4.4
      },
      "det-tree": {
-      "n": 26,
-      "of": 105,
-      "percent": 24.8
+      "n": 28,
+      "of": 114,
+      "percent": 24.6
      }
     },
     "criteria_deterministic_in_every_obligation": {
@@ -109,94 +109,94 @@
     },
     "formalised_in_lean_today": {
      "n": 5,
-     "of": 105,
-     "percent": 4.8
+     "of": 114,
+     "percent": 4.4
     }
    },
    "3_by_construction": {
     "upper_bound_deterministic_or_once_per_component": {
-     "n": 82,
-     "of": 105,
-     "percent": 78.1
+     "n": 91,
+     "of": 114,
+     "percent": 79.8
     },
     "establishable_before_use_incl_per_item_authoring": {
-     "n": 105,
-     "of": 105,
+     "n": 114,
+     "of": 114,
      "percent": 100.0
     },
     "composition_proved_under_a_stated_condition": {
      "n": 3,
-     "of": 105,
-     "percent": 2.9
+     "of": 114,
+     "percent": 2.6
     },
     "naive_composition_refuted_in_lean": {
      "n": 3,
-     "of": 105,
-     "percent": 2.9
+     "of": 114,
+     "percent": 2.6
     },
     "composition_unknown": {
-     "n": 102,
-     "of": 105,
-     "percent": 97.1
+     "n": 111,
+     "of": 114,
+     "percent": 97.4
     }
    },
    "4_evidence_required": {
     "det-tree": {
-     "n": 26,
-     "of": 105,
-     "percent": 24.8
+     "n": 28,
+     "of": 114,
+     "percent": 24.6
     },
     "det-render": {
      "n": 5,
-     "of": 105,
-     "percent": 4.8
+     "of": 114,
+     "percent": 4.4
     },
     "det-behaviour": {
-     "n": 34,
-     "of": 105,
-     "percent": 32.4
+     "n": 39,
+     "of": 114,
+     "percent": 34.2
     },
     "sem-component": {
-     "n": 17,
-     "of": 105,
-     "percent": 16.2
+     "n": 19,
+     "of": 114,
+     "percent": 16.7
     },
     "sem-instance": {
      "n": 23,
-     "of": 105,
-     "percent": 21.9
+     "of": 114,
+     "percent": 20.2
     },
     "empirical": {
      "n": 0,
-     "of": 105,
+     "of": 114,
      "percent": 0.0
     },
     "experiential": {
      "n": 0,
-     "of": 105,
+     "of": 114,
      "percent": 0.0
     }
    },
    "by_kind": {
     "req": {
-     "n": 62,
-     "of": 105,
-     "percent": 59.0
+     "n": 65,
+     "of": 114,
+     "percent": 57.0
     },
     "app": {
-     "n": 23,
-     "of": 105,
-     "percent": 21.9
+     "n": 24,
+     "of": 114,
+     "percent": 21.1
     },
     "exc": {
-     "n": 20,
-     "of": 105,
-     "percent": 19.0
+     "n": 25,
+     "of": 114,
+     "percent": 21.9
     }
    },
    "automated_by_mode": {
     "det-tree": {
-     "obligations": 26,
+     "obligations": 28,
      "detected": 8
     },
     "det-render": {
@@ -204,11 +204,11 @@
      "detected": 0
     },
     "det-behaviour": {
-     "obligations": 34,
+     "obligations": 39,
      "detected": 4
     },
     "sem-component": {
-     "obligations": 17,
+     "obligations": 19,
      "detected": 0
     },
     "sem-instance": {
@@ -226,28 +226,28 @@
    }
   },
   "A+AA": {
-   "obligations": 184,
+   "obligations": 199,
    "criteria": 55,
    "1_current_automated": {
     "detects_failures_approved_rules": {
      "n": 17,
-     "of": 184,
-     "percent": 9.2
+     "of": 199,
+     "percent": 8.5
     },
     "detects_failures_incl_proposed_rules": {
      "n": 25,
-     "of": 184,
-     "percent": 13.6
+     "of": 199,
+     "percent": 12.6
     },
     "establishes_satisfaction_approved_rules": {
      "n": 1,
-     "of": 184,
+     "of": 199,
      "percent": 0.5
     },
     "establishes_satisfaction_incl_proposed_rules": {
      "n": 3,
-     "of": 184,
-     "percent": 1.6
+     "of": 199,
+     "percent": 1.5
     },
     "criteria_with_any_obligation_detectable": {
      "n": 19,
@@ -262,25 +262,25 @@
    },
    "2_formal_verification": {
     "deterministic_given_a_model": {
-     "n": 110,
-     "of": 184,
-     "percent": 59.8
+     "n": 123,
+     "of": 199,
+     "percent": 61.8
     },
     "by_model": {
      "det-behaviour": {
-      "n": 48,
-      "of": 184,
-      "percent": 26.1
+      "n": 54,
+      "of": 199,
+      "percent": 27.1
      },
      "det-render": {
-      "n": 23,
-      "of": 184,
-      "percent": 12.5
+      "n": 27,
+      "of": 199,
+      "percent": 13.6
      },
      "det-tree": {
-      "n": 39,
-      "of": 184,
-      "percent": 21.2
+      "n": 42,
+      "of": 199,
+      "percent": 21.1
      }
     },
     "criteria_deterministic_in_every_obligation": {
@@ -290,106 +290,106 @@
     },
     "formalised_in_lean_today": {
      "n": 6,
-     "of": 184,
-     "percent": 3.3
+     "of": 199,
+     "percent": 3.0
     }
    },
    "3_by_construction": {
     "upper_bound_deterministic_or_once_per_component": {
-     "n": 145,
-     "of": 184,
-     "percent": 78.8
+     "n": 160,
+     "of": 199,
+     "percent": 80.4
     },
     "establishable_before_use_incl_per_item_authoring": {
-     "n": 184,
-     "of": 184,
+     "n": 199,
+     "of": 199,
      "percent": 100.0
     },
     "composition_proved_under_a_stated_condition": {
      "n": 4,
-     "of": 184,
-     "percent": 2.2
+     "of": 199,
+     "percent": 2.0
     },
     "naive_composition_refuted_in_lean": {
      "n": 4,
-     "of": 184,
-     "percent": 2.2
+     "of": 199,
+     "percent": 2.0
     },
     "composition_unknown": {
-     "n": 180,
-     "of": 184,
-     "percent": 97.8
+     "n": 195,
+     "of": 199,
+     "percent": 98.0
     }
    },
    "4_evidence_required": {
     "det-tree": {
-     "n": 39,
-     "of": 184,
-     "percent": 21.2
+     "n": 42,
+     "of": 199,
+     "percent": 21.1
     },
     "det-render": {
-     "n": 23,
-     "of": 184,
-     "percent": 12.5
+     "n": 27,
+     "of": 199,
+     "percent": 13.6
     },
     "det-behaviour": {
-     "n": 48,
-     "of": 184,
-     "percent": 26.1
+     "n": 54,
+     "of": 199,
+     "percent": 27.1
     },
     "sem-component": {
-     "n": 35,
-     "of": 184,
-     "percent": 19.0
+     "n": 37,
+     "of": 199,
+     "percent": 18.6
     },
     "sem-instance": {
      "n": 39,
-     "of": 184,
-     "percent": 21.2
+     "of": 199,
+     "percent": 19.6
     },
     "empirical": {
      "n": 0,
-     "of": 184,
+     "of": 199,
      "percent": 0.0
     },
     "experiential": {
      "n": 0,
-     "of": 184,
+     "of": 199,
      "percent": 0.0
     }
    },
    "by_kind": {
     "req": {
-     "n": 98,
-     "of": 184,
-     "percent": 53.3
+     "n": 102,
+     "of": 199,
+     "percent": 51.3
     },
     "app": {
-     "n": 39,
-     "of": 184,
-     "percent": 21.2
+     "n": 42,
+     "of": 199,
+     "percent": 21.1
     },
     "exc": {
-     "n": 47,
-     "of": 184,
-     "percent": 25.5
+     "n": 55,
+     "of": 199,
+     "percent": 27.6
     }
    },
    "automated_by_mode": {
     "det-tree": {
-     "obligations": 39,
+     "obligations": 42,
      "detected": 10
     },
     "det-render": {
-     "obligations": 23,
+     "obligations": 27,
      "detected": 5
     },
     "det-behaviour": {
-     "obligations": 48,
+     "obligations": 54,
      "detected": 4
     },
     "sem-component": {
-     "obligations": 35,
+     "obligations": 37,
      "detected": 0
     },
     "sem-instance": {
@@ -407,27 +407,27 @@
    }
   },
   "All (A+AA+AAA)": {
-   "obligations": 266,
+   "obligations": 284,
    "criteria": 86,
    "1_current_automated": {
     "detects_failures_approved_rules": {
      "n": 22,
-     "of": 266,
-     "percent": 8.3
+     "of": 284,
+     "percent": 7.7
     },
     "detects_failures_incl_proposed_rules": {
      "n": 31,
-     "of": 266,
-     "percent": 11.7
+     "of": 284,
+     "percent": 10.9
     },
     "establishes_satisfaction_approved_rules": {
      "n": 1,
-     "of": 266,
+     "of": 284,
      "percent": 0.4
     },
     "establishes_satisfaction_incl_proposed_rules": {
      "n": 3,
-     "of": 266,
+     "of": 284,
      "percent": 1.1
     },
     "criteria_with_any_obligation_detectable": {
@@ -443,25 +443,25 @@
    },
    "2_formal_verification": {
     "deterministic_given_a_model": {
-     "n": 156,
-     "of": 266,
-     "percent": 58.6
+     "n": 172,
+     "of": 284,
+     "percent": 60.6
     },
     "by_model": {
      "det-behaviour": {
-      "n": 65,
-      "of": 266,
-      "percent": 24.4
+      "n": 71,
+      "of": 284,
+      "percent": 25.0
      },
      "det-render": {
-      "n": 38,
-      "of": 266,
-      "percent": 14.3
+      "n": 45,
+      "of": 284,
+      "percent": 15.8
      },
      "det-tree": {
-      "n": 53,
-      "of": 266,
-      "percent": 19.9
+      "n": 56,
+      "of": 284,
+      "percent": 19.7
      }
     },
     "criteria_deterministic_in_every_obligation": {
@@ -471,106 +471,106 @@
     },
     "formalised_in_lean_today": {
      "n": 6,
-     "of": 266,
-     "percent": 2.3
+     "of": 284,
+     "percent": 2.1
     }
    },
    "3_by_construction": {
     "upper_bound_deterministic_or_once_per_component": {
-     "n": 202,
-     "of": 266,
-     "percent": 75.9
+     "n": 220,
+     "of": 284,
+     "percent": 77.5
     },
     "establishable_before_use_incl_per_item_authoring": {
-     "n": 264,
-     "of": 266,
-     "percent": 99.2
+     "n": 282,
+     "of": 284,
+     "percent": 99.3
     },
     "composition_proved_under_a_stated_condition": {
      "n": 4,
-     "of": 266,
-     "percent": 1.5
+     "of": 284,
+     "percent": 1.4
     },
     "naive_composition_refuted_in_lean": {
      "n": 4,
-     "of": 266,
-     "percent": 1.5
+     "of": 284,
+     "percent": 1.4
     },
     "composition_unknown": {
-     "n": 262,
-     "of": 266,
-     "percent": 98.5
+     "n": 280,
+     "of": 284,
+     "percent": 98.6
     }
    },
    "4_evidence_required": {
     "det-tree": {
-     "n": 53,
-     "of": 266,
-     "percent": 19.9
+     "n": 56,
+     "of": 284,
+     "percent": 19.7
     },
     "det-render": {
-     "n": 38,
-     "of": 266,
-     "percent": 14.3
+     "n": 45,
+     "of": 284,
+     "percent": 15.8
     },
     "det-behaviour": {
-     "n": 65,
-     "of": 266,
-     "percent": 24.4
+     "n": 71,
+     "of": 284,
+     "percent": 25.0
     },
     "sem-component": {
-     "n": 46,
-     "of": 266,
-     "percent": 17.3
+     "n": 48,
+     "of": 284,
+     "percent": 16.9
     },
     "sem-instance": {
      "n": 62,
-     "of": 266,
-     "percent": 23.3
+     "of": 284,
+     "percent": 21.8
     },
     "empirical": {
      "n": 2,
-     "of": 266,
-     "percent": 0.8
+     "of": 284,
+     "percent": 0.7
     },
     "experiential": {
      "n": 0,
-     "of": 266,
+     "of": 284,
      "percent": 0.0
     }
    },
    "by_kind": {
     "req": {
-     "n": 147,
-     "of": 266,
-     "percent": 55.3
+     "n": 152,
+     "of": 284,
+     "percent": 53.5
     },
     "app": {
-     "n": 54,
-     "of": 266,
-     "percent": 20.3
+     "n": 57,
+     "of": 284,
+     "percent": 20.1
     },
     "exc": {
-     "n": 65,
-     "of": 266,
-     "percent": 24.4
+     "n": 75,
+     "of": 284,
+     "percent": 26.4
     }
    },
    "automated_by_mode": {
     "det-tree": {
-     "obligations": 53,
+     "obligations": 56,
      "detected": 11
     },
     "det-render": {
-     "obligations": 38,
+     "obligations": 45,
      "detected": 6
     },
     "det-behaviour": {
-     "obligations": 65,
+     "obligations": 71,
      "detected": 7
     },
     "sem-component": {
-     "obligations": 46,
+     "obligations": 48,
      "detected": 0
     },
     "sem-instance": {
@@ -1795,6 +1795,27 @@
    "gap": []
   },
   {
+   "id": "1.3.5e",
+   "sc": "1.3.5",
+   "level": "AA",
+   "kind": "app",
+   "mode": "det-tree",
+   "group": null,
+   "span": "the content is implemented using technologies with support for identifying the expected meaning for form input data",
+   "note": "",
+   "act": [],
+   "auto_detect_approved": false,
+   "auto_detect_any": false,
+   "auto_establish_approved": false,
+   "auto_establish_any": false,
+   "auto_tools": [],
+   "lean": [],
+   "composes_proved": [],
+   "composes_counterexample": [],
+   "composes_condition": "",
+   "gap": []
+  },
+  {
    "id": "1.3.6a",
    "sc": "1.3.6",
    "level": "AAA",
@@ -2266,6 +2287,27 @@
    "gap": []
   },
   {
+   "id": "1.4.5d",
+   "sc": "1.4.5",
+   "level": "AA",
+   "kind": "app",
+   "mode": "det-render",
+   "group": null,
+   "span": "if the technologies being used can achieve the visual presentation",
+   "note": "",
+   "act": [],
+   "auto_detect_approved": false,
+   "auto_detect_any": false,
+   "auto_establish_approved": false,
+   "auto_establish_any": false,
+   "auto_tools": [],
+   "lean": [],
+   "composes_proved": [],
+   "composes_counterexample": [],
+   "composes_condition": "",
+   "gap": []
+  },
+  {
    "id": "1.4.6a",
    "sc": "1.4.6",
    "level": "AAA",
@@ -2715,6 +2757,27 @@
    "gap": []
   },
   {
+   "id": "1.4.8h",
+   "sc": "1.4.8",
+   "level": "AAA",
+   "kind": "req",
+   "mode": "det-render",
+   "group": null,
+   "span": "paragraph spacing is at least 1.5 times larger than the line spacing",
+   "note": "",
+   "act": [],
+   "auto_detect_approved": false,
+   "auto_detect_any": false,
+   "auto_establish_approved": false,
+   "auto_establish_any": false,
+   "auto_tools": [],
+   "lean": [],
+   "composes_proved": [],
+   "composes_counterexample": [],
+   "composes_condition": "",
+   "gap": []
+  },
+  {
    "id": "1.4.9a",
    "sc": "1.4.9",
    "level": "AAA",
@@ -2806,6 +2869,27 @@
    "mode": "sem-component",
    "group": null,
    "span": "except for parts of the content which require two-dimensional layout for usage or meaning",
+   "note": "",
+   "act": [],
+   "auto_detect_approved": false,
+   "auto_detect_any": false,
+   "auto_establish_approved": false,
+   "auto_establish_any": false,
+   "auto_tools": [],
+   "lean": [],
+   "composes_proved": [],
+   "composes_counterexample": [],
+   "composes_condition": "",
+   "gap": []
+  },
+  {
+   "id": "1.4.10d",
+   "sc": "1.4.10",
+   "level": "AA",
+   "kind": "req",
+   "mode": "det-render",
+   "group": null,
+   "span": "horizontal scrolling content at a height equivalent to 256 css pixels",
    "note": "",
    "act": [],
    "auto_detect_approved": false,
@@ -3133,6 +3217,27 @@
    "mode": "sem-instance",
    "group": null,
    "span": "its information is no longer valid",
+   "note": "",
+   "act": [],
+   "auto_detect_approved": false,
+   "auto_detect_any": false,
+   "auto_establish_approved": false,
+   "auto_establish_any": false,
+   "auto_tools": [],
+   "lean": [],
+   "composes_proved": [],
+   "composes_counterexample": [],
+   "composes_condition": "",
+   "gap": []
+  },
+  {
+   "id": "1.4.13h",
+   "sc": "1.4.13",
+   "level": "AA",
+   "kind": "exc",
+   "mode": "det-render",
+   "group": null,
+   "span": "the visual presentation of the additional content is controlled by the user agent and is not modified by the author",
    "note": "",
    "act": [],
    "auto_detect_approved": false,
@@ -3609,6 +3714,69 @@
    "gap": []
   },
   {
+   "id": "2.2.1h",
+   "sc": "2.2.1",
+   "level": "A",
+   "kind": "req",
+   "mode": "det-behaviour",
+   "group": 1,
+   "span": "the user is allowed to adjust the time limit before encountering it",
+   "note": "",
+   "act": [],
+   "auto_detect_approved": false,
+   "auto_detect_any": false,
+   "auto_establish_approved": false,
+   "auto_establish_any": false,
+   "auto_tools": [],
+   "lean": [],
+   "composes_proved": [],
+   "composes_counterexample": [],
+   "composes_condition": "",
+   "gap": []
+  },
+  {
+   "id": "2.2.1i",
+   "sc": "2.2.1",
+   "level": "A",
+   "kind": "req",
+   "mode": "det-behaviour",
+   "group": null,
+   "span": "the user is allowed to extend the time limit at least ten times",
+   "note": "part of the Extend alternative",
+   "act": [],
+   "auto_detect_approved": false,
+   "auto_detect_any": false,
+   "auto_establish_approved": false,
+   "auto_establish_any": false,
+   "auto_tools": [],
+   "lean": [],
+   "composes_proved": [],
+   "composes_counterexample": [],
+   "composes_condition": "",
+   "gap": []
+  },
+  {
+   "id": "2.2.1j",
+   "sc": "2.2.1",
+   "level": "A",
+   "kind": "req",
+   "mode": "det-behaviour",
+   "group": null,
+   "span": "the user is warned before time expires",
+   "note": "part of the Extend alternative",
+   "act": [],
+   "auto_detect_approved": false,
+   "auto_detect_any": false,
+   "auto_establish_approved": false,
+   "auto_establish_any": false,
+   "auto_tools": [],
+   "lean": [],
+   "composes_proved": [],
+   "composes_counterexample": [],
+   "composes_condition": "",
+   "gap": []
+  },
+  {
    "id": "2.2.2a",
    "sc": "2.2.2",
    "level": "A",
@@ -3702,6 +3870,27 @@
    "mode": "det-behaviour",
    "group": null,
    "span": "for any auto-updating information that (1) starts automatically and (2) is presented in parallel with other content",
+   "note": "",
+   "act": [],
+   "auto_detect_approved": false,
+   "auto_detect_any": false,
+   "auto_establish_approved": false,
+   "auto_establish_any": false,
+   "auto_tools": [],
+   "lean": [],
+   "composes_proved": [],
+   "composes_counterexample": [],
+   "composes_condition": "",
+   "gap": []
+  },
+  {
+   "id": "2.2.2f",
+   "sc": "2.2.2",
+   "level": "A",
+   "kind": "exc",
+   "mode": "sem-component",
+   "group": null,
+   "span": "unless the auto-updating is part of an activity where it is essential",
    "note": "",
    "act": [],
    "auto_detect_approved": false,
@@ -4585,6 +4774,27 @@
    "gap": []
   },
   {
+   "id": "2.4.13d",
+   "sc": "2.4.13",
+   "level": "AAA",
+   "kind": "exc",
+   "mode": "det-render",
+   "group": null,
+   "span": "the focus indicator is determined by the user agent and cannot be adjusted by the author",
+   "note": "",
+   "act": [],
+   "auto_detect_approved": false,
+   "auto_detect_any": false,
+   "auto_establish_approved": false,
+   "auto_establish_any": false,
+   "auto_tools": [],
+   "lean": [],
+   "composes_proved": [],
+   "composes_counterexample": [],
+   "composes_condition": "",
+   "gap": []
+  },
+  {
    "id": "2.5.1a",
    "sc": "2.5.1",
    "level": "A",
@@ -4868,6 +5078,27 @@
    "gap": []
   },
   {
+   "id": "2.5.4e",
+   "sc": "2.5.4",
+   "level": "A",
+   "kind": "exc",
+   "mode": "det-tree",
+   "group": null,
+   "span": "the motion is used to operate functionality through an accessibility supported interface",
+   "note": "",
+   "act": [],
+   "auto_detect_approved": false,
+   "auto_detect_any": false,
+   "auto_establish_approved": false,
+   "auto_establish_any": false,
+   "auto_tools": [],
+   "lean": [],
+   "composes_proved": [],
+   "composes_counterexample": [],
+   "composes_condition": "",
+   "gap": []
+  },
+  {
    "id": "2.5.5a",
    "sc": "2.5.5",
    "level": "AAA",
@@ -4938,6 +5169,27 @@
    "mode": "sem-instance",
    "group": null,
    "span": "a particular presentation of the target is essential to the information being conveyed",
+   "note": "",
+   "act": [],
+   "auto_detect_approved": false,
+   "auto_detect_any": false,
+   "auto_establish_approved": false,
+   "auto_establish_any": false,
+   "auto_tools": [],
+   "lean": [],
+   "composes_proved": [],
+   "composes_counterexample": [],
+   "composes_condition": "",
+   "gap": []
+  },
+  {
+   "id": "2.5.5e",
+   "sc": "2.5.5",
+   "level": "AAA",
+   "kind": "exc",
+   "mode": "det-render",
+   "group": null,
+   "span": "the size of the target is determined by the user agent and is not modified by the author",
    "note": "",
    "act": [],
    "auto_detect_approved": false,
@@ -5148,6 +5400,27 @@
    "mode": "sem-instance",
    "group": null,
    "span": "a particular presentation of the target is essential or is legally required",
+   "note": "",
+   "act": [],
+   "auto_detect_approved": false,
+   "auto_detect_any": false,
+   "auto_establish_approved": false,
+   "auto_establish_any": false,
+   "auto_tools": [],
+   "lean": [],
+   "composes_proved": [],
+   "composes_counterexample": [],
+   "composes_condition": "",
+   "gap": []
+  },
+  {
+   "id": "2.5.8f",
+   "sc": "2.5.8",
+   "level": "AA",
+   "kind": "exc",
+   "mode": "det-render",
+   "group": null,
+   "span": "the size of the target is determined by the user agent and is not modified by the author",
    "note": "",
    "act": [],
    "auto_detect_approved": false,
@@ -5578,6 +5851,27 @@
    "gap": []
   },
   {
+   "id": "3.2.3c",
+   "sc": "3.2.3",
+   "level": "AA",
+   "kind": "exc",
+   "mode": "det-behaviour",
+   "group": null,
+   "span": "unless a change is initiated by the user",
+   "note": "",
+   "act": [],
+   "auto_detect_approved": false,
+   "auto_detect_any": false,
+   "auto_establish_approved": false,
+   "auto_establish_any": false,
+   "auto_tools": [],
+   "lean": [],
+   "composes_proved": [],
+   "composes_counterexample": [],
+   "composes_condition": "",
+   "gap": []
+  },
+  {
    "id": "3.2.4a",
    "sc": "3.2.4",
    "level": "AA",
@@ -5699,6 +5993,48 @@
    "mode": "det-tree",
    "group": null,
    "span": "they occur in the same order relative to other page content",
+   "note": "",
+   "act": [],
+   "auto_detect_approved": false,
+   "auto_detect_any": false,
+   "auto_establish_approved": false,
+   "auto_establish_any": false,
+   "auto_tools": [],
+   "lean": [],
+   "composes_proved": [],
+   "composes_counterexample": [],
+   "composes_condition": "",
+   "gap": []
+  },
+  {
+   "id": "3.2.6c",
+   "sc": "3.2.6",
+   "level": "A",
+   "kind": "exc",
+   "mode": "det-behaviour",
+   "group": null,
+   "span": "unless a change is initiated by the user",
+   "note": "",
+   "act": [],
+   "auto_detect_approved": false,
+   "auto_detect_any": false,
+   "auto_establish_approved": false,
+   "auto_establish_any": false,
+   "auto_tools": [],
+   "lean": [],
+   "composes_proved": [],
+   "composes_counterexample": [],
+   "composes_condition": "",
+   "gap": []
+  },
+  {
+   "id": "3.2.6d",
+   "sc": "3.2.6",
+   "level": "A",
+   "kind": "app",
+   "mode": "det-tree",
+   "group": null,
+   "span": "those mechanisms are repeated on multiple web pages within a set of web pages",
    "note": "",
    "act": [],
    "auto_detect_approved": false,
@@ -6142,6 +6478,48 @@
    "mode": "sem-component",
    "group": null,
    "span": "re-entering the information is essential",
+   "note": "",
+   "act": [],
+   "auto_detect_approved": false,
+   "auto_detect_any": false,
+   "auto_establish_approved": false,
+   "auto_establish_any": false,
+   "auto_tools": [],
+   "lean": [],
+   "composes_proved": [],
+   "composes_counterexample": [],
+   "composes_condition": "",
+   "gap": []
+  },
+  {
+   "id": "3.3.7d",
+   "sc": "3.3.7",
+   "level": "A",
+   "kind": "exc",
+   "mode": "sem-component",
+   "group": null,
+   "span": "the information is required to ensure the security of the content",
+   "note": "",
+   "act": [],
+   "auto_detect_approved": false,
+   "auto_detect_any": false,
+   "auto_establish_approved": false,
+   "auto_establish_any": false,
+   "auto_tools": [],
+   "lean": [],
+   "composes_proved": [],
+   "composes_counterexample": [],
+   "composes_condition": "",
+   "gap": []
+  },
+  {
+   "id": "3.3.7e",
+   "sc": "3.3.7",
+   "level": "A",
+   "kind": "exc",
+   "mode": "det-behaviour",
+   "group": null,
+   "span": "previously entered information is no longer valid",
    "note": "",
    "act": [],
    "auto_detect_approved": false,

@@ -19,123 +19,123 @@ Sources: WCAG 2.2 at `WCAG22-20241212`; W3C ACT Rules at `72ae72097aef`.
 
 ## Scope: A
 
-Denominator: **105 obligations** across **31 success criteria**.
+Denominator: **114 obligations** across **31 success criteria**.
 
 ### 1. Current automated testing
 
-- Can detect some failures (approved ACT rules): 10 of 105 (9.5%)
-- Can detect some failures (including proposed rules): 16 of 105 (15.2%)
-- Can establish the obligation is met (approved rules): 1 of 105 (1.0%)
-- Can establish the obligation is met (including proposed): 2 of 105 (1.9%)
+- Can detect some failures (approved ACT rules): 10 of 114 (8.8%)
+- Can detect some failures (including proposed rules): 16 of 114 (14.0%)
+- Can establish the obligation is met (approved rules): 1 of 114 (0.9%)
+- Can establish the obligation is met (including proposed): 2 of 114 (1.8%)
 - Criteria where at least one obligation is detectable: 11 of 31 (35.5%)
 - Criteria where every obligation can be established: 0 of 31 (0.0%)
 
 ### 2. Theoretical formal verification
 
-- Deterministic, given a sufficient model: 65 of 105 (61.9%)
-  - det-behaviour: 34 of 105 (32.4%)
-  - det-render: 5 of 105 (4.8%)
-  - det-tree: 26 of 105 (24.8%)
+- Deterministic, given a sufficient model: 72 of 114 (63.2%)
+  - det-behaviour: 39 of 114 (34.2%)
+  - det-render: 5 of 114 (4.4%)
+  - det-tree: 28 of 114 (24.6%)
 - Criteria deterministic in every obligation: 7 of 31 (22.6%)
-- Formalised in Lean today: 5 of 105 (4.8%)
+- Formalised in Lean today: 5 of 114 (4.4%)
 
 ### 3. Accessibility by construction
 
-- Upper bound, deterministic or decidable once per component: 82 of 105 (78.1%)
-- Establishable before use, including per-item authoring: 105 of 105 (100.0%)
-- Composition proved in Lean, under a stated construction rule: 3 of 105 (2.9%)
-- Naive composition refuted in Lean: 3 of 105 (2.9%)
-- Composition unknown: 102 of 105 (97.1%)
+- Upper bound, deterministic or decidable once per component: 91 of 114 (79.8%)
+- Establishable before use, including per-item authoring: 114 of 114 (100.0%)
+- Composition proved in Lean, under a stated construction rule: 3 of 114 (2.6%)
+- Naive composition refuted in Lean: 3 of 114 (2.6%)
+- Composition unknown: 111 of 114 (97.4%)
 
 ### 4. Evidence each obligation calls for
 
-- det-tree: 26 of 105 (24.8%); automated detection exists for 8 of these
-- det-render: 5 of 105 (4.8%); automated detection exists for 0 of these
-- det-behaviour: 34 of 105 (32.4%); automated detection exists for 4 of these
-- sem-component: 17 of 105 (16.2%); automated detection exists for 0 of these
-- sem-instance: 23 of 105 (21.9%); automated detection exists for 4 of these
-- empirical: 0 of 105 (0.0%); automated detection exists for 0 of these
-- experiential: 0 of 105 (0.0%); automated detection exists for 0 of these
+- det-tree: 28 of 114 (24.6%); automated detection exists for 8 of these
+- det-render: 5 of 114 (4.4%); automated detection exists for 0 of these
+- det-behaviour: 39 of 114 (34.2%); automated detection exists for 4 of these
+- sem-component: 19 of 114 (16.7%); automated detection exists for 0 of these
+- sem-instance: 23 of 114 (20.2%); automated detection exists for 4 of these
+- empirical: 0 of 114 (0.0%); automated detection exists for 0 of these
+- experiential: 0 of 114 (0.0%); automated detection exists for 0 of these
 
 ## Scope: A+AA
 
-Denominator: **184 obligations** across **55 success criteria**.
+Denominator: **199 obligations** across **55 success criteria**.
 
 ### 1. Current automated testing
 
-- Can detect some failures (approved ACT rules): 17 of 184 (9.2%)
-- Can detect some failures (including proposed rules): 25 of 184 (13.6%)
-- Can establish the obligation is met (approved rules): 1 of 184 (0.5%)
-- Can establish the obligation is met (including proposed): 3 of 184 (1.6%)
+- Can detect some failures (approved ACT rules): 17 of 199 (8.5%)
+- Can detect some failures (including proposed rules): 25 of 199 (12.6%)
+- Can establish the obligation is met (approved rules): 1 of 199 (0.5%)
+- Can establish the obligation is met (including proposed): 3 of 199 (1.5%)
 - Criteria where at least one obligation is detectable: 19 of 55 (34.5%)
 - Criteria where every obligation can be established: 0 of 55 (0.0%)
 
 ### 2. Theoretical formal verification
 
-- Deterministic, given a sufficient model: 110 of 184 (59.8%)
-  - det-behaviour: 48 of 184 (26.1%)
-  - det-render: 23 of 184 (12.5%)
-  - det-tree: 39 of 184 (21.2%)
+- Deterministic, given a sufficient model: 123 of 199 (61.8%)
+  - det-behaviour: 54 of 199 (27.1%)
+  - det-render: 27 of 199 (13.6%)
+  - det-tree: 42 of 199 (21.1%)
 - Criteria deterministic in every obligation: 11 of 55 (20.0%)
-- Formalised in Lean today: 6 of 184 (3.3%)
+- Formalised in Lean today: 6 of 199 (3.0%)
 
 ### 3. Accessibility by construction
 
-- Upper bound, deterministic or decidable once per component: 145 of 184 (78.8%)
-- Establishable before use, including per-item authoring: 184 of 184 (100.0%)
-- Composition proved in Lean, under a stated construction rule: 4 of 184 (2.2%)
-- Naive composition refuted in Lean: 4 of 184 (2.2%)
-- Composition unknown: 180 of 184 (97.8%)
+- Upper bound, deterministic or decidable once per component: 160 of 199 (80.4%)
+- Establishable before use, including per-item authoring: 199 of 199 (100.0%)
+- Composition proved in Lean, under a stated construction rule: 4 of 199 (2.0%)
+- Naive composition refuted in Lean: 4 of 199 (2.0%)
+- Composition unknown: 195 of 199 (98.0%)
 
 ### 4. Evidence each obligation calls for
 
-- det-tree: 39 of 184 (21.2%); automated detection exists for 10 of these
-- det-render: 23 of 184 (12.5%); automated detection exists for 5 of these
-- det-behaviour: 48 of 184 (26.1%); automated detection exists for 4 of these
-- sem-component: 35 of 184 (19.0%); automated detection exists for 0 of these
-- sem-instance: 39 of 184 (21.2%); automated detection exists for 6 of these
-- empirical: 0 of 184 (0.0%); automated detection exists for 0 of these
-- experiential: 0 of 184 (0.0%); automated detection exists for 0 of these
+- det-tree: 42 of 199 (21.1%); automated detection exists for 10 of these
+- det-render: 27 of 199 (13.6%); automated detection exists for 5 of these
+- det-behaviour: 54 of 199 (27.1%); automated detection exists for 4 of these
+- sem-component: 37 of 199 (18.6%); automated detection exists for 0 of these
+- sem-instance: 39 of 199 (19.6%); automated detection exists for 6 of these
+- empirical: 0 of 199 (0.0%); automated detection exists for 0 of these
+- experiential: 0 of 199 (0.0%); automated detection exists for 0 of these
 
 ## Scope: All (A+AA+AAA)
 
-Denominator: **266 obligations** across **86 success criteria**.
+Denominator: **284 obligations** across **86 success criteria**.
 
 ### 1. Current automated testing
 
-- Can detect some failures (approved ACT rules): 22 of 266 (8.3%)
-- Can detect some failures (including proposed rules): 31 of 266 (11.7%)
-- Can establish the obligation is met (approved rules): 1 of 266 (0.4%)
-- Can establish the obligation is met (including proposed): 3 of 266 (1.1%)
+- Can detect some failures (approved ACT rules): 22 of 284 (7.7%)
+- Can detect some failures (including proposed rules): 31 of 284 (10.9%)
+- Can establish the obligation is met (approved rules): 1 of 284 (0.4%)
+- Can establish the obligation is met (including proposed): 3 of 284 (1.1%)
 - Criteria where at least one obligation is detectable: 24 of 86 (27.9%)
 - Criteria where every obligation can be established: 0 of 86 (0.0%)
 
 ### 2. Theoretical formal verification
 
-- Deterministic, given a sufficient model: 156 of 266 (58.6%)
-  - det-behaviour: 65 of 266 (24.4%)
-  - det-render: 38 of 266 (14.3%)
-  - det-tree: 53 of 266 (19.9%)
+- Deterministic, given a sufficient model: 172 of 284 (60.6%)
+  - det-behaviour: 71 of 284 (25.0%)
+  - det-render: 45 of 284 (15.8%)
+  - det-tree: 56 of 284 (19.7%)
 - Criteria deterministic in every obligation: 17 of 86 (19.8%)
-- Formalised in Lean today: 6 of 266 (2.3%)
+- Formalised in Lean today: 6 of 284 (2.1%)
 
 ### 3. Accessibility by construction
 
-- Upper bound, deterministic or decidable once per component: 202 of 266 (75.9%)
-- Establishable before use, including per-item authoring: 264 of 266 (99.2%)
-- Composition proved in Lean, under a stated construction rule: 4 of 266 (1.5%)
-- Naive composition refuted in Lean: 4 of 266 (1.5%)
-- Composition unknown: 262 of 266 (98.5%)
+- Upper bound, deterministic or decidable once per component: 220 of 284 (77.5%)
+- Establishable before use, including per-item authoring: 282 of 284 (99.3%)
+- Composition proved in Lean, under a stated construction rule: 4 of 284 (1.4%)
+- Naive composition refuted in Lean: 4 of 284 (1.4%)
+- Composition unknown: 280 of 284 (98.6%)
 
 ### 4. Evidence each obligation calls for
 
-- det-tree: 53 of 266 (19.9%); automated detection exists for 11 of these
-- det-render: 38 of 266 (14.3%); automated detection exists for 6 of these
-- det-behaviour: 65 of 266 (24.4%); automated detection exists for 7 of these
-- sem-component: 46 of 266 (17.3%); automated detection exists for 0 of these
-- sem-instance: 62 of 266 (23.3%); automated detection exists for 7 of these
-- empirical: 2 of 266 (0.8%); automated detection exists for 0 of these
-- experiential: 0 of 266 (0.0%); automated detection exists for 0 of these
+- det-tree: 56 of 284 (19.7%); automated detection exists for 11 of these
+- det-render: 45 of 284 (15.8%); automated detection exists for 6 of these
+- det-behaviour: 71 of 284 (25.0%); automated detection exists for 7 of these
+- sem-component: 48 of 284 (16.9%); automated detection exists for 0 of these
+- sem-instance: 62 of 284 (21.8%); automated detection exists for 7 of these
+- empirical: 2 of 284 (0.7%); automated detection exists for 0 of these
+- experiential: 0 of 284 (0.0%); automated detection exists for 0 of these
 
 ## Obligations detected per automated tool (all levels)
 
@@ -207,6 +207,7 @@ Denominator: **266 obligations** across **86 success criteria**.
 | 1.3.5b | AA | app | sem-component |  |  |  | the input field serves a purpose identified in the input purposes for user interface components section |
 | 1.3.5c | AA | req | det-tree | detects |  |  | the purpose of each input field collecting information about the user can be programmatically determined |
 | 1.3.5d | AA | req | sem-component |  |  |  | the purpose of each input field |
+| 1.3.5e | AA | app | det-tree |  |  |  | the content is implemented using technologies with support for identifying the expected meaning for form input data |
 | 1.3.6a | AAA | req | det-tree |  |  |  | the purpose of user interface components, icons, and regions can be programmatically determined |
 | 1.3.6b | AAA | req | sem-component |  |  |  | the purpose of user interface components, icons, and regions |
 | 1.4.1a | A | app | sem-component |  |  |  | conveying information, indicating an action, prompting a response, or distinguishing a visual element |
@@ -228,6 +229,7 @@ Denominator: **266 obligations** across **86 success criteria**.
 | 1.4.5a | AA | app | sem-instance |  |  |  | text is used to convey information rather than images of text |
 | 1.4.5b | AA | exc | det-render |  |  |  | the image of text can be visually customized to the user's requirements |
 | 1.4.5c | AA | exc | sem-instance |  |  |  | a particular presentation of text is essential to the information being conveyed |
+| 1.4.5d | AA | app | det-render |  |  |  | if the technologies being used can achieve the visual presentation |
 | 1.4.6a | AAA | req | det-render | detects |  |  | has a contrast ratio of at least 7:1 |
 | 1.4.6b | AAA | req | det-render |  |  |  | large-scale text and images of large-scale text have a contrast ratio of at least 4.5:1 |
 | 1.4.6c | AAA | app | sem-instance |  |  |  | text and images of text |
@@ -249,11 +251,13 @@ Denominator: **266 obligations** across **86 success criteria**.
 | 1.4.8e | AAA | req | det-render |  |  |  | line spacing (leading) is at least space-and-a-half within paragraphs |
 | 1.4.8f | AAA | req | det-render |  |  |  | text can be resized without assistive technology up to 200 percent in a way that does not require the user to scroll horizontally |
 | 1.4.8g | AAA | app | empirical |  |  |  | on a full-screen window |
+| 1.4.8h | AAA | req | det-render |  |  |  | paragraph spacing is at least 1.5 times larger than the line spacing |
 | 1.4.9a | AAA | req | sem-instance |  |  |  | images of text are only used for pure decoration |
 | 1.4.9b | AAA | exc | sem-instance |  |  |  | a particular presentation of text is essential to the information being conveyed |
 | 1.4.10a | AA | req | det-render |  |  |  | without requiring scrolling in two dimensions |
 | 1.4.10b | AA | req | det-render |  |  |  | can be presented without loss of information or functionality |
 | 1.4.10c | AA | exc | sem-component |  |  |  | except for parts of the content which require two-dimensional layout for usage or meaning |
+| 1.4.10d | AA | req | det-render |  |  |  | horizontal scrolling content at a height equivalent to 256 css pixels |
 | 1.4.11a | AA | req | det-render |  |  |  | have a contrast ratio of at least 3:1 against adjacent color(s) |
 | 1.4.11b | AA | app | sem-component |  |  |  | visual information required to identify user interface components and states |
 | 1.4.11c | AA | app | sem-instance |  |  |  | parts of graphics required to understand the content |
@@ -269,6 +273,7 @@ Denominator: **266 obligations** across **86 success criteria**.
 | 1.4.13e | AA | req | det-behaviour |  |  |  | the pointer can be moved over the additional content without the additional content disappearing |
 | 1.4.13f | AA | req | det-behaviour |  |  |  | the additional content remains visible until the hover or focus trigger is removed |
 | 1.4.13g | AA | exc | sem-instance |  |  |  | its information is no longer valid |
+| 1.4.13h | AA | exc | det-render |  |  |  | the visual presentation of the additional content is controlled by the user agent and is not modified by the author |
 | 2.1.1a | A | req | det-behaviour | detects |  |  | all functionality of the content is operable through a keyboard interface |
 | 2.1.1b | A | app | sem-component |  |  |  | all functionality of the content |
 | 2.1.1c | A | req | det-behaviour |  |  |  | without requiring specific timings for individual keystrokes |
@@ -289,11 +294,15 @@ Denominator: **266 obligations** across **86 success criteria**.
 | 2.2.1c | A | exc | sem-component |  |  |  | the time limit is a required part of a real-time event |
 | 2.2.1d | A | exc | sem-component |  |  |  | the time limit is essential and extending it would invalidate the activity |
 | 2.2.1e | A | exc | det-behaviour |  |  |  | the time limit is longer than 20 hours |
+| 2.2.1h | A | req | det-behaviour |  |  |  | the user is allowed to adjust the time limit before encountering it |
+| 2.2.1i | A | req | det-behaviour |  |  |  | the user is allowed to extend the time limit at least ten times |
+| 2.2.1j | A | req | det-behaviour |  |  |  | the user is warned before time expires |
 | 2.2.2a | A | app | det-behaviour |  |  |  | starts automatically, (2) lasts more than five seconds, and (3) is presented in parallel with other content |
 | 2.2.2b | A | req | det-behaviour |  |  |  | there is a mechanism for the user to pause, stop, or hide it |
 | 2.2.2e | A | req | det-behaviour |  |  |  | or to control the frequency of the update |
 | 2.2.2c | A | exc | sem-component |  |  |  | part of an activity where it is essential |
 | 2.2.2d | A | app | det-behaviour |  |  |  | for any auto-updating information that (1) starts automatically and (2) is presented in parallel with other content |
+| 2.2.2f | A | exc | sem-component |  |  |  | unless the auto-updating is part of an activity where it is essential |
 | 2.2.3a | AAA | req | sem-component |  |  |  | timing is not an essential part of the event or activity presented by the content |
 | 2.2.3b | AAA | exc | det-tree |  |  |  | except for non-interactive synchronized media and real-time events |
 | 2.2.4a | AAA | req | det-behaviour | detects |  |  | interruptions can be postponed or suppressed by the user |
@@ -332,6 +341,7 @@ Denominator: **266 obligations** across **86 success criteria**.
 | 2.4.13a | AAA | req | det-render |  |  |  | is at least as large as the area of a 2 css pixel thick perimeter |
 | 2.4.13b | AAA | req | det-render |  |  |  | has a contrast ratio of at least 3:1 between the same pixels in the focused and unfocused states |
 | 2.4.13c | AAA | exc | det-render |  |  |  | the focus indicator and the indicator's background color are not modified by the author |
+| 2.4.13d | AAA | exc | det-render |  |  |  | the focus indicator is determined by the user agent and cannot be adjusted by the author |
 | 2.5.1a | A | app | det-behaviour |  |  |  | all functionality that uses multipoint or path-based gestures for operation |
 | 2.5.1b | A | req | det-behaviour |  |  |  | can be operated with a single pointer without a path-based gesture |
 | 2.5.1c | A | exc | sem-component |  |  |  | unless a multipoint or path-based gesture is essential |
@@ -345,10 +355,12 @@ Denominator: **266 obligations** across **86 success criteria**.
 | 2.5.4b | A | req | det-behaviour |  |  |  | can also be operated by user interface components |
 | 2.5.4c | A | req | det-behaviour |  |  |  | responding to the motion can be disabled to prevent accidental actuation |
 | 2.5.4d | A | exc | sem-component |  |  |  | the motion is essential for the function and doing so would invalidate the activity |
+| 2.5.4e | A | exc | det-tree |  |  |  | the motion is used to operate functionality through an accessibility supported interface |
 | 2.5.5a | AAA | req | det-render |  |  |  | the size of the target for pointer inputs is at least 44 by 44 css pixels |
 | 2.5.5b | AAA | exc | sem-component |  |  |  | the target is available through an equivalent link or control on the same page |
 | 2.5.5c | AAA | exc | det-tree |  |  |  | the target is in a sentence or block of text |
 | 2.5.5d | AAA | exc | sem-instance |  |  |  | a particular presentation of the target is essential to the information being conveyed |
+| 2.5.5e | AAA | exc | det-render |  |  |  | the size of the target is determined by the user agent and is not modified by the author |
 | 2.5.6a | AAA | req | det-behaviour |  |  |  | web content does not restrict use of input modalities available on a platform |
 | 2.5.6b | AAA | exc | sem-component |  |  |  | except where the restriction is essential, required to ensure the security of the content, or required to respect user settings |
 | 2.5.7a | AA | app | det-behaviour |  |  |  | all functionality that uses a dragging movement for operation |
@@ -359,6 +371,7 @@ Denominator: **266 obligations** across **86 success criteria**.
 | 2.5.8c | AA | exc | sem-component |  |  |  | the function can be achieved through a different control on the same page that meets this criterion |
 | 2.5.8d | AA | exc | det-render |  |  |  | the target is in a sentence or its size is otherwise constrained by the line-height of non-target text |
 | 2.5.8e | AA | exc | sem-instance |  |  |  | a particular presentation of the target is essential or is legally required |
+| 2.5.8f | AA | exc | det-render |  |  |  | the size of the target is determined by the user agent and is not modified by the author |
 | 3.1.1a | A | req | det-tree | detects |  |  | the default human language of each web page can be programmatically determined |
 | 3.1.1b | A | req | sem-instance | establishes |  |  | the default human language of each web page |
 | 3.1.2a | AA | req | det-tree | detects | langsCorrect | embedding: every text node in the fragment declares its own language | the human language of each passage or phrase in the content can be programmatically determined |
@@ -377,12 +390,15 @@ Denominator: **266 obligations** across **86 success criteria**.
 | 3.2.2b | A | exc | sem-component |  |  |  | unless the user has been advised of the behavior before using the component |
 | 3.2.3a | AA | app | det-tree |  |  |  | navigational mechanisms that are repeated on multiple web pages within a set of web pages |
 | 3.2.3b | AA | req | det-tree |  |  |  | occur in the same relative order each time they are repeated |
+| 3.2.3c | AA | exc | det-behaviour |  |  |  | unless a change is initiated by the user |
 | 3.2.4a | AA | app | sem-component |  |  |  | components that have the same functionality within a set of web pages |
 | 3.2.4b | AA | req | det-tree |  |  |  | are identified consistently |
 | 3.2.5a | AAA | req | det-behaviour | detects |  |  | changes of context are initiated only by user request |
 | 3.2.5b | AAA | req | det-behaviour |  |  |  | a mechanism is available to turn off such changes |
 | 3.2.6a | A | app | sem-component |  |  |  | human contact details; human contact mechanism; self-help option; a fully automated contact mechanism |
 | 3.2.6b | A | req | det-tree |  |  |  | they occur in the same order relative to other page content |
+| 3.2.6c | A | exc | det-behaviour |  |  |  | unless a change is initiated by the user |
+| 3.2.6d | A | app | det-tree |  |  |  | those mechanisms are repeated on multiple web pages within a set of web pages |
 | 3.3.1a | A | app | det-behaviour |  |  |  | if an input error is automatically detected |
 | 3.3.1b | A | req | det-tree |  |  |  | the item that is in error is identified |
 | 3.3.1c | A | req | sem-component |  |  |  | the error is described to the user in text |
@@ -404,6 +420,8 @@ Denominator: **266 obligations** across **86 success criteria**.
 | 3.3.7a | A | app | det-behaviour |  |  |  | information previously entered by or provided to the user that is required to be entered again in the same process |
 | 3.3.7b | A | req | det-behaviour |  |  |  | auto-populated, or available for the user to select |
 | 3.3.7c | A | exc | sem-component |  |  |  | re-entering the information is essential |
+| 3.3.7d | A | exc | sem-component |  |  |  | the information is required to ensure the security of the content |
+| 3.3.7e | A | exc | det-behaviour |  |  |  | previously entered information is no longer valid |
 | 3.3.8a | AA | app | sem-component |  |  |  | a cognitive function test (such as remembering a password or solving a puzzle) is not required for any step in an authentication process |
 | 3.3.8b | AA | req | det-behaviour |  |  |  | another authentication method that does not rely on a cognitive function test |
 | 3.3.8d | AA | req | det-behaviour |  |  |  | a mechanism is available to assist the user in completing the cognitive function test |

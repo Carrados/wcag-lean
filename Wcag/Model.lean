@@ -171,6 +171,61 @@ theorem namesAndRoles_compose (p q : Page)
       rw [nameIn_right p q n hdisj h.1]
       exact h
 
+/-! ## Adversarial review: what the simplified name check lets through
+
+The reviewer asked for counterexamples the model admits. Two, proved: -/
+
+/-- A button whose name is a single space. -/
+def blankNamePage : Page := [⟨some "button", some " ", none, none, none, true, true⟩]
+
+/-- A control whose role is not an ARIA role. -/
+def bogusRolePage : Page := [⟨some "banana", some "Send", none, none, none, true, true⟩]
+
+/-- **Proved: a fidelity defect.** The original check accepts a blank name. -/
+theorem namesAndRoles_accepts_blank : namesAndRoles blankNamePage = true := by decide +kernel
+
+/-- **Proved: a fidelity defect.** The original check accepts any role string. -/
+theorem namesAndRoles_accepts_bogus_role : namesAndRoles bogusRolePage = true := by decide +kernel
+
+/-- A name with at least one character that isn't whitespace. -/
+def nonBlank (x : Option String) : Bool :=
+  nonEmpty x && match x with
+    | some s => s.toList.any fun c => !c.isWhitespace
+    | none => false
+
+/-- ARIA 1.2 widget and composite roles that a user interface component can
+take. **narrowed**: a closed list, not ARIA's full role model. -/
+def widgetRoles : List String :=
+  ["button", "checkbox", "combobox", "gridcell", "link", "listbox", "menu",
+   "menubar", "menuitem", "menuitemcheckbox", "menuitemradio", "option",
+   "progressbar", "radio", "radiogroup", "scrollbar", "searchbox", "separator",
+   "slider", "spinbutton", "switch", "tab", "tablist", "textbox", "treeitem",
+   "tree", "treegrid", "grid"]
+
+def Node.hasWidgetRole (n : Node) : Bool :=
+  match n.role with
+  | some r => widgetRoles.contains r
+  | none => false
+
+/-- SC 4.1.2 name and role, **strengthened** after review: the name must
+contain something other than whitespace, and the role must be a widget role.
+
+**What this guarantees, given the model:** every node the tree exposes as
+interactive has a non-blank computed name and a recognised widget role.
+
+**Outside the model:** names from content or subtree text; CSS-generated
+content; hidden content in name calculation; multiple ids in
+aria-labelledby; aria-label versus aria-labelledby precedence beyond the
+first rule; whether the name is *meaningful* (semantic); interactive
+elements the tree fails to expose as interactive; required states and
+properties for each role; and the match between this model and real
+browsers. -/
+def namesAndRolesStrict (p : Page) : Bool :=
+  p.all fun n => !n.isComponent || (nonBlank (nameIn p n) && n.hasWidgetRole)
+
+theorem strict_rejects_blank : namesAndRolesStrict blankNamePage = false := by decide +kernel
+theorem strict_rejects_bogus_role : namesAndRolesStrict bogusRolePage = false := by decide +kernel
+
 /-! ## Examples -/
 
 def contactPage : Page := [
@@ -186,5 +241,6 @@ def iconButtonPage : Page := [
 theorem contactPage_passes : namesAndRoles contactPage = true := by decide +kernel
 theorem iconButtonPage_fails : namesAndRoles iconButtonPage = false := by decide +kernel
 theorem contactPage_focus : focusOrder contactPage = [1] := by decide +kernel
+theorem contactPage_passes_strict : namesAndRolesStrict contactPage = true := by decide +kernel
 
 end Wcag.Model

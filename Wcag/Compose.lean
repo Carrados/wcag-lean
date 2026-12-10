@@ -97,6 +97,13 @@ def altCheck (env : Env) (n : Node) : Bool :=
 theorem holds_nameRole (p : Page) : holds nameRoleCheck p = namesAndRoles p := rfl
 theorem holds_alt (p : Page) : holds altCheck p = textAlternativesPresent p := rfl
 
+/-- The strengthened check from Model.lean, as a node check. -/
+def nameRoleStrictCheck (env : Env) (n : Node) : Bool :=
+  !n.isComponent || (nonBlank (nameWith env n) && n.hasWidgetRole)
+
+theorem holds_nameRoleStrict (p : Page) :
+    holds nameRoleStrictCheck p = namesAndRolesStrict p := rfl
+
 /-- A non-empty name survives the page growing. -/
 theorem nameWith_stable (env env' : Env) (n : Node) (hext : Extends env' env)
     (h : nonEmpty (nameWith env n) = true) : nameWith env' n = nameWith env n := by
@@ -127,6 +134,31 @@ theorem altCheck_stable : Stable altCheck := by
   · simp only [hc, Bool.not_true, Bool.false_or] at h ⊢
     rw [nameWith_stable env env' n hext h]
     exact h
+
+theorem nonBlank_nonEmpty (x : Option String) (h : nonBlank x = true) :
+    nonEmpty x = true := by
+  unfold nonBlank at h
+  simp only [Bool.and_eq_true] at h
+  exact h.1
+
+theorem nameRoleStrictCheck_stable : Stable nameRoleStrictCheck := by
+  intro env env' n hext h
+  unfold nameRoleStrictCheck at *
+  cases hc : n.isComponent
+  · simp
+  · simp only [hc, Bool.not_true, Bool.false_or, Bool.and_eq_true] at h ⊢
+    rw [nameWith_stable env env' n hext (nonBlank_nonEmpty _ h.1)]
+    exact h
+
+/-- **Proved.** The strengthened name-and-role check composes under the same
+condition. -/
+theorem namesAndRolesStrict_compose (p q : Page)
+    (hp : namesAndRolesStrict p = true) (hq : namesAndRolesStrict q = true)
+    (hdisj : ∀ r, (lookup q r).isSome = true → lookup p r = none) :
+    namesAndRolesStrict (p ++ q) = true := by
+  have h := compose nameRoleStrictCheck nameRoleStrictCheck_stable p q
+    (by rw [holds_nameRoleStrict]; exact hp) (by rw [holds_nameRoleStrict]; exact hq) hdisj
+  rwa [holds_nameRoleStrict] at h
 
 /-- **Proved.** SC 1.1.1's "an alternative exists" composes under the same
 condition as names and roles. -/
