@@ -1,0 +1,4410 @@
+[
+ {
+  "rule": "afw4f7",
+  "sc": "1.4.3",
+  "id": "fd406bedf0bb3bdc4c2a718f49a3dd0f7aaa7556",
+  "title": "Passed Example 1",
+  "approved": true,
+  "expected": "passed",
+  "items": [
+   {
+    "text": "Some text in a human language",
+    "parent": "P",
+    "geom_visible": true,
+    "fg": [
+     51,
+     51,
+     51
+    ],
+    "bg": [
+     255,
+     255,
+     255
+    ],
+    "font_px": 16,
+    "weight": 400,
+    "bold": false,
+    "large": false,
+    "flags": [],
+    "pixel": {
+     "pixel_visible": true,
+     "chars": [
+      12.635,
+      12.635,
+      12.635,
+      12.635,
+      12.635,
+      12.635,
+      12.266,
+      12.266,
+      11.549,
+      11.549,
+      12.266,
+      11.202,
+      11.202,
+      12.635,
+      12.635,
+      12.635,
+      11.726,
+      12.266,
+      12.635,
+      12.635,
+      11.726,
+      12.266,
+      12.635,
+      12.635
+     ],
+     "worst_char_hpc": 11.202,
+     "pixel_bg_mode": [
+      255,
+      255,
+      255
+     ],
+     "pixel_fg_solid": [
+      51,
+      51,
+      51
+     ],
+     "bg_mode_share": 1.0
+    },
+    "status": "modelled",
+    "m_verdict": "pass",
+    "style_ratio_float": 12.635,
+    "p_verdict": "pass",
+    "s2": {
+     "bg_diff": 0,
+     "fg_diff": 0,
+     "agree": true,
+     "pixel_ratio": 12.635,
+     "verdict_from_pixel_colours": "pass"
+    }
+   }
+  ],
+  "m_verdict": "passed",
+  "p_verdict": "passed"
+ },
+ {
+  "rule": "afw4f7",
+  "sc": "1.4.3",
+  "id": "ab4691ef474d6263e9ceec824f07faa51a30112e",
+  "title": "Passed Example 2",
+  "approved": true,
+  "expected": "passed",
+  "items": [
+   {
+    "text": "Some text in a human language",
+    "parent": "P",
+    "geom_visible": true,
+    "fg": [
+     51,
+     51,
+     51
+    ],
+    "bg": [
+     255,
+     255,
+     255
+    ],
+    "font_px": 16,
+    "weight": 400,
+    "bold": false,
+    "large": false,
+    "flags": [
+     "background image or gradient behind text"
+    ],
+    "pixel": {
+     "pixel_visible": true,
+     "chars": [
+      12.635,
+      12.338,
+      11.95,
+      11.291,
+      10.745,
+      10.568,
+      10.004,
+      9.671,
+      8.847,
+      8.695,
+      8.563,
+      7.694,
+      7.489,
+      7.919,
+      7.424,
+      7.152,
+      6.448,
+      6.525,
+      12.635,
+      12.635,
+      5.63,
+      12.436,
+      12.635,
+      5.235
+     ],
+     "worst_char_hpc": 5.235,
+     "pixel_bg_mode": [
+      255,
+      255,
+      255
+     ],
+     "pixel_fg_solid": [
+      51,
+      51,
+      51
+     ],
+     "bg_mode_share": 0.033
+    },
+    "status": "not-representable",
+    "m_verdict": "not-representable",
+    "p_verdict": "pass"
+   }
+  ],
+  "m_verdict": "not-representable",
+  "p_verdict": "passed"
+ },
+ {
+  "rule": "afw4f7",
+  "sc": "1.4.3",
+  "id": "dc170fd015758b62d8e0141e086893a116ee724e",
+  "title": "Passed Example 3",
+  "approved": true,
+  "expected": "passed",
+  "items": [
+   {
+    "text": "Black hole sun",
+    "parent": "P",
+    "geom_visible": true,
+    "fg": [
+     204,
+     204,
+     204
+    ],
+    "bg": [
+     0,
+     0,
+     0
+    ],
+    "font_px": 16,
+    "weight": 400,
+    "bold": false,
+    "large": false,
+    "flags": [
+     "background image or gradient behind text",
+     "text-shadow"
+    ],
+    "pixel": {
+     "pixel_visible": true,
+     "chars": [
+      19.462,
+      12.557,
+      12.427,
+      11.089,
+      8.882,
+      8.782,
+      9.718,
+      10.413,
+      11.854,
+      12.588,
+      12.647,
+      11.398
+     ],
+     "worst_char_hpc": 8.782,
+     "pixel_bg_mode": [
+      28,
+      0,
+      0
+     ],
+     "pixel_fg_solid": [
+      204,
+      204,
+      204
+     ],
+     "bg_mode_share": 0.017
+    },
+    "status": "not-representable",
+    "m_verdict": "not-representable",
+    "p_verdict": "pass"
+   }
+  ],
+  "m_verdict": "not-representable",
+  "p_verdict": "passed"
+ },
+ {
+  "rule": "afw4f7",
+  "sc": "1.4.3",
+  "id": "319a465113950b03502709ab573edf7deab59908",
+  "title": "Passed Example 4",
+  "approved": true,
+  "expected": "passed",
+  "items": [
+   {
+    "text": "Some text in a human language",
+    "parent": "P",
+    "geom_visible": true,
+    "fg": [
+     0,
+     0,
+     0
+    ],
+    "bg": [
+     115,
+     115,
+     115
+    ],
+    "font_px": 16,
+    "weight": 400,
+    "bold": false,
+    "large": false,
+    "flags": [
+     "text-shadow"
+    ],
+    "pixel": {
+     "pixel_visible": true,
+     "chars": [
+      8.128,
+      8.128,
+      8.425,
+      8.128,
+      7.838,
+      8.031,
+      7.512,
+      7.15,
+      7.159,
+      7.797,
+      8.572,
+      7.988,
+      7.8,
+      8.425,
+      8.935,
+      8.031,
+      7.159,
+      8.572,
+      21.0,
+      21.0,
+      7.891,
+      20.624,
+      21.0,
+      8.128
+     ],
+     "worst_char_hpc": 7.15,
+     "pixel_bg_mode": [
+      115,
+      115,
+      115
+     ],
+     "pixel_fg_solid": [
+      0,
+      0,
+      0
+     ],
+     "bg_mode_share": 0.046
+    },
+    "status": "not-representable",
+    "m_verdict": "not-representable",
+    "p_verdict": "pass"
+   }
+  ],
+  "m_verdict": "not-representable",
+  "p_verdict": "passed"
+ },
+ {
+  "rule": "afw4f7",
+  "sc": "1.4.3",
+  "id": "04344f745bd9bad51292748e7893f146c045aae4",
+  "title": "Passed Example 5",
+  "approved": true,
+  "expected": "passed",
+  "items": [
+   {
+    "text": "Some text in a human language",
+    "parent": "P",
+    "geom_visible": true,
+    "fg": [
+     0,
+     0,
+     0
+    ],
+    "bg": [
+     102,
+     102,
+     102
+    ],
+    "font_px": 24,
+    "weight": 400,
+    "bold": false,
+    "large": true,
+    "flags": [],
+    "pixel": {
+     "pixel_visible": true,
+     "chars": [
+      3.657,
+      3.657,
+      3.657,
+      3.657,
+      3.657,
+      3.657,
+      3.657,
+      3.657,
+      3.657,
+      3.657,
+      3.657,
+      3.657,
+      3.657,
+      3.657,
+      3.657,
+      3.657,
+      3.657,
+      3.657,
+      3.657,
+      21.0,
+      3.657,
+      3.657,
+      21.0,
+      3.657
+     ],
+     "worst_char_hpc": 3.657,
+     "pixel_bg_mode": [
+      102,
+      102,
+      102
+     ],
+     "pixel_fg_solid": [
+      0,
+      0,
+      0
+     ],
+     "bg_mode_share": 0.99
+    },
+    "status": "modelled",
+    "m_verdict": "pass",
+    "style_ratio_float": 3.657,
+    "p_verdict": "pass",
+    "s2": {
+     "bg_diff": 0,
+     "fg_diff": 0,
+     "agree": true,
+     "pixel_ratio": 3.657,
+     "verdict_from_pixel_colours": "pass"
+    }
+   }
+  ],
+  "m_verdict": "passed",
+  "p_verdict": "passed"
+ },
+ {
+  "rule": "afw4f7",
+  "sc": "1.4.3",
+  "id": "aed692e9f0a1be5c87ef1de56afa8e23e14cc3ba",
+  "title": "Passed Example 6",
+  "approved": true,
+  "expected": "passed",
+  "items": [
+   {
+    "text": "Some text in English",
+    "parent": "P",
+    "geom_visible": true,
+    "fg": [
+     0,
+     0,
+     0
+    ],
+    "bg": [
+     102,
+     102,
+     102
+    ],
+    "font_px": 18.6667,
+    "weight": 700,
+    "bold": true,
+    "large": true,
+    "flags": [],
+    "pixel": {
+     "pixel_visible": true,
+     "chars": [
+      3.657,
+      3.657,
+      3.657,
+      3.657,
+      3.657,
+      3.657,
+      3.657,
+      3.657,
+      3.657,
+      3.657,
+      3.657,
+      3.657,
+      21.0,
+      3.657,
+      3.657,
+      3.657,
+      3.657
+     ],
+     "worst_char_hpc": 3.657,
+     "pixel_bg_mode": [
+      102,
+      102,
+      102
+     ],
+     "pixel_fg_solid": [
+      0,
+      0,
+      0
+     ],
+     "bg_mode_share": 0.99
+    },
+    "status": "modelled",
+    "m_verdict": "pass",
+    "style_ratio_float": 3.657,
+    "p_verdict": "pass",
+    "s2": {
+     "bg_diff": 0,
+     "fg_diff": 0,
+     "agree": true,
+     "pixel_ratio": 3.657,
+     "verdict_from_pixel_colours": "pass"
+    }
+   }
+  ],
+  "m_verdict": "passed",
+  "p_verdict": "passed"
+ },
+ {
+  "rule": "afw4f7",
+  "sc": "1.4.3",
+  "id": "2845a8409b1c07caa856d1bfbf42ed244b0de9c2",
+  "title": "Passed Example 7",
+  "approved": true,
+  "expected": "passed",
+  "items": [
+   {
+    "text": "----=====++++++++___________***********%%%%%%%%%%%\u00c2\u00b1\u00c2\u00b1\u00c2\u00b1\u00c2\u00b1@@@@@@@@",
+    "parent": "P",
+    "geom_visible": true,
+    "fg": [
+     0,
+     0,
+     0
+    ],
+    "bg": [
+     102,
+     102,
+     102
+    ],
+    "font_px": 16,
+    "weight": 400,
+    "bold": false,
+    "large": false,
+    "flags": [],
+    "pixel": {
+     "pixel_visible": true,
+     "chars": [
+      18.423,
+      3.208,
+      3.208,
+      3.208,
+      3.208,
+      3.0,
+      3.0,
+      3.0,
+      3.0,
+      3.289,
+      3.289,
+      3.289,
+      3.289,
+      3.289,
+      3.289,
+      3.289,
+      3.289,
+      3.0,
+      2.936,
+      2.936,
+      2.936,
+      2.936,
+      2.936,
+      2.936,
+      2.936,
+      2.936,
+      2.936,
+      3.55,
+      3.55,
+      3.55,
+      3.55,
+      3.55,
+      3.55,
+      3.55,
+      3.55,
+      3.55,
+      3.55,
+      3.55,
+      3.55,
+      3.657,
+      3.657,
+      3.657,
+      3.657,
+      3.657,
+      3.657,
+      3.657,
+      3.657,
+      3.657,
+      3.657,
+      3.635,
+      21.0,
+      3.657,
+      21.0,
+      3.508,
+      21.0,
+      3.657,
+      21.0,
+      3.657,
+      3.55,
+      3.613,
+      3.657,
+      3.529,
+      3.55,
+      3.613,
+      3.657,
+      3.529
+     ],
+     "worst_char_hpc": 2.936,
+     "pixel_bg_mode": [
+      102,
+      102,
+      102
+     ],
+     "pixel_fg_solid": [
+      0,
+      0,
+      0
+     ],
+     "bg_mode_share": 0.99
+    },
+    "status": "modelled",
+    "m_verdict": "fail",
+    "style_ratio_float": 3.657,
+    "p_verdict": "fail",
+    "s2": {
+     "bg_diff": 0,
+     "fg_diff": 0,
+     "agree": true,
+     "pixel_ratio": 3.657,
+     "verdict_from_pixel_colours": "fail"
+    }
+   }
+  ],
+  "m_verdict": "failed",
+  "p_verdict": "failed"
+ },
+ {
+  "rule": "afw4f7",
+  "sc": "1.4.3",
+  "id": "c7c09c1019dcf1d1c67183001b4d459dee7a87ff",
+  "title": "Passed Example 8",
+  "approved": true,
+  "expected": "passed",
+  "items": [
+   {
+    "text": "Some text in a human language",
+    "parent": "P",
+    "geom_visible": true,
+    "fg": [
+     0,
+     0,
+     0
+    ],
+    "bg": [
+     255,
+     255,
+     255
+    ],
+    "font_px": 16,
+    "weight": 400,
+    "bold": false,
+    "large": false,
+    "flags": [],
+    "pixel": {
+     "pixel_visible": true,
+     "chars": [
+      21.0,
+      21.0,
+      21.0,
+      21.0,
+      21.0,
+      21.0,
+      20.381,
+      20.381,
+      19.562,
+      19.562,
+      20.381,
+      19.169,
+      19.169,
+      21.0,
+      21.0,
+      21.0,
+      19.798,
+      20.381,
+      21.0,
+      21.0,
+      19.798,
+      20.381,
+      21.0,
+      21.0
+     ],
+     "worst_char_hpc": 19.169,
+     "pixel_bg_mode": [
+      255,
+      255,
+      255
+     ],
+     "pixel_fg_solid": [
+      0,
+      0,
+      0
+     ],
+     "bg_mode_share": 1.0
+    },
+    "status": "modelled",
+    "m_verdict": "pass",
+    "style_ratio_float": 21.0,
+    "p_verdict": "pass",
+    "s2": {
+     "bg_diff": 0,
+     "fg_diff": 0,
+     "agree": true,
+     "pixel_ratio": 21.0,
+     "verdict_from_pixel_colours": "pass"
+    }
+   }
+  ],
+  "m_verdict": "passed",
+  "p_verdict": "passed"
+ },
+ {
+  "rule": "afw4f7",
+  "sc": "1.4.3",
+  "id": "66a3ba7bc0027a9556596e3c378c926a537c1901",
+  "title": "Passed Example 9",
+  "approved": true,
+  "expected": "passed",
+  "items": [
+   {
+    "text": "Some text in English",
+    "parent": "SPAN",
+    "geom_visible": true,
+    "fg": [
+     51,
+     51,
+     51
+    ],
+    "bg": [
+     255,
+     255,
+     255
+    ],
+    "font_px": 16,
+    "weight": 400,
+    "bold": false,
+    "large": false,
+    "flags": [],
+    "pixel": {
+     "pixel_visible": true,
+     "chars": [
+      12.635,
+      12.635,
+      12.635,
+      12.635,
+      12.635,
+      12.635,
+      12.266,
+      12.266,
+      11.549,
+      11.549,
+      12.635,
+      12.635,
+      12.635,
+      12.635,
+      11.202,
+      12.635,
+      12.635
+     ],
+     "worst_char_hpc": 11.202,
+     "pixel_bg_mode": [
+      255,
+      255,
+      255
+     ],
+     "pixel_fg_solid": [
+      51,
+      51,
+      51
+     ],
+     "bg_mode_share": 1.0
+    },
+    "status": "modelled",
+    "m_verdict": "pass",
+    "style_ratio_float": 12.635,
+    "p_verdict": "pass",
+    "s2": {
+     "bg_diff": 0,
+     "fg_diff": 0,
+     "agree": true,
+     "pixel_ratio": 12.635,
+     "verdict_from_pixel_colours": "pass"
+    }
+   }
+  ],
+  "m_verdict": "passed",
+  "p_verdict": "passed"
+ },
+ {
+  "rule": "afw4f7",
+  "sc": "1.4.3",
+  "id": "173cb00f20c52f35970c322dedf7bc11450b70c1",
+  "title": "Passed Example 10",
+  "approved": true,
+  "expected": "passed",
+  "items": [
+   {
+    "text": "W3C",
+    "parent": "A",
+    "geom_visible": true,
+    "fg": [
+     0,
+     0,
+     238
+    ],
+    "bg": [
+     255,
+     255,
+     255
+    ],
+    "font_px": 16,
+    "weight": 400,
+    "bold": false,
+    "large": false,
+    "flags": [],
+    "pixel": {
+     "pixel_visible": true,
+     "chars": [
+      9.398,
+      9.398,
+      9.398
+     ],
+     "worst_char_hpc": 9.398,
+     "pixel_bg_mode": [
+      255,
+      255,
+      255
+     ],
+     "pixel_fg_solid": [
+      0,
+      0,
+      238
+     ],
+     "bg_mode_share": 0.88
+    },
+    "status": "modelled",
+    "m_verdict": "pass",
+    "style_ratio_float": 9.398,
+    "p_verdict": "pass",
+    "s2": {
+     "bg_diff": 0,
+     "fg_diff": 0,
+     "agree": true,
+     "pixel_ratio": 9.398,
+     "verdict_from_pixel_colours": "pass"
+    }
+   }
+  ],
+  "m_verdict": "passed",
+  "p_verdict": "passed"
+ },
+ {
+  "rule": "afw4f7",
+  "sc": "1.4.3",
+  "id": "668856825e6d3b4e480005acf97723c7b1004ba3",
+  "title": "Passed Example 11",
+  "approved": true,
+  "expected": "passed",
+  "items": [
+   {
+    "text": "My button!",
+    "parent": "DIV",
+    "geom_visible": true,
+    "fg": [
+     0,
+     0,
+     0
+    ],
+    "bg": [
+     255,
+     255,
+     255
+    ],
+    "font_px": 16,
+    "weight": 400,
+    "bold": false,
+    "large": false,
+    "flags": [],
+    "pixel": {
+     "pixel_visible": true,
+     "chars": [
+      21.0,
+      21.0,
+      20.748,
+      21.0,
+      21.0,
+      21.0,
+      21.0,
+      21.0,
+      21.0
+     ],
+     "worst_char_hpc": 20.748,
+     "pixel_bg_mode": [
+      255,
+      255,
+      255
+     ],
+     "pixel_fg_solid": [
+      0,
+      0,
+      0
+     ],
+     "bg_mode_share": 1.0
+    },
+    "status": "modelled",
+    "m_verdict": "pass",
+    "style_ratio_float": 21.0,
+    "p_verdict": "pass",
+    "s2": {
+     "bg_diff": 0,
+     "fg_diff": 0,
+     "agree": true,
+     "pixel_ratio": 21.0,
+     "verdict_from_pixel_colours": "pass"
+    }
+   }
+  ],
+  "m_verdict": "passed",
+  "p_verdict": "passed"
+ },
+ {
+  "rule": "afw4f7",
+  "sc": "1.4.3",
+  "id": "eaf0a926896f045a498073da42ea6263a4d6d36c",
+  "title": "Failed Example 1",
+  "approved": true,
+  "expected": "failed",
+  "items": [
+   {
+    "text": "Some text in English",
+    "parent": "P",
+    "geom_visible": true,
+    "fg": [
+     170,
+     170,
+     170
+    ],
+    "bg": [
+     255,
+     255,
+     255
+    ],
+    "font_px": 16,
+    "weight": 400,
+    "bold": false,
+    "large": false,
+    "flags": [],
+    "pixel": {
+     "pixel_visible": true,
+     "chars": [
+      2.323,
+      2.323,
+      2.323,
+      2.323,
+      2.323,
+      2.323,
+      2.296,
+      2.296,
+      2.27,
+      2.27,
+      2.323,
+      2.323,
+      2.323,
+      2.323,
+      2.244,
+      2.323,
+      2.323
+     ],
+     "worst_char_hpc": 2.244,
+     "pixel_bg_mode": [
+      255,
+      255,
+      255
+     ],
+     "pixel_fg_solid": [
+      170,
+      170,
+      170
+     ],
+     "bg_mode_share": 1.0
+    },
+    "status": "modelled",
+    "m_verdict": "fail",
+    "style_ratio_float": 2.323,
+    "p_verdict": "fail",
+    "s2": {
+     "bg_diff": 0,
+     "fg_diff": 0,
+     "agree": true,
+     "pixel_ratio": 2.323,
+     "verdict_from_pixel_colours": "fail"
+    }
+   }
+  ],
+  "m_verdict": "failed",
+  "p_verdict": "failed"
+ },
+ {
+  "rule": "afw4f7",
+  "sc": "1.4.3",
+  "id": "e8f3acb1dc814b8b815c69b7150cdea67d5bd98e",
+  "title": "Failed Example 2",
+  "approved": true,
+  "expected": "failed",
+  "items": [
+   {
+    "text": "Some text in English",
+    "parent": "P",
+    "geom_visible": true,
+    "fg": [
+     170,
+     170,
+     170
+    ],
+    "bg": [
+     255,
+     255,
+     255
+    ],
+    "font_px": 16,
+    "weight": 400,
+    "bold": false,
+    "large": false,
+    "flags": [
+     "background image or gradient behind text"
+    ],
+    "pixel": {
+     "pixel_visible": true,
+     "chars": [
+      2.323,
+      2.233,
+      2.11,
+      1.927,
+      1.77,
+      1.724,
+      1.617,
+      1.533,
+      1.412,
+      1.373,
+      1.242,
+      1.179,
+      2.369,
+      1.083,
+      1.089,
+      1.162,
+      1.237
+     ],
+     "worst_char_hpc": 1.083,
+     "pixel_bg_mode": [
+      174,
+      174,
+      255
+     ],
+     "pixel_fg_solid": [
+      170,
+      170,
+      170
+     ],
+     "bg_mode_share": 0.027
+    },
+    "status": "not-representable",
+    "m_verdict": "not-representable",
+    "p_verdict": "fail"
+   }
+  ],
+  "m_verdict": "not-representable",
+  "p_verdict": "failed"
+ },
+ {
+  "rule": "afw4f7",
+  "sc": "1.4.3",
+  "id": "41afaa9b33287aba9c608c3466e2b164f57a02ed",
+  "title": "Failed Example 3",
+  "approved": true,
+  "expected": "failed",
+  "items": [
+   {
+    "text": "Black hole sun",
+    "parent": "P",
+    "geom_visible": true,
+    "fg": [
+     85,
+     85,
+     85
+    ],
+    "bg": [
+     0,
+     0,
+     0
+    ],
+    "font_px": 16,
+    "weight": 400,
+    "bold": false,
+    "large": false,
+    "flags": [
+     "background image or gradient behind text"
+    ],
+    "pixel": {
+     "pixel_visible": true,
+     "chars": [
+      20.086,
+      2.669,
+      4.786,
+      5.59,
+      3.697,
+      2.262,
+      3.244,
+      2.412,
+      3.407,
+      2.643,
+      2.679,
+      2.517
+     ],
+     "worst_char_hpc": 2.262,
+     "pixel_bg_mode": [
+      26,
+      2,
+      0
+     ],
+     "pixel_fg_solid": [
+      234,
+      114,
+      4
+     ],
+     "bg_mode_share": 0.017
+    },
+    "status": "not-representable",
+    "m_verdict": "not-representable",
+    "p_verdict": "fail"
+   }
+  ],
+  "m_verdict": "not-representable",
+  "p_verdict": "failed"
+ },
+ {
+  "rule": "afw4f7",
+  "sc": "1.4.3",
+  "id": "7b27adc8d5a8f07dca43b0f90806f40bc2a1b15b",
+  "title": "Failed Example 4",
+  "approved": true,
+  "expected": "failed",
+  "items": [
+   {
+    "text": "Some text in English",
+    "parent": "P",
+    "geom_visible": true,
+    "fg": [
+     178,
+     178,
+     178
+    ],
+    "bg": [
+     255,
+     255,
+     255
+    ],
+    "font_px": 16,
+    "weight": 400,
+    "bold": false,
+    "large": false,
+    "flags": [],
+    "pixel": {
+     "pixel_visible": true,
+     "chars": [
+      2.12,
+      2.12,
+      2.12,
+      2.12,
+      2.12,
+      2.12,
+      2.073,
+      2.073,
+      2.028,
+      2.028,
+      2.12,
+      2.12,
+      2.12,
+      2.12,
+      2.006,
+      2.12,
+      2.12
+     ],
+     "worst_char_hpc": 2.006,
+     "pixel_bg_mode": [
+      255,
+      255,
+      255
+     ],
+     "pixel_fg_solid": [
+      178,
+      178,
+      178
+     ],
+     "bg_mode_share": 1.0
+    },
+    "status": "modelled",
+    "m_verdict": "fail",
+    "style_ratio_float": 2.12,
+    "p_verdict": "fail",
+    "s2": {
+     "bg_diff": 0,
+     "fg_diff": 0,
+     "agree": true,
+     "pixel_ratio": 2.12,
+     "verdict_from_pixel_colours": "fail"
+    }
+   }
+  ],
+  "m_verdict": "failed",
+  "p_verdict": "failed"
+ },
+ {
+  "rule": "afw4f7",
+  "sc": "1.4.3",
+  "id": "7507c8139cfda2c482c394fe00aaaf69e15acabb",
+  "title": "Failed Example 5",
+  "approved": true,
+  "expected": "failed",
+  "items": [
+   {
+    "text": "Some text in English",
+    "parent": "P",
+    "geom_visible": true,
+    "fg": [
+     178,
+     178,
+     178
+    ],
+    "bg": [
+     255,
+     255,
+     255
+    ],
+    "font_px": 16,
+    "weight": 400,
+    "bold": false,
+    "large": false,
+    "flags": [],
+    "pixel": {
+     "pixel_visible": true,
+     "chars": [
+      2.144,
+      2.144,
+      2.144,
+      2.144,
+      2.144,
+      2.144,
+      2.12,
+      2.12,
+      2.073,
+      2.073,
+      2.144,
+      2.144,
+      2.144,
+      2.144,
+      2.05,
+      2.144,
+      2.144
+     ],
+     "worst_char_hpc": 2.05,
+     "pixel_bg_mode": [
+      255,
+      255,
+      255
+     ],
+     "pixel_fg_solid": [
+      177,
+      177,
+      177
+     ],
+     "bg_mode_share": 1.0
+    },
+    "status": "modelled",
+    "m_verdict": "fail",
+    "style_ratio_float": 2.12,
+    "p_verdict": "fail",
+    "s2": {
+     "bg_diff": 0,
+     "fg_diff": 1,
+     "agree": true,
+     "pixel_ratio": 2.144,
+     "verdict_from_pixel_colours": "fail"
+    }
+   }
+  ],
+  "m_verdict": "failed",
+  "p_verdict": "failed"
+ },
+ {
+  "rule": "afw4f7",
+  "sc": "1.4.3",
+  "id": "b1a65bd18381a1ea4ad3077fd98c50368947012c",
+  "title": "Failed Example 6",
+  "approved": true,
+  "expected": "failed",
+  "items": [
+   {
+    "text": "Some text in English",
+    "parent": "P",
+    "geom_visible": true,
+    "fg": [
+     170,
+     170,
+     170
+    ],
+    "bg": [
+     255,
+     255,
+     255
+    ],
+    "font_px": 16,
+    "weight": 400,
+    "bold": false,
+    "large": false,
+    "flags": [],
+    "pixel": {
+     "pixel_visible": true,
+     "chars": [
+      2.323,
+      2.323,
+      2.323,
+      2.323,
+      2.323,
+      2.323,
+      2.296,
+      2.296,
+      2.27,
+      2.27,
+      2.323,
+      2.323,
+      2.323,
+      2.323,
+      2.244,
+      2.323,
+      2.323
+     ],
+     "worst_char_hpc": 2.244,
+     "pixel_bg_mode": [
+      255,
+      255,
+      255
+     ],
+     "pixel_fg_solid": [
+      170,
+      170,
+      170
+     ],
+     "bg_mode_share": 1.0
+    },
+    "status": "modelled",
+    "m_verdict": "fail",
+    "style_ratio_float": 2.323,
+    "p_verdict": "fail",
+    "s2": {
+     "bg_diff": 0,
+     "fg_diff": 0,
+     "agree": true,
+     "pixel_ratio": 2.323,
+     "verdict_from_pixel_colours": "fail"
+    }
+   }
+  ],
+  "m_verdict": "failed",
+  "p_verdict": "failed"
+ },
+ {
+  "rule": "afw4f7",
+  "sc": "1.4.3",
+  "id": "bf47c65f2854b6ac100a6f700d354b243b069231",
+  "title": "Failed Example 7",
+  "approved": true,
+  "expected": "failed",
+  "items": [
+   {
+    "text": "Hello world",
+    "parent": "SPAN",
+    "geom_visible": true,
+    "fg": [
+     123,
+     123,
+     123
+    ],
+    "bg": [
+     255,
+     255,
+     255
+    ],
+    "font_px": 16,
+    "weight": 400,
+    "bold": false,
+    "large": false,
+    "flags": [
+     "background image or gradient behind text"
+    ],
+    "pixel": {
+     "pixel_visible": true,
+     "chars": [
+      4.233,
+      4.174,
+      4.174,
+      3.791,
+      3.791,
+      2.296,
+      2.296,
+      2.296,
+      2.296,
+      2.296
+     ],
+     "worst_char_hpc": 2.296,
+     "pixel_bg_mode": [
+      255,
+      255,
+      255
+     ],
+     "pixel_fg_solid": [
+      0,
+      0,
+      0
+     ],
+     "bg_mode_share": 0.503
+    },
+    "status": "not-representable",
+    "m_verdict": "not-representable",
+    "p_verdict": "fail"
+   }
+  ],
+  "m_verdict": "not-representable",
+  "p_verdict": "failed"
+ },
+ {
+  "rule": "afw4f7",
+  "sc": "1.4.3",
+  "id": "308839f424ef1d9dbb5aab0cd9079827ecb00895",
+  "title": "Failed Example 8",
+  "approved": true,
+  "expected": "failed",
+  "items": [
+   {
+    "text": "Helvetica is a widely used sans-serif typeface developed in 1957 by Max Miedinge",
+    "parent": "P",
+    "geom_visible": true,
+    "fg": [
+     51,
+     51,
+     51
+    ],
+    "bg": [
+     255,
+     255,
+     255
+    ],
+    "font_px": 16,
+    "weight": 400,
+    "bold": false,
+    "large": false,
+    "flags": [],
+    "pixel": {
+     "pixel_visible": true,
+     "chars": [
+      12.635,
+      12.45,
+      12.635,
+      12.635,
+      12.635,
+      12.45,
+      12.635,
+      12.635,
+      12.635,
+      12.635,
+      12.635,
+      12.266,
+      12.635,
+      12.635,
+      12.635,
+      12.635,
+      12.635,
+      12.635,
+      12.635,
+      12.635,
+      12.635,
+      12.635,
+      12.635,
+      12.635,
+      12.635,
+      12.635,
+      12.635,
+      12.635,
+      12.635,
+      11.549,
+      11.549,
+      12.635,
+      12.635,
+      12.635,
+      12.635,
+      12.635,
+      12.635,
+      12.635,
+      12.635,
+      12.635,
+      12.266,
+      12.635,
+      12.635,
+      12.45,
+      12.635,
+      12.635,
+      12.635,
+      12.635,
+      12.635,
+      12.635,
+      12.635,
+      12.635,
+      12.635,
+      12.635,
+      12.635,
+      12.635,
+      12.635,
+      12.635,
+      12.635,
+      12.266,
+      12.635,
+      12.635,
+      12.635,
+      12.635,
+      9.291,
+      12.635,
+      12.635,
+      12.635,
+      10.531,
+      12.635,
+      12.635,
+      12.635,
+      12.635,
+      12.635,
+      12.635,
+      12.635,
+      12.635,
+      12.635,
+      12.635,
+      9.894,
+      9.894,
+      12.635,
+      12.635,
+      12.635,
+      12.635,
+      12.635,
+      12.635
+     ],
+     "worst_char_hpc": 9.291,
+     "pixel_bg_mode": [
+      255,
+      255,
+      255
+     ],
+     "pixel_fg_solid": [
+      51,
+      51,
+      51
+     ],
+     "bg_mode_share": 1.0
+    },
+    "status": "modelled",
+    "m_verdict": "pass",
+    "style_ratio_float": 12.635,
+    "p_verdict": "pass",
+    "s2": {
+     "bg_diff": 0,
+     "fg_diff": 0,
+     "agree": true,
+     "pixel_ratio": 12.635,
+     "verdict_from_pixel_colours": "pass"
+    }
+   },
+   {
+    "text": "The quick brown fox jumps over the lazy dog.",
+    "parent": "P",
+    "geom_visible": true,
+    "fg": [
+     119,
+     119,
+     119
+    ],
+    "bg": [
+     238,
+     238,
+     238
+    ],
+    "font_px": 16,
+    "weight": 400,
+    "bold": false,
+    "large": false,
+    "flags": [],
+    "pixel": {
+     "pixel_visible": true,
+     "chars": [
+      4.478,
+      3.86,
+      3.86,
+      4.478,
+      4.478,
+      3.86,
+      3.86,
+      3.86,
+      3.86,
+      3.86,
+      3.86,
+      3.86,
+      3.86,
+      3.86,
+      3.86,
+      3.86,
+      4.478,
+      3.86,
+      4.478,
+      4.478,
+      3.86,
+      3.86,
+      3.86,
+      3.86,
+      3.86,
+      3.86,
+      3.86,
+      3.86,
+      3.598,
+      3.86,
+      4.478,
+      4.478,
+      3.86,
+      3.86,
+      4.478,
+      3.86
+     ],
+     "worst_char_hpc": 3.598,
+     "pixel_bg_mode": [
+      238,
+      238,
+      238
+     ],
+     "pixel_fg_solid": [
+      119,
+      119,
+      119
+     ],
+     "bg_mode_share": 0.965
+    },
+    "status": "modelled",
+    "m_verdict": "fail",
+    "style_ratio_float": 3.86,
+    "p_verdict": "fail",
+    "s2": {
+     "bg_diff": 0,
+     "fg_diff": 0,
+     "agree": true,
+     "pixel_ratio": 3.86,
+     "verdict_from_pixel_colours": "fail"
+    }
+   }
+  ],
+  "m_verdict": "failed",
+  "p_verdict": "failed"
+ },
+ {
+  "rule": "afw4f7",
+  "sc": "1.4.3",
+  "id": "a7d34d6d1dad765c7e444d3c3f63b18ca4742e9e",
+  "title": "Failed Example 9",
+  "approved": true,
+  "expected": "failed",
+  "items": [
+   {
+    "text": "My button!",
+    "parent": "BUTTON",
+    "geom_visible": true,
+    "fg": [
+     119,
+     119,
+     119
+    ],
+    "bg": [
+     238,
+     238,
+     238
+    ],
+    "font_px": 13.3333,
+    "weight": 400,
+    "bold": false,
+    "large": false,
+    "flags": [],
+    "pixel": {
+     "pixel_visible": true,
+     "chars": [
+      3.86,
+      3.86,
+      3.86,
+      3.86,
+      3.86,
+      3.86,
+      3.86,
+      3.86,
+      3.752
+     ],
+     "worst_char_hpc": 3.752,
+     "pixel_bg_mode": [
+      238,
+      238,
+      238
+     ],
+     "pixel_fg_solid": [
+      119,
+      119,
+      119
+     ],
+     "bg_mode_share": 1.0
+    },
+    "status": "modelled",
+    "m_verdict": "fail",
+    "style_ratio_float": 3.86,
+    "p_verdict": "fail",
+    "s2": {
+     "bg_diff": 0,
+     "fg_diff": 0,
+     "agree": true,
+     "pixel_ratio": 3.86,
+     "verdict_from_pixel_colours": "fail"
+    }
+   }
+  ],
+  "m_verdict": "failed",
+  "p_verdict": "failed"
+ },
+ {
+  "rule": "afw4f7",
+  "sc": "1.4.3",
+  "id": "19123c99ec390011b87736827720d5e1e794bad2",
+  "title": "Failed Example 10",
+  "approved": true,
+  "expected": "failed",
+  "items": [
+   {
+    "text": "My button!",
+    "parent": "DIV",
+    "geom_visible": true,
+    "fg": [
+     119,
+     119,
+     119
+    ],
+    "bg": [
+     238,
+     238,
+     238
+    ],
+    "font_px": 16,
+    "weight": 400,
+    "bold": false,
+    "large": false,
+    "flags": [],
+    "pixel": {
+     "pixel_visible": true,
+     "chars": [
+      4.478,
+      4.478,
+      3.86,
+      3.86,
+      3.86,
+      3.86,
+      3.86,
+      3.86,
+      3.86
+     ],
+     "worst_char_hpc": 3.86,
+     "pixel_bg_mode": [
+      238,
+      238,
+      238
+     ],
+     "pixel_fg_solid": [
+      119,
+      119,
+      119
+     ],
+     "bg_mode_share": 0.943
+    },
+    "status": "modelled",
+    "m_verdict": "fail",
+    "style_ratio_float": 3.86,
+    "p_verdict": "fail",
+    "s2": {
+     "bg_diff": 0,
+     "fg_diff": 0,
+     "agree": true,
+     "pixel_ratio": 3.86,
+     "verdict_from_pixel_colours": "fail"
+    }
+   }
+  ],
+  "m_verdict": "failed",
+  "p_verdict": "failed"
+ },
+ {
+  "rule": "afw4f7",
+  "sc": "1.4.3",
+  "id": "2347a45232c34aa309087ed099f4781cd70b5b1e",
+  "title": "Inapplicable Example 1",
+  "approved": true,
+  "expected": "inapplicable",
+  "items": [
+   {
+    "text": "Some invisible text in English",
+    "parent": "P",
+    "geom_visible": false,
+    "fg": [
+     0,
+     0,
+     0
+    ],
+    "bg": [
+     255,
+     255,
+     255
+    ],
+    "font_px": 16,
+    "weight": 400,
+    "bold": false,
+    "large": false,
+    "flags": [],
+    "pixel": {
+     "pixel_visible": false,
+     "chars": []
+    },
+    "status": "inapplicable",
+    "reason": "not visible (geometry: no box, hidden, or off the document)"
+   }
+  ],
+  "m_verdict": "inapplicable",
+  "p_verdict": "inapplicable"
+ },
+ {
+  "rule": "afw4f7",
+  "sc": "1.4.3",
+  "id": "dbd2374952b96375369afe2a012bfbadd182bf6b",
+  "title": "Inapplicable Example 2",
+  "approved": true,
+  "expected": "inapplicable",
+  "items": [
+   {
+    "text": "Some invisible text in English",
+    "parent": "P",
+    "geom_visible": false,
+    "fg": [
+     0,
+     0,
+     0
+    ],
+    "bg": [
+     255,
+     255,
+     255
+    ],
+    "font_px": 16,
+    "weight": 400,
+    "bold": false,
+    "large": false,
+    "flags": [],
+    "pixel": {
+     "pixel_visible": false,
+     "chars": []
+    },
+    "status": "inapplicable",
+    "reason": "not visible (geometry: no box, hidden, or off the document)"
+   }
+  ],
+  "m_verdict": "inapplicable",
+  "p_verdict": "inapplicable"
+ },
+ {
+  "rule": "afw4f7",
+  "sc": "1.4.3",
+  "id": "fc92e273e09ad225227f488e3a016fd8d4aad10c",
+  "title": "Inapplicable Example 3",
+  "approved": true,
+  "expected": "inapplicable",
+  "items": [
+   {
+    "text": "Hidden text - U U D D L R L R B A S",
+    "parent": "P",
+    "geom_visible": true,
+    "fg": [
+     255,
+     255,
+     255
+    ],
+    "bg": [
+     255,
+     255,
+     255
+    ],
+    "font_px": 16,
+    "weight": 400,
+    "bold": false,
+    "large": false,
+    "flags": [],
+    "pixel": {
+     "pixel_visible": false,
+     "chars": []
+    },
+    "status": "modelled",
+    "m_verdict": "fail",
+    "style_ratio_float": 1.0,
+    "p_note": "no visible pixels (ACT: not visible)"
+   }
+  ],
+  "m_verdict": "failed",
+  "p_verdict": "inapplicable"
+ },
+ {
+  "rule": "afw4f7",
+  "sc": "1.4.3",
+  "id": "881897444deae644139c4b799b8eeb4b4b764c2a",
+  "title": "Inapplicable Example 4",
+  "approved": true,
+  "expected": "inapplicable",
+  "items": [
+   {
+    "text": "I love SVG!",
+    "parent": "text",
+    "status": "inapplicable",
+    "reason": "parent is not an HTML element (http://www.w3.org/2000/svg)"
+   }
+  ],
+  "m_verdict": "inapplicable",
+  "p_verdict": "inapplicable"
+ },
+ {
+  "rule": "afw4f7",
+  "sc": "1.4.3",
+  "id": "20f9cd78dd0fa87ee8d40ea3ed35a1fe3ff66508",
+  "title": "Inapplicable Example 5",
+  "approved": true,
+  "expected": "inapplicable",
+  "items": [],
+  "m_verdict": "inapplicable",
+  "p_verdict": "inapplicable"
+ },
+ {
+  "rule": "afw4f7",
+  "sc": "1.4.3",
+  "id": "328b967c5b544b48f7acd8e42f2f05d355501f2a",
+  "title": "Inapplicable Example 6",
+  "approved": true,
+  "expected": "inapplicable",
+  "items": [
+   {
+    "text": "My name",
+    "parent": "LABEL",
+    "status": "inapplicable",
+    "reason": "disabled label"
+   }
+  ],
+  "m_verdict": "inapplicable",
+  "p_verdict": "inapplicable"
+ },
+ {
+  "rule": "afw4f7",
+  "sc": "1.4.3",
+  "id": "7c7d6412dae7381d90517a6f3c0a30104d63062a",
+  "title": "Inapplicable Example 7",
+  "approved": true,
+  "expected": "inapplicable",
+  "items": [
+   {
+    "text": "My pet's name",
+    "parent": "LABEL",
+    "status": "inapplicable",
+    "reason": "disabled label"
+   },
+   {
+    "text": "test",
+    "parent": "DIV",
+    "status": "inapplicable",
+    "reason": "disabled ancestor"
+   }
+  ],
+  "m_verdict": "inapplicable",
+  "p_verdict": "inapplicable"
+ },
+ {
+  "rule": "afw4f7",
+  "sc": "1.4.3",
+  "id": "53386f68326a53798e776b48e81b32659424d6d3",
+  "title": "Inapplicable Example 8",
+  "approved": true,
+  "expected": "inapplicable",
+  "items": [
+   {
+    "text": "My name",
+    "parent": "LABEL",
+    "status": "inapplicable",
+    "reason": "disabled ancestor"
+   }
+  ],
+  "m_verdict": "inapplicable",
+  "p_verdict": "inapplicable"
+ },
+ {
+  "rule": "afw4f7",
+  "sc": "1.4.3",
+  "id": "9e3383a60ab67d5988ac2144fec58a34677c52b2",
+  "title": "Inapplicable Example 9",
+  "approved": true,
+  "expected": "inapplicable",
+  "items": [
+   {
+    "text": "My name",
+    "parent": "LABEL",
+    "status": "inapplicable",
+    "reason": "disabled ancestor"
+   }
+  ],
+  "m_verdict": "inapplicable",
+  "p_verdict": "inapplicable"
+ },
+ {
+  "rule": "afw4f7",
+  "sc": "1.4.3",
+  "id": "b4fcc1ea76d19ae86033ed687613f78297ee6069",
+  "title": "Inapplicable Example 10",
+  "approved": true,
+  "expected": "inapplicable",
+  "items": [
+   {
+    "text": "My button!",
+    "parent": "BUTTON",
+    "status": "inapplicable",
+    "reason": "disabled ancestor"
+   }
+  ],
+  "m_verdict": "inapplicable",
+  "p_verdict": "inapplicable"
+ },
+ {
+  "rule": "afw4f7",
+  "sc": "1.4.3",
+  "id": "6b811d065fc243c2c94002f315891791e181d518",
+  "title": "Inapplicable Example 11",
+  "approved": true,
+  "expected": "inapplicable",
+  "items": [
+   {
+    "text": "My button!",
+    "parent": "DIV",
+    "status": "inapplicable",
+    "reason": "disabled ancestor"
+   }
+  ],
+  "m_verdict": "inapplicable",
+  "p_verdict": "inapplicable"
+ },
+ {
+  "rule": "09o5cg",
+  "sc": "1.4.6",
+  "id": "fd406bedf0bb3bdc4c2a718f49a3dd0f7aaa7556",
+  "title": "Passed Example 1",
+  "approved": true,
+  "expected": "passed",
+  "items": [
+   {
+    "text": "Some text in a human language",
+    "parent": "P",
+    "geom_visible": true,
+    "fg": [
+     51,
+     51,
+     51
+    ],
+    "bg": [
+     255,
+     255,
+     255
+    ],
+    "font_px": 16,
+    "weight": 400,
+    "bold": false,
+    "large": false,
+    "flags": [],
+    "pixel": {
+     "pixel_visible": true,
+     "chars": [
+      12.635,
+      12.635,
+      12.635,
+      12.635,
+      12.635,
+      12.635,
+      12.266,
+      12.266,
+      11.549,
+      11.549,
+      12.266,
+      11.202,
+      11.202,
+      12.635,
+      12.635,
+      12.635,
+      11.726,
+      12.266,
+      12.635,
+      12.635,
+      11.726,
+      12.266,
+      12.635,
+      12.635
+     ],
+     "worst_char_hpc": 11.202,
+     "pixel_bg_mode": [
+      255,
+      255,
+      255
+     ],
+     "pixel_fg_solid": [
+      51,
+      51,
+      51
+     ],
+     "bg_mode_share": 1.0
+    },
+    "status": "modelled",
+    "m_verdict": "pass",
+    "style_ratio_float": 12.635,
+    "p_verdict": "pass",
+    "s2": {
+     "bg_diff": 0,
+     "fg_diff": 0,
+     "agree": true,
+     "pixel_ratio": 12.635,
+     "verdict_from_pixel_colours": "pass"
+    }
+   }
+  ],
+  "m_verdict": "passed",
+  "p_verdict": "passed"
+ },
+ {
+  "rule": "09o5cg",
+  "sc": "1.4.6",
+  "id": "2f0bb5467d45f7fabf95b3f85741a10af03dc7f6",
+  "title": "Passed Example 2",
+  "approved": true,
+  "expected": "passed",
+  "items": [
+   {
+    "text": "Some text in a human language",
+    "parent": "P",
+    "geom_visible": true,
+    "fg": [
+     51,
+     51,
+     51
+    ],
+    "bg": [
+     255,
+     255,
+     255
+    ],
+    "font_px": 16,
+    "weight": 400,
+    "bold": false,
+    "large": false,
+    "flags": [
+     "background image or gradient behind text"
+    ],
+    "pixel": {
+     "pixel_visible": true,
+     "chars": [
+      12.635,
+      12.535,
+      12.436,
+      12.338,
+      12.143,
+      12.143,
+      11.695,
+      11.602,
+      10.749,
+      10.749,
+      11.233,
+      10.175,
+      10.092,
+      11.291,
+      11.107,
+      11.016,
+      10.056,
+      10.519,
+      12.635,
+      12.635,
+      9.726,
+      12.266,
+      12.635,
+      10.218
+     ],
+     "worst_char_hpc": 9.726,
+     "pixel_bg_mode": [
+      234,
+      234,
+      255
+     ],
+     "pixel_fg_solid": [
+      51,
+      51,
+      51
+     ],
+     "bg_mode_share": 0.056
+    },
+    "status": "not-representable",
+    "m_verdict": "not-representable",
+    "p_verdict": "pass"
+   }
+  ],
+  "m_verdict": "not-representable",
+  "p_verdict": "passed"
+ },
+ {
+  "rule": "09o5cg",
+  "sc": "1.4.6",
+  "id": "d011f0ef2a8d94ccf3d3d393a50d7fd8c576d3c3",
+  "title": "Passed Example 3",
+  "approved": true,
+  "expected": "passed",
+  "items": [
+   {
+    "text": "Black hole sun",
+    "parent": "P",
+    "geom_visible": true,
+    "fg": [
+     255,
+     255,
+     255
+    ],
+    "bg": [
+     0,
+     0,
+     0
+    ],
+    "font_px": 16,
+    "weight": 400,
+    "bold": false,
+    "large": false,
+    "flags": [
+     "background image or gradient behind text",
+     "text-shadow"
+    ],
+    "pixel": {
+     "pixel_visible": true,
+     "chars": [
+      20.473,
+      20.166,
+      19.957,
+      17.809,
+      14.264,
+      14.103,
+      15.606,
+      16.723,
+      19.036,
+      20.215,
+      20.345,
+      18.329
+     ],
+     "worst_char_hpc": 14.103,
+     "pixel_bg_mode": [
+      28,
+      0,
+      0
+     ],
+     "pixel_fg_solid": [
+      255,
+      255,
+      255
+     ],
+     "bg_mode_share": 0.017
+    },
+    "status": "not-representable",
+    "m_verdict": "not-representable",
+    "p_verdict": "pass"
+   }
+  ],
+  "m_verdict": "not-representable",
+  "p_verdict": "passed"
+ },
+ {
+  "rule": "09o5cg",
+  "sc": "1.4.6",
+  "id": "e94522843ec1985d5c8b25e059e95c845e28b4fe",
+  "title": "Passed Example 4",
+  "approved": true,
+  "expected": "passed",
+  "items": [
+   {
+    "text": "Some text in a human language",
+    "parent": "P",
+    "geom_visible": true,
+    "fg": [
+     0,
+     0,
+     0
+    ],
+    "bg": [
+     119,
+     119,
+     119
+    ],
+    "font_px": 24,
+    "weight": 400,
+    "bold": false,
+    "large": true,
+    "flags": [],
+    "pixel": {
+     "pixel_visible": true,
+     "chars": [
+      4.689,
+      4.689,
+      4.689,
+      4.689,
+      4.689,
+      4.689,
+      4.689,
+      4.689,
+      4.689,
+      4.689,
+      4.689,
+      4.689,
+      4.689,
+      4.689,
+      4.689,
+      4.689,
+      4.689,
+      4.689,
+      4.689,
+      21.0,
+      4.689,
+      4.689,
+      21.0,
+      4.689
+     ],
+     "worst_char_hpc": 4.689,
+     "pixel_bg_mode": [
+      119,
+      119,
+      119
+     ],
+     "pixel_fg_solid": [
+      0,
+      0,
+      0
+     ],
+     "bg_mode_share": 0.99
+    },
+    "status": "modelled",
+    "m_verdict": "pass",
+    "style_ratio_float": 4.689,
+    "p_verdict": "pass",
+    "s2": {
+     "bg_diff": 0,
+     "fg_diff": 0,
+     "agree": true,
+     "pixel_ratio": 4.689,
+     "verdict_from_pixel_colours": "pass"
+    }
+   }
+  ],
+  "m_verdict": "passed",
+  "p_verdict": "passed"
+ },
+ {
+  "rule": "09o5cg",
+  "sc": "1.4.6",
+  "id": "7768acdf84efd498cc557368e73aa9da495727c9",
+  "title": "Passed Example 5",
+  "approved": true,
+  "expected": "passed",
+  "items": [
+   {
+    "text": "Some text in English",
+    "parent": "P",
+    "geom_visible": true,
+    "fg": [
+     0,
+     0,
+     0
+    ],
+    "bg": [
+     119,
+     119,
+     119
+    ],
+    "font_px": 18.6667,
+    "weight": 700,
+    "bold": true,
+    "large": true,
+    "flags": [],
+    "pixel": {
+     "pixel_visible": true,
+     "chars": [
+      4.689,
+      4.689,
+      4.689,
+      4.689,
+      4.689,
+      4.689,
+      4.689,
+      4.689,
+      4.689,
+      4.689,
+      4.689,
+      4.689,
+      21.0,
+      4.689,
+      4.689,
+      4.689,
+      4.689
+     ],
+     "worst_char_hpc": 4.689,
+     "pixel_bg_mode": [
+      119,
+      119,
+      119
+     ],
+     "pixel_fg_solid": [
+      0,
+      0,
+      0
+     ],
+     "bg_mode_share": 0.99
+    },
+    "status": "modelled",
+    "m_verdict": "pass",
+    "style_ratio_float": 4.689,
+    "p_verdict": "pass",
+    "s2": {
+     "bg_diff": 0,
+     "fg_diff": 0,
+     "agree": true,
+     "pixel_ratio": 4.689,
+     "verdict_from_pixel_colours": "pass"
+    }
+   }
+  ],
+  "m_verdict": "passed",
+  "p_verdict": "passed"
+ },
+ {
+  "rule": "09o5cg",
+  "sc": "1.4.6",
+  "id": "2845a8409b1c07caa856d1bfbf42ed244b0de9c2",
+  "title": "Passed Example 6",
+  "approved": true,
+  "expected": "passed",
+  "items": [
+   {
+    "text": "----=====++++++++___________***********%%%%%%%%%%%\u00c2\u00b1\u00c2\u00b1\u00c2\u00b1\u00c2\u00b1@@@@@@@@",
+    "parent": "P",
+    "geom_visible": true,
+    "fg": [
+     0,
+     0,
+     0
+    ],
+    "bg": [
+     102,
+     102,
+     102
+    ],
+    "font_px": 16,
+    "weight": 400,
+    "bold": false,
+    "large": false,
+    "flags": [],
+    "pixel": {
+     "pixel_visible": true,
+     "chars": [
+      18.423,
+      3.208,
+      3.208,
+      3.208,
+      3.208,
+      3.0,
+      3.0,
+      3.0,
+      3.0,
+      3.289,
+      3.289,
+      3.289,
+      3.289,
+      3.289,
+      3.289,
+      3.289,
+      3.289,
+      3.0,
+      2.936,
+      2.936,
+      2.936,
+      2.936,
+      2.936,
+      2.936,
+      2.936,
+      2.936,
+      2.936,
+      3.55,
+      3.55,
+      3.55,
+      3.55,
+      3.55,
+      3.55,
+      3.55,
+      3.55,
+      3.55,
+      3.55,
+      3.55,
+      3.55,
+      3.657,
+      3.657,
+      3.657,
+      3.657,
+      3.657,
+      3.657,
+      3.657,
+      3.657,
+      3.657,
+      3.657,
+      3.635,
+      21.0,
+      3.657,
+      21.0,
+      3.508,
+      21.0,
+      3.657,
+      21.0,
+      3.657,
+      3.55,
+      3.613,
+      3.657,
+      3.529,
+      3.55,
+      3.613,
+      3.657,
+      3.529
+     ],
+     "worst_char_hpc": 2.936,
+     "pixel_bg_mode": [
+      102,
+      102,
+      102
+     ],
+     "pixel_fg_solid": [
+      0,
+      0,
+      0
+     ],
+     "bg_mode_share": 0.99
+    },
+    "status": "modelled",
+    "m_verdict": "fail",
+    "style_ratio_float": 3.657,
+    "p_verdict": "fail",
+    "s2": {
+     "bg_diff": 0,
+     "fg_diff": 0,
+     "agree": true,
+     "pixel_ratio": 3.657,
+     "verdict_from_pixel_colours": "fail"
+    }
+   }
+  ],
+  "m_verdict": "failed",
+  "p_verdict": "failed"
+ },
+ {
+  "rule": "09o5cg",
+  "sc": "1.4.6",
+  "id": "c7c09c1019dcf1d1c67183001b4d459dee7a87ff",
+  "title": "Passed Example 7",
+  "approved": true,
+  "expected": "passed",
+  "items": [
+   {
+    "text": "Some text in a human language",
+    "parent": "P",
+    "geom_visible": true,
+    "fg": [
+     0,
+     0,
+     0
+    ],
+    "bg": [
+     255,
+     255,
+     255
+    ],
+    "font_px": 16,
+    "weight": 400,
+    "bold": false,
+    "large": false,
+    "flags": [],
+    "pixel": {
+     "pixel_visible": true,
+     "chars": [
+      21.0,
+      21.0,
+      21.0,
+      21.0,
+      21.0,
+      21.0,
+      20.381,
+      20.381,
+      19.562,
+      19.562,
+      20.381,
+      19.169,
+      19.169,
+      21.0,
+      21.0,
+      21.0,
+      19.798,
+      20.381,
+      21.0,
+      21.0,
+      19.798,
+      20.381,
+      21.0,
+      21.0
+     ],
+     "worst_char_hpc": 19.169,
+     "pixel_bg_mode": [
+      255,
+      255,
+      255
+     ],
+     "pixel_fg_solid": [
+      0,
+      0,
+      0
+     ],
+     "bg_mode_share": 1.0
+    },
+    "status": "modelled",
+    "m_verdict": "pass",
+    "style_ratio_float": 21.0,
+    "p_verdict": "pass",
+    "s2": {
+     "bg_diff": 0,
+     "fg_diff": 0,
+     "agree": true,
+     "pixel_ratio": 21.0,
+     "verdict_from_pixel_colours": "pass"
+    }
+   }
+  ],
+  "m_verdict": "passed",
+  "p_verdict": "passed"
+ },
+ {
+  "rule": "09o5cg",
+  "sc": "1.4.6",
+  "id": "66a3ba7bc0027a9556596e3c378c926a537c1901",
+  "title": "Passed Example 8",
+  "approved": true,
+  "expected": "passed",
+  "items": [
+   {
+    "text": "Some text in English",
+    "parent": "SPAN",
+    "geom_visible": true,
+    "fg": [
+     51,
+     51,
+     51
+    ],
+    "bg": [
+     255,
+     255,
+     255
+    ],
+    "font_px": 16,
+    "weight": 400,
+    "bold": false,
+    "large": false,
+    "flags": [],
+    "pixel": {
+     "pixel_visible": true,
+     "chars": [
+      12.635,
+      12.635,
+      12.635,
+      12.635,
+      12.635,
+      12.635,
+      12.266,
+      12.266,
+      11.549,
+      11.549,
+      12.635,
+      12.635,
+      12.635,
+      12.635,
+      11.202,
+      12.635,
+      12.635
+     ],
+     "worst_char_hpc": 11.202,
+     "pixel_bg_mode": [
+      255,
+      255,
+      255
+     ],
+     "pixel_fg_solid": [
+      51,
+      51,
+      51
+     ],
+     "bg_mode_share": 1.0
+    },
+    "status": "modelled",
+    "m_verdict": "pass",
+    "style_ratio_float": 12.635,
+    "p_verdict": "pass",
+    "s2": {
+     "bg_diff": 0,
+     "fg_diff": 0,
+     "agree": true,
+     "pixel_ratio": 12.635,
+     "verdict_from_pixel_colours": "pass"
+    }
+   }
+  ],
+  "m_verdict": "passed",
+  "p_verdict": "passed"
+ },
+ {
+  "rule": "09o5cg",
+  "sc": "1.4.6",
+  "id": "173cb00f20c52f35970c322dedf7bc11450b70c1",
+  "title": "Passed Example 9",
+  "approved": true,
+  "expected": "passed",
+  "items": [
+   {
+    "text": "W3C",
+    "parent": "A",
+    "geom_visible": true,
+    "fg": [
+     0,
+     0,
+     238
+    ],
+    "bg": [
+     255,
+     255,
+     255
+    ],
+    "font_px": 16,
+    "weight": 400,
+    "bold": false,
+    "large": false,
+    "flags": [],
+    "pixel": {
+     "pixel_visible": true,
+     "chars": [
+      9.398,
+      9.398,
+      9.398
+     ],
+     "worst_char_hpc": 9.398,
+     "pixel_bg_mode": [
+      255,
+      255,
+      255
+     ],
+     "pixel_fg_solid": [
+      0,
+      0,
+      238
+     ],
+     "bg_mode_share": 0.88
+    },
+    "status": "modelled",
+    "m_verdict": "pass",
+    "style_ratio_float": 9.398,
+    "p_verdict": "pass",
+    "s2": {
+     "bg_diff": 0,
+     "fg_diff": 0,
+     "agree": true,
+     "pixel_ratio": 9.398,
+     "verdict_from_pixel_colours": "pass"
+    }
+   }
+  ],
+  "m_verdict": "passed",
+  "p_verdict": "passed"
+ },
+ {
+  "rule": "09o5cg",
+  "sc": "1.4.6",
+  "id": "668856825e6d3b4e480005acf97723c7b1004ba3",
+  "title": "Passed Example 10",
+  "approved": true,
+  "expected": "passed",
+  "items": [
+   {
+    "text": "My button!",
+    "parent": "DIV",
+    "geom_visible": true,
+    "fg": [
+     0,
+     0,
+     0
+    ],
+    "bg": [
+     255,
+     255,
+     255
+    ],
+    "font_px": 16,
+    "weight": 400,
+    "bold": false,
+    "large": false,
+    "flags": [],
+    "pixel": {
+     "pixel_visible": true,
+     "chars": [
+      21.0,
+      21.0,
+      20.748,
+      21.0,
+      21.0,
+      21.0,
+      21.0,
+      21.0,
+      21.0
+     ],
+     "worst_char_hpc": 20.748,
+     "pixel_bg_mode": [
+      255,
+      255,
+      255
+     ],
+     "pixel_fg_solid": [
+      0,
+      0,
+      0
+     ],
+     "bg_mode_share": 1.0
+    },
+    "status": "modelled",
+    "m_verdict": "pass",
+    "style_ratio_float": 21.0,
+    "p_verdict": "pass",
+    "s2": {
+     "bg_diff": 0,
+     "fg_diff": 0,
+     "agree": true,
+     "pixel_ratio": 21.0,
+     "verdict_from_pixel_colours": "pass"
+    }
+   }
+  ],
+  "m_verdict": "passed",
+  "p_verdict": "passed"
+ },
+ {
+  "rule": "09o5cg",
+  "sc": "1.4.6",
+  "id": "67fe402a5de9743bf9882d7d52deb9749005d16c",
+  "title": "Failed Example 1",
+  "approved": true,
+  "expected": "failed",
+  "items": [
+   {
+    "text": "Some text in English",
+    "parent": "P",
+    "geom_visible": true,
+    "fg": [
+     102,
+     102,
+     102
+    ],
+    "bg": [
+     255,
+     255,
+     255
+    ],
+    "font_px": 16,
+    "weight": 400,
+    "bold": false,
+    "large": false,
+    "flags": [],
+    "pixel": {
+     "pixel_visible": true,
+     "chars": [
+      5.742,
+      5.742,
+      5.742,
+      5.742,
+      5.742,
+      5.742,
+      5.656,
+      5.656,
+      5.409,
+      5.409,
+      5.742,
+      5.742,
+      5.742,
+      5.742,
+      5.251,
+      5.742,
+      5.742
+     ],
+     "worst_char_hpc": 5.251,
+     "pixel_bg_mode": [
+      255,
+      255,
+      255
+     ],
+     "pixel_fg_solid": [
+      102,
+      102,
+      102
+     ],
+     "bg_mode_share": 1.0
+    },
+    "status": "modelled",
+    "m_verdict": "fail",
+    "style_ratio_float": 5.742,
+    "p_verdict": "fail",
+    "s2": {
+     "bg_diff": 0,
+     "fg_diff": 0,
+     "agree": true,
+     "pixel_ratio": 5.742,
+     "verdict_from_pixel_colours": "fail"
+    }
+   }
+  ],
+  "m_verdict": "failed",
+  "p_verdict": "failed"
+ },
+ {
+  "rule": "09o5cg",
+  "sc": "1.4.6",
+  "id": "c318e865be58b889fb35b875c76759928082b548",
+  "title": "Failed Example 2",
+  "approved": true,
+  "expected": "failed",
+  "items": [
+   {
+    "text": "Some text in English",
+    "parent": "P",
+    "geom_visible": true,
+    "fg": [
+     102,
+     102,
+     102
+    ],
+    "bg": [
+     255,
+     255,
+     255
+    ],
+    "font_px": 16,
+    "weight": 400,
+    "bold": false,
+    "large": false,
+    "flags": [
+     "background image or gradient behind text"
+    ],
+    "pixel": {
+     "pixel_visible": true,
+     "chars": [
+      5.742,
+      5.691,
+      5.621,
+      5.517,
+      5.428,
+      5.403,
+      5.273,
+      5.226,
+      4.948,
+      4.927,
+      5.13,
+      5.09,
+      5.742,
+      5.005,
+      4.613,
+      4.966,
+      4.939
+     ],
+     "worst_char_hpc": 4.613,
+     "pixel_bg_mode": [
+      174,
+      255,
+      255
+     ],
+     "pixel_fg_solid": [
+      102,
+      102,
+      102
+     ],
+     "bg_mode_share": 0.027
+    },
+    "status": "not-representable",
+    "m_verdict": "not-representable",
+    "p_verdict": "fail"
+   }
+  ],
+  "m_verdict": "not-representable",
+  "p_verdict": "failed"
+ },
+ {
+  "rule": "09o5cg",
+  "sc": "1.4.6",
+  "id": "04344f745bd9bad51292748e7893f146c045aae4",
+  "title": "Failed Example 3",
+  "approved": true,
+  "expected": "failed",
+  "items": [
+   {
+    "text": "Some text in a human language",
+    "parent": "P",
+    "geom_visible": true,
+    "fg": [
+     0,
+     0,
+     0
+    ],
+    "bg": [
+     102,
+     102,
+     102
+    ],
+    "font_px": 24,
+    "weight": 400,
+    "bold": false,
+    "large": true,
+    "flags": [],
+    "pixel": {
+     "pixel_visible": true,
+     "chars": [
+      3.657,
+      3.657,
+      3.657,
+      3.657,
+      3.657,
+      3.657,
+      3.657,
+      3.657,
+      3.657,
+      3.657,
+      3.657,
+      3.657,
+      3.657,
+      3.657,
+      3.657,
+      3.657,
+      3.657,
+      3.657,
+      3.657,
+      21.0,
+      3.657,
+      3.657,
+      21.0,
+      3.657
+     ],
+     "worst_char_hpc": 3.657,
+     "pixel_bg_mode": [
+      102,
+      102,
+      102
+     ],
+     "pixel_fg_solid": [
+      0,
+      0,
+      0
+     ],
+     "bg_mode_share": 0.99
+    },
+    "status": "modelled",
+    "m_verdict": "fail",
+    "style_ratio_float": 3.657,
+    "p_verdict": "fail",
+    "s2": {
+     "bg_diff": 0,
+     "fg_diff": 0,
+     "agree": true,
+     "pixel_ratio": 3.657,
+     "verdict_from_pixel_colours": "fail"
+    }
+   }
+  ],
+  "m_verdict": "failed",
+  "p_verdict": "failed"
+ },
+ {
+  "rule": "09o5cg",
+  "sc": "1.4.6",
+  "id": "eaf0a926896f045a498073da42ea6263a4d6d36c",
+  "title": "Failed Example 4",
+  "approved": true,
+  "expected": "failed",
+  "items": [
+   {
+    "text": "Some text in English",
+    "parent": "P",
+    "geom_visible": true,
+    "fg": [
+     170,
+     170,
+     170
+    ],
+    "bg": [
+     255,
+     255,
+     255
+    ],
+    "font_px": 16,
+    "weight": 400,
+    "bold": false,
+    "large": false,
+    "flags": [],
+    "pixel": {
+     "pixel_visible": true,
+     "chars": [
+      2.323,
+      2.323,
+      2.323,
+      2.323,
+      2.323,
+      2.323,
+      2.296,
+      2.296,
+      2.27,
+      2.27,
+      2.323,
+      2.323,
+      2.323,
+      2.323,
+      2.244,
+      2.323,
+      2.323
+     ],
+     "worst_char_hpc": 2.244,
+     "pixel_bg_mode": [
+      255,
+      255,
+      255
+     ],
+     "pixel_fg_solid": [
+      170,
+      170,
+      170
+     ],
+     "bg_mode_share": 1.0
+    },
+    "status": "modelled",
+    "m_verdict": "fail",
+    "style_ratio_float": 2.323,
+    "p_verdict": "fail",
+    "s2": {
+     "bg_diff": 0,
+     "fg_diff": 0,
+     "agree": true,
+     "pixel_ratio": 2.323,
+     "verdict_from_pixel_colours": "fail"
+    }
+   }
+  ],
+  "m_verdict": "failed",
+  "p_verdict": "failed"
+ },
+ {
+  "rule": "09o5cg",
+  "sc": "1.4.6",
+  "id": "aed692e9f0a1be5c87ef1de56afa8e23e14cc3ba",
+  "title": "Failed Example 5",
+  "approved": true,
+  "expected": "failed",
+  "items": [
+   {
+    "text": "Some text in English",
+    "parent": "P",
+    "geom_visible": true,
+    "fg": [
+     0,
+     0,
+     0
+    ],
+    "bg": [
+     102,
+     102,
+     102
+    ],
+    "font_px": 18.6667,
+    "weight": 700,
+    "bold": true,
+    "large": true,
+    "flags": [],
+    "pixel": {
+     "pixel_visible": true,
+     "chars": [
+      3.657,
+      3.657,
+      3.657,
+      3.657,
+      3.657,
+      3.657,
+      3.657,
+      3.657,
+      3.657,
+      3.657,
+      3.657,
+      3.657,
+      21.0,
+      3.657,
+      3.657,
+      3.657,
+      3.657
+     ],
+     "worst_char_hpc": 3.657,
+     "pixel_bg_mode": [
+      102,
+      102,
+      102
+     ],
+     "pixel_fg_solid": [
+      0,
+      0,
+      0
+     ],
+     "bg_mode_share": 0.99
+    },
+    "status": "modelled",
+    "m_verdict": "fail",
+    "style_ratio_float": 3.657,
+    "p_verdict": "fail",
+    "s2": {
+     "bg_diff": 0,
+     "fg_diff": 0,
+     "agree": true,
+     "pixel_ratio": 3.657,
+     "verdict_from_pixel_colours": "fail"
+    }
+   }
+  ],
+  "m_verdict": "failed",
+  "p_verdict": "failed"
+ },
+ {
+  "rule": "09o5cg",
+  "sc": "1.4.6",
+  "id": "6f14b150aab632c7656450b3a6dc44ad28cf6cce",
+  "title": "Failed Example 6",
+  "approved": true,
+  "expected": "failed",
+  "items": [
+   {
+    "text": "Black hole sun",
+    "parent": "P",
+    "geom_visible": true,
+    "fg": [
+     119,
+     119,
+     119
+    ],
+    "bg": [
+     0,
+     0,
+     0
+    ],
+    "font_px": 16,
+    "weight": 400,
+    "bold": false,
+    "large": false,
+    "flags": [
+     "background image or gradient behind text"
+    ],
+    "pixel": {
+     "pixel_visible": true,
+     "chars": [
+      19.956,
+      4.444,
+      4.561,
+      5.563,
+      3.783,
+      3.462,
+      3.43,
+      3.05,
+      4.013,
+      4.4,
+      4.466,
+      4.099
+     ],
+     "worst_char_hpc": 3.05,
+     "pixel_bg_mode": [
+      26,
+      2,
+      0
+     ],
+     "pixel_fg_solid": [
+      236,
+      116,
+      6
+     ],
+     "bg_mode_share": 0.017
+    },
+    "status": "not-representable",
+    "m_verdict": "not-representable",
+    "p_verdict": "fail"
+   }
+  ],
+  "m_verdict": "not-representable",
+  "p_verdict": "failed"
+ },
+ {
+  "rule": "09o5cg",
+  "sc": "1.4.6",
+  "id": "4e1ec35a2908dbb52d9d50bb60b9110316584799",
+  "title": "Failed Example 7",
+  "approved": true,
+  "expected": "failed",
+  "items": [
+   {
+    "text": "Some text in English",
+    "parent": "P",
+    "geom_visible": true,
+    "fg": [
+     102,
+     102,
+     102
+    ],
+    "bg": [
+     255,
+     255,
+     255
+    ],
+    "font_px": 16,
+    "weight": 400,
+    "bold": false,
+    "large": false,
+    "flags": [],
+    "pixel": {
+     "pixel_visible": true,
+     "chars": [
+      5.742,
+      5.742,
+      5.742,
+      5.742,
+      5.742,
+      5.742,
+      5.49,
+      5.49,
+      5.099,
+      5.099,
+      5.742,
+      5.742,
+      5.742,
+      5.742,
+      5.025,
+      5.742,
+      5.742
+     ],
+     "worst_char_hpc": 5.025,
+     "pixel_bg_mode": [
+      255,
+      255,
+      255
+     ],
+     "pixel_fg_solid": [
+      102,
+      102,
+      102
+     ],
+     "bg_mode_share": 1.0
+    },
+    "status": "modelled",
+    "m_verdict": "fail",
+    "style_ratio_float": 5.742,
+    "p_verdict": "fail",
+    "s2": {
+     "bg_diff": 0,
+     "fg_diff": 0,
+     "agree": true,
+     "pixel_ratio": 5.742,
+     "verdict_from_pixel_colours": "fail"
+    }
+   }
+  ],
+  "m_verdict": "failed",
+  "p_verdict": "failed"
+ },
+ {
+  "rule": "09o5cg",
+  "sc": "1.4.6",
+  "id": "d5e21eae8aa28290befa06cfe68b5032ed05b7a5",
+  "title": "Failed Example 8",
+  "approved": true,
+  "expected": "failed",
+  "items": [
+   {
+    "text": "Some text in English",
+    "parent": "P",
+    "geom_visible": true,
+    "fg": [
+     102,
+     102,
+     102
+    ],
+    "bg": [
+     255,
+     255,
+     255
+    ],
+    "font_px": 16,
+    "weight": 400,
+    "bold": false,
+    "large": false,
+    "flags": [],
+    "pixel": {
+     "pixel_visible": true,
+     "chars": [
+      5.829,
+      5.829,
+      5.829,
+      5.829,
+      5.829,
+      5.829,
+      5.572,
+      5.572,
+      5.251,
+      5.251,
+      5.829,
+      5.829,
+      5.829,
+      5.829,
+      5.099,
+      5.829,
+      5.829
+     ],
+     "worst_char_hpc": 5.099,
+     "pixel_bg_mode": [
+      255,
+      255,
+      255
+     ],
+     "pixel_fg_solid": [
+      101,
+      101,
+      101
+     ],
+     "bg_mode_share": 1.0
+    },
+    "status": "modelled",
+    "m_verdict": "fail",
+    "style_ratio_float": 5.742,
+    "p_verdict": "fail",
+    "s2": {
+     "bg_diff": 0,
+     "fg_diff": 1,
+     "agree": true,
+     "pixel_ratio": 5.829,
+     "verdict_from_pixel_colours": "fail"
+    }
+   }
+  ],
+  "m_verdict": "failed",
+  "p_verdict": "failed"
+ },
+ {
+  "rule": "09o5cg",
+  "sc": "1.4.6",
+  "id": "4c47eeaeb5dd826b90c8a9efb081962f04f5d339",
+  "title": "Failed Example 9",
+  "approved": true,
+  "expected": "failed",
+  "items": [
+   {
+    "text": "Some text in English",
+    "parent": "P",
+    "geom_visible": true,
+    "fg": [
+     102,
+     102,
+     102
+    ],
+    "bg": [
+     255,
+     255,
+     255
+    ],
+    "font_px": 16,
+    "weight": 400,
+    "bold": false,
+    "large": false,
+    "flags": [],
+    "pixel": {
+     "pixel_visible": true,
+     "chars": [
+      5.742,
+      5.742,
+      5.742,
+      5.742,
+      5.742,
+      5.742,
+      5.656,
+      5.656,
+      5.409,
+      5.409,
+      5.742,
+      5.742,
+      5.742,
+      5.742,
+      5.251,
+      5.742,
+      5.742
+     ],
+     "worst_char_hpc": 5.251,
+     "pixel_bg_mode": [
+      255,
+      255,
+      255
+     ],
+     "pixel_fg_solid": [
+      102,
+      102,
+      102
+     ],
+     "bg_mode_share": 1.0
+    },
+    "status": "modelled",
+    "m_verdict": "fail",
+    "style_ratio_float": 5.742,
+    "p_verdict": "fail",
+    "s2": {
+     "bg_diff": 0,
+     "fg_diff": 0,
+     "agree": true,
+     "pixel_ratio": 5.742,
+     "verdict_from_pixel_colours": "fail"
+    }
+   }
+  ],
+  "m_verdict": "failed",
+  "p_verdict": "failed"
+ },
+ {
+  "rule": "09o5cg",
+  "sc": "1.4.6",
+  "id": "1882d796de0dcb4b85924f3abfbf565eeef2d963",
+  "title": "Failed Example 10",
+  "approved": true,
+  "expected": "failed",
+  "items": [
+   {
+    "text": "Hello world",
+    "parent": "SPAN",
+    "geom_visible": true,
+    "fg": [
+     106,
+     106,
+     106
+    ],
+    "bg": [
+     255,
+     255,
+     255
+    ],
+    "font_px": 16,
+    "weight": 400,
+    "bold": false,
+    "large": false,
+    "flags": [
+     "background image or gradient behind text"
+    ],
+    "pixel": {
+     "pixel_visible": true,
+     "chars": [
+      5.409,
+      5.329,
+      5.329,
+      4.811,
+      4.811,
+      2.646,
+      2.646,
+      2.646,
+      2.646,
+      2.646
+     ],
+     "worst_char_hpc": 2.646,
+     "pixel_bg_mode": [
+      255,
+      255,
+      255
+     ],
+     "pixel_fg_solid": [
+      0,
+      0,
+      0
+     ],
+     "bg_mode_share": 0.503
+    },
+    "status": "not-representable",
+    "m_verdict": "not-representable",
+    "p_verdict": "fail"
+   }
+  ],
+  "m_verdict": "not-representable",
+  "p_verdict": "failed"
+ },
+ {
+  "rule": "09o5cg",
+  "sc": "1.4.6",
+  "id": "a34d15d4bb754339339996802d1bc32d464643da",
+  "title": "Failed Example 11",
+  "approved": true,
+  "expected": "failed",
+  "items": [
+   {
+    "text": "Helvetica is a widely used sans-serif typeface developed in 1957 by Max Miedinge",
+    "parent": "P",
+    "geom_visible": true,
+    "fg": [
+     51,
+     51,
+     51
+    ],
+    "bg": [
+     255,
+     255,
+     255
+    ],
+    "font_px": 16,
+    "weight": 400,
+    "bold": false,
+    "large": false,
+    "flags": [],
+    "pixel": {
+     "pixel_visible": true,
+     "chars": [
+      12.635,
+      12.45,
+      12.635,
+      12.635,
+      12.635,
+      12.45,
+      12.635,
+      12.635,
+      12.635,
+      12.635,
+      12.635,
+      12.266,
+      12.635,
+      12.635,
+      12.635,
+      12.635,
+      12.635,
+      12.635,
+      12.635,
+      12.635,
+      12.635,
+      12.635,
+      12.635,
+      12.635,
+      12.635,
+      12.635,
+      12.635,
+      12.635,
+      12.635,
+      11.549,
+      11.549,
+      12.635,
+      12.635,
+      12.635,
+      12.635,
+      12.635,
+      12.635,
+      12.635,
+      12.635,
+      12.635,
+      12.266,
+      12.635,
+      12.635,
+      12.45,
+      12.635,
+      12.635,
+      12.635,
+      12.635,
+      12.635,
+      12.635,
+      12.635,
+      12.635,
+      12.635,
+      12.635,
+      12.635,
+      12.635,
+      12.635,
+      12.635,
+      12.635,
+      12.266,
+      12.635,
+      12.635,
+      12.635,
+      12.635,
+      9.291,
+      12.635,
+      12.635,
+      12.635,
+      10.531,
+      12.635,
+      12.635,
+      12.635,
+      12.635,
+      12.635,
+      12.635,
+      12.635,
+      12.635,
+      12.635,
+      12.635,
+      9.894,
+      9.894,
+      12.635,
+      12.635,
+      12.635,
+      12.635,
+      12.635,
+      12.635
+     ],
+     "worst_char_hpc": 9.291,
+     "pixel_bg_mode": [
+      255,
+      255,
+      255
+     ],
+     "pixel_fg_solid": [
+      51,
+      51,
+      51
+     ],
+     "bg_mode_share": 1.0
+    },
+    "status": "modelled",
+    "m_verdict": "pass",
+    "style_ratio_float": 12.635,
+    "p_verdict": "pass",
+    "s2": {
+     "bg_diff": 0,
+     "fg_diff": 0,
+     "agree": true,
+     "pixel_ratio": 12.635,
+     "verdict_from_pixel_colours": "pass"
+    }
+   },
+   {
+    "text": "The quick brown fox jumps over the lazy dog.",
+    "parent": "P",
+    "geom_visible": true,
+    "fg": [
+     85,
+     85,
+     85
+    ],
+    "bg": [
+     238,
+     238,
+     238
+    ],
+    "font_px": 16,
+    "weight": 400,
+    "bold": false,
+    "large": false,
+    "flags": [],
+    "pixel": {
+     "pixel_visible": true,
+     "chars": [
+      7.455,
+      6.426,
+      6.426,
+      7.455,
+      7.455,
+      6.426,
+      6.426,
+      6.426,
+      6.426,
+      6.426,
+      6.426,
+      6.426,
+      6.426,
+      6.426,
+      6.426,
+      6.426,
+      7.455,
+      6.426,
+      7.455,
+      7.455,
+      6.426,
+      6.426,
+      6.426,
+      6.426,
+      6.426,
+      6.426,
+      6.426,
+      6.426,
+      5.763,
+      6.426,
+      7.455,
+      7.455,
+      6.426,
+      6.426,
+      7.455,
+      6.426
+     ],
+     "worst_char_hpc": 5.763,
+     "pixel_bg_mode": [
+      238,
+      238,
+      238
+     ],
+     "pixel_fg_solid": [
+      85,
+      85,
+      85
+     ],
+     "bg_mode_share": 0.965
+    },
+    "status": "modelled",
+    "m_verdict": "fail",
+    "style_ratio_float": 6.426,
+    "p_verdict": "fail",
+    "s2": {
+     "bg_diff": 0,
+     "fg_diff": 0,
+     "agree": true,
+     "pixel_ratio": 6.426,
+     "verdict_from_pixel_colours": "fail"
+    }
+   }
+  ],
+  "m_verdict": "failed",
+  "p_verdict": "failed"
+ },
+ {
+  "rule": "09o5cg",
+  "sc": "1.4.6",
+  "id": "316b0c7fccdbe8a47716447a9fe2ca197c8358af",
+  "title": "Failed Example 12",
+  "approved": true,
+  "expected": "failed",
+  "items": [
+   {
+    "text": "My button!",
+    "parent": "BUTTON",
+    "geom_visible": true,
+    "fg": [
+     85,
+     85,
+     85
+    ],
+    "bg": [
+     238,
+     238,
+     238
+    ],
+    "font_px": 13.3333,
+    "weight": 400,
+    "bold": false,
+    "large": false,
+    "flags": [],
+    "pixel": {
+     "pixel_visible": true,
+     "chars": [
+      6.426,
+      6.426,
+      6.426,
+      6.426,
+      6.426,
+      6.426,
+      6.426,
+      6.426,
+      6.228
+     ],
+     "worst_char_hpc": 6.228,
+     "pixel_bg_mode": [
+      238,
+      238,
+      238
+     ],
+     "pixel_fg_solid": [
+      85,
+      85,
+      85
+     ],
+     "bg_mode_share": 1.0
+    },
+    "status": "modelled",
+    "m_verdict": "fail",
+    "style_ratio_float": 6.426,
+    "p_verdict": "fail",
+    "s2": {
+     "bg_diff": 0,
+     "fg_diff": 0,
+     "agree": true,
+     "pixel_ratio": 6.426,
+     "verdict_from_pixel_colours": "fail"
+    }
+   }
+  ],
+  "m_verdict": "failed",
+  "p_verdict": "failed"
+ },
+ {
+  "rule": "09o5cg",
+  "sc": "1.4.6",
+  "id": "2e81c3e60722202d2e92089a0695d74e8b49cdaa",
+  "title": "Failed Example 13",
+  "approved": true,
+  "expected": "failed",
+  "items": [
+   {
+    "text": "My button!",
+    "parent": "DIV",
+    "geom_visible": true,
+    "fg": [
+     85,
+     85,
+     85
+    ],
+    "bg": [
+     238,
+     238,
+     238
+    ],
+    "font_px": 16,
+    "weight": 400,
+    "bold": false,
+    "large": false,
+    "flags": [],
+    "pixel": {
+     "pixel_visible": true,
+     "chars": [
+      7.455,
+      7.455,
+      6.426,
+      6.426,
+      6.426,
+      6.426,
+      6.426,
+      6.426,
+      6.426
+     ],
+     "worst_char_hpc": 6.426,
+     "pixel_bg_mode": [
+      238,
+      238,
+      238
+     ],
+     "pixel_fg_solid": [
+      85,
+      85,
+      85
+     ],
+     "bg_mode_share": 0.943
+    },
+    "status": "modelled",
+    "m_verdict": "fail",
+    "style_ratio_float": 6.426,
+    "p_verdict": "fail",
+    "s2": {
+     "bg_diff": 0,
+     "fg_diff": 0,
+     "agree": true,
+     "pixel_ratio": 6.426,
+     "verdict_from_pixel_colours": "fail"
+    }
+   }
+  ],
+  "m_verdict": "failed",
+  "p_verdict": "failed"
+ },
+ {
+  "rule": "09o5cg",
+  "sc": "1.4.6",
+  "id": "2347a45232c34aa309087ed099f4781cd70b5b1e",
+  "title": "Inapplicable Example 1",
+  "approved": true,
+  "expected": "inapplicable",
+  "items": [
+   {
+    "text": "Some invisible text in English",
+    "parent": "P",
+    "geom_visible": false,
+    "fg": [
+     0,
+     0,
+     0
+    ],
+    "bg": [
+     255,
+     255,
+     255
+    ],
+    "font_px": 16,
+    "weight": 400,
+    "bold": false,
+    "large": false,
+    "flags": [],
+    "pixel": {
+     "pixel_visible": false,
+     "chars": []
+    },
+    "status": "inapplicable",
+    "reason": "not visible (geometry: no box, hidden, or off the document)"
+   }
+  ],
+  "m_verdict": "inapplicable",
+  "p_verdict": "inapplicable"
+ },
+ {
+  "rule": "09o5cg",
+  "sc": "1.4.6",
+  "id": "dbd2374952b96375369afe2a012bfbadd182bf6b",
+  "title": "Inapplicable Example 2",
+  "approved": true,
+  "expected": "inapplicable",
+  "items": [
+   {
+    "text": "Some invisible text in English",
+    "parent": "P",
+    "geom_visible": false,
+    "fg": [
+     0,
+     0,
+     0
+    ],
+    "bg": [
+     255,
+     255,
+     255
+    ],
+    "font_px": 16,
+    "weight": 400,
+    "bold": false,
+    "large": false,
+    "flags": [],
+    "pixel": {
+     "pixel_visible": false,
+     "chars": []
+    },
+    "status": "inapplicable",
+    "reason": "not visible (geometry: no box, hidden, or off the document)"
+   }
+  ],
+  "m_verdict": "inapplicable",
+  "p_verdict": "inapplicable"
+ },
+ {
+  "rule": "09o5cg",
+  "sc": "1.4.6",
+  "id": "fc92e273e09ad225227f488e3a016fd8d4aad10c",
+  "title": "Inapplicable Example 3",
+  "approved": true,
+  "expected": "inapplicable",
+  "items": [
+   {
+    "text": "Hidden text - U U D D L R L R B A S",
+    "parent": "P",
+    "geom_visible": true,
+    "fg": [
+     255,
+     255,
+     255
+    ],
+    "bg": [
+     255,
+     255,
+     255
+    ],
+    "font_px": 16,
+    "weight": 400,
+    "bold": false,
+    "large": false,
+    "flags": [],
+    "pixel": {
+     "pixel_visible": false,
+     "chars": []
+    },
+    "status": "modelled",
+    "m_verdict": "fail",
+    "style_ratio_float": 1.0,
+    "p_note": "no visible pixels (ACT: not visible)"
+   }
+  ],
+  "m_verdict": "failed",
+  "p_verdict": "inapplicable"
+ },
+ {
+  "rule": "09o5cg",
+  "sc": "1.4.6",
+  "id": "881897444deae644139c4b799b8eeb4b4b764c2a",
+  "title": "Inapplicable Example 4",
+  "approved": true,
+  "expected": "inapplicable",
+  "items": [
+   {
+    "text": "I love SVG!",
+    "parent": "text",
+    "status": "inapplicable",
+    "reason": "parent is not an HTML element (http://www.w3.org/2000/svg)"
+   }
+  ],
+  "m_verdict": "inapplicable",
+  "p_verdict": "inapplicable"
+ },
+ {
+  "rule": "09o5cg",
+  "sc": "1.4.6",
+  "id": "8df570a7bb69487e5f3b5d07a7af45cc881dc449",
+  "title": "Inapplicable Example 5",
+  "approved": true,
+  "expected": "inapplicable",
+  "items": [],
+  "m_verdict": "inapplicable",
+  "p_verdict": "inapplicable"
+ },
+ {
+  "rule": "09o5cg",
+  "sc": "1.4.6",
+  "id": "328b967c5b544b48f7acd8e42f2f05d355501f2a",
+  "title": "Inapplicable Example 6",
+  "approved": true,
+  "expected": "inapplicable",
+  "items": [
+   {
+    "text": "My name",
+    "parent": "LABEL",
+    "status": "inapplicable",
+    "reason": "disabled label"
+   }
+  ],
+  "m_verdict": "inapplicable",
+  "p_verdict": "inapplicable"
+ },
+ {
+  "rule": "09o5cg",
+  "sc": "1.4.6",
+  "id": "7c7d6412dae7381d90517a6f3c0a30104d63062a",
+  "title": "Inapplicable Example 7",
+  "approved": true,
+  "expected": "inapplicable",
+  "items": [
+   {
+    "text": "My pet's name",
+    "parent": "LABEL",
+    "status": "inapplicable",
+    "reason": "disabled label"
+   },
+   {
+    "text": "test",
+    "parent": "DIV",
+    "status": "inapplicable",
+    "reason": "disabled ancestor"
+   }
+  ],
+  "m_verdict": "inapplicable",
+  "p_verdict": "inapplicable"
+ },
+ {
+  "rule": "09o5cg",
+  "sc": "1.4.6",
+  "id": "53386f68326a53798e776b48e81b32659424d6d3",
+  "title": "Inapplicable Example 8",
+  "approved": true,
+  "expected": "inapplicable",
+  "items": [
+   {
+    "text": "My name",
+    "parent": "LABEL",
+    "status": "inapplicable",
+    "reason": "disabled ancestor"
+   }
+  ],
+  "m_verdict": "inapplicable",
+  "p_verdict": "inapplicable"
+ },
+ {
+  "rule": "09o5cg",
+  "sc": "1.4.6",
+  "id": "9e3383a60ab67d5988ac2144fec58a34677c52b2",
+  "title": "Inapplicable Example 9",
+  "approved": true,
+  "expected": "inapplicable",
+  "items": [
+   {
+    "text": "My name",
+    "parent": "LABEL",
+    "status": "inapplicable",
+    "reason": "disabled ancestor"
+   }
+  ],
+  "m_verdict": "inapplicable",
+  "p_verdict": "inapplicable"
+ },
+ {
+  "rule": "09o5cg",
+  "sc": "1.4.6",
+  "id": "b4fcc1ea76d19ae86033ed687613f78297ee6069",
+  "title": "Inapplicable Example 10",
+  "approved": true,
+  "expected": "inapplicable",
+  "items": [
+   {
+    "text": "My button!",
+    "parent": "BUTTON",
+    "status": "inapplicable",
+    "reason": "disabled ancestor"
+   }
+  ],
+  "m_verdict": "inapplicable",
+  "p_verdict": "inapplicable"
+ },
+ {
+  "rule": "09o5cg",
+  "sc": "1.4.6",
+  "id": "6b811d065fc243c2c94002f315891791e181d518",
+  "title": "Inapplicable Example 11",
+  "approved": true,
+  "expected": "inapplicable",
+  "items": [
+   {
+    "text": "My button!",
+    "parent": "DIV",
+    "status": "inapplicable",
+    "reason": "disabled ancestor"
+   }
+  ],
+  "m_verdict": "inapplicable",
+  "p_verdict": "inapplicable"
+ },
+ {
+  "rule": "afw4f7",
+  "sc": "1.4.3",
+  "id": "eb4bfbbeba4e803fef10ebad17427f32e306ae82",
+  "title": "Passed Example 7",
+  "approved": null,
+  "expected": "passed",
+  "items": [
+   {
+    "text": "X",
+    "parent": "BUTTON",
+    "geom_visible": true,
+    "fg": [
+     102,
+     102,
+     102
+    ],
+    "bg": [
+     0,
+     0,
+     0
+    ],
+    "font_px": 13.3333,
+    "weight": 400,
+    "bold": false,
+    "large": false,
+    "flags": [],
+    "pixel": {
+     "pixel_visible": true,
+     "chars": [
+      3.657
+     ],
+     "worst_char_hpc": 3.657,
+     "pixel_bg_mode": [
+      0,
+      0,
+      0
+     ],
+     "pixel_fg_solid": [
+      102,
+      102,
+      102
+     ],
+     "bg_mode_share": 1.0
+    },
+    "status": "modelled",
+    "m_verdict": "fail",
+    "style_ratio_float": 3.657,
+    "p_verdict": "fail",
+    "s2": {
+     "bg_diff": 0,
+     "fg_diff": 0,
+     "agree": true,
+     "pixel_ratio": 3.657,
+     "verdict_from_pixel_colours": "fail"
+    }
+   }
+  ],
+  "m_verdict": "failed",
+  "p_verdict": "failed"
+ },
+ {
+  "rule": "afw4f7",
+  "sc": "1.4.3",
+  "id": "8c33a0af471cc3c1abbb9f709afa6629b13daf3a",
+  "title": "Failed Example 11",
+  "approved": null,
+  "expected": "failed",
+  "items": [
+   {
+    "text": "Some text in a human language",
+    "parent": "P",
+    "geom_visible": true,
+    "fg": [
+     102,
+     102,
+     102
+    ],
+    "bg": [
+     255,
+     255,
+     255
+    ],
+    "font_px": 16,
+    "weight": 400,
+    "bold": false,
+    "large": false,
+    "flags": [
+     "text-shadow"
+    ],
+    "pixel": {
+     "pixel_visible": true,
+     "chars": [
+      5.038,
+      5.22,
+      4.107,
+      4.904,
+      4.816,
+      4.391,
+      4.325,
+      4.702,
+      4.831,
+      5.137,
+      4.788,
+      4.918,
+      3.944,
+      4.147,
+      4.147,
+      4.516,
+      4.674,
+      5.143,
+      5.313,
+      4.816,
+      4.674,
+      5.22,
+      4.816,
+      5.36
+     ],
+     "worst_char_hpc": 3.944,
+     "pixel_bg_mode": [
+      193,
+      193,
+      193
+     ],
+     "pixel_fg_solid": [
+      102,
+      102,
+      102
+     ],
+     "bg_mode_share": 0.041
+    },
+    "status": "not-representable",
+    "m_verdict": "not-representable",
+    "p_verdict": "fail"
+   }
+  ],
+  "m_verdict": "not-representable",
+  "p_verdict": "failed"
+ },
+ {
+  "rule": "09o5cg",
+  "sc": "1.4.6",
+  "id": "5cd71d7ee71bddaed9ff5fbd349ce0809141e425",
+  "title": "Passed Example 6",
+  "approved": null,
+  "expected": "passed",
+  "items": [
+   {
+    "text": "X",
+    "parent": "BUTTON",
+    "geom_visible": true,
+    "fg": [
+     102,
+     102,
+     102
+    ],
+    "bg": [
+     255,
+     255,
+     255
+    ],
+    "font_px": 13.3333,
+    "weight": 400,
+    "bold": false,
+    "large": false,
+    "flags": [],
+    "pixel": {
+     "pixel_visible": true,
+     "chars": [
+      5.742
+     ],
+     "worst_char_hpc": 5.742,
+     "pixel_bg_mode": [
+      255,
+      255,
+      255
+     ],
+     "pixel_fg_solid": [
+      102,
+      102,
+      102
+     ],
+     "bg_mode_share": 1.0
+    },
+    "status": "modelled",
+    "m_verdict": "fail",
+    "style_ratio_float": 5.742,
+    "p_verdict": "fail",
+    "s2": {
+     "bg_diff": 0,
+     "fg_diff": 0,
+     "agree": true,
+     "pixel_ratio": 5.742,
+     "verdict_from_pixel_colours": "fail"
+    }
+   }
+  ],
+  "m_verdict": "failed",
+  "p_verdict": "failed"
+ }
+]
