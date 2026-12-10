@@ -19,7 +19,7 @@ Sources: WCAG 2.2 at `WCAG22-20241212`; W3C ACT Rules at `72ae72097aef`; axe-cor
 
 ## How much of the normative text the obligations quote
 
-Mean share of each criterion's words that fall inside some obligation's quotation: 0.856. Criteria in force below 60%: 1.4.7, 1.4.12, 2.1.4. Low coverage flags a criterion for review; high coverage does not prove the decomposition is complete.
+Mean share of each criterion's words that fall inside some obligation's quotation: 0.855. Criteria in force below 60%: 1.4.7, 1.4.12, 2.1.4. Low coverage flags a criterion for review; high coverage does not prove the decomposition is complete.
 
 Structural checks waived, each with its reason:
 
@@ -28,16 +28,16 @@ Structural checks waived, each with its reason:
 
 ## Scope: A
 
-Denominator: **119 obligations** across **31 success criteria**.
+Denominator: **133 obligations** across **31 success criteria**.
 
 ### 1. Automated testing
 
 Evidenced by W3C ACT implementation reports (not a measure of tool capability):
 
-- Detects some failures, approved rules: 10 of 119 (8.4%)
-- Detects some failures, including proposed rules: 16 of 119 (13.4%)
-- Establishes the obligation is met, approved rules: 1 of 119 (0.8%)
-- Establishes the obligation is met, including proposed: 2 of 119 (1.7%)
+- Detects some failures, approved rules: 10 of 133 (7.5%)
+- Detects some failures, including proposed rules: 16 of 133 (12.0%)
+- Establishes the obligation is met, approved rules: 1 of 133 (0.8%)
+- Establishes the obligation is met, including proposed: 2 of 133 (1.5%)
 - Criteria with any ACT-evidenced detection: 11 of 31 (35.5%)
 
 Claimed by axe-core's own rule tags (claims, at criterion level):
@@ -47,59 +47,61 @@ Claimed by axe-core's own rule tags (claims, at criterion level):
 
 ### 2. Formal verification
 
-- Classified deterministic, given a sufficient model: 77 of 119 (64.7%)
-  - det-behaviour: 41 of 119 (34.5%)
-  - det-render: 5 of 119 (4.2%)
-  - det-tree: 31 of 119 (26.1%)
-- Criteria classified deterministic in every obligation: 7 of 31 (22.6%)
-- Lean, only a term it uses is defined: 1 of 119 (0.8%)
-- Lean, a narrowed part is specified: 5 of 119 (4.2%)
-- Lean, fully specified: 0 of 119 (0.0%)
-- Lean, a checker for it is proved sound: 1 of 119 (0.8%)
+- Classified deterministic, given a sufficient model: 80 of 133 (60.2%)
+  - det-behaviour: 43 of 133 (32.3%)
+  - det-render: 6 of 133 (4.5%)
+  - det-tree: 31 of 133 (23.3%)
+- Criteria classified deterministic in every obligation: 4 of 31 (12.9%)
+- Lean, only a term it uses is defined: 1 of 133 (0.8%)
+- Lean, a narrowed part is specified: 5 of 133 (3.8%)
+- Lean, fully specified: 0 of 133 (0.0%)
+- Lean, a checker for it is proved sound: 1 of 133 (0.8%)
 
 ### 3. Accessibility by construction
 
-- Hypothesis, not a bound: candidates (deterministic, or decidable once per component): 96 of 119 (80.7%)
-- Composition proved in Lean, under a stated construction rule: 3 of 119 (2.5%)
-- Naive composition refuted in Lean: 3 of 119 (2.5%)
-- Composition not yet investigated: 116 of 119 (97.5%)
+- Hypothesis, not a bound: candidates (deterministic, or decidable once per component): 103 of 133 (77.4%)
+- Composition proved in Lean, under a stated construction rule: 3 of 133 (2.3%)
+- Naive composition refuted in Lean: 3 of 133 (2.3%)
+- Composition not yet investigated: 130 of 133 (97.7%)
 
 ### 4. Evidence called for, by classification
 
-- det-tree: 31 of 119 (26.1%); ACT-evidenced detection for 8
-- det-render: 5 of 119 (4.2%); ACT-evidenced detection for 0
-- det-behaviour: 41 of 119 (34.5%); ACT-evidenced detection for 4
-- sem-component: 19 of 119 (16.0%); ACT-evidenced detection for 0
-- sem-instance: 23 of 119 (19.3%); ACT-evidenced detection for 4
-- empirical: 0 of 119 (0.0%); ACT-evidenced detection for 0
-- experiential: 0 of 119 (0.0%); ACT-evidenced detection for 0
+- det-tree: 31 of 133 (23.3%); ACT-evidenced detection for 8
+- det-render: 6 of 133 (4.5%); ACT-evidenced detection for 0
+- det-behaviour: 43 of 133 (32.3%); ACT-evidenced detection for 4
+- sem-component: 23 of 133 (17.3%); ACT-evidenced detection for 0
+- sem-instance: 29 of 133 (21.8%); ACT-evidenced detection for 4
+- empirical: 1 of 133 (0.8%); ACT-evidenced detection for 0
+- experiential: 0 of 133 (0.0%); ACT-evidenced detection for 0
+
+Obligations whose source words are in a glossary definition, not the criterion: 14 of 133 (10.5%), in 10 of 31 (32.3%) criteria.
 
 ### Sensitivity
 
 | Variant | Obligations | ACT detection | Deterministic | Construction candidates | Per-item semantic or beyond |
 |---|---|---|---|---|---|
-| baseline | 119 | 13.4% | 64.7% | 80.7% | 19.3% |
-| contested readings all taken | 119 | 13.4% | 63.0% | 76.5% | 23.5% |
-| only tree models count as deterministic | 119 | 13.4% | 26.1% | 42.0% | 58.0% |
-| coarser requirements only | 65 | 20.0% | 73.8% | 78.5% | 21.5% |
-| alternatives counted once | 111 | 14.4% | 62.2% | 79.3% | 20.7% |
+| baseline | 133 | 12.0% | 60.2% | 77.4% | 22.6% |
+| contested readings all taken | 133 | 12.0% | 58.6% | 73.7% | 26.3% |
+| only tree models count as deterministic | 133 | 12.0% | 23.3% | 40.6% | 59.4% |
+| coarser requirements only | 71 | 18.3% | 71.8% | 76.1% | 23.9% |
+| alternatives counted once | 125 | 12.8% | 57.6% | 76.0% | 24.0% |
 
-Deterministic share over all 1024 combinations of the 10 contested readings: 74 of 119 (62.2%) to 78 of 119 (65.5%).
+Deterministic share over all 1024 combinations of the 10 contested readings: 77 of 133 (57.9%) to 81 of 133 (60.9%).
 
-Criterion as the unit: ACT detection in 11 of 31 (35.5%); deterministic in every obligation 7 of 31 (22.6%); in at least one 28 of 31 (90.3%).
+Criterion as the unit: ACT detection in 11 of 31 (35.5%); deterministic in every obligation 4 of 31 (12.9%); in at least one 28 of 31 (90.3%).
 
 ## Scope: A+AA
 
-Denominator: **209 obligations** across **55 success criteria**.
+Denominator: **234 obligations** across **55 success criteria**.
 
 ### 1. Automated testing
 
 Evidenced by W3C ACT implementation reports (not a measure of tool capability):
 
-- Detects some failures, approved rules: 17 of 209 (8.1%)
-- Detects some failures, including proposed rules: 25 of 209 (12.0%)
-- Establishes the obligation is met, approved rules: 1 of 209 (0.5%)
-- Establishes the obligation is met, including proposed: 3 of 209 (1.4%)
+- Detects some failures, approved rules: 17 of 234 (7.3%)
+- Detects some failures, including proposed rules: 25 of 234 (10.7%)
+- Establishes the obligation is met, approved rules: 1 of 234 (0.4%)
+- Establishes the obligation is met, including proposed: 3 of 234 (1.3%)
 - Criteria with any ACT-evidenced detection: 19 of 55 (34.5%)
 
 Claimed by axe-core's own rule tags (claims, at criterion level):
@@ -109,59 +111,61 @@ Claimed by axe-core's own rule tags (claims, at criterion level):
 
 ### 2. Formal verification
 
-- Classified deterministic, given a sufficient model: 132 of 209 (63.2%)
-  - det-behaviour: 58 of 209 (27.8%)
-  - det-render: 28 of 209 (13.4%)
-  - det-tree: 46 of 209 (22.0%)
-- Criteria classified deterministic in every obligation: 11 of 55 (20.0%)
-- Lean, only a term it uses is defined: 1 of 209 (0.5%)
-- Lean, a narrowed part is specified: 6 of 209 (2.9%)
-- Lean, fully specified: 0 of 209 (0.0%)
-- Lean, a checker for it is proved sound: 1 of 209 (0.5%)
+- Classified deterministic, given a sufficient model: 137 of 234 (58.5%)
+  - det-behaviour: 60 of 234 (25.6%)
+  - det-render: 30 of 234 (12.8%)
+  - det-tree: 47 of 234 (20.1%)
+- Criteria classified deterministic in every obligation: 5 of 55 (9.1%)
+- Lean, only a term it uses is defined: 1 of 234 (0.4%)
+- Lean, a narrowed part is specified: 6 of 234 (2.6%)
+- Lean, fully specified: 0 of 234 (0.0%)
+- Lean, a checker for it is proved sound: 1 of 234 (0.4%)
 
 ### 3. Accessibility by construction
 
-- Hypothesis, not a bound: candidates (deterministic, or decidable once per component): 169 of 209 (80.9%)
-- Composition proved in Lean, under a stated construction rule: 4 of 209 (1.9%)
-- Naive composition refuted in Lean: 4 of 209 (1.9%)
-- Composition not yet investigated: 205 of 209 (98.1%)
+- Hypothesis, not a bound: candidates (deterministic, or decidable once per component): 183 of 234 (78.2%)
+- Composition proved in Lean, under a stated construction rule: 4 of 234 (1.7%)
+- Naive composition refuted in Lean: 4 of 234 (1.7%)
+- Composition not yet investigated: 230 of 234 (98.3%)
 
 ### 4. Evidence called for, by classification
 
-- det-tree: 46 of 209 (22.0%); ACT-evidenced detection for 10
-- det-render: 28 of 209 (13.4%); ACT-evidenced detection for 5
-- det-behaviour: 58 of 209 (27.8%); ACT-evidenced detection for 4
-- sem-component: 37 of 209 (17.7%); ACT-evidenced detection for 0
-- sem-instance: 40 of 209 (19.1%); ACT-evidenced detection for 6
-- empirical: 0 of 209 (0.0%); ACT-evidenced detection for 0
-- experiential: 0 of 209 (0.0%); ACT-evidenced detection for 0
+- det-tree: 47 of 234 (20.1%); ACT-evidenced detection for 10
+- det-render: 30 of 234 (12.8%); ACT-evidenced detection for 5
+- det-behaviour: 60 of 234 (25.6%); ACT-evidenced detection for 4
+- sem-component: 46 of 234 (19.7%); ACT-evidenced detection for 0
+- sem-instance: 50 of 234 (21.4%); ACT-evidenced detection for 6
+- empirical: 1 of 234 (0.4%); ACT-evidenced detection for 0
+- experiential: 0 of 234 (0.0%); ACT-evidenced detection for 0
+
+Obligations whose source words are in a glossary definition, not the criterion: 26 of 234 (11.1%), in 21 of 55 (38.2%) criteria.
 
 ### Sensitivity
 
 | Variant | Obligations | ACT detection | Deterministic | Construction candidates | Per-item semantic or beyond |
 |---|---|---|---|---|---|
-| baseline | 209 | 12.0% | 63.2% | 80.9% | 19.1% |
-| contested readings all taken | 209 | 12.0% | 61.7% | 77.0% | 23.0% |
-| only tree models count as deterministic | 209 | 12.0% | 22.0% | 39.7% | 60.3% |
-| coarser requirements only | 103 | 21.4% | 77.7% | 81.6% | 18.4% |
-| alternatives counted once | 198 | 12.6% | 61.1% | 79.8% | 20.2% |
+| baseline | 234 | 10.7% | 58.5% | 78.2% | 21.8% |
+| contested readings all taken | 234 | 10.7% | 57.3% | 74.8% | 25.2% |
+| only tree models count as deterministic | 234 | 10.7% | 20.1% | 39.7% | 60.3% |
+| coarser requirements only | 110 | 20.0% | 75.5% | 80.0% | 20.0% |
+| alternatives counted once | 223 | 11.2% | 56.5% | 77.1% | 22.9% |
 
-Deterministic share over all 131072 combinations of the 17 contested readings: 127 of 209 (60.8%) to 134 of 209 (64.1%).
+Deterministic share over all 131072 combinations of the 17 contested readings: 132 of 234 (56.4%) to 139 of 234 (59.4%).
 
-Criterion as the unit: ACT detection in 19 of 55 (34.5%); deterministic in every obligation 11 of 55 (20.0%); in at least one 51 of 55 (92.7%).
+Criterion as the unit: ACT detection in 19 of 55 (34.5%); deterministic in every obligation 5 of 55 (9.1%); in at least one 52 of 55 (94.5%).
 
 ## Scope: All (A+AA+AAA)
 
-Denominator: **296 obligations** across **86 success criteria**.
+Denominator: **329 obligations** across **86 success criteria**.
 
 ### 1. Automated testing
 
 Evidenced by W3C ACT implementation reports (not a measure of tool capability):
 
-- Detects some failures, approved rules: 22 of 296 (7.4%)
-- Detects some failures, including proposed rules: 31 of 296 (10.5%)
-- Establishes the obligation is met, approved rules: 1 of 296 (0.3%)
-- Establishes the obligation is met, including proposed: 3 of 296 (1.0%)
+- Detects some failures, approved rules: 22 of 329 (6.7%)
+- Detects some failures, including proposed rules: 31 of 329 (9.4%)
+- Establishes the obligation is met, approved rules: 1 of 329 (0.3%)
+- Establishes the obligation is met, including proposed: 3 of 329 (0.9%)
 - Criteria with any ACT-evidenced detection: 24 of 86 (27.9%)
 
 Claimed by axe-core's own rule tags (claims, at criterion level):
@@ -171,46 +175,48 @@ Claimed by axe-core's own rule tags (claims, at criterion level):
 
 ### 2. Formal verification
 
-- Classified deterministic, given a sufficient model: 182 of 296 (61.5%)
-  - det-behaviour: 76 of 296 (25.7%)
-  - det-render: 46 of 296 (15.5%)
-  - det-tree: 60 of 296 (20.3%)
-- Criteria classified deterministic in every obligation: 17 of 86 (19.8%)
-- Lean, only a term it uses is defined: 1 of 296 (0.3%)
-- Lean, a narrowed part is specified: 6 of 296 (2.0%)
-- Lean, fully specified: 0 of 296 (0.0%)
-- Lean, a checker for it is proved sound: 1 of 296 (0.3%)
+- Classified deterministic, given a sufficient model: 188 of 329 (57.1%)
+  - det-behaviour: 78 of 329 (23.7%)
+  - det-render: 48 of 329 (14.6%)
+  - det-tree: 62 of 329 (18.8%)
+- Criteria classified deterministic in every obligation: 9 of 86 (10.5%)
+- Lean, only a term it uses is defined: 1 of 329 (0.3%)
+- Lean, a narrowed part is specified: 6 of 329 (1.8%)
+- Lean, fully specified: 0 of 329 (0.0%)
+- Lean, a checker for it is proved sound: 1 of 329 (0.3%)
 
 ### 3. Accessibility by construction
 
-- Hypothesis, not a bound: candidates (deterministic, or decidable once per component): 230 of 296 (77.7%)
-- Composition proved in Lean, under a stated construction rule: 4 of 296 (1.4%)
-- Naive composition refuted in Lean: 4 of 296 (1.4%)
-- Composition not yet investigated: 292 of 296 (98.6%)
+- Hypothesis, not a bound: candidates (deterministic, or decidable once per component): 248 of 329 (75.4%)
+- Composition proved in Lean, under a stated construction rule: 4 of 329 (1.2%)
+- Naive composition refuted in Lean: 4 of 329 (1.2%)
+- Composition not yet investigated: 325 of 329 (98.8%)
 
 ### 4. Evidence called for, by classification
 
-- det-tree: 60 of 296 (20.3%); ACT-evidenced detection for 11
-- det-render: 46 of 296 (15.5%); ACT-evidenced detection for 6
-- det-behaviour: 76 of 296 (25.7%); ACT-evidenced detection for 7
-- sem-component: 48 of 296 (16.2%); ACT-evidenced detection for 0
-- sem-instance: 64 of 296 (21.6%); ACT-evidenced detection for 7
-- empirical: 2 of 296 (0.7%); ACT-evidenced detection for 0
-- experiential: 0 of 296 (0.0%); ACT-evidenced detection for 0
+- det-tree: 62 of 329 (18.8%); ACT-evidenced detection for 11
+- det-render: 48 of 329 (14.6%); ACT-evidenced detection for 6
+- det-behaviour: 78 of 329 (23.7%); ACT-evidenced detection for 7
+- sem-component: 60 of 329 (18.2%); ACT-evidenced detection for 0
+- sem-instance: 78 of 329 (23.7%); ACT-evidenced detection for 7
+- empirical: 3 of 329 (0.9%); ACT-evidenced detection for 0
+- experiential: 0 of 329 (0.0%); ACT-evidenced detection for 0
+
+Obligations whose source words are in a glossary definition, not the criterion: 35 of 329 (10.6%), in 29 of 86 (33.7%) criteria.
 
 ### Sensitivity
 
 | Variant | Obligations | ACT detection | Deterministic | Construction candidates | Per-item semantic or beyond |
 |---|---|---|---|---|---|
-| baseline | 296 | 10.5% | 61.5% | 77.7% | 22.3% |
-| contested readings all taken | 296 | 10.5% | 60.8% | 75.0% | 25.0% |
-| only tree models count as deterministic | 296 | 10.5% | 20.3% | 36.5% | 63.5% |
-| coarser requirements only | 153 | 18.3% | 77.1% | 83.0% | 17.0% |
-| alternatives counted once | 279 | 11.1% | 59.1% | 76.3% | 23.7% |
+| baseline | 329 | 9.4% | 57.1% | 75.4% | 24.6% |
+| contested readings all taken | 329 | 9.4% | 56.5% | 72.9% | 27.1% |
+| only tree models count as deterministic | 329 | 9.4% | 18.8% | 37.1% | 62.9% |
+| coarser requirements only | 162 | 17.3% | 74.7% | 81.5% | 18.5% |
+| alternatives counted once | 312 | 9.9% | 54.8% | 74.0% | 26.0% |
 
-Deterministic share over all 262144 combinations of the 18 contested readings: 177 of 296 (59.8%) to 185 of 296 (62.5%).
+Deterministic share over all 262144 combinations of the 18 contested readings: 183 of 329 (55.6%) to 191 of 329 (58.1%).
 
-Criterion as the unit: ACT detection in 24 of 86 (27.9%); deterministic in every obligation 17 of 86 (19.8%); in at least one 78 of 86 (90.7%).
+Criterion as the unit: ACT detection in 24 of 86 (27.9%); deterministic in every obligation 9 of 86 (10.5%); in at least one 79 of 86 (91.9%).
 
 ## Obligations with ACT-evidenced detection, per automated tool (all levels)
 
@@ -226,7 +232,7 @@ Criterion as the unit: ACT detection in 24 of 86 (27.9%); deterministic in every
 
 ## Every obligation
 
-| Obligation | Level | Kind | Mode | Contested | ACT | Lean | Composes when | Source words |
+| Obligation | Level | Kind | Mode | Contested | ACT | Lean | Composes when | Source words (from the criterion unless a term is named) |
 |---|---|---|---|---|---|---|---|---|
 | 1.1.1a | A | app | det-tree |  |  |  |  | all non-text content that is presented to the user |
 | 1.1.1b | A | req | det-tree |  | detects | partial: textAlternativesPresent | appending: no id the added part relies on identifies anything in the existing page | has a text alternative |
@@ -240,6 +246,7 @@ Criterion as the unit: ACT detection in 24 of 86 (27.9%); deterministic in every
 | 1.1.1j | A | req | det-tree |  |  |  |  | alternative forms of captcha using output modes for different types of sensory perception are provided |
 | 1.1.1k | A | case | sem-instance |  | detects |  |  | if non-text content is pure decoration, is used only for visual formatting, or is not presented to users |
 | 1.1.1l | A | req | det-tree |  |  |  |  | implemented in a way that it can be ignored by assistive technology |
+| 1.1.1m | A | app | sem-instance |  |  |  |  | dfn-non-text-content: or where the sequence is not expressing something in human language |
 | 1.2.1a | A | app | det-tree |  |  |  |  | for prerecorded audio-only and prerecorded video-only media |
 | 1.2.1b | A | exc | sem-instance |  |  |  |  | except when the audio or video is a media alternative for text and is clearly labeled as such |
 | 1.2.1c | A | req | det-tree |  |  |  |  | an alternative for time-based media is provided |
@@ -260,16 +267,21 @@ Criterion as the unit: ACT detection in 24 of 86 (27.9%); deterministic in every
 | 1.2.4a | AA | app | det-tree |  |  |  |  | live audio content in synchronized media |
 | 1.2.4b | AA | req | det-behaviour |  |  |  |  | captions are provided for all live audio content |
 | 1.2.4c | AA | req | sem-instance |  |  |  |  | captions are provided for all live audio content |
+| 1.2.4d | AA | exc | sem-instance |  |  |  |  | dfn-synchronized-media: unless the media is a media alternative for text that is clearly labeled as such |
 | 1.2.5a | AA | app | det-tree |  |  |  |  | prerecorded video content in synchronized media |
 | 1.2.5b | AA | req | det-tree |  |  |  |  | audio description is provided |
 | 1.2.5c | AA | req | sem-instance |  |  |  |  | audio description is provided for all prerecorded video content |
+| 1.2.5d | AA | exc | sem-instance |  |  |  |  | dfn-synchronized-media: unless the media is a media alternative for text that is clearly labeled as such |
 | 1.2.6a | AAA | req | det-tree |  |  |  |  | sign language interpretation is provided |
 | 1.2.6b | AAA | req | sem-instance |  |  |  |  | sign language interpretation is provided for all prerecorded audio content |
+| 1.2.6c | AAA | exc | sem-instance |  |  |  |  | dfn-synchronized-media: unless the media is a media alternative for text that is clearly labeled as such |
 | 1.2.7a | AAA | app | sem-instance |  |  |  |  | where pauses in foreground audio are insufficient to allow audio descriptions to convey the sense of the video |
 | 1.2.7b | AAA | req | det-tree |  |  |  |  | extended audio description is provided |
 | 1.2.7c | AAA | req | sem-instance |  |  |  |  | extended audio description is provided for all prerecorded video content |
+| 1.2.7d | AAA | exc | sem-instance |  |  |  |  | dfn-synchronized-media: unless the media is a media alternative for text that is clearly labeled as such |
 | 1.2.8a | AAA | req | det-tree |  |  |  |  | an alternative for time-based media is provided |
 | 1.2.8b | AAA | req | sem-instance |  |  |  |  | for all prerecorded synchronized media and for all prerecorded video-only media |
+| 1.2.8c | AAA | exc | sem-instance |  |  |  |  | dfn-synchronized-media: unless the media is a media alternative for text that is clearly labeled as such |
 | 1.2.9a | AAA | req | det-tree |  |  |  |  | an alternative for time-based media |
 | 1.2.9b | AAA | req | sem-instance |  |  |  |  | presents equivalent information for live audio-only content |
 | 1.3.1a | A | req | det-tree |  | detects |  |  | can be programmatically determined |
@@ -293,18 +305,21 @@ Criterion as the unit: ACT detection in 24 of 86 (27.9%); deterministic in every
 | 1.4.2a | A | app | det-behaviour |  | detects |  |  | plays automatically for more than 3 seconds |
 | 1.4.2b | A | req | det-behaviour |  |  |  |  | a mechanism is available to pause or stop the audio |
 | 1.4.2c | A | req | det-behaviour |  |  |  |  | a mechanism is available to control audio volume independently from the overall system volume level |
+| 1.4.2d | A | req | det-behaviour |  |  |  |  | dfn-pause: not resumed until requested by user |
 | 1.4.3a | AA | req | det-render |  | detects |  |  | has a contrast ratio of at least 4.5:1 |
 | 1.4.3b | AA | req | det-render |  |  |  |  | large-scale text and images of large-scale text have a contrast ratio of at least 3:1 |
 | 1.4.3c | AA | app | sem-instance | det-render |  |  |  | text and images of text |
-| 1.4.3i | AA | app | sem-instance |  |  |  |  | the visual presentation of text |
+| 1.4.3i | AA | app | sem-instance |  |  |  |  | dfn-text: where the sequence is expressing something in human language |
 | 1.4.3d | AA | exc | det-tree |  |  |  |  | part of an inactive user interface component |
 | 1.4.3e | AA | exc | sem-instance |  |  |  |  | that are pure decoration |
 | 1.4.3f | AA | exc | det-render |  |  |  |  | that are not visible to anyone |
 | 1.4.3g | AA | exc | sem-instance |  |  |  |  | part of a picture that contains significant other visual content |
 | 1.4.3h | AA | exc | sem-component |  |  |  |  | text that is part of a logo or brand name |
+| 1.4.3j | AA | req | sem-component |  |  |  |  | dfn-large-scale: or font size that would yield equivalent size for chinese, japanese and korean (cjk) fonts |
 | 1.4.4a | AA | req | det-render |  | detects |  |  | text can be resized without assistive technology up to 200 percent |
 | 1.4.4b | AA | req | det-render |  |  |  |  | without loss of content or functionality |
 | 1.4.4c | AA | exc | sem-instance |  |  |  |  | except for captions and images of text |
+| 1.4.4d | AA | app | sem-instance |  |  |  |  | dfn-text: where the sequence is expressing something in human language |
 | 1.4.5a | AA | req | sem-instance |  |  |  |  | text is used to convey information rather than images of text |
 | 1.4.5b | AA | exc | det-render |  |  |  |  | the image of text can be visually customized to the user's requirements |
 | 1.4.5c | AA | exc | sem-instance |  |  |  |  | a particular presentation of text is essential to the information being conveyed |
@@ -312,12 +327,13 @@ Criterion as the unit: ACT detection in 24 of 86 (27.9%); deterministic in every
 | 1.4.6a | AAA | req | det-render |  | detects |  |  | has a contrast ratio of at least 7:1 |
 | 1.4.6b | AAA | req | det-render |  |  |  |  | large-scale text and images of large-scale text have a contrast ratio of at least 4.5:1 |
 | 1.4.6c | AAA | app | sem-instance |  |  |  |  | text and images of text |
-| 1.4.6i | AAA | app | sem-instance |  |  |  |  | the visual presentation of text |
+| 1.4.6i | AAA | app | sem-instance |  |  |  |  | dfn-text: where the sequence is expressing something in human language |
 | 1.4.6d | AAA | exc | det-tree |  |  |  |  | part of an inactive user interface component |
 | 1.4.6e | AAA | exc | sem-instance |  |  |  |  | that are pure decoration |
 | 1.4.6f | AAA | exc | det-render |  |  |  |  | that are not visible to anyone |
 | 1.4.6g | AAA | exc | sem-instance |  |  |  |  | part of a picture that contains significant other visual content |
 | 1.4.6h | AAA | exc | sem-component |  |  |  |  | text that is part of a logo or brand name |
+| 1.4.6j | AAA | req | sem-component |  |  |  |  | dfn-large-scale: or font size that would yield equivalent size for chinese, japanese and korean (cjk) fonts |
 | 1.4.7a | AAA | app | sem-instance |  |  |  |  | contains primarily speech in the foreground |
 | 1.4.7b | AAA | exc | sem-instance |  |  |  |  | is not an audio captcha or audio logo |
 | 1.4.7c | AAA | exc | sem-instance |  |  |  |  | is not vocalization intended to be primarily musical expression |
@@ -347,6 +363,7 @@ Criterion as the unit: ACT detection in 24 of 86 (27.9%); deterministic in every
 | 1.4.12a | AA | req | det-render |  | detects |  |  | no loss of content or functionality occurs by setting all of the following |
 | 1.4.12b | AA | exc | det-tree |  |  |  |  | human languages and scripts that do not make use of one or more of these text style properties |
 | 1.4.12c | AA | app | det-tree |  |  |  |  | in content implemented using markup languages that support the following text style properties |
+| 1.4.12d | AA | app | sem-instance |  |  |  |  | dfn-text: where the sequence is expressing something in human language |
 | 1.4.13a | AA | app | det-behaviour |  |  |  |  | receiving and then removing pointer hover or keyboard focus triggers additional content to become visible and then hidden |
 | 1.4.13b | AA | req | det-behaviour |  |  |  |  | a mechanism is available to dismiss the additional content without moving pointer hover or keyboard focus |
 | 1.4.13c | AA | exc | det-render |  |  |  |  | does not obscure or replace other content |
@@ -384,6 +401,8 @@ Criterion as the unit: ACT detection in 24 of 86 (27.9%); deterministic in every
 | 2.2.2c | A | exc | sem-component |  |  |  |  | part of an activity where it is essential |
 | 2.2.2d | A | app | det-behaviour |  |  |  |  | for any auto-updating information that (1) starts automatically and (2) is presented in parallel with other content |
 | 2.2.2f | A | exc | sem-component |  |  |  |  | unless the auto-updating is part of an activity where it is essential |
+| 2.2.2g | A | req | det-behaviour |  |  |  |  | dfn-pause: not resumed until requested by user |
+| 2.2.2h | A | app | sem-instance |  |  |  |  | dfn-blinking: in a way that is meant to draw attention |
 | 2.2.3a | AAA | req | sem-component |  |  |  |  | timing is not an essential part of the event or activity presented by the content |
 | 2.2.3b | AAA | exc | det-tree |  |  |  |  | except for non-interactive synchronized media and real-time events |
 | 2.2.4a | AAA | req | det-behaviour |  | detects |  |  | interruptions can be postponed or suppressed by the user |
@@ -409,10 +428,13 @@ Criterion as the unit: ACT detection in 24 of 86 (27.9%); deterministic in every
 | 2.4.4c | A | exc | sem-instance |  |  |  |  | except where the purpose of the link would be ambiguous to users in general |
 | 2.4.5a | AA | req | det-tree | sem-component |  |  |  | more than one way is available to locate a web page within a set of web pages |
 | 2.4.5b | AA | exc | sem-component |  |  |  |  | the web page is the result of, or a step in, a process |
+| 2.4.5c | AA | app | sem-component |  |  |  |  | dfn-set-of-web-pages: share a common purpose and that are created by the same author, group or organization |
 | 2.4.6a | AA | req | sem-instance |  | detects |  |  | headings and labels describe topic or purpose |
+| 2.4.6b | AA | app | det-render |  |  |  |  | dfn-labels: that is presented to a user to identify a component |
 | 2.4.7a | AA | req | det-render |  | detects |  |  | the keyboard focus indicator is visible |
 | 2.4.7b | AA | app | det-behaviour |  |  |  |  | any keyboard operable user interface |
 | 2.4.8a | AAA | req | sem-component |  |  |  |  | information about the user's location within a set of web pages is available |
+| 2.4.8b | AAA | app | sem-component |  |  |  |  | dfn-set-of-web-pages: share a common purpose and that are created by the same author, group or organization |
 | 2.4.9a | AAA | req | det-tree |  | detects |  |  | a mechanism is available to allow the purpose of each link to be identified from link text alone |
 | 2.4.9b | AAA | req | sem-instance |  | detects |  |  | the purpose of each link to be identified from link text alone |
 | 2.4.9c | AAA | exc | sem-instance |  |  |  |  | except where the purpose of the link would be ambiguous to users in general |
@@ -420,8 +442,10 @@ Criterion as the unit: ACT detection in 24 of 86 (27.9%); deterministic in every
 | 2.4.10b | AAA | req | sem-instance |  |  |  |  | are used to organize the content |
 | 2.4.11a | AA | req | det-render |  |  |  |  | the component is not entirely hidden due to author-created content |
 | 2.4.11b | AA | app | det-behaviour |  |  |  |  | when a user interface component receives keyboard focus |
+| 2.4.11c | AA | app | sem-component |  |  |  |  | dfn-user-interface-components: perceived by users as a single control for a distinct function |
 | 2.4.12a | AAA | req | det-render |  |  |  |  | no part of the component is hidden by author-created content |
 | 2.4.12b | AAA | app | det-behaviour |  |  |  |  | when a user interface component receives keyboard focus |
+| 2.4.12c | AAA | app | sem-component |  |  |  |  | dfn-user-interface-components: perceived by users as a single control for a distinct function |
 | 2.4.13a | AAA | req | det-render |  |  |  |  | is at least as large as the area of a 2 css pixel thick perimeter |
 | 2.4.13b | AAA | req | det-render |  |  |  |  | has a contrast ratio of at least 3:1 between the same pixels in the focused and unfocused states |
 | 2.4.13c | AAA | exc | det-render |  |  |  |  | the focus indicator and the indicator's background color are not modified by the author |
@@ -436,11 +460,13 @@ Criterion as the unit: ACT detection in 24 of 86 (27.9%); deterministic in every
 | 2.5.2e | A | app | det-behaviour |  |  |  |  | for functionality that can be operated using a single pointer |
 | 2.5.3a | A | app | det-render | sem-instance |  |  |  | for user interface components with labels that include text or images of text |
 | 2.5.3b | A | req | det-tree |  | detects |  |  | the name contains the text that is presented visually |
+| 2.5.3c | A | app | sem-instance |  |  |  |  | dfn-text: where the sequence is expressing something in human language |
 | 2.5.4a | A | app | det-behaviour |  |  |  |  | functionality that can be operated by device motion or user motion |
 | 2.5.4b | A | req | det-behaviour |  |  |  |  | can also be operated by user interface components |
 | 2.5.4c | A | req | det-behaviour |  |  |  |  | responding to the motion can be disabled to prevent accidental actuation |
 | 2.5.4d | A | exc | sem-component |  |  |  |  | the motion is essential for the function and doing so would invalidate the activity |
 | 2.5.4e | A | exc | det-tree |  |  |  |  | the motion is used to operate functionality through an accessibility supported interface |
+| 2.5.4f | A | exc | empirical |  |  |  |  | dfn-accessibility-supported: tested for interoperability with users' assistive technology in the human language(s) of the content |
 | 2.5.5a | AAA | req | det-render |  |  |  |  | the size of the target for pointer inputs is at least 44 by 44 css pixels |
 | 2.5.5b | AAA | exc | sem-component |  |  |  |  | the target is available through an equivalent link or control on the same page |
 | 2.5.5c | AAA | exc | det-tree |  |  |  |  | the target is in a sentence or block of text |
@@ -472,25 +498,34 @@ Criterion as the unit: ACT detection in 24 of 86 (27.9%); deterministic in every
 | 3.1.6a | AAA | app | sem-instance |  |  |  |  | where meaning of the words, in context, is ambiguous without knowing the pronunciation |
 | 3.1.6b | AAA | req | det-tree |  |  |  |  | a mechanism is available for identifying specific pronunciation of words |
 | 3.2.1a | A | req | det-behaviour |  |  |  |  | when any user interface component receives focus, it does not initiate a change of context |
+| 3.2.1b | A | req | sem-instance |  |  |  |  | dfn-change-of-context: content that changes the meaning of the web page |
+| 3.2.1c | A | app | sem-component |  |  |  |  | dfn-user-interface-components: perceived by users as a single control for a distinct function |
 | 3.2.2a | A | req | det-behaviour |  |  |  |  | changing the setting of any user interface component does not automatically cause a change of context |
 | 3.2.2b | A | exc | sem-component |  |  |  |  | unless the user has been advised of the behavior before using the component |
+| 3.2.2c | A | req | sem-instance |  |  |  |  | dfn-change-of-context: content that changes the meaning of the web page |
+| 3.2.2d | A | app | sem-component |  |  |  |  | dfn-user-interface-components: perceived by users as a single control for a distinct function |
 | 3.2.3a | AA | app | det-tree |  |  |  |  | navigational mechanisms that are repeated on multiple web pages within a set of web pages |
 | 3.2.3b | AA | req | det-tree |  |  |  |  | occur in the same relative order each time they are repeated |
 | 3.2.3c | AA | exc | det-behaviour |  |  |  |  | unless a change is initiated by the user |
+| 3.2.3d | AA | app | sem-component |  |  |  |  | dfn-set-of-web-pages: share a common purpose and that are created by the same author, group or organization |
 | 3.2.4a | AA | app | sem-component | sem-instance |  |  |  | components that have the same functionality within a set of web pages |
 | 3.2.4b | AA | req | det-tree | sem-component |  |  |  | are identified consistently |
+| 3.2.4c | AA | app | sem-component |  |  |  |  | dfn-set-of-web-pages: share a common purpose and that are created by the same author, group or organization |
 | 3.2.5a | AAA | req | det-behaviour |  | detects |  |  | changes of context are initiated only by user request |
 | 3.2.5b | AAA | req | det-behaviour |  |  |  |  | a mechanism is available to turn off such changes |
+| 3.2.5c | AAA | req | sem-instance |  |  |  |  | dfn-change-of-context: content that changes the meaning of the web page |
 | 3.2.6a | A | app | sem-component |  |  |  |  | human contact details; human contact mechanism; self-help option; a fully automated contact mechanism |
 | 3.2.6b | A | req | det-tree |  |  |  |  | they occur in the same order relative to other page content |
 | 3.2.6c | A | exc | det-behaviour |  |  |  |  | unless a change is initiated by the user |
 | 3.2.6d | A | app | det-tree |  |  |  |  | those mechanisms are repeated on multiple web pages within a set of web pages |
+| 3.2.6e | A | app | sem-component |  |  |  |  | dfn-set-of-web-pages: share a common purpose and that are created by the same author, group or organization |
 | 3.3.1a | A | app | det-behaviour |  |  |  |  | if an input error is automatically detected |
 | 3.3.1b | A | req | det-tree |  |  |  |  | the item that is in error is identified |
 | 3.3.1c | A | req | sem-component | sem-instance |  |  |  | the error is described to the user in text |
 | 3.3.2a | A | app | det-tree |  |  |  |  | when content requires user input |
 | 3.3.2b | A | req | det-tree |  |  |  |  | labels or instructions are provided |
 | 3.3.2c | A | req | sem-instance | sem-component |  |  |  | labels or instructions |
+| 3.3.2d | A | req | det-render |  |  |  |  | dfn-labels: that is presented to a user to identify a component |
 | 3.3.3a | AA | app | sem-component |  |  |  |  | suggestions for correction are known |
 | 3.3.3b | AA | req | det-behaviour |  |  |  |  | the suggestions are provided to the user |
 | 3.3.3c | AA | exc | sem-component |  |  |  |  | unless it would jeopardize the security or purpose of the content |
@@ -514,13 +549,17 @@ Criterion as the unit: ACT detection in 24 of 86 (27.9%); deterministic in every
 | 3.3.8d | AA | req | det-behaviour |  |  |  |  | a mechanism is available to assist the user in completing the cognitive function test |
 | 3.3.8c | AA | exc | sem-component |  |  |  |  | the cognitive function test is to recognize objects |
 | 3.3.8e | AA | exc | sem-component |  |  |  |  | the cognitive function test is to identify non-text content the user provided to the website |
+| 3.3.8f | AA | exc | det-tree |  |  |  |  | dfn-cognitive-function-test: the common identifiers name, e-mail, and phone number are not considered cognitive function tests |
 | 3.3.9a | AAA | app | sem-component |  |  |  |  | a cognitive function test (such as remembering a password or solving a puzzle) is not required for any step in an authentication process |
 | 3.3.9b | AAA | req | det-behaviour |  |  |  |  | another authentication method that does not rely on a cognitive function test |
 | 3.3.9c | AAA | req | det-behaviour |  |  |  |  | a mechanism is available to assist the user in completing the cognitive function test |
+| 3.3.9d | AAA | exc | det-tree |  |  |  |  | dfn-cognitive-function-test: the common identifiers name, e-mail, and phone number are not considered cognitive function tests |
 | 4.1.2a | A | app | det-tree | det-render |  |  |  | for all user interface components |
 | 4.1.2b | A | req | det-tree |  | detects | partial: namesAndRolesStrict | appending: no id the added part relies on identifies anything in the existing page | the name and role can be programmatically determined |
 | 4.1.2c | A | req | det-tree |  | detects | partial: focusableNotHidden | wrapping in aria-hidden: safe exactly when the wrapped content has nothing focusable | states, properties, and values that can be set by the user can be programmatically set |
 | 4.1.2d | A | req | det-behaviour |  |  |  |  | notification of changes to these items is available to user agents |
+| 4.1.2e | A | req | sem-instance |  |  |  |  | dfn-name: text by which software can identify a component within web content to the user |
+| 4.1.2f | A | app | sem-component |  |  |  |  | dfn-user-interface-components: perceived by users as a single control for a distinct function |
 | 4.1.3a | AA | app | sem-component | sem-instance |  |  |  | status messages |
 | 4.1.3b | AA | req | det-tree |  |  |  |  | can be programmatically determined through role or properties |
 | 4.1.3c | AA | req | det-behaviour |  |  |  |  | presented to the user by assistive technologies without receiving focus |
