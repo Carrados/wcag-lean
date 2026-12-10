@@ -148,7 +148,7 @@ theorem ratio_lt (p q A B a b m : Nat) (hm : 0 < m) (hA : A ≤ a * m) (hB : b *
 
 /-- **Proved.** If the model says `pass`, the true contrast ratio meets the
 threshold, for every true value within the bounds. -/
-theorem pass_sound (fg bg : RGB) (p q m : Nat) (f : Nat → Nat) (hm : 0 < m)
+theorem pass_sound (fg bg : RGB) (p q m : Nat) (f : Nat → Nat) (_hm : 0 < m)
     (hf : Bounded m f) (hfg : Valid fg) (hbg : Valid bg)
     (h : verdict fg bg p q = .pass) : Meets (weighM m f fg) (weighM m f bg) p q := by
   have Alo := weigh_lo m f hf fg hfg
