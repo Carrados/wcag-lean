@@ -59,6 +59,12 @@ for t in terms:
     w(f"  | {q(t)}\n")
 w("  deriving DecidableEq, Repr\n\n")
 
+w("/-- Every term, in glossary order. -/\n")
+w("def allTerms : List Term := [\n")
+w(",\n".join(f"  .{q(t)}" for t in terms))
+w("\n]\n\n")
+w("theorem allTerms_complete : ∀ t : Term, t ∈ allTerms := by\n  intro t; cases t <;> decide\n\n")
+
 w("/-- `(a, b)`: the defining text of `a` links to term `b`. Notes and examples excluded. -/\n")
 w("def defEdges : List (Term × Term) := [\n")
 w(",\n".join(f"  (.{q(a)}, .{q(b)})" for a, b in edges))
