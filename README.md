@@ -30,6 +30,36 @@ The [w3c/wcag](https://github.com/w3c/wcag) repository at tag `WCAG22-20241212`,
 3. **The numbering promise holds.** WCAG 2.2 says new criteria were appended to the end of each guideline rather than inserted. That's proved true for both the 2.1 and the 2.2 additions. (`numbering_promise_kept`)
 4. **The document's claims about itself hold.** 87 numbered criteria, 86 in force, with 4.1.1 obsolete and carrying no level. The "new in WCAG 2.2" list is accurate and complete on numbers and levels, and the source's "new" markers agree with it. (`new_list_accurate`, `new_list_complete`, `new_marks_agree`, `removed_accurate`)
 
+## Step 2 results: the glossary
+
+### Every term classified (`Wcag/Kinds.lean`)
+
+Each of the 101 terms is sorted by what it would take to check it:
+
+| Kind | Terms | What it needs |
+|---|---|---|
+| Structural | 28 | A model of the accessibility tree |
+| Judgement | 26 | A person: meaning, purpose or intent |
+| Behavioural | 15 | A model of time, input and rendering |
+| Media | 14 | Time-based media |
+| Conformance | 10 | Nothing on the page: these are about the standard itself |
+| Measurable | 8 | A formula or threshold over what's rendered |
+
+The sorting is an editorial call. Each line in the file can be challenged. Two things are enforced by Lean: the counts (`kind_counts`), and completeness. If a future WCAG adds a term, the build fails until that term is classified.
+
+So, before any criterion is touched: about a quarter of WCAG's vocabulary needs a person, and that isn't a gap in the tools.
+
+### A first model of a page (`Wcag/Model.lean`)
+
+A page is modelled as its accessibility tree, meaning what assistive technology actually receives. The first structural terms are now Lean definitions: name, role, user interface component, non-text content and sequential navigation. Each one is labelled **faithful**, **narrowed** (with what's left out and why) or **modelled**.
+
+On top of those sit the checkable cores of two criteria: SC 4.1.2 (names and roles) and SC 1.1.1 (a text alternative exists; whether it's *equivalent* stays with a person). Proved for **every** page, not just examples:
+
+- **The checks compose.** A page passes exactly when each of its parts passes. That's the foundation for proving a builder rather than testing every page.
+- **Adding non-interactive content never breaks 4.1.2.**
+
+Two small example pages show the definitions bite: a labelled button passes, and an icon-only button with no name fails.
+
 ## What is proved and what is checked
 
 Be precise about this, because it's the whole point.
@@ -53,6 +83,6 @@ lake build
 ## Plan
 
 1. ~~Check the text's own wiring.~~ Done.
-2. Formalise the glossary: the defined terms become Lean types.
+2. ~~Formalise the glossary.~~ Classification done; first structural terms modelled. More to come as criteria need them.
 3. Sort every success criterion into three groups: decidable from the accessibility tree, decidable with a richer model, or needing human judgement.
 4. Prove one criterion end to end (2.1.2 No Keyboard Trap), and validate the model against the W3C ACT Rules test cases.
