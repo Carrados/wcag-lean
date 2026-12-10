@@ -9,43 +9,80 @@ namespace Wcag.Contrast
 /-- Each modelled text item from Experiment 1: Lean's verdict, and the verdict
 the Python harness reported. -/
 def experiment1 : List (Verdict × Verdict) := [
-  (verdict143 ⟨51, 51, 51⟩ ⟨255, 255, 255⟩ 1200 false, .pass)  -- afw4f7 Passed Example 1,
-  (verdict143 ⟨0, 0, 0⟩ ⟨102, 102, 102⟩ 1800 false, .pass)  -- afw4f7 Passed Example 5,
-  (verdict143 ⟨0, 0, 0⟩ ⟨102, 102, 102⟩ 1400 true, .pass)  -- afw4f7 Passed Example 6,
-  (verdict143 ⟨0, 0, 0⟩ ⟨102, 102, 102⟩ 1200 false, .fail)  -- afw4f7 Passed Example 7,
-  (verdict143 ⟨0, 0, 0⟩ ⟨255, 255, 255⟩ 1200 false, .pass)  -- afw4f7 Passed Example 8,
-  (verdict143 ⟨51, 51, 51⟩ ⟨255, 255, 255⟩ 1200 false, .pass)  -- afw4f7 Passed Example 9,
-  (verdict143 ⟨0, 0, 238⟩ ⟨255, 255, 255⟩ 1200 false, .pass)  -- afw4f7 Passed Example 10,
-  (verdict143 ⟨0, 0, 0⟩ ⟨255, 255, 255⟩ 1200 false, .pass)  -- afw4f7 Passed Example 11,
-  (verdict143 ⟨170, 170, 170⟩ ⟨255, 255, 255⟩ 1200 false, .fail)  -- afw4f7 Failed Example 1,
-  (verdict143 ⟨178, 178, 178⟩ ⟨255, 255, 255⟩ 1200 false, .fail)  -- afw4f7 Failed Example 4,
-  (verdict143 ⟨178, 178, 178⟩ ⟨255, 255, 255⟩ 1200 false, .fail)  -- afw4f7 Failed Example 5,
-  (verdict143 ⟨170, 170, 170⟩ ⟨255, 255, 255⟩ 1200 false, .fail)  -- afw4f7 Failed Example 6,
-  (verdict143 ⟨51, 51, 51⟩ ⟨255, 255, 255⟩ 1200 false, .pass)  -- afw4f7 Failed Example 8,
-  (verdict143 ⟨119, 119, 119⟩ ⟨238, 238, 238⟩ 1200 false, .fail)  -- afw4f7 Failed Example 8,
-  (verdict143 ⟨119, 119, 119⟩ ⟨238, 238, 238⟩ 1000 false, .fail)  -- afw4f7 Failed Example 9,
-  (verdict143 ⟨119, 119, 119⟩ ⟨238, 238, 238⟩ 1200 false, .fail)  -- afw4f7 Failed Example 10,
-  (verdict146 ⟨51, 51, 51⟩ ⟨255, 255, 255⟩ 1200 false, .pass)  -- 09o5cg Passed Example 1,
-  (verdict146 ⟨0, 0, 0⟩ ⟨119, 119, 119⟩ 1800 false, .pass)  -- 09o5cg Passed Example 4,
-  (verdict146 ⟨0, 0, 0⟩ ⟨119, 119, 119⟩ 1400 true, .pass)  -- 09o5cg Passed Example 5,
-  (verdict146 ⟨0, 0, 0⟩ ⟨102, 102, 102⟩ 1200 false, .fail)  -- 09o5cg Passed Example 6,
-  (verdict146 ⟨0, 0, 0⟩ ⟨255, 255, 255⟩ 1200 false, .pass)  -- 09o5cg Passed Example 7,
-  (verdict146 ⟨51, 51, 51⟩ ⟨255, 255, 255⟩ 1200 false, .pass)  -- 09o5cg Passed Example 8,
-  (verdict146 ⟨0, 0, 238⟩ ⟨255, 255, 255⟩ 1200 false, .pass)  -- 09o5cg Passed Example 9,
-  (verdict146 ⟨0, 0, 0⟩ ⟨255, 255, 255⟩ 1200 false, .pass)  -- 09o5cg Passed Example 10,
-  (verdict146 ⟨102, 102, 102⟩ ⟨255, 255, 255⟩ 1200 false, .fail)  -- 09o5cg Failed Example 1,
-  (verdict146 ⟨0, 0, 0⟩ ⟨102, 102, 102⟩ 1800 false, .fail)  -- 09o5cg Failed Example 3,
-  (verdict146 ⟨170, 170, 170⟩ ⟨255, 255, 255⟩ 1200 false, .fail)  -- 09o5cg Failed Example 4,
-  (verdict146 ⟨0, 0, 0⟩ ⟨102, 102, 102⟩ 1400 true, .fail)  -- 09o5cg Failed Example 5,
-  (verdict146 ⟨102, 102, 102⟩ ⟨255, 255, 255⟩ 1200 false, .fail)  -- 09o5cg Failed Example 7,
-  (verdict146 ⟨102, 102, 102⟩ ⟨255, 255, 255⟩ 1200 false, .fail)  -- 09o5cg Failed Example 8,
-  (verdict146 ⟨102, 102, 102⟩ ⟨255, 255, 255⟩ 1200 false, .fail)  -- 09o5cg Failed Example 9,
-  (verdict146 ⟨51, 51, 51⟩ ⟨255, 255, 255⟩ 1200 false, .pass)  -- 09o5cg Failed Example 11,
-  (verdict146 ⟨85, 85, 85⟩ ⟨238, 238, 238⟩ 1200 false, .fail)  -- 09o5cg Failed Example 11,
-  (verdict146 ⟨85, 85, 85⟩ ⟨238, 238, 238⟩ 1000 false, .fail)  -- 09o5cg Failed Example 12,
-  (verdict146 ⟨85, 85, 85⟩ ⟨238, 238, 238⟩ 1200 false, .fail)  -- 09o5cg Failed Example 13,
-  (verdict143 ⟨102, 102, 102⟩ ⟨0, 0, 0⟩ 1000 false, .fail)  -- afw4f7 Passed Example 7,
-  (verdict146 ⟨102, 102, 102⟩ ⟨255, 255, 255⟩ 1000 false, .fail)  -- 09o5cg Passed Example 6
+  -- afw4f7 Passed Example 1
+  (verdict143 ⟨51, 51, 51⟩ ⟨255, 255, 255⟩ 1200 false, .pass),
+  -- afw4f7 Passed Example 5
+  (verdict143 ⟨0, 0, 0⟩ ⟨102, 102, 102⟩ 1800 false, .pass),
+  -- afw4f7 Passed Example 6
+  (verdict143 ⟨0, 0, 0⟩ ⟨102, 102, 102⟩ 1400 true, .pass),
+  -- afw4f7 Passed Example 7
+  (verdict143 ⟨0, 0, 0⟩ ⟨102, 102, 102⟩ 1200 false, .fail),
+  -- afw4f7 Passed Example 8
+  (verdict143 ⟨0, 0, 0⟩ ⟨255, 255, 255⟩ 1200 false, .pass),
+  -- afw4f7 Passed Example 9
+  (verdict143 ⟨51, 51, 51⟩ ⟨255, 255, 255⟩ 1200 false, .pass),
+  -- afw4f7 Passed Example 10
+  (verdict143 ⟨0, 0, 238⟩ ⟨255, 255, 255⟩ 1200 false, .pass),
+  -- afw4f7 Passed Example 11
+  (verdict143 ⟨0, 0, 0⟩ ⟨255, 255, 255⟩ 1200 false, .pass),
+  -- afw4f7 Failed Example 1
+  (verdict143 ⟨170, 170, 170⟩ ⟨255, 255, 255⟩ 1200 false, .fail),
+  -- afw4f7 Failed Example 4
+  (verdict143 ⟨178, 178, 178⟩ ⟨255, 255, 255⟩ 1200 false, .fail),
+  -- afw4f7 Failed Example 5
+  (verdict143 ⟨178, 178, 178⟩ ⟨255, 255, 255⟩ 1200 false, .fail),
+  -- afw4f7 Failed Example 6
+  (verdict143 ⟨170, 170, 170⟩ ⟨255, 255, 255⟩ 1200 false, .fail),
+  -- afw4f7 Failed Example 8
+  (verdict143 ⟨51, 51, 51⟩ ⟨255, 255, 255⟩ 1200 false, .pass),
+  -- afw4f7 Failed Example 8
+  (verdict143 ⟨119, 119, 119⟩ ⟨238, 238, 238⟩ 1200 false, .fail),
+  -- afw4f7 Failed Example 9
+  (verdict143 ⟨119, 119, 119⟩ ⟨238, 238, 238⟩ 1000 false, .fail),
+  -- afw4f7 Failed Example 10
+  (verdict143 ⟨119, 119, 119⟩ ⟨238, 238, 238⟩ 1200 false, .fail),
+  -- 09o5cg Passed Example 1
+  (verdict146 ⟨51, 51, 51⟩ ⟨255, 255, 255⟩ 1200 false, .pass),
+  -- 09o5cg Passed Example 4
+  (verdict146 ⟨0, 0, 0⟩ ⟨119, 119, 119⟩ 1800 false, .pass),
+  -- 09o5cg Passed Example 5
+  (verdict146 ⟨0, 0, 0⟩ ⟨119, 119, 119⟩ 1400 true, .pass),
+  -- 09o5cg Passed Example 6
+  (verdict146 ⟨0, 0, 0⟩ ⟨102, 102, 102⟩ 1200 false, .fail),
+  -- 09o5cg Passed Example 7
+  (verdict146 ⟨0, 0, 0⟩ ⟨255, 255, 255⟩ 1200 false, .pass),
+  -- 09o5cg Passed Example 8
+  (verdict146 ⟨51, 51, 51⟩ ⟨255, 255, 255⟩ 1200 false, .pass),
+  -- 09o5cg Passed Example 9
+  (verdict146 ⟨0, 0, 238⟩ ⟨255, 255, 255⟩ 1200 false, .pass),
+  -- 09o5cg Passed Example 10
+  (verdict146 ⟨0, 0, 0⟩ ⟨255, 255, 255⟩ 1200 false, .pass),
+  -- 09o5cg Failed Example 1
+  (verdict146 ⟨102, 102, 102⟩ ⟨255, 255, 255⟩ 1200 false, .fail),
+  -- 09o5cg Failed Example 3
+  (verdict146 ⟨0, 0, 0⟩ ⟨102, 102, 102⟩ 1800 false, .fail),
+  -- 09o5cg Failed Example 4
+  (verdict146 ⟨170, 170, 170⟩ ⟨255, 255, 255⟩ 1200 false, .fail),
+  -- 09o5cg Failed Example 5
+  (verdict146 ⟨0, 0, 0⟩ ⟨102, 102, 102⟩ 1400 true, .fail),
+  -- 09o5cg Failed Example 7
+  (verdict146 ⟨102, 102, 102⟩ ⟨255, 255, 255⟩ 1200 false, .fail),
+  -- 09o5cg Failed Example 8
+  (verdict146 ⟨102, 102, 102⟩ ⟨255, 255, 255⟩ 1200 false, .fail),
+  -- 09o5cg Failed Example 9
+  (verdict146 ⟨102, 102, 102⟩ ⟨255, 255, 255⟩ 1200 false, .fail),
+  -- 09o5cg Failed Example 11
+  (verdict146 ⟨51, 51, 51⟩ ⟨255, 255, 255⟩ 1200 false, .pass),
+  -- 09o5cg Failed Example 11
+  (verdict146 ⟨85, 85, 85⟩ ⟨238, 238, 238⟩ 1200 false, .fail),
+  -- 09o5cg Failed Example 12
+  (verdict146 ⟨85, 85, 85⟩ ⟨238, 238, 238⟩ 1000 false, .fail),
+  -- 09o5cg Failed Example 13
+  (verdict146 ⟨85, 85, 85⟩ ⟨238, 238, 238⟩ 1200 false, .fail),
+  -- afw4f7 Passed Example 7
+  (verdict143 ⟨102, 102, 102⟩ ⟨0, 0, 0⟩ 1000 false, .fail),
+  -- 09o5cg Passed Example 6
+  (verdict146 ⟨102, 102, 102⟩ ⟨255, 255, 255⟩ 1000 false, .fail)
 ]
 
 /-- **Checked by Lean's kernel.** On every modelled item, Lean's model gives the
