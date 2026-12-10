@@ -14,6 +14,8 @@ Formalising WCAG in the Lean proof assistant is a first step. This repository as
 
 Started by Charli-Jo Tyrer, December 2026. Inspired by Lexifina's formalisation of the US tax code.
 
+**Related work:** what came before, what's borrowed, and what appears new, as far as a literature scan could find, is in [`RELATED-WORK.md`](RELATED-WORK.md). In particular, the keyboard model follows Chiou, Alotaibi and Halfond's Keyboard Focus Flow Graph, and the law-as-code idea comes from Catala (2021) and Lexifina (2026).
+
 **Review:** this project's results have been through an adversarial review. Every objection, what it found, and what changed are in [`ADVERSARIAL-REVIEW.md`](ADVERSARIAL-REVIEW.md). Version 1 is kept in `reports/history/`.
 
 **Status:** every proof compiles with no gaps. GitHub Actions re-extracts WCAG 2.2 and the W3C ACT Rules data, re-checks everything, regenerates every figure and rebuilds every proof on each push.
