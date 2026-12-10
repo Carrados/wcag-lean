@@ -151,3 +151,15 @@ Prompted by Experiment 1, which found a condition hidden in WCAG's definition of
 
 - Level A and AA obligations rose from 209 to 234. The deterministic share fell from 63.2% to 58.5%; criteria deterministic in every obligation fell from 11 to 5.
 - **Withdrawn:** "no Level A or AA obligation calls for empirical evidence". 2.5.4's exception depends on "accessibility supported", which is empirical by definition.
+
+## Review 3: Experiment 2, 10 December 2026
+
+A fresh reviewer, with no stake in the build, recomputed every figure, reran everything and attacked the model with 21 pages of its own. Full review: [`experiments/contrast2/REVIEW.md`](experiments/contrast2/REVIEW.md).
+
+- **Confirmed:** the pre-registered verdict (fails S1 and F, passes H), the figures, reproducibility, and the commit order.
+- **Upheld, fatal:** six confident errors out of sample, wrong under both WCAG and ACT.
+- **Upheld, serious:** the held-out set was weakly independent, because its cases had been described publicly beforehand.
+- **Upheld, serious:** the rounding defect flagged in review 2 was not fixed before Experiment 2, and the pre-registration froze it in. That was a process failure by the coordinator. Fixed afterwards, as a recorded correction.
+- **Upheld, serious:** ACT's "highest possible contrast" lets text pass that mostly fails.
+
+**Process lesson:** a defect flagged by a review must be fixed or explicitly deferred, with a reason, before the next experiment is pre-registered. That now applies to every future experiment.

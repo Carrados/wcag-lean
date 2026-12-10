@@ -83,7 +83,7 @@ def verdict (fg bg : RGB) (p q : Nat) : Verdict :=
   else .undecided
 
 /-- WCAG "large scale": at least 18 point, or 14 point and bold. Size is
-given in hundredths of a point, rounded by the harness. **modelled** -/
+given in hundredths of a point, rounded down by the harness (see `pt_hundredths` in model.py; corrected after Experiment 2). **modelled** -/
 def isLargeScale (ptHundredths : Nat) (bold : Bool) : Bool :=
   decide (1800 ≤ ptHundredths) || (bold && decide (1400 ≤ ptHundredths))
 

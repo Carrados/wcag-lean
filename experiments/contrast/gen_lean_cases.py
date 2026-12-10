@@ -6,13 +6,15 @@ reported, and the verdict the Python mirror gave. Lean then recomputes each
 verdict with its own definition and checks they agree, so the experiment's
 verdicts rest on the Lean model, not only on its Python copy.
 """
-import json, sys
+import json, sys, os
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from model import pt_hundredths
 from decimal import Decimal, ROUND_HALF_EVEN
 cases = json.load(open(sys.argv[1]))
 V = {"pass": ".pass", "fail": ".fail", "undecided": ".undecided"}
 rows, notes = [], []
 for c in cases:
-    pt = int((Decimal(str(c["font_px"])) * Decimal("0.75") * 100).quantize(Decimal(1), rounding=ROUND_HALF_EVEN))
+    pt = pt_hundredths(c["font_px"])
     f = "verdict143" if c["sc"] == "1.4.3" else "verdict146"
     fg, bg = c["fg"], c["bg"]
     rows.append(f"  ({f} ⟨{fg[0]}, {fg[1]}, {fg[2]}⟩ ⟨{bg[0]}, {bg[1]}, {bg[2]}⟩ {pt} "

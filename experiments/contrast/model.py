@@ -60,16 +60,27 @@ def ratio_verdict(fg, bg, threshold):
     return "undecided"
 
 
+def pt_hundredths(font_px) -> int:
+    """Font size in hundredths of a point, rounded DOWN, with a tolerance of
+    0.0001 CSS px for the browser reporting 14pt as 18.6667px.
+
+    Correction, 10 Dec 2026 (after Experiment 2): this used to round points to
+    two decimals, which counted 18.66px (13.995pt) as 14pt. WCAG's definition
+    is exact. Experiment 1's review flagged the defect; Experiment 2's
+    held-out set caught it (08-semibold).
+    """
+    from decimal import Decimal, ROUND_FLOOR
+    px = Decimal(str(font_px)) + Decimal("0.0001")
+    return int((px * 75).to_integral_value(rounding=ROUND_FLOOR))
+
+
 def is_large_scale(font_px: float, bold: bool) -> bool:
     """WCAG 'large scale': at least 18 point, or 14 point and bold.
-
-    Browsers report sizes in CSS px; 1pt = 4/3 px, so 18pt = 24px and
-    14pt = 18.666...px. A browser reports 14pt as 18.6667px or similar, so the
-    size in points is rounded to two decimal places before comparing. Bold
-    means a computed font-weight of 700 or more. Both are modelling choices.
-    """
-    pt = round(font_px * 0.75, 2)
-    return pt >= 18 or (bold and pt >= 14)
+    1pt = 4/3 CSS px. Bold means a computed font-weight of 700 or more.
+    Both are modelling choices; the size comparison is exact (see
+    pt_hundredths)."""
+    pt = pt_hundredths(font_px)
+    return pt >= 1800 or (bold and pt >= 1400)
 
 
 def verdict_143(fg, bg, font_px, bold):
