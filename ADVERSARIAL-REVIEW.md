@@ -130,3 +130,17 @@ If a blind spot starts being caught, the test fails, so this list can't go stale
 - **Survives, weakened:** "about 60% of obligations are deterministic". True only under the assumption that rendering and behaviour models can be built. Without them, it's about 22%.
 - **Withdrawn:** "a gap in 2.1.2 itself" (now: 2.1.2 alone doesn't guarantee escape, and the word "component" is undefined). "Formalised in Lean today: 4" (now: 0 full, 6 partial). "Current automated testing coverage" (now: ACT-evidenced detection). "Upper bound" for construction (now: hypothesis).
 - **Open:** whether the decomposition is complete; whether the models match real browsers and assistive technology; whether the other 204 A and AA obligations compose.
+
+## Review 2: Experiment 1, 10 December 2026
+
+The first experiment's results were reviewed by an independent agent that saw none of the work in progress. Full review: [`experiments/contrast/REVIEW.md`](experiments/contrast/REVIEW.md). Results, incorporating the review: [`experiments/contrast/RESULTS.md`](experiments/contrast/RESULTS.md).
+
+- **Upheld: S2 was measured on the wrong population.** First reported as 37 of 37 (a pass). Measured as pre-registered, it's 37 of 47 (a fail).
+- **Upheld: S3 tested nothing.** No test case came close enough to a threshold to exercise the certified bounds.
+- **Upheld: real pages break the model in ways it doesn't flag** (dark-mode colour schemes, `::before` backgrounds, partial layers, `oklch()`).
+- **Upheld: the pixel method isn't a neutral reference.** WCAG measures specified colours, not anti-aliased pixels.
+- **Upheld: the Lean proofs are narrower than their names.** They prove interval arithmetic sound given the table; the table's link to WCAG's formula is an assumption, now checked to 80 digits.
+- **Upheld: a post-run change was misdescribed** (five cases moved, not one). The harness notes now carry a correction.
+- **Fixed:** the hidden glossary condition on "text" is now an obligation for 1.4.3 and 1.4.6, and CI checks that the experiment's generated files haven't drifted.
+
+**Consequence for the project:** the 63% "deterministic" figure is downgraded from conditional to **unsupported** until a rendering model passes a pre-registered test.

@@ -19,7 +19,7 @@ Sources: WCAG 2.2 at `WCAG22-20241212`; W3C ACT Rules at `72ae72097aef`; axe-cor
 
 ## How much of the normative text the obligations quote
 
-Mean share of each criterion's words that fall inside some obligation's quotation: 0.855. Criteria in force below 60%: 1.4.7, 1.4.12, 2.1.4. Low coverage flags a criterion for review; high coverage does not prove the decomposition is complete.
+Mean share of each criterion's words that fall inside some obligation's quotation: 0.856. Criteria in force below 60%: 1.4.7, 1.4.12, 2.1.4. Low coverage flags a criterion for review; high coverage does not prove the decomposition is complete.
 
 Structural checks waived, each with its reason:
 
@@ -90,16 +90,16 @@ Criterion as the unit: ACT detection in 11 of 31 (35.5%); deterministic in every
 
 ## Scope: A+AA
 
-Denominator: **208 obligations** across **55 success criteria**.
+Denominator: **209 obligations** across **55 success criteria**.
 
 ### 1. Automated testing
 
 Evidenced by W3C ACT implementation reports (not a measure of tool capability):
 
-- Detects some failures, approved rules: 17 of 208 (8.2%)
-- Detects some failures, including proposed rules: 25 of 208 (12.0%)
-- Establishes the obligation is met, approved rules: 1 of 208 (0.5%)
-- Establishes the obligation is met, including proposed: 3 of 208 (1.4%)
+- Detects some failures, approved rules: 17 of 209 (8.1%)
+- Detects some failures, including proposed rules: 25 of 209 (12.0%)
+- Establishes the obligation is met, approved rules: 1 of 209 (0.5%)
+- Establishes the obligation is met, including proposed: 3 of 209 (1.4%)
 - Criteria with any ACT-evidenced detection: 19 of 55 (34.5%)
 
 Claimed by axe-core's own rule tags (claims, at criterion level):
@@ -109,59 +109,59 @@ Claimed by axe-core's own rule tags (claims, at criterion level):
 
 ### 2. Formal verification
 
-- Classified deterministic, given a sufficient model: 132 of 208 (63.5%)
-  - det-behaviour: 58 of 208 (27.9%)
-  - det-render: 28 of 208 (13.5%)
-  - det-tree: 46 of 208 (22.1%)
+- Classified deterministic, given a sufficient model: 132 of 209 (63.2%)
+  - det-behaviour: 58 of 209 (27.8%)
+  - det-render: 28 of 209 (13.4%)
+  - det-tree: 46 of 209 (22.0%)
 - Criteria classified deterministic in every obligation: 11 of 55 (20.0%)
-- Lean, only a term it uses is defined: 1 of 208 (0.5%)
-- Lean, a narrowed part is specified: 6 of 208 (2.9%)
-- Lean, fully specified: 0 of 208 (0.0%)
-- Lean, a checker for it is proved sound: 1 of 208 (0.5%)
+- Lean, only a term it uses is defined: 1 of 209 (0.5%)
+- Lean, a narrowed part is specified: 6 of 209 (2.9%)
+- Lean, fully specified: 0 of 209 (0.0%)
+- Lean, a checker for it is proved sound: 1 of 209 (0.5%)
 
 ### 3. Accessibility by construction
 
-- Hypothesis, not a bound: candidates (deterministic, or decidable once per component): 169 of 208 (81.2%)
-- Composition proved in Lean, under a stated construction rule: 4 of 208 (1.9%)
-- Naive composition refuted in Lean: 4 of 208 (1.9%)
-- Composition not yet investigated: 204 of 208 (98.1%)
+- Hypothesis, not a bound: candidates (deterministic, or decidable once per component): 169 of 209 (80.9%)
+- Composition proved in Lean, under a stated construction rule: 4 of 209 (1.9%)
+- Naive composition refuted in Lean: 4 of 209 (1.9%)
+- Composition not yet investigated: 205 of 209 (98.1%)
 
 ### 4. Evidence called for, by classification
 
-- det-tree: 46 of 208 (22.1%); ACT-evidenced detection for 10
-- det-render: 28 of 208 (13.5%); ACT-evidenced detection for 5
-- det-behaviour: 58 of 208 (27.9%); ACT-evidenced detection for 4
-- sem-component: 37 of 208 (17.8%); ACT-evidenced detection for 0
-- sem-instance: 39 of 208 (18.8%); ACT-evidenced detection for 6
-- empirical: 0 of 208 (0.0%); ACT-evidenced detection for 0
-- experiential: 0 of 208 (0.0%); ACT-evidenced detection for 0
+- det-tree: 46 of 209 (22.0%); ACT-evidenced detection for 10
+- det-render: 28 of 209 (13.4%); ACT-evidenced detection for 5
+- det-behaviour: 58 of 209 (27.8%); ACT-evidenced detection for 4
+- sem-component: 37 of 209 (17.7%); ACT-evidenced detection for 0
+- sem-instance: 40 of 209 (19.1%); ACT-evidenced detection for 6
+- empirical: 0 of 209 (0.0%); ACT-evidenced detection for 0
+- experiential: 0 of 209 (0.0%); ACT-evidenced detection for 0
 
 ### Sensitivity
 
 | Variant | Obligations | ACT detection | Deterministic | Construction candidates | Per-item semantic or beyond |
 |---|---|---|---|---|---|
-| baseline | 208 | 12.0% | 63.5% | 81.2% | 18.8% |
-| contested readings all taken | 208 | 12.0% | 62.0% | 77.4% | 22.6% |
-| only tree models count as deterministic | 208 | 12.0% | 22.1% | 39.9% | 60.1% |
+| baseline | 209 | 12.0% | 63.2% | 80.9% | 19.1% |
+| contested readings all taken | 209 | 12.0% | 61.7% | 77.0% | 23.0% |
+| only tree models count as deterministic | 209 | 12.0% | 22.0% | 39.7% | 60.3% |
 | coarser requirements only | 103 | 21.4% | 77.7% | 81.6% | 18.4% |
-| alternatives counted once | 197 | 12.7% | 61.4% | 80.2% | 19.8% |
+| alternatives counted once | 198 | 12.6% | 61.1% | 79.8% | 20.2% |
 
-Deterministic share over all 131072 combinations of the 17 contested readings: 127 of 208 (61.1%) to 134 of 208 (64.4%).
+Deterministic share over all 131072 combinations of the 17 contested readings: 127 of 209 (60.8%) to 134 of 209 (64.1%).
 
 Criterion as the unit: ACT detection in 19 of 55 (34.5%); deterministic in every obligation 11 of 55 (20.0%); in at least one 51 of 55 (92.7%).
 
 ## Scope: All (A+AA+AAA)
 
-Denominator: **294 obligations** across **86 success criteria**.
+Denominator: **296 obligations** across **86 success criteria**.
 
 ### 1. Automated testing
 
 Evidenced by W3C ACT implementation reports (not a measure of tool capability):
 
-- Detects some failures, approved rules: 22 of 294 (7.5%)
-- Detects some failures, including proposed rules: 31 of 294 (10.5%)
-- Establishes the obligation is met, approved rules: 1 of 294 (0.3%)
-- Establishes the obligation is met, including proposed: 3 of 294 (1.0%)
+- Detects some failures, approved rules: 22 of 296 (7.4%)
+- Detects some failures, including proposed rules: 31 of 296 (10.5%)
+- Establishes the obligation is met, approved rules: 1 of 296 (0.3%)
+- Establishes the obligation is met, including proposed: 3 of 296 (1.0%)
 - Criteria with any ACT-evidenced detection: 24 of 86 (27.9%)
 
 Claimed by axe-core's own rule tags (claims, at criterion level):
@@ -171,44 +171,44 @@ Claimed by axe-core's own rule tags (claims, at criterion level):
 
 ### 2. Formal verification
 
-- Classified deterministic, given a sufficient model: 182 of 294 (61.9%)
-  - det-behaviour: 76 of 294 (25.9%)
-  - det-render: 46 of 294 (15.6%)
-  - det-tree: 60 of 294 (20.4%)
+- Classified deterministic, given a sufficient model: 182 of 296 (61.5%)
+  - det-behaviour: 76 of 296 (25.7%)
+  - det-render: 46 of 296 (15.5%)
+  - det-tree: 60 of 296 (20.3%)
 - Criteria classified deterministic in every obligation: 17 of 86 (19.8%)
-- Lean, only a term it uses is defined: 1 of 294 (0.3%)
-- Lean, a narrowed part is specified: 6 of 294 (2.0%)
-- Lean, fully specified: 0 of 294 (0.0%)
-- Lean, a checker for it is proved sound: 1 of 294 (0.3%)
+- Lean, only a term it uses is defined: 1 of 296 (0.3%)
+- Lean, a narrowed part is specified: 6 of 296 (2.0%)
+- Lean, fully specified: 0 of 296 (0.0%)
+- Lean, a checker for it is proved sound: 1 of 296 (0.3%)
 
 ### 3. Accessibility by construction
 
-- Hypothesis, not a bound: candidates (deterministic, or decidable once per component): 230 of 294 (78.2%)
-- Composition proved in Lean, under a stated construction rule: 4 of 294 (1.4%)
-- Naive composition refuted in Lean: 4 of 294 (1.4%)
-- Composition not yet investigated: 290 of 294 (98.6%)
+- Hypothesis, not a bound: candidates (deterministic, or decidable once per component): 230 of 296 (77.7%)
+- Composition proved in Lean, under a stated construction rule: 4 of 296 (1.4%)
+- Naive composition refuted in Lean: 4 of 296 (1.4%)
+- Composition not yet investigated: 292 of 296 (98.6%)
 
 ### 4. Evidence called for, by classification
 
-- det-tree: 60 of 294 (20.4%); ACT-evidenced detection for 11
-- det-render: 46 of 294 (15.6%); ACT-evidenced detection for 6
-- det-behaviour: 76 of 294 (25.9%); ACT-evidenced detection for 7
-- sem-component: 48 of 294 (16.3%); ACT-evidenced detection for 0
-- sem-instance: 62 of 294 (21.1%); ACT-evidenced detection for 7
-- empirical: 2 of 294 (0.7%); ACT-evidenced detection for 0
-- experiential: 0 of 294 (0.0%); ACT-evidenced detection for 0
+- det-tree: 60 of 296 (20.3%); ACT-evidenced detection for 11
+- det-render: 46 of 296 (15.5%); ACT-evidenced detection for 6
+- det-behaviour: 76 of 296 (25.7%); ACT-evidenced detection for 7
+- sem-component: 48 of 296 (16.2%); ACT-evidenced detection for 0
+- sem-instance: 64 of 296 (21.6%); ACT-evidenced detection for 7
+- empirical: 2 of 296 (0.7%); ACT-evidenced detection for 0
+- experiential: 0 of 296 (0.0%); ACT-evidenced detection for 0
 
 ### Sensitivity
 
 | Variant | Obligations | ACT detection | Deterministic | Construction candidates | Per-item semantic or beyond |
 |---|---|---|---|---|---|
-| baseline | 294 | 10.5% | 61.9% | 78.2% | 21.8% |
-| contested readings all taken | 294 | 10.5% | 61.2% | 75.5% | 24.5% |
-| only tree models count as deterministic | 294 | 10.5% | 20.4% | 36.7% | 63.3% |
+| baseline | 296 | 10.5% | 61.5% | 77.7% | 22.3% |
+| contested readings all taken | 296 | 10.5% | 60.8% | 75.0% | 25.0% |
+| only tree models count as deterministic | 296 | 10.5% | 20.3% | 36.5% | 63.5% |
 | coarser requirements only | 153 | 18.3% | 77.1% | 83.0% | 17.0% |
-| alternatives counted once | 277 | 11.2% | 59.6% | 76.9% | 23.1% |
+| alternatives counted once | 279 | 11.1% | 59.1% | 76.3% | 23.7% |
 
-Deterministic share over all 262144 combinations of the 18 contested readings: 177 of 294 (60.2%) to 185 of 294 (62.9%).
+Deterministic share over all 262144 combinations of the 18 contested readings: 177 of 296 (59.8%) to 185 of 296 (62.5%).
 
 Criterion as the unit: ACT detection in 24 of 86 (27.9%); deterministic in every obligation 17 of 86 (19.8%); in at least one 78 of 86 (90.7%).
 
@@ -296,6 +296,7 @@ Criterion as the unit: ACT detection in 24 of 86 (27.9%); deterministic in every
 | 1.4.3a | AA | req | det-render |  | detects |  |  | has a contrast ratio of at least 4.5:1 |
 | 1.4.3b | AA | req | det-render |  |  |  |  | large-scale text and images of large-scale text have a contrast ratio of at least 3:1 |
 | 1.4.3c | AA | app | sem-instance | det-render |  |  |  | text and images of text |
+| 1.4.3i | AA | app | sem-instance |  |  |  |  | the visual presentation of text |
 | 1.4.3d | AA | exc | det-tree |  |  |  |  | part of an inactive user interface component |
 | 1.4.3e | AA | exc | sem-instance |  |  |  |  | that are pure decoration |
 | 1.4.3f | AA | exc | det-render |  |  |  |  | that are not visible to anyone |
@@ -311,6 +312,7 @@ Criterion as the unit: ACT detection in 24 of 86 (27.9%); deterministic in every
 | 1.4.6a | AAA | req | det-render |  | detects |  |  | has a contrast ratio of at least 7:1 |
 | 1.4.6b | AAA | req | det-render |  |  |  |  | large-scale text and images of large-scale text have a contrast ratio of at least 4.5:1 |
 | 1.4.6c | AAA | app | sem-instance |  |  |  |  | text and images of text |
+| 1.4.6i | AAA | app | sem-instance |  |  |  |  | the visual presentation of text |
 | 1.4.6d | AAA | exc | det-tree |  |  |  |  | part of an inactive user interface component |
 | 1.4.6e | AAA | exc | sem-instance |  |  |  |  | that are pure decoration |
 | 1.4.6f | AAA | exc | det-render |  |  |  |  | that are not visible to anyone |

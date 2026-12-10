@@ -25,6 +25,11 @@ jobs:
           git -C ../axe-src fetch -q --depth 1 https://github.com/dequelabs/axe-core.git "$(cat obligations/axe-core-commit.txt)"
           git -C ../axe-src checkout -q FETCH_HEAD
       - run: python3 -I extract/measure.py data/wcag22.json obligations ../act-src ../axe-src reports
+      - name: Experiment 1 generated files match their sources
+        run: |
+          python3 experiments/contrast/make_table.py
+          python3 -I experiments/contrast/gen_lean_cases.py experiments/contrast/cases.json Wcag/ContrastCases.lean
+          git diff --exit-code -- experiments/contrast/luminance_bounds.json Wcag/Contrast.lean Wcag/ContrastCases.lean
       - name: Adversarial regression tests
         run: python3 -I tests/adversarial.py data/wcag22.json ../act-src ../axe-src
       - name: Generated Lean matches the committed copy

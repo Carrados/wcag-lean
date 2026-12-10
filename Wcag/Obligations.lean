@@ -99,6 +99,7 @@ def all : List Obligation := [
   ⟨"1.4.3a", .AA, .detRender, true, false, .notYet, false, false⟩,
   ⟨"1.4.3b", .AA, .detRender, false, false, .notYet, false, false⟩,
   ⟨"1.4.3c", .AA, .semInstance, false, false, .notYet, false, false⟩,
+  ⟨"1.4.3i", .AA, .semInstance, false, false, .notYet, false, false⟩,
   ⟨"1.4.3d", .AA, .detTree, false, false, .notYet, false, false⟩,
   ⟨"1.4.3e", .AA, .semInstance, false, false, .notYet, false, false⟩,
   ⟨"1.4.3f", .AA, .detRender, false, false, .notYet, false, false⟩,
@@ -114,6 +115,7 @@ def all : List Obligation := [
   ⟨"1.4.6a", .AAA, .detRender, true, false, .notYet, false, false⟩,
   ⟨"1.4.6b", .AAA, .detRender, false, false, .notYet, false, false⟩,
   ⟨"1.4.6c", .AAA, .semInstance, false, false, .notYet, false, false⟩,
+  ⟨"1.4.6i", .AAA, .semInstance, false, false, .notYet, false, false⟩,
   ⟨"1.4.6d", .AAA, .detTree, false, false, .notYet, false, false⟩,
   ⟨"1.4.6e", .AAA, .semInstance, false, false, .notYet, false, false⟩,
   ⟨"1.4.6f", .AAA, .detRender, false, false, .notYet, false, false⟩,
@@ -331,7 +333,7 @@ def count (p : Obligation → Bool) : Nat := (all.filter p).length
 
 /-- The headline counts, all levels, checked by Lean against the table. -/
 theorem headline_counts :
-    all.length = 294 ∧
+    all.length = 296 ∧
     count (·.actDetect) = 31 ∧
     count (·.actEstablish) = 3 ∧
     count (·.mode.isDeterministic) = 182 ∧

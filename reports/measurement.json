@@ -27,7 +27,7 @@
  ],
  "text_coverage": {
   "criteria": 86,
-  "mean_word_coverage": 0.855,
+  "mean_word_coverage": 0.856,
   "below_60_percent": [
    "1.4.7",
    "1.4.12",
@@ -52,10 +52,10 @@
    "1.3.6": 0.684,
    "1.4.1": 0.957,
    "1.4.2": 0.78,
-   "1.4.3": 0.7,
+   "1.4.3": 0.74,
    "1.4.4": 1.0,
    "1.4.5": 0.885,
-   "1.4.6": 0.7,
+   "1.4.6": 0.74,
    "1.4.7": 0.543,
    "1.4.8": 0.757,
    "1.4.9": 0.913,
@@ -950,27 +950,27 @@
    }
   },
   "A+AA": {
-   "obligations": 208,
+   "obligations": 209,
    "criteria": 55,
    "1_automated": {
     "act_evidenced_detects_failures_approved_rules": {
      "n": 17,
-     "of": 208,
-     "percent": 8.2
+     "of": 209,
+     "percent": 8.1
     },
     "act_evidenced_detects_failures_incl_proposed": {
      "n": 25,
-     "of": 208,
+     "of": 209,
      "percent": 12.0
     },
     "act_evidenced_establishes_approved_rules": {
      "n": 1,
-     "of": 208,
+     "of": 209,
      "percent": 0.5
     },
     "act_evidenced_establishes_incl_proposed": {
      "n": 3,
-     "of": 208,
+     "of": 209,
      "percent": 1.4
     },
     "criteria_with_act_evidenced_detection": {
@@ -996,24 +996,24 @@
    "2_formal_verification": {
     "deterministic_given_a_model_classification": {
      "n": 132,
-     "of": 208,
-     "percent": 63.5
+     "of": 209,
+     "percent": 63.2
     },
     "by_model": {
      "det-behaviour": {
       "n": 58,
-      "of": 208,
-      "percent": 27.9
+      "of": 209,
+      "percent": 27.8
      },
      "det-render": {
       "n": 28,
-      "of": 208,
-      "percent": 13.5
+      "of": 209,
+      "percent": 13.4
      },
      "det-tree": {
       "n": 46,
-      "of": 208,
-      "percent": 22.1
+      "of": 209,
+      "percent": 22.0
      }
     },
     "criteria_deterministic_in_every_obligation": {
@@ -1023,81 +1023,81 @@
     },
     "lean_term_only": {
      "n": 1,
-     "of": 208,
+     "of": 209,
      "percent": 0.5
     },
     "lean_partial_specification": {
      "n": 6,
-     "of": 208,
+     "of": 209,
      "percent": 2.9
     },
     "lean_full_specification": {
      "n": 0,
-     "of": 208,
+     "of": 209,
      "percent": 0.0
     },
     "lean_checker_proved_sound": {
      "n": 1,
-     "of": 208,
+     "of": 209,
      "percent": 0.5
     }
    },
    "3_by_construction": {
     "hypothesis_candidates_deterministic_or_once_per_component": {
      "n": 169,
-     "of": 208,
-     "percent": 81.2
+     "of": 209,
+     "percent": 80.9
     },
     "composition_proved_under_a_stated_condition": {
      "n": 4,
-     "of": 208,
+     "of": 209,
      "percent": 1.9
     },
     "naive_composition_refuted": {
      "n": 4,
-     "of": 208,
+     "of": 209,
      "percent": 1.9
     },
     "composition_not_investigated": {
-     "n": 204,
-     "of": 208,
+     "n": 205,
+     "of": 209,
      "percent": 98.1
     }
    },
    "4_evidence_called_for": {
     "det-tree": {
      "n": 46,
-     "of": 208,
-     "percent": 22.1
+     "of": 209,
+     "percent": 22.0
     },
     "det-render": {
      "n": 28,
-     "of": 208,
-     "percent": 13.5
+     "of": 209,
+     "percent": 13.4
     },
     "det-behaviour": {
      "n": 58,
-     "of": 208,
-     "percent": 27.9
+     "of": 209,
+     "percent": 27.8
     },
     "sem-component": {
      "n": 37,
-     "of": 208,
-     "percent": 17.8
+     "of": 209,
+     "percent": 17.7
     },
     "sem-instance": {
-     "n": 39,
-     "of": 208,
-     "percent": 18.8
+     "n": 40,
+     "of": 209,
+     "percent": 19.1
     },
     "empirical": {
      "n": 0,
-     "of": 208,
+     "of": 209,
      "percent": 0.0
     },
     "experiential": {
      "n": 0,
-     "of": 208,
+     "of": 209,
      "percent": 0.0
     }
    },
@@ -1119,7 +1119,7 @@
      "act_detected": 0
     },
     "sem-instance": {
-     "obligations": 39,
+     "obligations": 40,
      "act_detected": 6
     },
     "empirical": {
@@ -1133,86 +1133,86 @@
    },
    "sensitivity": {
     "baseline": {
-     "obligations": 208,
+     "obligations": 209,
      "act_detect": {
       "n": 25,
-      "of": 208,
+      "of": 209,
       "percent": 12.0
      },
      "deterministic": {
       "n": 132,
-      "of": 208,
-      "percent": 63.5
+      "of": 209,
+      "percent": 63.2
      },
      "construction_candidate": {
       "n": 169,
-      "of": 208,
-      "percent": 81.2
+      "of": 209,
+      "percent": 80.9
      },
      "per_item_semantic_or_beyond": {
-      "n": 39,
-      "of": 208,
-      "percent": 18.8
+      "n": 40,
+      "of": 209,
+      "percent": 19.1
      }
     },
     "contested_readings_all_taken": {
-     "obligations": 208,
+     "obligations": 209,
      "act_detect": {
       "n": 25,
-      "of": 208,
+      "of": 209,
       "percent": 12.0
      },
      "deterministic": {
       "n": 129,
-      "of": 208,
-      "percent": 62.0
+      "of": 209,
+      "percent": 61.7
      },
      "construction_candidate": {
       "n": 161,
-      "of": 208,
-      "percent": 77.4
+      "of": 209,
+      "percent": 77.0
      },
      "per_item_semantic_or_beyond": {
-      "n": 47,
-      "of": 208,
-      "percent": 22.6
+      "n": 48,
+      "of": 209,
+      "percent": 23.0
      }
     },
     "deterministic_range_over_every_contested_combination": {
      "min": {
       "n": 127,
-      "of": 208,
-      "percent": 61.1
+      "of": 209,
+      "percent": 60.8
      },
      "max": {
       "n": 134,
-      "of": 208,
-      "percent": 64.4
+      "of": 209,
+      "percent": 64.1
      },
      "combinations": 131072,
      "contested_obligations": 17
     },
     "only_tree_models_count_as_deterministic": {
-     "obligations": 208,
+     "obligations": 209,
      "act_detect": {
       "n": 25,
-      "of": 208,
+      "of": 209,
       "percent": 12.0
      },
      "deterministic": {
       "n": 46,
-      "of": 208,
-      "percent": 22.1
+      "of": 209,
+      "percent": 22.0
      },
      "construction_candidate": {
       "n": 83,
-      "of": 208,
-      "percent": 39.9
+      "of": 209,
+      "percent": 39.7
      },
      "per_item_semantic_or_beyond": {
-      "n": 125,
-      "of": 208,
-      "percent": 60.1
+      "n": 126,
+      "of": 209,
+      "percent": 60.3
      }
     },
     "coarser_requirements_only": {
@@ -1239,26 +1239,26 @@
      }
     },
     "alternatives_counted_once": {
-     "obligations": 197,
+     "obligations": 198,
      "act_detect": {
       "n": 25,
-      "of": 197,
-      "percent": 12.7
+      "of": 198,
+      "percent": 12.6
      },
      "deterministic": {
       "n": 121,
-      "of": 197,
-      "percent": 61.4
+      "of": 198,
+      "percent": 61.1
      },
      "construction_candidate": {
       "n": 158,
-      "of": 197,
-      "percent": 80.2
+      "of": 198,
+      "percent": 79.8
      },
      "per_item_semantic_or_beyond": {
-      "n": 39,
-      "of": 197,
-      "percent": 19.8
+      "n": 40,
+      "of": 198,
+      "percent": 20.2
      }
     },
     "criterion_as_unit": {
@@ -1282,27 +1282,27 @@
    }
   },
   "All (A+AA+AAA)": {
-   "obligations": 294,
+   "obligations": 296,
    "criteria": 86,
    "1_automated": {
     "act_evidenced_detects_failures_approved_rules": {
      "n": 22,
-     "of": 294,
-     "percent": 7.5
+     "of": 296,
+     "percent": 7.4
     },
     "act_evidenced_detects_failures_incl_proposed": {
      "n": 31,
-     "of": 294,
+     "of": 296,
      "percent": 10.5
     },
     "act_evidenced_establishes_approved_rules": {
      "n": 1,
-     "of": 294,
+     "of": 296,
      "percent": 0.3
     },
     "act_evidenced_establishes_incl_proposed": {
      "n": 3,
-     "of": 294,
+     "of": 296,
      "percent": 1.0
     },
     "criteria_with_act_evidenced_detection": {
@@ -1328,24 +1328,24 @@
    "2_formal_verification": {
     "deterministic_given_a_model_classification": {
      "n": 182,
-     "of": 294,
-     "percent": 61.9
+     "of": 296,
+     "percent": 61.5
     },
     "by_model": {
      "det-behaviour": {
       "n": 76,
-      "of": 294,
-      "percent": 25.9
+      "of": 296,
+      "percent": 25.7
      },
      "det-render": {
       "n": 46,
-      "of": 294,
-      "percent": 15.6
+      "of": 296,
+      "percent": 15.5
      },
      "det-tree": {
       "n": 60,
-      "of": 294,
-      "percent": 20.4
+      "of": 296,
+      "percent": 20.3
      }
     },
     "criteria_deterministic_in_every_obligation": {
@@ -1355,81 +1355,81 @@
     },
     "lean_term_only": {
      "n": 1,
-     "of": 294,
+     "of": 296,
      "percent": 0.3
     },
     "lean_partial_specification": {
      "n": 6,
-     "of": 294,
+     "of": 296,
      "percent": 2.0
     },
     "lean_full_specification": {
      "n": 0,
-     "of": 294,
+     "of": 296,
      "percent": 0.0
     },
     "lean_checker_proved_sound": {
      "n": 1,
-     "of": 294,
+     "of": 296,
      "percent": 0.3
     }
    },
    "3_by_construction": {
     "hypothesis_candidates_deterministic_or_once_per_component": {
      "n": 230,
-     "of": 294,
-     "percent": 78.2
+     "of": 296,
+     "percent": 77.7
     },
     "composition_proved_under_a_stated_condition": {
      "n": 4,
-     "of": 294,
+     "of": 296,
      "percent": 1.4
     },
     "naive_composition_refuted": {
      "n": 4,
-     "of": 294,
+     "of": 296,
      "percent": 1.4
     },
     "composition_not_investigated": {
-     "n": 290,
-     "of": 294,
+     "n": 292,
+     "of": 296,
      "percent": 98.6
     }
    },
    "4_evidence_called_for": {
     "det-tree": {
      "n": 60,
-     "of": 294,
-     "percent": 20.4
+     "of": 296,
+     "percent": 20.3
     },
     "det-render": {
      "n": 46,
-     "of": 294,
-     "percent": 15.6
+     "of": 296,
+     "percent": 15.5
     },
     "det-behaviour": {
      "n": 76,
-     "of": 294,
-     "percent": 25.9
+     "of": 296,
+     "percent": 25.7
     },
     "sem-component": {
      "n": 48,
-     "of": 294,
-     "percent": 16.3
+     "of": 296,
+     "percent": 16.2
     },
     "sem-instance": {
-     "n": 62,
-     "of": 294,
-     "percent": 21.1
+     "n": 64,
+     "of": 296,
+     "percent": 21.6
     },
     "empirical": {
      "n": 2,
-     "of": 294,
+     "of": 296,
      "percent": 0.7
     },
     "experiential": {
      "n": 0,
-     "of": 294,
+     "of": 296,
      "percent": 0.0
     }
    },
@@ -1451,7 +1451,7 @@
      "act_detected": 0
     },
     "sem-instance": {
-     "obligations": 62,
+     "obligations": 64,
      "act_detected": 7
     },
     "empirical": {
@@ -1465,86 +1465,86 @@
    },
    "sensitivity": {
     "baseline": {
-     "obligations": 294,
+     "obligations": 296,
      "act_detect": {
       "n": 31,
-      "of": 294,
+      "of": 296,
       "percent": 10.5
      },
      "deterministic": {
       "n": 182,
-      "of": 294,
-      "percent": 61.9
+      "of": 296,
+      "percent": 61.5
      },
      "construction_candidate": {
       "n": 230,
-      "of": 294,
-      "percent": 78.2
+      "of": 296,
+      "percent": 77.7
      },
      "per_item_semantic_or_beyond": {
-      "n": 64,
-      "of": 294,
-      "percent": 21.8
+      "n": 66,
+      "of": 296,
+      "percent": 22.3
      }
     },
     "contested_readings_all_taken": {
-     "obligations": 294,
+     "obligations": 296,
      "act_detect": {
       "n": 31,
-      "of": 294,
+      "of": 296,
       "percent": 10.5
      },
      "deterministic": {
       "n": 180,
-      "of": 294,
-      "percent": 61.2
+      "of": 296,
+      "percent": 60.8
      },
      "construction_candidate": {
       "n": 222,
-      "of": 294,
-      "percent": 75.5
+      "of": 296,
+      "percent": 75.0
      },
      "per_item_semantic_or_beyond": {
-      "n": 72,
-      "of": 294,
-      "percent": 24.5
+      "n": 74,
+      "of": 296,
+      "percent": 25.0
      }
     },
     "deterministic_range_over_every_contested_combination": {
      "min": {
       "n": 177,
-      "of": 294,
-      "percent": 60.2
+      "of": 296,
+      "percent": 59.8
      },
      "max": {
       "n": 185,
-      "of": 294,
-      "percent": 62.9
+      "of": 296,
+      "percent": 62.5
      },
      "combinations": 262144,
      "contested_obligations": 18
     },
     "only_tree_models_count_as_deterministic": {
-     "obligations": 294,
+     "obligations": 296,
      "act_detect": {
       "n": 31,
-      "of": 294,
+      "of": 296,
       "percent": 10.5
      },
      "deterministic": {
       "n": 60,
-      "of": 294,
-      "percent": 20.4
+      "of": 296,
+      "percent": 20.3
      },
      "construction_candidate": {
       "n": 108,
-      "of": 294,
-      "percent": 36.7
+      "of": 296,
+      "percent": 36.5
      },
      "per_item_semantic_or_beyond": {
-      "n": 186,
-      "of": 294,
-      "percent": 63.3
+      "n": 188,
+      "of": 296,
+      "percent": 63.5
      }
     },
     "coarser_requirements_only": {
@@ -1571,26 +1571,26 @@
      }
     },
     "alternatives_counted_once": {
-     "obligations": 277,
+     "obligations": 279,
      "act_detect": {
       "n": 31,
-      "of": 277,
-      "percent": 11.2
+      "of": 279,
+      "percent": 11.1
      },
      "deterministic": {
       "n": 165,
-      "of": 277,
-      "percent": 59.6
+      "of": 279,
+      "percent": 59.1
      },
      "construction_candidate": {
       "n": 213,
-      "of": 277,
-      "percent": 76.9
+      "of": 279,
+      "percent": 76.3
      },
      "per_item_semantic_or_beyond": {
-      "n": 64,
-      "of": 277,
-      "percent": 23.1
+      "n": 66,
+      "of": 279,
+      "percent": 23.7
      }
     },
     "criterion_as_unit": {
@@ -3277,6 +3277,29 @@
    "composes_condition": ""
   },
   {
+   "id": "1.4.3i",
+   "sc": "1.4.3",
+   "level": "AA",
+   "kind": "app",
+   "mode": "sem-instance",
+   "contested": [],
+   "group": null,
+   "span": "the visual presentation of text",
+   "note": "via the glossary, text means characters expressing something in human language; a condition Experiment 1 found hidden in the definition",
+   "act": [],
+   "act_detect_approved": false,
+   "act_detect_any": false,
+   "act_establish_approved": false,
+   "act_establish_any": false,
+   "act_tools": [],
+   "formal_level": "",
+   "formal_names": [],
+   "formal_proved": [],
+   "composes_proved": [],
+   "composes_counterexample": [],
+   "composes_condition": ""
+  },
+  {
    "id": "1.4.3d",
    "sc": "1.4.3",
    "level": "AA",
@@ -3630,6 +3653,29 @@
    "group": null,
    "span": "text and images of text",
    "note": "finding text inside images",
+   "act": [],
+   "act_detect_approved": false,
+   "act_detect_any": false,
+   "act_establish_approved": false,
+   "act_establish_any": false,
+   "act_tools": [],
+   "formal_level": "",
+   "formal_names": [],
+   "formal_proved": [],
+   "composes_proved": [],
+   "composes_counterexample": [],
+   "composes_condition": ""
+  },
+  {
+   "id": "1.4.6i",
+   "sc": "1.4.6",
+   "level": "AAA",
+   "kind": "app",
+   "mode": "sem-instance",
+   "contested": [],
+   "group": null,
+   "span": "the visual presentation of text",
+   "note": "via the glossary, text means characters expressing something in human language; a condition Experiment 1 found hidden in the definition",
    "act": [],
    "act_detect_approved": false,
    "act_detect_any": false,

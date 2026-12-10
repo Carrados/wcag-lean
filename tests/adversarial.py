@@ -54,7 +54,7 @@ TESTS = [
      "formal: {level: partial, names: [langsCorrectProved]}",
      "caught", "Lean name langsCorrectProved not found", "Claiming formalisation that isn't there"),
     ("Use an exception the wrong way round", L,
-     '1.4.3: "c & !d & !e & !f & !g & !h -> (a | b)"', '1.4.3: "c & d & !e & !f & !g & !h -> (a | b)"',
+     '1.4.3: "c & i & !d & !e & !f & !g & !h -> (a | b)"', '1.4.3: "c & i & d & !e & !f & !g & !h -> (a | b)"',
      "caught", "exc d has the wrong polarity", "An exception that makes the criterion harder to meet"),
     ("Turn 'at least one of' into 'all of'", L, '2.1.4: "a -> (b | c | d)"', '2.1.4: "a -> (b & c & d)"',
      "caught", "offers alternatives but the formula has no 'or'", "Alternatives lost"),

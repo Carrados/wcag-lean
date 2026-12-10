@@ -168,6 +168,7 @@
   - {id: a, kind: req, mode: det-render, span: "has a contrast ratio of at least 4.5:1", act: [afw4f7]}
   - {id: b, kind: req, mode: det-render, span: "large-scale text and images of large-scale text have a contrast ratio of at least 3:1"}
   - {id: c, kind: app, mode: sem-instance, span: "text and images of text", note: "finding text inside images", contested: [det-render]}
+  - {id: i, kind: app, mode: sem-instance, span: "the visual presentation of text", note: "via the glossary, text means characters expressing something in human language; a condition Experiment 1 found hidden in the definition"}
   - {id: d, kind: exc, mode: det-tree, span: "part of an inactive user interface component"}
   - {id: e, kind: exc, mode: sem-instance, span: "that are pure decoration"}
   - {id: f, kind: exc, mode: det-render, span: "that are not visible to anyone"}
@@ -192,6 +193,7 @@
   - {id: a, kind: req, mode: det-render, span: "has a contrast ratio of at least 7:1", act: [09o5cg]}
   - {id: b, kind: req, mode: det-render, span: "large-scale text and images of large-scale text have a contrast ratio of at least 4.5:1"}
   - {id: c, kind: app, mode: sem-instance, span: "text and images of text", note: "finding text inside images"}
+  - {id: i, kind: app, mode: sem-instance, span: "the visual presentation of text", note: "via the glossary, text means characters expressing something in human language; a condition Experiment 1 found hidden in the definition"}
   - {id: d, kind: exc, mode: det-tree, span: "part of an inactive user interface component"}
   - {id: e, kind: exc, mode: sem-instance, span: "that are pure decoration"}
   - {id: f, kind: exc, mode: det-render, span: "that are not visible to anyone"}

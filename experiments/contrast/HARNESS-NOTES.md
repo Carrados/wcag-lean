@@ -1,3 +1,5 @@
+> **Correction (independent review, 10 Dec 2026).** The post-run change to the pixel method is described below as moving one case, in the method's favour. The reviewer rebuilt the original method and found it moved five cases: three for the better and two (the approved symbol-string page, under both rules) for the worse. The change is still correct by ACT's definition of the ink box. See `REVIEW.md`, objection 6.
+
 # Experiment 1: harness notes (Agent B)
 
 How the Chrome harness works, every interpretation it makes, and what it found. Read with `../EXPERIMENT-1.md` (pre-registered) and `harness.py`.
