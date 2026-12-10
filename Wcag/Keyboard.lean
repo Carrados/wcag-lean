@@ -43,7 +43,7 @@ def run (p : KeyPage) : Nat → List Key → Nat
   | s, k :: ks => run p (p.step s k) ks
 
 /-- Keys never move focus outside the page's states. -/
-def Valid (p : KeyPage) : Prop :=
+abbrev Valid (p : KeyPage) : Prop :=
   ∀ s, s < p.n → ∀ k ∈ allKeys, p.step s k < p.n
 
 /-- **SC 2.1.2, narrowed.** Wherever keys can take focus, some further keys
