@@ -1,0 +1,82 @@
+import Wcag.Data
+
+/-!
+# Step 3: every success criterion, by the verification it calls for
+
+An editorial classification, not a proof. It is a reading of each
+criterion's text, open to challenge line by line.
+
+Four modes of verification are kept apart:
+
+* **deterministic**: decidable from a model. The model needed is named:
+  the accessibility tree, the rendering, or behaviour over time and input.
+* **semantic**: turns on meaning or purpose. The scope is named:
+  `component` means once per reusable component or pattern, which can then
+  be carried into everything built from it; `instance` means once per
+  authored item (each image, each heading), at authoring time.
+* **empirical**: depends on facts gathered by observing the world or users.
+* **experiential**: established only through a person's experience of the
+  page in use.
+
+A mode says what sort of verification is needed. It does not say who or
+what performs it, or whether it must happen after construction.
+
+A criterion can call for more than one mode: a list means each part needs
+its own mode.
+-/
+
+namespace Wcag
+
+inductive Model where
+  | tree | rendering | behaviour
+  deriving DecidableEq, Repr
+
+inductive Scope where
+  | component | instance
+  deriving DecidableEq, Repr
+
+inductive Mode where
+  | deterministic (m : Model)
+  | semantic (s : Scope)
+  | empirical
+  | experiential
+  deriving DecidableEq, Repr
+
+def Mode.isDeterministic : Mode → Bool
+  | .deterministic _ => true
+  | _ => false
+
+open SC in
+def basis : SC → List Mode
+@@BODY@@
+
+def inForce : List SCInfo := criteria.filter fun s => decide (s.level ≠ .none)
+
+/-- Every criterion in force has been classified (4.1.1, obsolete, has not). -/
+theorem every_criterion_classified :
+    ∀ s ∈ criteria, (s.level ≠ .none ↔ basis s.sc ≠ []) := by
+  decide +kernel
+
+/-- **Observation, under this reading.** No criterion's text calls for
+experiential evaluation. WCAG writes its criteria as testable statements. -/
+theorem no_criterion_is_experiential :
+    ∀ s ∈ criteria, Mode.experiential ∉ basis s.sc := by
+  decide +kernel
+
+/-- How the 86 criteria in force fall, under this reading:
+@@DET@@ are deterministic in every part, given a sufficient model;
+@@COMP@@ more need semantic verification only once per component or pattern;
+@@INST@@ need semantic verification of individual authored items;
+@@EMP@@ calls for empirical evidence;
+@@TREE@@ are decidable from the accessibility tree alone. -/
+theorem criteria_counts :
+    (inForce.filter fun s => (basis s.sc).all Mode.isDeterministic).length = @@DET@@ ∧
+    (inForce.filter fun s =>
+      (basis s.sc).contains (.semantic .component) &&
+      !(basis s.sc).contains (.semantic .instance)).length = @@COMP@@ ∧
+    (inForce.filter fun s => (basis s.sc).contains (.semantic .instance)).length = @@INST@@ ∧
+    (inForce.filter fun s => (basis s.sc).contains .empirical).length = @@EMP@@ ∧
+    (inForce.filter fun s => basis s.sc == [.deterministic .tree]).length = @@TREE@@ := by
+  decide +kernel
+
+end Wcag
