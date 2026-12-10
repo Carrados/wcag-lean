@@ -145,6 +145,11 @@ def has_or(t):
 errors = []
 wcag = json.load(open(WCAG, encoding="utf-8"))
 scs = {s["num"]: s for s in wcag["structure"] if s["kind"] == "sc"}
+term_def = {t["id"]: norm(t.get("definition", "")) for t in wcag["terms"]}
+terms_used = defaultdict(set)  # criterion section id -> terms its normative text links to
+for r_ in wcag["term_refs"]:
+    if r_["target"] and r_["role"] == "text":
+        terms_used[r_["in"]].add(r_["target"])
 in_force = [n for n, s in scs.items() if s["level"]]
 obl_src = yaml.safe_load(open(OBL_DIR / "obligations.yaml", encoding="utf-8"))
 logic = {str(k): v for k, v in yaml.safe_load(open(OBL_DIR / "logic.yaml", encoding="utf-8")).items()}
@@ -209,12 +214,22 @@ for entry in obl_src:
             if mo not in MODES:
                 errors.append(f"{oid}: unknown mode {mo}")
         sp = norm(o["span"])
-        i = text.find(sp)
-        if i < 0:
-            errors.append(f"{oid}: span not found in the normative text: {o['span']!r}")
-        while i >= 0:
-            covered[i:i + len(sp)] = [True] * len(sp)
-            i = text.find(sp, i + 1)
+        if o.get("term"):
+            tid = o["term"]
+            if tid not in term_def:
+                errors.append(f"{oid}: unknown glossary term {tid}")
+            else:
+                if tid not in terms_used[scs[sc]["id"]]:
+                    errors.append(f"{oid}: term {tid} is not used by the text of {sc}")
+                if sp not in term_def[tid]:
+                    errors.append(f"{oid}: span not found in the definition of {tid}: {o['span']!r}")
+        else:
+            i = text.find(sp)
+            if i < 0:
+                errors.append(f"{oid}: span not found in the normative text: {o['span']!r}")
+            while i >= 0:
+                covered[i:i + len(sp)] = [True] * len(sp)
+                i = text.find(sp, i + 1)
         for rid in o.get("act", []):
             r = rules.get(rid)
             if r is None:
@@ -245,7 +260,8 @@ for entry in obl_src:
         rows.append({
             "id": oid, "sc": sc, "level": scs[sc]["level"], "kind": o["kind"],
             "mode": o["mode"], "contested": o.get("contested", []), "group": o.get("group"),
-            "span": o["span"], "note": o.get("note", ""), "act": o.get("act", []),
+            "span": o["span"], "term": o.get("term", ""), "note": o.get("note", ""),
+            "act": o.get("act", []),
             "act_detect_approved": bool(auto_appr), "act_detect_any": bool(auto),
             "act_establish_approved": est_appr, "act_establish_any": est, "act_tools": auto,
             "formal_level": formal.get("level", ""), "formal_names": formal.get("names", []),
@@ -364,6 +380,9 @@ for scope, levels in SCOPES.items():
             sum(not r["composes_proved"] and not r["composes_counterexample"] for r in rs), D),
     }
     m["4_evidence_called_for"] = {k: frac(sum(r["mode"] == k for r in rs), D) for k in MODES}
+    m["sourced_from_definitions"] = frac(sum(bool(r["term"]) for r in rs), D)
+    m["criteria_with_a_definition_sourced_obligation"] = frac(
+        sum(any(r["term"] for r in v) for v in by_sc.values()), C)
     m["automated_by_mode"] = {k: {"obligations": sum(r["mode"] == k for r in rs),
                                   "act_detected": sum(r["mode"] == k and r["act_detect_any"] for r in rs)}
                               for k in MODES}
@@ -503,6 +522,8 @@ for scope, m in measures.items():
     for k, v in m["4_evidence_called_for"].items():
         d = m["automated_by_mode"][k]
         w(f"- {k}: {pct(v)}; ACT-evidenced detection for {d['act_detected']}")
+    w(f"\nObligations whose source words are in a glossary definition, not the criterion: "
+      f"{pct(m['sourced_from_definitions'])}, in {pct(m['criteria_with_a_definition_sourced_obligation'])} criteria.")
     s_ = m["sensitivity"]
     w("\n### Sensitivity\n")
     w("| Variant | Obligations | ACT detection | Deterministic | Construction candidates | Per-item semantic or beyond |")
@@ -524,13 +545,13 @@ w("## Obligations with ACT-evidenced detection, per automated tool (all levels)\
 for t, n in result["obligations_act_detected_per_tool"].items():
     w(f"- {t}: {n}")
 w("\n## Every obligation\n")
-w("| Obligation | Level | Kind | Mode | Contested | ACT | Lean | Composes when | Source words |")
+w("| Obligation | Level | Kind | Mode | Contested | ACT | Lean | Composes when | Source words (from the criterion unless a term is named) |")
 w("|---|---|---|---|---|---|---|---|---|")
 for r in rows:
     det = "establishes" if r["act_establish_any"] else ("detects" if r["act_detect_any"] else "")
     lean = f"{r['formal_level']}: {', '.join(r['formal_names'])}" if r["formal_level"] else ""
     w(f"| {r['id']} | {r['level']} | {r['kind']} | {r['mode']} | {', '.join(r['contested'])} | {det} | "
-      f"{lean} | {r['composes_condition']} | {r['span']} |")
+      f"{lean} | {r['composes_condition']} | {(r['term'] + ': ') if r['term'] else ''}{r['span']} |")
 (OUT / "measurement.md").write_text("\n".join(L) + "\n")
 
 if NO_LEAN:

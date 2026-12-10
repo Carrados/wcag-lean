@@ -60,6 +60,19 @@ def normative_text(sc) -> str:
     return re.sub(r"\s+", " ", frag.get_text(" ")).strip()
 
 
+def definition_text(dfn) -> str:
+    """A glossary term's normative definition: its <dd>, less notes,
+    examples and change markers."""
+    dt = dfn.find_parent("dt")
+    dd = dt.find_next_sibling("dd") if dt else None
+    if dd is None:
+        return ""
+    frag = BeautifulSoup(str(dd), "lxml")
+    for el in frag.select(".note, .example, .change"):
+        el.decompose()
+    return re.sub(r"\s+", " ", frag.get_text(" ")).strip()
+
+
 def plural_forms(term: str) -> set:
     """ReSpec's default pluralisation, approximated generously so that we
     never report a link as broken when ReSpec would have resolved it."""
@@ -108,7 +121,7 @@ def main():
         lts = [norm(x) for x in dfn.get("data-lt", "").split("|") if x.strip()]
         base = [norm(dfn.get_text())] if not dfn.get("data-lt-nodefault") else []
         all_names = sorted(set(base + lts))
-        terms.append({"id": did, "names": all_names})
+        terms.append({"id": did, "names": all_names, "definition": definition_text(dfn)})
         for n in all_names:
             for f in plural_forms(n):
                 if f in names and names[f] != did and f == n:

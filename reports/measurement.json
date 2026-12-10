@@ -27,7 +27,7 @@
  ],
  "text_coverage": {
   "criteria": 86,
-  "mean_word_coverage": 0.856,
+  "mean_word_coverage": 0.855,
   "below_60_percent": [
    "1.4.7",
    "1.4.12",
@@ -52,10 +52,10 @@
    "1.3.6": 0.684,
    "1.4.1": 0.957,
    "1.4.2": 0.78,
-   "1.4.3": 0.74,
+   "1.4.3": 0.7,
    "1.4.4": 1.0,
    "1.4.5": 0.885,
-   "1.4.6": 0.74,
+   "1.4.6": 0.7,
    "1.4.7": 0.543,
    "1.4.8": 0.757,
    "1.4.9": 0.913,
@@ -619,28 +619,28 @@
  },
  "measures": {
   "A": {
-   "obligations": 119,
+   "obligations": 133,
    "criteria": 31,
    "1_automated": {
     "act_evidenced_detects_failures_approved_rules": {
      "n": 10,
-     "of": 119,
-     "percent": 8.4
+     "of": 133,
+     "percent": 7.5
     },
     "act_evidenced_detects_failures_incl_proposed": {
      "n": 16,
-     "of": 119,
-     "percent": 13.4
+     "of": 133,
+     "percent": 12.0
     },
     "act_evidenced_establishes_approved_rules": {
      "n": 1,
-     "of": 119,
+     "of": 133,
      "percent": 0.8
     },
     "act_evidenced_establishes_incl_proposed": {
      "n": 2,
-     "of": 119,
-     "percent": 1.7
+     "of": 133,
+     "percent": 1.5
     },
     "criteria_with_act_evidenced_detection": {
      "n": 11,
@@ -663,111 +663,121 @@
    },
    "2_formal_verification": {
     "deterministic_given_a_model_classification": {
-     "n": 77,
-     "of": 119,
-     "percent": 64.7
+     "n": 80,
+     "of": 133,
+     "percent": 60.2
     },
     "by_model": {
      "det-behaviour": {
-      "n": 41,
-      "of": 119,
-      "percent": 34.5
+      "n": 43,
+      "of": 133,
+      "percent": 32.3
      },
      "det-render": {
-      "n": 5,
-      "of": 119,
-      "percent": 4.2
+      "n": 6,
+      "of": 133,
+      "percent": 4.5
      },
      "det-tree": {
       "n": 31,
-      "of": 119,
-      "percent": 26.1
+      "of": 133,
+      "percent": 23.3
      }
     },
     "criteria_deterministic_in_every_obligation": {
-     "n": 7,
+     "n": 4,
      "of": 31,
-     "percent": 22.6
+     "percent": 12.9
     },
     "lean_term_only": {
      "n": 1,
-     "of": 119,
+     "of": 133,
      "percent": 0.8
     },
     "lean_partial_specification": {
      "n": 5,
-     "of": 119,
-     "percent": 4.2
+     "of": 133,
+     "percent": 3.8
     },
     "lean_full_specification": {
      "n": 0,
-     "of": 119,
+     "of": 133,
      "percent": 0.0
     },
     "lean_checker_proved_sound": {
      "n": 1,
-     "of": 119,
+     "of": 133,
      "percent": 0.8
     }
    },
    "3_by_construction": {
     "hypothesis_candidates_deterministic_or_once_per_component": {
-     "n": 96,
-     "of": 119,
-     "percent": 80.7
+     "n": 103,
+     "of": 133,
+     "percent": 77.4
     },
     "composition_proved_under_a_stated_condition": {
      "n": 3,
-     "of": 119,
-     "percent": 2.5
+     "of": 133,
+     "percent": 2.3
     },
     "naive_composition_refuted": {
      "n": 3,
-     "of": 119,
-     "percent": 2.5
+     "of": 133,
+     "percent": 2.3
     },
     "composition_not_investigated": {
-     "n": 116,
-     "of": 119,
-     "percent": 97.5
+     "n": 130,
+     "of": 133,
+     "percent": 97.7
     }
    },
    "4_evidence_called_for": {
     "det-tree": {
      "n": 31,
-     "of": 119,
-     "percent": 26.1
+     "of": 133,
+     "percent": 23.3
     },
     "det-render": {
-     "n": 5,
-     "of": 119,
-     "percent": 4.2
+     "n": 6,
+     "of": 133,
+     "percent": 4.5
     },
     "det-behaviour": {
-     "n": 41,
-     "of": 119,
-     "percent": 34.5
+     "n": 43,
+     "of": 133,
+     "percent": 32.3
     },
     "sem-component": {
-     "n": 19,
-     "of": 119,
-     "percent": 16.0
+     "n": 23,
+     "of": 133,
+     "percent": 17.3
     },
     "sem-instance": {
-     "n": 23,
-     "of": 119,
-     "percent": 19.3
+     "n": 29,
+     "of": 133,
+     "percent": 21.8
     },
     "empirical": {
-     "n": 0,
-     "of": 119,
-     "percent": 0.0
+     "n": 1,
+     "of": 133,
+     "percent": 0.8
     },
     "experiential": {
      "n": 0,
-     "of": 119,
+     "of": 133,
      "percent": 0.0
     }
+   },
+   "sourced_from_definitions": {
+    "n": 14,
+    "of": 133,
+    "percent": 10.5
+   },
+   "criteria_with_a_definition_sourced_obligation": {
+    "n": 10,
+    "of": 31,
+    "percent": 32.3
    },
    "automated_by_mode": {
     "det-tree": {
@@ -775,23 +785,23 @@
      "act_detected": 8
     },
     "det-render": {
-     "obligations": 5,
+     "obligations": 6,
      "act_detected": 0
     },
     "det-behaviour": {
-     "obligations": 41,
+     "obligations": 43,
      "act_detected": 4
     },
     "sem-component": {
-     "obligations": 19,
+     "obligations": 23,
      "act_detected": 0
     },
     "sem-instance": {
-     "obligations": 23,
+     "obligations": 29,
      "act_detected": 4
     },
     "empirical": {
-     "obligations": 0,
+     "obligations": 1,
      "act_detected": 0
     },
     "experiential": {
@@ -801,132 +811,132 @@
    },
    "sensitivity": {
     "baseline": {
-     "obligations": 119,
+     "obligations": 133,
      "act_detect": {
       "n": 16,
-      "of": 119,
-      "percent": 13.4
+      "of": 133,
+      "percent": 12.0
      },
      "deterministic": {
-      "n": 77,
-      "of": 119,
-      "percent": 64.7
+      "n": 80,
+      "of": 133,
+      "percent": 60.2
      },
      "construction_candidate": {
-      "n": 96,
-      "of": 119,
-      "percent": 80.7
+      "n": 103,
+      "of": 133,
+      "percent": 77.4
      },
      "per_item_semantic_or_beyond": {
-      "n": 23,
-      "of": 119,
-      "percent": 19.3
+      "n": 30,
+      "of": 133,
+      "percent": 22.6
      }
     },
     "contested_readings_all_taken": {
-     "obligations": 119,
+     "obligations": 133,
      "act_detect": {
       "n": 16,
-      "of": 119,
-      "percent": 13.4
+      "of": 133,
+      "percent": 12.0
      },
      "deterministic": {
-      "n": 75,
-      "of": 119,
-      "percent": 63.0
+      "n": 78,
+      "of": 133,
+      "percent": 58.6
      },
      "construction_candidate": {
-      "n": 91,
-      "of": 119,
-      "percent": 76.5
+      "n": 98,
+      "of": 133,
+      "percent": 73.7
      },
      "per_item_semantic_or_beyond": {
-      "n": 28,
-      "of": 119,
-      "percent": 23.5
+      "n": 35,
+      "of": 133,
+      "percent": 26.3
      }
     },
     "deterministic_range_over_every_contested_combination": {
      "min": {
-      "n": 74,
-      "of": 119,
-      "percent": 62.2
+      "n": 77,
+      "of": 133,
+      "percent": 57.9
      },
      "max": {
-      "n": 78,
-      "of": 119,
-      "percent": 65.5
+      "n": 81,
+      "of": 133,
+      "percent": 60.9
      },
      "combinations": 1024,
      "contested_obligations": 10
     },
     "only_tree_models_count_as_deterministic": {
-     "obligations": 119,
+     "obligations": 133,
      "act_detect": {
       "n": 16,
-      "of": 119,
-      "percent": 13.4
+      "of": 133,
+      "percent": 12.0
      },
      "deterministic": {
       "n": 31,
-      "of": 119,
-      "percent": 26.1
+      "of": 133,
+      "percent": 23.3
      },
      "construction_candidate": {
-      "n": 50,
-      "of": 119,
-      "percent": 42.0
+      "n": 54,
+      "of": 133,
+      "percent": 40.6
      },
      "per_item_semantic_or_beyond": {
-      "n": 69,
-      "of": 119,
-      "percent": 58.0
+      "n": 79,
+      "of": 133,
+      "percent": 59.4
      }
     },
     "coarser_requirements_only": {
-     "obligations": 65,
+     "obligations": 71,
      "act_detect": {
       "n": 13,
-      "of": 65,
-      "percent": 20.0
+      "of": 71,
+      "percent": 18.3
      },
      "deterministic": {
-      "n": 48,
-      "of": 65,
-      "percent": 73.8
+      "n": 51,
+      "of": 71,
+      "percent": 71.8
      },
      "construction_candidate": {
-      "n": 51,
-      "of": 65,
-      "percent": 78.5
+      "n": 54,
+      "of": 71,
+      "percent": 76.1
      },
      "per_item_semantic_or_beyond": {
-      "n": 14,
-      "of": 65,
-      "percent": 21.5
+      "n": 17,
+      "of": 71,
+      "percent": 23.9
      }
     },
     "alternatives_counted_once": {
-     "obligations": 111,
+     "obligations": 125,
      "act_detect": {
       "n": 16,
-      "of": 111,
-      "percent": 14.4
+      "of": 125,
+      "percent": 12.8
      },
      "deterministic": {
-      "n": 69,
-      "of": 111,
-      "percent": 62.2
+      "n": 72,
+      "of": 125,
+      "percent": 57.6
      },
      "construction_candidate": {
-      "n": 88,
-      "of": 111,
-      "percent": 79.3
+      "n": 95,
+      "of": 125,
+      "percent": 76.0
      },
      "per_item_semantic_or_beyond": {
-      "n": 23,
-      "of": 111,
-      "percent": 20.7
+      "n": 30,
+      "of": 125,
+      "percent": 24.0
      }
     },
     "criterion_as_unit": {
@@ -937,9 +947,9 @@
       "percent": 35.5
      },
      "deterministic_every_obligation": {
-      "n": 7,
+      "n": 4,
       "of": 31,
-      "percent": 22.6
+      "percent": 12.9
      },
      "deterministic_any_obligation": {
       "n": 28,
@@ -950,28 +960,28 @@
    }
   },
   "A+AA": {
-   "obligations": 209,
+   "obligations": 234,
    "criteria": 55,
    "1_automated": {
     "act_evidenced_detects_failures_approved_rules": {
      "n": 17,
-     "of": 209,
-     "percent": 8.1
+     "of": 234,
+     "percent": 7.3
     },
     "act_evidenced_detects_failures_incl_proposed": {
      "n": 25,
-     "of": 209,
-     "percent": 12.0
+     "of": 234,
+     "percent": 10.7
     },
     "act_evidenced_establishes_approved_rules": {
      "n": 1,
-     "of": 209,
-     "percent": 0.5
+     "of": 234,
+     "percent": 0.4
     },
     "act_evidenced_establishes_incl_proposed": {
      "n": 3,
-     "of": 209,
-     "percent": 1.4
+     "of": 234,
+     "percent": 1.3
     },
     "criteria_with_act_evidenced_detection": {
      "n": 19,
@@ -995,135 +1005,145 @@
    },
    "2_formal_verification": {
     "deterministic_given_a_model_classification": {
-     "n": 132,
-     "of": 209,
-     "percent": 63.2
+     "n": 137,
+     "of": 234,
+     "percent": 58.5
     },
     "by_model": {
      "det-behaviour": {
-      "n": 58,
-      "of": 209,
-      "percent": 27.8
+      "n": 60,
+      "of": 234,
+      "percent": 25.6
      },
      "det-render": {
-      "n": 28,
-      "of": 209,
-      "percent": 13.4
+      "n": 30,
+      "of": 234,
+      "percent": 12.8
      },
      "det-tree": {
-      "n": 46,
-      "of": 209,
-      "percent": 22.0
+      "n": 47,
+      "of": 234,
+      "percent": 20.1
      }
     },
     "criteria_deterministic_in_every_obligation": {
-     "n": 11,
+     "n": 5,
      "of": 55,
-     "percent": 20.0
+     "percent": 9.1
     },
     "lean_term_only": {
      "n": 1,
-     "of": 209,
-     "percent": 0.5
+     "of": 234,
+     "percent": 0.4
     },
     "lean_partial_specification": {
      "n": 6,
-     "of": 209,
-     "percent": 2.9
+     "of": 234,
+     "percent": 2.6
     },
     "lean_full_specification": {
      "n": 0,
-     "of": 209,
+     "of": 234,
      "percent": 0.0
     },
     "lean_checker_proved_sound": {
      "n": 1,
-     "of": 209,
-     "percent": 0.5
+     "of": 234,
+     "percent": 0.4
     }
    },
    "3_by_construction": {
     "hypothesis_candidates_deterministic_or_once_per_component": {
-     "n": 169,
-     "of": 209,
-     "percent": 80.9
+     "n": 183,
+     "of": 234,
+     "percent": 78.2
     },
     "composition_proved_under_a_stated_condition": {
      "n": 4,
-     "of": 209,
-     "percent": 1.9
+     "of": 234,
+     "percent": 1.7
     },
     "naive_composition_refuted": {
      "n": 4,
-     "of": 209,
-     "percent": 1.9
+     "of": 234,
+     "percent": 1.7
     },
     "composition_not_investigated": {
-     "n": 205,
-     "of": 209,
-     "percent": 98.1
+     "n": 230,
+     "of": 234,
+     "percent": 98.3
     }
    },
    "4_evidence_called_for": {
     "det-tree": {
-     "n": 46,
-     "of": 209,
-     "percent": 22.0
+     "n": 47,
+     "of": 234,
+     "percent": 20.1
     },
     "det-render": {
-     "n": 28,
-     "of": 209,
-     "percent": 13.4
+     "n": 30,
+     "of": 234,
+     "percent": 12.8
     },
     "det-behaviour": {
-     "n": 58,
-     "of": 209,
-     "percent": 27.8
+     "n": 60,
+     "of": 234,
+     "percent": 25.6
     },
     "sem-component": {
-     "n": 37,
-     "of": 209,
-     "percent": 17.7
+     "n": 46,
+     "of": 234,
+     "percent": 19.7
     },
     "sem-instance": {
-     "n": 40,
-     "of": 209,
-     "percent": 19.1
+     "n": 50,
+     "of": 234,
+     "percent": 21.4
     },
     "empirical": {
-     "n": 0,
-     "of": 209,
-     "percent": 0.0
+     "n": 1,
+     "of": 234,
+     "percent": 0.4
     },
     "experiential": {
      "n": 0,
-     "of": 209,
+     "of": 234,
      "percent": 0.0
     }
    },
+   "sourced_from_definitions": {
+    "n": 26,
+    "of": 234,
+    "percent": 11.1
+   },
+   "criteria_with_a_definition_sourced_obligation": {
+    "n": 21,
+    "of": 55,
+    "percent": 38.2
+   },
    "automated_by_mode": {
     "det-tree": {
-     "obligations": 46,
+     "obligations": 47,
      "act_detected": 10
     },
     "det-render": {
-     "obligations": 28,
+     "obligations": 30,
      "act_detected": 5
     },
     "det-behaviour": {
-     "obligations": 58,
+     "obligations": 60,
      "act_detected": 4
     },
     "sem-component": {
-     "obligations": 37,
+     "obligations": 46,
      "act_detected": 0
     },
     "sem-instance": {
-     "obligations": 40,
+     "obligations": 50,
      "act_detected": 6
     },
     "empirical": {
-     "obligations": 0,
+     "obligations": 1,
      "act_detected": 0
     },
     "experiential": {
@@ -1133,132 +1153,132 @@
    },
    "sensitivity": {
     "baseline": {
-     "obligations": 209,
+     "obligations": 234,
      "act_detect": {
       "n": 25,
-      "of": 209,
-      "percent": 12.0
+      "of": 234,
+      "percent": 10.7
      },
      "deterministic": {
-      "n": 132,
-      "of": 209,
-      "percent": 63.2
+      "n": 137,
+      "of": 234,
+      "percent": 58.5
      },
      "construction_candidate": {
-      "n": 169,
-      "of": 209,
-      "percent": 80.9
+      "n": 183,
+      "of": 234,
+      "percent": 78.2
      },
      "per_item_semantic_or_beyond": {
-      "n": 40,
-      "of": 209,
-      "percent": 19.1
+      "n": 51,
+      "of": 234,
+      "percent": 21.8
      }
     },
     "contested_readings_all_taken": {
-     "obligations": 209,
+     "obligations": 234,
      "act_detect": {
       "n": 25,
-      "of": 209,
-      "percent": 12.0
+      "of": 234,
+      "percent": 10.7
      },
      "deterministic": {
-      "n": 129,
-      "of": 209,
-      "percent": 61.7
+      "n": 134,
+      "of": 234,
+      "percent": 57.3
      },
      "construction_candidate": {
-      "n": 161,
-      "of": 209,
-      "percent": 77.0
+      "n": 175,
+      "of": 234,
+      "percent": 74.8
      },
      "per_item_semantic_or_beyond": {
-      "n": 48,
-      "of": 209,
-      "percent": 23.0
+      "n": 59,
+      "of": 234,
+      "percent": 25.2
      }
     },
     "deterministic_range_over_every_contested_combination": {
      "min": {
-      "n": 127,
-      "of": 209,
-      "percent": 60.8
+      "n": 132,
+      "of": 234,
+      "percent": 56.4
      },
      "max": {
-      "n": 134,
-      "of": 209,
-      "percent": 64.1
+      "n": 139,
+      "of": 234,
+      "percent": 59.4
      },
      "combinations": 131072,
      "contested_obligations": 17
     },
     "only_tree_models_count_as_deterministic": {
-     "obligations": 209,
+     "obligations": 234,
      "act_detect": {
       "n": 25,
-      "of": 209,
-      "percent": 12.0
+      "of": 234,
+      "percent": 10.7
      },
      "deterministic": {
-      "n": 46,
-      "of": 209,
-      "percent": 22.0
+      "n": 47,
+      "of": 234,
+      "percent": 20.1
      },
      "construction_candidate": {
-      "n": 83,
-      "of": 209,
+      "n": 93,
+      "of": 234,
       "percent": 39.7
      },
      "per_item_semantic_or_beyond": {
-      "n": 126,
-      "of": 209,
+      "n": 141,
+      "of": 234,
       "percent": 60.3
      }
     },
     "coarser_requirements_only": {
-     "obligations": 103,
+     "obligations": 110,
      "act_detect": {
       "n": 22,
-      "of": 103,
-      "percent": 21.4
+      "of": 110,
+      "percent": 20.0
      },
      "deterministic": {
-      "n": 80,
-      "of": 103,
-      "percent": 77.7
+      "n": 83,
+      "of": 110,
+      "percent": 75.5
      },
      "construction_candidate": {
-      "n": 84,
-      "of": 103,
-      "percent": 81.6
+      "n": 88,
+      "of": 110,
+      "percent": 80.0
      },
      "per_item_semantic_or_beyond": {
-      "n": 19,
-      "of": 103,
-      "percent": 18.4
+      "n": 22,
+      "of": 110,
+      "percent": 20.0
      }
     },
     "alternatives_counted_once": {
-     "obligations": 198,
+     "obligations": 223,
      "act_detect": {
       "n": 25,
-      "of": 198,
-      "percent": 12.6
+      "of": 223,
+      "percent": 11.2
      },
      "deterministic": {
-      "n": 121,
-      "of": 198,
-      "percent": 61.1
+      "n": 126,
+      "of": 223,
+      "percent": 56.5
      },
      "construction_candidate": {
-      "n": 158,
-      "of": 198,
-      "percent": 79.8
+      "n": 172,
+      "of": 223,
+      "percent": 77.1
      },
      "per_item_semantic_or_beyond": {
-      "n": 40,
-      "of": 198,
-      "percent": 20.2
+      "n": 51,
+      "of": 223,
+      "percent": 22.9
      }
     },
     "criterion_as_unit": {
@@ -1269,41 +1289,41 @@
       "percent": 34.5
      },
      "deterministic_every_obligation": {
-      "n": 11,
+      "n": 5,
       "of": 55,
-      "percent": 20.0
+      "percent": 9.1
      },
      "deterministic_any_obligation": {
-      "n": 51,
+      "n": 52,
       "of": 55,
-      "percent": 92.7
+      "percent": 94.5
      }
     }
    }
   },
   "All (A+AA+AAA)": {
-   "obligations": 296,
+   "obligations": 329,
    "criteria": 86,
    "1_automated": {
     "act_evidenced_detects_failures_approved_rules": {
      "n": 22,
-     "of": 296,
-     "percent": 7.4
+     "of": 329,
+     "percent": 6.7
     },
     "act_evidenced_detects_failures_incl_proposed": {
      "n": 31,
-     "of": 296,
-     "percent": 10.5
+     "of": 329,
+     "percent": 9.4
     },
     "act_evidenced_establishes_approved_rules": {
      "n": 1,
-     "of": 296,
+     "of": 329,
      "percent": 0.3
     },
     "act_evidenced_establishes_incl_proposed": {
      "n": 3,
-     "of": 296,
-     "percent": 1.0
+     "of": 329,
+     "percent": 0.9
     },
     "criteria_with_act_evidenced_detection": {
      "n": 24,
@@ -1327,135 +1347,145 @@
    },
    "2_formal_verification": {
     "deterministic_given_a_model_classification": {
-     "n": 182,
-     "of": 296,
-     "percent": 61.5
+     "n": 188,
+     "of": 329,
+     "percent": 57.1
     },
     "by_model": {
      "det-behaviour": {
-      "n": 76,
-      "of": 296,
-      "percent": 25.7
+      "n": 78,
+      "of": 329,
+      "percent": 23.7
      },
      "det-render": {
-      "n": 46,
-      "of": 296,
-      "percent": 15.5
+      "n": 48,
+      "of": 329,
+      "percent": 14.6
      },
      "det-tree": {
-      "n": 60,
-      "of": 296,
-      "percent": 20.3
+      "n": 62,
+      "of": 329,
+      "percent": 18.8
      }
     },
     "criteria_deterministic_in_every_obligation": {
-     "n": 17,
+     "n": 9,
      "of": 86,
-     "percent": 19.8
+     "percent": 10.5
     },
     "lean_term_only": {
      "n": 1,
-     "of": 296,
+     "of": 329,
      "percent": 0.3
     },
     "lean_partial_specification": {
      "n": 6,
-     "of": 296,
-     "percent": 2.0
+     "of": 329,
+     "percent": 1.8
     },
     "lean_full_specification": {
      "n": 0,
-     "of": 296,
+     "of": 329,
      "percent": 0.0
     },
     "lean_checker_proved_sound": {
      "n": 1,
-     "of": 296,
+     "of": 329,
      "percent": 0.3
     }
    },
    "3_by_construction": {
     "hypothesis_candidates_deterministic_or_once_per_component": {
-     "n": 230,
-     "of": 296,
-     "percent": 77.7
+     "n": 248,
+     "of": 329,
+     "percent": 75.4
     },
     "composition_proved_under_a_stated_condition": {
      "n": 4,
-     "of": 296,
-     "percent": 1.4
+     "of": 329,
+     "percent": 1.2
     },
     "naive_composition_refuted": {
      "n": 4,
-     "of": 296,
-     "percent": 1.4
+     "of": 329,
+     "percent": 1.2
     },
     "composition_not_investigated": {
-     "n": 292,
-     "of": 296,
-     "percent": 98.6
+     "n": 325,
+     "of": 329,
+     "percent": 98.8
     }
    },
    "4_evidence_called_for": {
     "det-tree": {
-     "n": 60,
-     "of": 296,
-     "percent": 20.3
+     "n": 62,
+     "of": 329,
+     "percent": 18.8
     },
     "det-render": {
-     "n": 46,
-     "of": 296,
-     "percent": 15.5
+     "n": 48,
+     "of": 329,
+     "percent": 14.6
     },
     "det-behaviour": {
-     "n": 76,
-     "of": 296,
-     "percent": 25.7
+     "n": 78,
+     "of": 329,
+     "percent": 23.7
     },
     "sem-component": {
-     "n": 48,
-     "of": 296,
-     "percent": 16.2
+     "n": 60,
+     "of": 329,
+     "percent": 18.2
     },
     "sem-instance": {
-     "n": 64,
-     "of": 296,
-     "percent": 21.6
+     "n": 78,
+     "of": 329,
+     "percent": 23.7
     },
     "empirical": {
-     "n": 2,
-     "of": 296,
-     "percent": 0.7
+     "n": 3,
+     "of": 329,
+     "percent": 0.9
     },
     "experiential": {
      "n": 0,
-     "of": 296,
+     "of": 329,
      "percent": 0.0
     }
    },
+   "sourced_from_definitions": {
+    "n": 35,
+    "of": 329,
+    "percent": 10.6
+   },
+   "criteria_with_a_definition_sourced_obligation": {
+    "n": 29,
+    "of": 86,
+    "percent": 33.7
+   },
    "automated_by_mode": {
     "det-tree": {
-     "obligations": 60,
+     "obligations": 62,
      "act_detected": 11
     },
     "det-render": {
-     "obligations": 46,
+     "obligations": 48,
      "act_detected": 6
     },
     "det-behaviour": {
-     "obligations": 76,
+     "obligations": 78,
      "act_detected": 7
     },
     "sem-component": {
-     "obligations": 48,
+     "obligations": 60,
      "act_detected": 0
     },
     "sem-instance": {
-     "obligations": 64,
+     "obligations": 78,
      "act_detected": 7
     },
     "empirical": {
-     "obligations": 2,
+     "obligations": 3,
      "act_detected": 0
     },
     "experiential": {
@@ -1465,132 +1495,132 @@
    },
    "sensitivity": {
     "baseline": {
-     "obligations": 296,
+     "obligations": 329,
      "act_detect": {
       "n": 31,
-      "of": 296,
-      "percent": 10.5
+      "of": 329,
+      "percent": 9.4
      },
      "deterministic": {
-      "n": 182,
-      "of": 296,
-      "percent": 61.5
+      "n": 188,
+      "of": 329,
+      "percent": 57.1
      },
      "construction_candidate": {
-      "n": 230,
-      "of": 296,
-      "percent": 77.7
+      "n": 248,
+      "of": 329,
+      "percent": 75.4
      },
      "per_item_semantic_or_beyond": {
-      "n": 66,
-      "of": 296,
-      "percent": 22.3
+      "n": 81,
+      "of": 329,
+      "percent": 24.6
      }
     },
     "contested_readings_all_taken": {
-     "obligations": 296,
+     "obligations": 329,
      "act_detect": {
       "n": 31,
-      "of": 296,
-      "percent": 10.5
+      "of": 329,
+      "percent": 9.4
      },
      "deterministic": {
-      "n": 180,
-      "of": 296,
-      "percent": 60.8
+      "n": 186,
+      "of": 329,
+      "percent": 56.5
      },
      "construction_candidate": {
-      "n": 222,
-      "of": 296,
-      "percent": 75.0
+      "n": 240,
+      "of": 329,
+      "percent": 72.9
      },
      "per_item_semantic_or_beyond": {
-      "n": 74,
-      "of": 296,
-      "percent": 25.0
+      "n": 89,
+      "of": 329,
+      "percent": 27.1
      }
     },
     "deterministic_range_over_every_contested_combination": {
      "min": {
-      "n": 177,
-      "of": 296,
-      "percent": 59.8
+      "n": 183,
+      "of": 329,
+      "percent": 55.6
      },
      "max": {
-      "n": 185,
-      "of": 296,
-      "percent": 62.5
+      "n": 191,
+      "of": 329,
+      "percent": 58.1
      },
      "combinations": 262144,
      "contested_obligations": 18
     },
     "only_tree_models_count_as_deterministic": {
-     "obligations": 296,
+     "obligations": 329,
      "act_detect": {
       "n": 31,
-      "of": 296,
-      "percent": 10.5
+      "of": 329,
+      "percent": 9.4
      },
      "deterministic": {
-      "n": 60,
-      "of": 296,
-      "percent": 20.3
+      "n": 62,
+      "of": 329,
+      "percent": 18.8
      },
      "construction_candidate": {
-      "n": 108,
-      "of": 296,
-      "percent": 36.5
+      "n": 122,
+      "of": 329,
+      "percent": 37.1
      },
      "per_item_semantic_or_beyond": {
-      "n": 188,
-      "of": 296,
-      "percent": 63.5
+      "n": 207,
+      "of": 329,
+      "percent": 62.9
      }
     },
     "coarser_requirements_only": {
-     "obligations": 153,
+     "obligations": 162,
      "act_detect": {
       "n": 28,
-      "of": 153,
-      "percent": 18.3
+      "of": 162,
+      "percent": 17.3
      },
      "deterministic": {
-      "n": 118,
-      "of": 153,
-      "percent": 77.1
+      "n": 121,
+      "of": 162,
+      "percent": 74.7
      },
      "construction_candidate": {
-      "n": 127,
-      "of": 153,
-      "percent": 83.0
+      "n": 132,
+      "of": 162,
+      "percent": 81.5
      },
      "per_item_semantic_or_beyond": {
-      "n": 26,
-      "of": 153,
-      "percent": 17.0
+      "n": 30,
+      "of": 162,
+      "percent": 18.5
      }
     },
     "alternatives_counted_once": {
-     "obligations": 279,
+     "obligations": 312,
      "act_detect": {
       "n": 31,
-      "of": 279,
-      "percent": 11.1
+      "of": 312,
+      "percent": 9.9
      },
      "deterministic": {
-      "n": 165,
-      "of": 279,
-      "percent": 59.1
+      "n": 171,
+      "of": 312,
+      "percent": 54.8
      },
      "construction_candidate": {
-      "n": 213,
-      "of": 279,
-      "percent": 76.3
+      "n": 231,
+      "of": 312,
+      "percent": 74.0
      },
      "per_item_semantic_or_beyond": {
-      "n": 66,
-      "of": 279,
-      "percent": 23.7
+      "n": 81,
+      "of": 312,
+      "percent": 26.0
      }
     },
     "criterion_as_unit": {
@@ -1601,14 +1631,14 @@
       "percent": 27.9
      },
      "deterministic_every_obligation": {
-      "n": 17,
+      "n": 9,
       "of": 86,
-      "percent": 19.8
+      "percent": 10.5
      },
      "deterministic_any_obligation": {
-      "n": 78,
+      "n": 79,
       "of": 86,
-      "percent": 90.7
+      "percent": 91.9
      }
     }
    }
@@ -1624,6 +1654,7 @@
    "contested": [],
    "group": null,
    "span": "all non-text content that is presented to the user",
+   "term": "",
    "note": "",
    "act": [],
    "act_detect_approved": false,
@@ -1647,6 +1678,7 @@
    "contested": [],
    "group": null,
    "span": "has a text alternative",
+   "term": "",
    "note": "",
    "act": [
     "23a2a8",
@@ -1690,6 +1722,7 @@
    "contested": [],
    "group": null,
    "span": "serves the equivalent purpose",
+   "term": "",
    "note": "",
    "act": [
     "qt1vmo"
@@ -1715,6 +1748,7 @@
    "contested": [],
    "group": null,
    "span": "if non-text content is a control or accepts user input",
+   "term": "",
    "note": "",
    "act": [],
    "act_detect_approved": false,
@@ -1738,6 +1772,7 @@
    "contested": [],
    "group": null,
    "span": "it has a name that describes its purpose",
+   "term": "",
    "note": "",
    "act": [],
    "act_detect_approved": false,
@@ -1761,6 +1796,7 @@
    "contested": [],
    "group": null,
    "span": "a test or exercise that would be invalid if presented in text",
+   "term": "",
    "note": "",
    "act": [],
    "act_detect_approved": false,
@@ -1784,6 +1820,7 @@
    "contested": [],
    "group": null,
    "span": "primarily intended to create a specific sensory experience",
+   "term": "",
    "note": "",
    "act": [],
    "act_detect_approved": false,
@@ -1807,6 +1844,7 @@
    "contested": [],
    "group": null,
    "span": "text alternatives at least provide descriptive identification of the non-text content",
+   "term": "",
    "note": "",
    "act": [],
    "act_detect_approved": false,
@@ -1830,6 +1868,7 @@
    "contested": [],
    "group": null,
    "span": "to confirm that content is being accessed by a person rather than a computer",
+   "term": "",
    "note": "",
    "act": [],
    "act_detect_approved": false,
@@ -1853,6 +1892,7 @@
    "contested": [],
    "group": null,
    "span": "alternative forms of captcha using output modes for different types of sensory perception are provided",
+   "term": "",
    "note": "",
    "act": [],
    "act_detect_approved": false,
@@ -1876,6 +1916,7 @@
    "contested": [],
    "group": null,
    "span": "if non-text content is pure decoration, is used only for visual formatting, or is not presented to users",
+   "term": "",
    "note": "",
    "act": [
     "e88epe"
@@ -1903,7 +1944,32 @@
    "contested": [],
    "group": null,
    "span": "implemented in a way that it can be ignored by assistive technology",
+   "term": "",
    "note": "",
+   "act": [],
+   "act_detect_approved": false,
+   "act_detect_any": false,
+   "act_establish_approved": false,
+   "act_establish_any": false,
+   "act_tools": [],
+   "formal_level": "",
+   "formal_names": [],
+   "formal_proved": [],
+   "composes_proved": [],
+   "composes_counterexample": [],
+   "composes_condition": ""
+  },
+  {
+   "id": "1.1.1m",
+   "sc": "1.1.1",
+   "level": "A",
+   "kind": "app",
+   "mode": "sem-instance",
+   "contested": [],
+   "group": null,
+   "span": "or where the sequence is not expressing something in human language",
+   "term": "dfn-non-text-content",
+   "note": "character sequences that express no human language (ASCII art, emoticons, leetspeak) are non-text content and need text alternatives",
    "act": [],
    "act_detect_approved": false,
    "act_detect_any": false,
@@ -1926,6 +1992,7 @@
    "contested": [],
    "group": null,
    "span": "for prerecorded audio-only and prerecorded video-only media",
+   "term": "",
    "note": "",
    "act": [],
    "act_detect_approved": false,
@@ -1949,6 +2016,7 @@
    "contested": [],
    "group": null,
    "span": "except when the audio or video is a media alternative for text and is clearly labeled as such",
+   "term": "",
    "note": "",
    "act": [],
    "act_detect_approved": false,
@@ -1972,6 +2040,7 @@
    "contested": [],
    "group": null,
    "span": "an alternative for time-based media is provided",
+   "term": "",
    "note": "",
    "act": [
     "e7aa44",
@@ -1998,6 +2067,7 @@
    "contested": [],
    "group": null,
    "span": "either an alternative for time-based media",
+   "term": "",
    "note": "",
    "act": [],
    "act_detect_approved": false,
@@ -2021,6 +2091,7 @@
    "contested": [],
    "group": null,
    "span": "or an audio track is provided",
+   "term": "",
    "note": "",
    "act": [],
    "act_detect_approved": false,
@@ -2044,6 +2115,7 @@
    "contested": [],
    "group": null,
    "span": "presents equivalent information for prerecorded audio-only content",
+   "term": "",
    "note": "",
    "act": [],
    "act_detect_approved": false,
@@ -2067,6 +2139,7 @@
    "contested": [],
    "group": null,
    "span": "presents equivalent information for prerecorded video-only content",
+   "term": "",
    "note": "",
    "act": [],
    "act_detect_approved": false,
@@ -2090,6 +2163,7 @@
    "contested": [],
    "group": null,
    "span": "prerecorded audio-only",
+   "term": "",
    "note": "",
    "act": [],
    "act_detect_approved": false,
@@ -2113,6 +2187,7 @@
    "contested": [],
    "group": null,
    "span": "prerecorded video-only content",
+   "term": "",
    "note": "",
    "act": [],
    "act_detect_approved": false,
@@ -2136,6 +2211,7 @@
    "contested": [],
    "group": null,
    "span": "prerecorded audio content in synchronized media",
+   "term": "",
    "note": "",
    "act": [],
    "act_detect_approved": false,
@@ -2159,6 +2235,7 @@
    "contested": [],
    "group": null,
    "span": "except when the media is a media alternative for text and is clearly labeled as such",
+   "term": "",
    "note": "",
    "act": [],
    "act_detect_approved": false,
@@ -2182,6 +2259,7 @@
    "contested": [],
    "group": null,
    "span": "captions are provided",
+   "term": "",
    "note": "",
    "act": [
     "eac66b"
@@ -2207,6 +2285,7 @@
    "contested": [],
    "group": null,
    "span": "captions are provided for all prerecorded audio content",
+   "term": "",
    "note": "captions must cover the speech and non-speech audio needed to understand the content",
    "act": [],
    "act_detect_approved": false,
@@ -2230,6 +2309,7 @@
    "contested": [],
    "group": null,
    "span": "is provided for synchronized media",
+   "term": "",
    "note": "",
    "act": [],
    "act_detect_approved": false,
@@ -2253,6 +2333,7 @@
    "contested": [],
    "group": null,
    "span": "except when the media is a media alternative for text and is clearly labeled as such",
+   "term": "",
    "note": "",
    "act": [],
    "act_detect_approved": false,
@@ -2276,6 +2357,7 @@
    "contested": [],
    "group": null,
    "span": "an alternative for time-based media or audio description of the prerecorded video content is provided",
+   "term": "",
    "note": "",
    "act": [
     "c5a4ea"
@@ -2301,6 +2383,7 @@
    "contested": [],
    "group": null,
    "span": "audio description of the prerecorded video content",
+   "term": "",
    "note": "that the description or alternative conveys the important visual information",
    "act": [],
    "act_detect_approved": false,
@@ -2324,6 +2407,7 @@
    "contested": [],
    "group": null,
    "span": "live audio content in synchronized media",
+   "term": "",
    "note": "",
    "act": [],
    "act_detect_approved": false,
@@ -2347,6 +2431,7 @@
    "contested": [],
    "group": null,
    "span": "captions are provided for all live audio content",
+   "term": "",
    "note": "",
    "act": [],
    "act_detect_approved": false,
@@ -2370,7 +2455,32 @@
    "contested": [],
    "group": null,
    "span": "captions are provided for all live audio content",
+   "term": "",
    "note": "that live captions are accurate and complete",
+   "act": [],
+   "act_detect_approved": false,
+   "act_detect_any": false,
+   "act_establish_approved": false,
+   "act_establish_any": false,
+   "act_tools": [],
+   "formal_level": "",
+   "formal_names": [],
+   "formal_proved": [],
+   "composes_proved": [],
+   "composes_counterexample": [],
+   "composes_condition": ""
+  },
+  {
+   "id": "1.2.4d",
+   "sc": "1.2.4",
+   "level": "AA",
+   "kind": "exc",
+   "mode": "sem-instance",
+   "contested": [],
+   "group": null,
+   "span": "unless the media is a media alternative for text that is clearly labeled as such",
+   "term": "dfn-synchronized-media",
+   "note": "the exception the criterion text omits, supplied by the definition",
    "act": [],
    "act_detect_approved": false,
    "act_detect_any": false,
@@ -2393,6 +2503,7 @@
    "contested": [],
    "group": null,
    "span": "prerecorded video content in synchronized media",
+   "term": "",
    "note": "",
    "act": [],
    "act_detect_approved": false,
@@ -2416,6 +2527,7 @@
    "contested": [],
    "group": null,
    "span": "audio description is provided",
+   "term": "",
    "note": "",
    "act": [
     "1ec09b"
@@ -2441,7 +2553,32 @@
    "contested": [],
    "group": null,
    "span": "audio description is provided for all prerecorded video content",
+   "term": "",
    "note": "that the description conveys the important visual details",
+   "act": [],
+   "act_detect_approved": false,
+   "act_detect_any": false,
+   "act_establish_approved": false,
+   "act_establish_any": false,
+   "act_tools": [],
+   "formal_level": "",
+   "formal_names": [],
+   "formal_proved": [],
+   "composes_proved": [],
+   "composes_counterexample": [],
+   "composes_condition": ""
+  },
+  {
+   "id": "1.2.5d",
+   "sc": "1.2.5",
+   "level": "AA",
+   "kind": "exc",
+   "mode": "sem-instance",
+   "contested": [],
+   "group": null,
+   "span": "unless the media is a media alternative for text that is clearly labeled as such",
+   "term": "dfn-synchronized-media",
+   "note": "the exception the criterion text omits, supplied by the definition",
    "act": [],
    "act_detect_approved": false,
    "act_detect_any": false,
@@ -2464,6 +2601,7 @@
    "contested": [],
    "group": null,
    "span": "sign language interpretation is provided",
+   "term": "",
    "note": "",
    "act": [],
    "act_detect_approved": false,
@@ -2487,7 +2625,32 @@
    "contested": [],
    "group": null,
    "span": "sign language interpretation is provided for all prerecorded audio content",
+   "term": "",
    "note": "that the interpretation is complete and correct",
+   "act": [],
+   "act_detect_approved": false,
+   "act_detect_any": false,
+   "act_establish_approved": false,
+   "act_establish_any": false,
+   "act_tools": [],
+   "formal_level": "",
+   "formal_names": [],
+   "formal_proved": [],
+   "composes_proved": [],
+   "composes_counterexample": [],
+   "composes_condition": ""
+  },
+  {
+   "id": "1.2.6c",
+   "sc": "1.2.6",
+   "level": "AAA",
+   "kind": "exc",
+   "mode": "sem-instance",
+   "contested": [],
+   "group": null,
+   "span": "unless the media is a media alternative for text that is clearly labeled as such",
+   "term": "dfn-synchronized-media",
+   "note": "the exception the criterion text omits, supplied by the definition",
    "act": [],
    "act_detect_approved": false,
    "act_detect_any": false,
@@ -2510,6 +2673,7 @@
    "contested": [],
    "group": null,
    "span": "where pauses in foreground audio are insufficient to allow audio descriptions to convey the sense of the video",
+   "term": "",
    "note": "",
    "act": [],
    "act_detect_approved": false,
@@ -2533,6 +2697,7 @@
    "contested": [],
    "group": null,
    "span": "extended audio description is provided",
+   "term": "",
    "note": "",
    "act": [],
    "act_detect_approved": false,
@@ -2556,7 +2721,32 @@
    "contested": [],
    "group": null,
    "span": "extended audio description is provided for all prerecorded video content",
+   "term": "",
    "note": "",
+   "act": [],
+   "act_detect_approved": false,
+   "act_detect_any": false,
+   "act_establish_approved": false,
+   "act_establish_any": false,
+   "act_tools": [],
+   "formal_level": "",
+   "formal_names": [],
+   "formal_proved": [],
+   "composes_proved": [],
+   "composes_counterexample": [],
+   "composes_condition": ""
+  },
+  {
+   "id": "1.2.7d",
+   "sc": "1.2.7",
+   "level": "AAA",
+   "kind": "exc",
+   "mode": "sem-instance",
+   "contested": [],
+   "group": null,
+   "span": "unless the media is a media alternative for text that is clearly labeled as such",
+   "term": "dfn-synchronized-media",
+   "note": "the exception the criterion text omits, supplied by the definition",
    "act": [],
    "act_detect_approved": false,
    "act_detect_any": false,
@@ -2579,6 +2769,7 @@
    "contested": [],
    "group": null,
    "span": "an alternative for time-based media is provided",
+   "term": "",
    "note": "",
    "act": [
     "1a02b0"
@@ -2604,7 +2795,32 @@
    "contested": [],
    "group": null,
    "span": "for all prerecorded synchronized media and for all prerecorded video-only media",
+   "term": "",
    "note": "that the alternative is complete",
+   "act": [],
+   "act_detect_approved": false,
+   "act_detect_any": false,
+   "act_establish_approved": false,
+   "act_establish_any": false,
+   "act_tools": [],
+   "formal_level": "",
+   "formal_names": [],
+   "formal_proved": [],
+   "composes_proved": [],
+   "composes_counterexample": [],
+   "composes_condition": ""
+  },
+  {
+   "id": "1.2.8c",
+   "sc": "1.2.8",
+   "level": "AAA",
+   "kind": "exc",
+   "mode": "sem-instance",
+   "contested": [],
+   "group": null,
+   "span": "unless the media is a media alternative for text that is clearly labeled as such",
+   "term": "dfn-synchronized-media",
+   "note": "the exception the criterion text omits, supplied by the definition",
    "act": [],
    "act_detect_approved": false,
    "act_detect_any": false,
@@ -2627,6 +2843,7 @@
    "contested": [],
    "group": null,
    "span": "an alternative for time-based media",
+   "term": "",
    "note": "",
    "act": [],
    "act_detect_approved": false,
@@ -2650,6 +2867,7 @@
    "contested": [],
    "group": null,
    "span": "presents equivalent information for live audio-only content",
+   "term": "",
    "note": "",
    "act": [],
    "act_detect_approved": false,
@@ -2673,6 +2891,7 @@
    "contested": [],
    "group": null,
    "span": "can be programmatically determined",
+   "term": "",
    "note": "the structure that is exposed is well formed",
    "act": [
     "a25f45",
@@ -2712,6 +2931,7 @@
    ],
    "group": null,
    "span": "information, structure, and relationships conveyed through presentation",
+   "term": "",
    "note": "every relationship the rendering conveys is also in the tree: a rendering-to-tree comparison",
    "act": [],
    "act_detect_approved": false,
@@ -2735,6 +2955,7 @@
    "contested": [],
    "group": null,
    "span": "are available in text",
+   "term": "",
    "note": "where a relationship is given in text instead, that the text conveys it",
    "act": [],
    "act_detect_approved": false,
@@ -2758,6 +2979,7 @@
    "contested": [],
    "group": null,
    "span": "when the sequence in which content is presented affects its meaning",
+   "term": "",
    "note": "",
    "act": [],
    "act_detect_approved": false,
@@ -2781,6 +3003,7 @@
    "contested": [],
    "group": null,
    "span": "a correct reading sequence can be programmatically determined",
+   "term": "",
    "note": "",
    "act": [],
    "act_detect_approved": false,
@@ -2804,6 +3027,7 @@
    "contested": [],
    "group": null,
    "span": "instructions provided for understanding and operating content",
+   "term": "",
    "note": "",
    "act": [],
    "act_detect_approved": false,
@@ -2827,6 +3051,7 @@
    "contested": [],
    "group": null,
    "span": "do not rely solely on sensory characteristics of components",
+   "term": "",
    "note": "",
    "act": [
     "9bd38c"
@@ -2852,6 +3077,7 @@
    "contested": [],
    "group": null,
    "span": "does not restrict its view and operation to a single display orientation",
+   "term": "",
    "note": "",
    "act": [
     "b33eff"
@@ -2883,6 +3109,7 @@
    "contested": [],
    "group": null,
    "span": "unless a specific display orientation is essential",
+   "term": "",
    "note": "",
    "act": [],
    "act_detect_approved": false,
@@ -2906,6 +3133,7 @@
    "contested": [],
    "group": null,
    "span": "each input field collecting information about the user",
+   "term": "",
    "note": "",
    "act": [],
    "act_detect_approved": false,
@@ -2929,6 +3157,7 @@
    "contested": [],
    "group": null,
    "span": "the input field serves a purpose identified in the input purposes for user interface components section",
+   "term": "",
    "note": "",
    "act": [],
    "act_detect_approved": false,
@@ -2952,6 +3181,7 @@
    "contested": [],
    "group": null,
    "span": "the purpose of each input field collecting information about the user can be programmatically determined",
+   "term": "",
    "note": "",
    "act": [
     "73f2c2"
@@ -2987,6 +3217,7 @@
    ],
    "group": null,
    "span": "the purpose of each input field",
+   "term": "",
    "note": "that the declared purpose is the right one for the field",
    "act": [],
    "act_detect_approved": false,
@@ -3010,6 +3241,7 @@
    "contested": [],
    "group": null,
    "span": "the content is implemented using technologies with support for identifying the expected meaning for form input data",
+   "term": "",
    "note": "",
    "act": [],
    "act_detect_approved": false,
@@ -3033,6 +3265,7 @@
    "contested": [],
    "group": null,
    "span": "the purpose of user interface components, icons, and regions can be programmatically determined",
+   "term": "",
    "note": "",
    "act": [],
    "act_detect_approved": false,
@@ -3056,6 +3289,7 @@
    "contested": [],
    "group": null,
    "span": "the purpose of user interface components, icons, and regions",
+   "term": "",
    "note": "that the exposed purpose is the right one",
    "act": [],
    "act_detect_approved": false,
@@ -3081,6 +3315,7 @@
    ],
    "group": null,
    "span": "conveying information, indicating an action, prompting a response, or distinguishing a visual element",
+   "term": "",
    "note": "",
    "act": [],
    "act_detect_approved": false,
@@ -3106,6 +3341,7 @@
    ],
    "group": null,
    "span": "color is not used as the only visual means",
+   "term": "",
    "note": "",
    "act": [],
    "act_detect_approved": false,
@@ -3129,6 +3365,7 @@
    "contested": [],
    "group": null,
    "span": "plays automatically for more than 3 seconds",
+   "term": "",
    "note": "",
    "act": [
     "80f0bf"
@@ -3158,6 +3395,7 @@
    "contested": [],
    "group": 1,
    "span": "a mechanism is available to pause or stop the audio",
+   "term": "",
    "note": "",
    "act": [],
    "act_detect_approved": false,
@@ -3181,7 +3419,32 @@
    "contested": [],
    "group": 1,
    "span": "a mechanism is available to control audio volume independently from the overall system volume level",
+   "term": "",
    "note": "",
+   "act": [],
+   "act_detect_approved": false,
+   "act_detect_any": false,
+   "act_establish_approved": false,
+   "act_establish_any": false,
+   "act_tools": [],
+   "formal_level": "",
+   "formal_names": [],
+   "formal_proved": [],
+   "composes_proved": [],
+   "composes_counterexample": [],
+   "composes_condition": ""
+  },
+  {
+   "id": "1.4.2d",
+   "sc": "1.4.2",
+   "level": "A",
+   "kind": "req",
+   "mode": "det-behaviour",
+   "contested": [],
+   "group": null,
+   "span": "not resumed until requested by user",
+   "term": "dfn-pause",
+   "note": "a paused sound must stay paused; automatic resumption fails",
    "act": [],
    "act_detect_approved": false,
    "act_detect_any": false,
@@ -3204,6 +3467,7 @@
    "contested": [],
    "group": null,
    "span": "has a contrast ratio of at least 4.5:1",
+   "term": "",
    "note": "",
    "act": [
     "afw4f7"
@@ -3237,6 +3501,7 @@
    "contested": [],
    "group": null,
    "span": "large-scale text and images of large-scale text have a contrast ratio of at least 3:1",
+   "term": "",
    "note": "",
    "act": [],
    "act_detect_approved": false,
@@ -3262,6 +3527,7 @@
    ],
    "group": null,
    "span": "text and images of text",
+   "term": "",
    "note": "finding text inside images",
    "act": [],
    "act_detect_approved": false,
@@ -3284,8 +3550,9 @@
    "mode": "sem-instance",
    "contested": [],
    "group": null,
-   "span": "the visual presentation of text",
-   "note": "via the glossary, text means characters expressing something in human language; a condition Experiment 1 found hidden in the definition",
+   "span": "where the sequence is expressing something in human language",
+   "term": "dfn-text",
+   "note": "a condition Experiment 1 found hidden in the definition of text",
    "act": [],
    "act_detect_approved": false,
    "act_detect_any": false,
@@ -3308,6 +3575,7 @@
    "contested": [],
    "group": null,
    "span": "part of an inactive user interface component",
+   "term": "",
    "note": "",
    "act": [],
    "act_detect_approved": false,
@@ -3331,6 +3599,7 @@
    "contested": [],
    "group": null,
    "span": "that are pure decoration",
+   "term": "",
    "note": "",
    "act": [],
    "act_detect_approved": false,
@@ -3354,6 +3623,7 @@
    "contested": [],
    "group": null,
    "span": "that are not visible to anyone",
+   "term": "",
    "note": "",
    "act": [],
    "act_detect_approved": false,
@@ -3377,6 +3647,7 @@
    "contested": [],
    "group": null,
    "span": "part of a picture that contains significant other visual content",
+   "term": "",
    "note": "",
    "act": [],
    "act_detect_approved": false,
@@ -3400,7 +3671,32 @@
    "contested": [],
    "group": null,
    "span": "text that is part of a logo or brand name",
+   "term": "",
    "note": "",
+   "act": [],
+   "act_detect_approved": false,
+   "act_detect_any": false,
+   "act_establish_approved": false,
+   "act_establish_any": false,
+   "act_tools": [],
+   "formal_level": "",
+   "formal_names": [],
+   "formal_proved": [],
+   "composes_proved": [],
+   "composes_counterexample": [],
+   "composes_condition": ""
+  },
+  {
+   "id": "1.4.3j",
+   "sc": "1.4.3",
+   "level": "AA",
+   "kind": "req",
+   "mode": "sem-component",
+   "contested": [],
+   "group": null,
+   "span": "or font size that would yield equivalent size for chinese, japanese and korean (cjk) fonts",
+   "term": "dfn-large-scale",
+   "note": "the large-text threshold also applies to CJK text of equivalent size, which is not defined numerically",
    "act": [],
    "act_detect_approved": false,
    "act_detect_any": false,
@@ -3423,6 +3719,7 @@
    "contested": [],
    "group": null,
    "span": "text can be resized without assistive technology up to 200 percent",
+   "term": "",
    "note": "",
    "act": [
     "b4f0c3"
@@ -3456,6 +3753,7 @@
    "contested": [],
    "group": null,
    "span": "without loss of content or functionality",
+   "term": "",
    "note": "",
    "act": [
     "59br37"
@@ -3481,6 +3779,31 @@
    "contested": [],
    "group": null,
    "span": "except for captions and images of text",
+   "term": "",
+   "note": "",
+   "act": [],
+   "act_detect_approved": false,
+   "act_detect_any": false,
+   "act_establish_approved": false,
+   "act_establish_any": false,
+   "act_tools": [],
+   "formal_level": "",
+   "formal_names": [],
+   "formal_proved": [],
+   "composes_proved": [],
+   "composes_counterexample": [],
+   "composes_condition": ""
+  },
+  {
+   "id": "1.4.4d",
+   "sc": "1.4.4",
+   "level": "AA",
+   "kind": "app",
+   "mode": "sem-instance",
+   "contested": [],
+   "group": null,
+   "span": "where the sequence is expressing something in human language",
+   "term": "dfn-text",
    "note": "",
    "act": [],
    "act_detect_approved": false,
@@ -3504,6 +3827,7 @@
    "contested": [],
    "group": null,
    "span": "text is used to convey information rather than images of text",
+   "term": "",
    "note": "",
    "act": [
     "0va7u6"
@@ -3529,6 +3853,7 @@
    "contested": [],
    "group": null,
    "span": "the image of text can be visually customized to the user's requirements",
+   "term": "",
    "note": "",
    "act": [],
    "act_detect_approved": false,
@@ -3552,6 +3877,7 @@
    "contested": [],
    "group": null,
    "span": "a particular presentation of text is essential to the information being conveyed",
+   "term": "",
    "note": "",
    "act": [],
    "act_detect_approved": false,
@@ -3575,6 +3901,7 @@
    "contested": [],
    "group": null,
    "span": "if the technologies being used can achieve the visual presentation",
+   "term": "",
    "note": "",
    "act": [],
    "act_detect_approved": false,
@@ -3598,6 +3925,7 @@
    "contested": [],
    "group": null,
    "span": "has a contrast ratio of at least 7:1",
+   "term": "",
    "note": "",
    "act": [
     "09o5cg"
@@ -3629,6 +3957,7 @@
    "contested": [],
    "group": null,
    "span": "large-scale text and images of large-scale text have a contrast ratio of at least 4.5:1",
+   "term": "",
    "note": "",
    "act": [],
    "act_detect_approved": false,
@@ -3652,6 +3981,7 @@
    "contested": [],
    "group": null,
    "span": "text and images of text",
+   "term": "",
    "note": "finding text inside images",
    "act": [],
    "act_detect_approved": false,
@@ -3674,8 +4004,9 @@
    "mode": "sem-instance",
    "contested": [],
    "group": null,
-   "span": "the visual presentation of text",
-   "note": "via the glossary, text means characters expressing something in human language; a condition Experiment 1 found hidden in the definition",
+   "span": "where the sequence is expressing something in human language",
+   "term": "dfn-text",
+   "note": "a condition Experiment 1 found hidden in the definition of text",
    "act": [],
    "act_detect_approved": false,
    "act_detect_any": false,
@@ -3698,6 +4029,7 @@
    "contested": [],
    "group": null,
    "span": "part of an inactive user interface component",
+   "term": "",
    "note": "",
    "act": [],
    "act_detect_approved": false,
@@ -3721,6 +4053,7 @@
    "contested": [],
    "group": null,
    "span": "that are pure decoration",
+   "term": "",
    "note": "",
    "act": [],
    "act_detect_approved": false,
@@ -3744,6 +4077,7 @@
    "contested": [],
    "group": null,
    "span": "that are not visible to anyone",
+   "term": "",
    "note": "",
    "act": [],
    "act_detect_approved": false,
@@ -3767,6 +4101,7 @@
    "contested": [],
    "group": null,
    "span": "part of a picture that contains significant other visual content",
+   "term": "",
    "note": "",
    "act": [],
    "act_detect_approved": false,
@@ -3790,7 +4125,32 @@
    "contested": [],
    "group": null,
    "span": "text that is part of a logo or brand name",
+   "term": "",
    "note": "",
+   "act": [],
+   "act_detect_approved": false,
+   "act_detect_any": false,
+   "act_establish_approved": false,
+   "act_establish_any": false,
+   "act_tools": [],
+   "formal_level": "",
+   "formal_names": [],
+   "formal_proved": [],
+   "composes_proved": [],
+   "composes_counterexample": [],
+   "composes_condition": ""
+  },
+  {
+   "id": "1.4.6j",
+   "sc": "1.4.6",
+   "level": "AAA",
+   "kind": "req",
+   "mode": "sem-component",
+   "contested": [],
+   "group": null,
+   "span": "or font size that would yield equivalent size for chinese, japanese and korean (cjk) fonts",
+   "term": "dfn-large-scale",
+   "note": "the large-text threshold also applies to CJK text of equivalent size, which is not defined numerically",
    "act": [],
    "act_detect_approved": false,
    "act_detect_any": false,
@@ -3813,6 +4173,7 @@
    "contested": [],
    "group": null,
    "span": "contains primarily speech in the foreground",
+   "term": "",
    "note": "",
    "act": [],
    "act_detect_approved": false,
@@ -3836,6 +4197,7 @@
    "contested": [],
    "group": null,
    "span": "is not an audio captcha or audio logo",
+   "term": "",
    "note": "",
    "act": [],
    "act_detect_approved": false,
@@ -3859,6 +4221,7 @@
    "contested": [],
    "group": null,
    "span": "is not vocalization intended to be primarily musical expression",
+   "term": "",
    "note": "",
    "act": [],
    "act_detect_approved": false,
@@ -3882,6 +4245,7 @@
    "contested": [],
    "group": 1,
    "span": "the audio does not contain background sounds",
+   "term": "",
    "note": "",
    "act": [],
    "act_detect_approved": false,
@@ -3905,6 +4269,7 @@
    "contested": [],
    "group": 1,
    "span": "the background sounds can be turned off",
+   "term": "",
    "note": "",
    "act": [],
    "act_detect_approved": false,
@@ -3928,6 +4293,7 @@
    "contested": [],
    "group": 1,
    "span": "the background sounds are at least 20 decibels lower than the foreground speech content",
+   "term": "",
    "note": "an audio measurement, once speech and background are separated",
    "act": [],
    "act_detect_approved": false,
@@ -3951,6 +4317,7 @@
    "contested": [],
    "group": null,
    "span": "for the visual presentation of blocks of text",
+   "term": "",
    "note": "",
    "act": [],
    "act_detect_approved": false,
@@ -3974,6 +4341,7 @@
    "contested": [],
    "group": null,
    "span": "foreground and background colors can be selected by the user",
+   "term": "",
    "note": "",
    "act": [],
    "act_detect_approved": false,
@@ -3997,6 +4365,7 @@
    "contested": [],
    "group": null,
    "span": "width is no more than 80 characters or glyphs",
+   "term": "",
    "note": "",
    "act": [],
    "act_detect_approved": false,
@@ -4020,6 +4389,7 @@
    "contested": [],
    "group": null,
    "span": "text is not justified",
+   "term": "",
    "note": "",
    "act": [],
    "act_detect_approved": false,
@@ -4043,6 +4413,7 @@
    "contested": [],
    "group": null,
    "span": "line spacing (leading) is at least space-and-a-half within paragraphs",
+   "term": "",
    "note": "",
    "act": [],
    "act_detect_approved": false,
@@ -4066,6 +4437,7 @@
    "contested": [],
    "group": null,
    "span": "text can be resized without assistive technology up to 200 percent in a way that does not require the user to scroll horizontally",
+   "term": "",
    "note": "",
    "act": [],
    "act_detect_approved": false,
@@ -4089,6 +4461,7 @@
    "contested": [],
    "group": null,
    "span": "on a full-screen window",
+   "term": "",
    "note": "defined as the most common sized display",
    "act": [],
    "act_detect_approved": false,
@@ -4112,6 +4485,7 @@
    "contested": [],
    "group": null,
    "span": "paragraph spacing is at least 1.5 times larger than the line spacing",
+   "term": "",
    "note": "",
    "act": [],
    "act_detect_approved": false,
@@ -4135,6 +4509,7 @@
    "contested": [],
    "group": null,
    "span": "images of text are only used for pure decoration",
+   "term": "",
    "note": "",
    "act": [],
    "act_detect_approved": false,
@@ -4158,6 +4533,7 @@
    "contested": [],
    "group": null,
    "span": "a particular presentation of text is essential to the information being conveyed",
+   "term": "",
    "note": "",
    "act": [],
    "act_detect_approved": false,
@@ -4181,6 +4557,7 @@
    "contested": [],
    "group": null,
    "span": "without requiring scrolling in two dimensions",
+   "term": "",
    "note": "",
    "act": [],
    "act_detect_approved": false,
@@ -4204,6 +4581,7 @@
    "contested": [],
    "group": null,
    "span": "can be presented without loss of information or functionality",
+   "term": "",
    "note": "",
    "act": [],
    "act_detect_approved": false,
@@ -4227,6 +4605,7 @@
    "contested": [],
    "group": null,
    "span": "except for parts of the content which require two-dimensional layout for usage or meaning",
+   "term": "",
    "note": "",
    "act": [],
    "act_detect_approved": false,
@@ -4250,6 +4629,7 @@
    "contested": [],
    "group": null,
    "span": "horizontal scrolling content at a height equivalent to 256 css pixels",
+   "term": "",
    "note": "",
    "act": [],
    "act_detect_approved": false,
@@ -4273,6 +4653,7 @@
    "contested": [],
    "group": null,
    "span": "have a contrast ratio of at least 3:1 against adjacent color(s)",
+   "term": "",
    "note": "",
    "act": [],
    "act_detect_approved": false,
@@ -4298,6 +4679,7 @@
    ],
    "group": null,
    "span": "visual information required to identify user interface components and states",
+   "term": "",
    "note": "",
    "act": [],
    "act_detect_approved": false,
@@ -4321,6 +4703,7 @@
    "contested": [],
    "group": null,
    "span": "parts of graphics required to understand the content",
+   "term": "",
    "note": "",
    "act": [],
    "act_detect_approved": false,
@@ -4344,6 +4727,7 @@
    "contested": [],
    "group": null,
    "span": "except for inactive components",
+   "term": "",
    "note": "",
    "act": [],
    "act_detect_approved": false,
@@ -4367,6 +4751,7 @@
    "contested": [],
    "group": null,
    "span": "the appearance of the component is determined by the user agent and not modified by the author",
+   "term": "",
    "note": "",
    "act": [],
    "act_detect_approved": false,
@@ -4390,6 +4775,7 @@
    "contested": [],
    "group": null,
    "span": "a particular presentation of graphics is essential to the information being conveyed",
+   "term": "",
    "note": "",
    "act": [],
    "act_detect_approved": false,
@@ -4413,6 +4799,7 @@
    "contested": [],
    "group": null,
    "span": "no loss of content or functionality occurs by setting all of the following",
+   "term": "",
    "note": "",
    "act": [
     "24afc2",
@@ -4448,6 +4835,7 @@
    "contested": [],
    "group": null,
    "span": "human languages and scripts that do not make use of one or more of these text style properties",
+   "term": "",
    "note": "",
    "act": [],
    "act_detect_approved": false,
@@ -4471,6 +4859,31 @@
    "contested": [],
    "group": null,
    "span": "in content implemented using markup languages that support the following text style properties",
+   "term": "",
+   "note": "",
+   "act": [],
+   "act_detect_approved": false,
+   "act_detect_any": false,
+   "act_establish_approved": false,
+   "act_establish_any": false,
+   "act_tools": [],
+   "formal_level": "",
+   "formal_names": [],
+   "formal_proved": [],
+   "composes_proved": [],
+   "composes_counterexample": [],
+   "composes_condition": ""
+  },
+  {
+   "id": "1.4.12d",
+   "sc": "1.4.12",
+   "level": "AA",
+   "kind": "app",
+   "mode": "sem-instance",
+   "contested": [],
+   "group": null,
+   "span": "where the sequence is expressing something in human language",
+   "term": "dfn-text",
    "note": "",
    "act": [],
    "act_detect_approved": false,
@@ -4494,6 +4907,7 @@
    "contested": [],
    "group": null,
    "span": "receiving and then removing pointer hover or keyboard focus triggers additional content to become visible and then hidden",
+   "term": "",
    "note": "",
    "act": [],
    "act_detect_approved": false,
@@ -4517,6 +4931,7 @@
    "contested": [],
    "group": null,
    "span": "a mechanism is available to dismiss the additional content without moving pointer hover or keyboard focus",
+   "term": "",
    "note": "",
    "act": [],
    "act_detect_approved": false,
@@ -4540,6 +4955,7 @@
    "contested": [],
    "group": null,
    "span": "does not obscure or replace other content",
+   "term": "",
    "note": "",
    "act": [],
    "act_detect_approved": false,
@@ -4563,6 +4979,7 @@
    "contested": [],
    "group": null,
    "span": "unless the additional content communicates an input error",
+   "term": "",
    "note": "",
    "act": [],
    "act_detect_approved": false,
@@ -4586,6 +5003,7 @@
    "contested": [],
    "group": null,
    "span": "the pointer can be moved over the additional content without the additional content disappearing",
+   "term": "",
    "note": "",
    "act": [],
    "act_detect_approved": false,
@@ -4609,6 +5027,7 @@
    "contested": [],
    "group": null,
    "span": "the additional content remains visible until the hover or focus trigger is removed",
+   "term": "",
    "note": "",
    "act": [],
    "act_detect_approved": false,
@@ -4632,6 +5051,7 @@
    "contested": [],
    "group": null,
    "span": "its information is no longer valid",
+   "term": "",
    "note": "",
    "act": [],
    "act_detect_approved": false,
@@ -4655,6 +5075,7 @@
    "contested": [],
    "group": null,
    "span": "the visual presentation of the additional content is controlled by the user agent and is not modified by the author",
+   "term": "",
    "note": "",
    "act": [],
    "act_detect_approved": false,
@@ -4678,6 +5099,7 @@
    "contested": [],
    "group": null,
    "span": "all functionality of the content is operable through a keyboard interface",
+   "term": "",
    "note": "",
    "act": [
     "akn7bn",
@@ -4715,6 +5137,7 @@
    ],
    "group": null,
    "span": "all functionality of the content",
+   "term": "",
    "note": "enumerating the functions a page offers",
    "act": [],
    "act_detect_approved": false,
@@ -4738,6 +5161,7 @@
    "contested": [],
    "group": null,
    "span": "without requiring specific timings for individual keystrokes",
+   "term": "",
    "note": "",
    "act": [],
    "act_detect_approved": false,
@@ -4761,6 +5185,7 @@
    "contested": [],
    "group": null,
    "span": "the underlying function requires input that depends on the path of the user's movement",
+   "term": "",
    "note": "",
    "act": [],
    "act_detect_approved": false,
@@ -4784,6 +5209,7 @@
    "contested": [],
    "group": null,
    "span": "focus can be moved away from that component using only a keyboard interface",
+   "term": "",
    "note": "",
    "act": [
     "80af7b"
@@ -4816,6 +5242,7 @@
    "contested": [],
    "group": null,
    "span": "if it requires more than unmodified arrow or tab keys or other standard exit methods",
+   "term": "",
    "note": "",
    "act": [],
    "act_detect_approved": false,
@@ -4839,6 +5266,7 @@
    "contested": [],
    "group": null,
    "span": "the user is advised of the method for moving focus away",
+   "term": "",
    "note": "",
    "act": [],
    "act_detect_approved": false,
@@ -4862,6 +5290,7 @@
    "contested": [],
    "group": null,
    "span": "all functionality of the content is operable through a keyboard interface without requiring specific timings for individual keystrokes",
+   "term": "",
    "note": "",
    "act": [
     "akn7bn",
@@ -4895,6 +5324,7 @@
    "contested": [],
    "group": null,
    "span": "all functionality of the content",
+   "term": "",
    "note": "enumerating the functions a page offers",
    "act": [],
    "act_detect_approved": false,
@@ -4918,6 +5348,7 @@
    "contested": [],
    "group": null,
    "span": "a keyboard shortcut is implemented in content using only letter",
+   "term": "",
    "note": "",
    "act": [
     "ffbc54"
@@ -4943,6 +5374,7 @@
    "contested": [],
    "group": 1,
    "span": "a mechanism is available to turn the shortcut off",
+   "term": "",
    "note": "",
    "act": [],
    "act_detect_approved": false,
@@ -4966,6 +5398,7 @@
    "contested": [],
    "group": 1,
    "span": "a mechanism is available to remap the shortcut",
+   "term": "",
    "note": "",
    "act": [],
    "act_detect_approved": false,
@@ -4989,6 +5422,7 @@
    "contested": [],
    "group": 1,
    "span": "the keyboard shortcut for a user interface component is only active when that component has focus",
+   "term": "",
    "note": "",
    "act": [],
    "act_detect_approved": false,
@@ -5012,6 +5446,7 @@
    "contested": [],
    "group": null,
    "span": "for each time limit that is set by the content",
+   "term": "",
    "note": "",
    "act": [
     "bc659a"
@@ -5044,6 +5479,7 @@
    "contested": [],
    "group": 1,
    "span": "the user is allowed to turn off the time limit before encountering it",
+   "term": "",
    "note": "",
    "act": [],
    "act_detect_approved": false,
@@ -5067,6 +5503,7 @@
    "contested": [],
    "group": 1,
    "span": "at least ten times the length of the default setting",
+   "term": "",
    "note": "",
    "act": [],
    "act_detect_approved": false,
@@ -5090,6 +5527,7 @@
    "contested": [],
    "group": 1,
    "span": "given at least 20 seconds to extend the time limit with a simple action",
+   "term": "",
    "note": "",
    "act": [],
    "act_detect_approved": false,
@@ -5113,6 +5551,7 @@
    "contested": [],
    "group": null,
    "span": "the time limit is a required part of a real-time event",
+   "term": "",
    "note": "",
    "act": [],
    "act_detect_approved": false,
@@ -5136,6 +5575,7 @@
    "contested": [],
    "group": null,
    "span": "the time limit is essential and extending it would invalidate the activity",
+   "term": "",
    "note": "",
    "act": [],
    "act_detect_approved": false,
@@ -5159,6 +5599,7 @@
    "contested": [],
    "group": null,
    "span": "the time limit is longer than 20 hours",
+   "term": "",
    "note": "",
    "act": [],
    "act_detect_approved": false,
@@ -5182,6 +5623,7 @@
    "contested": [],
    "group": 1,
    "span": "the user is allowed to adjust the time limit before encountering it",
+   "term": "",
    "note": "",
    "act": [],
    "act_detect_approved": false,
@@ -5205,6 +5647,7 @@
    "contested": [],
    "group": null,
    "span": "the user is allowed to extend the time limit at least ten times",
+   "term": "",
    "note": "part of the Extend alternative",
    "act": [],
    "act_detect_approved": false,
@@ -5228,6 +5671,7 @@
    "contested": [],
    "group": null,
    "span": "the user is warned before time expires",
+   "term": "",
    "note": "part of the Extend alternative",
    "act": [],
    "act_detect_approved": false,
@@ -5251,6 +5695,7 @@
    "contested": [],
    "group": null,
    "span": "starts automatically, (2) lasts more than five seconds, and (3) is presented in parallel with other content",
+   "term": "",
    "note": "",
    "act": [
     "efbfc7"
@@ -5276,6 +5721,7 @@
    "contested": [],
    "group": null,
    "span": "there is a mechanism for the user to pause, stop, or hide it",
+   "term": "",
    "note": "",
    "act": [],
    "act_detect_approved": false,
@@ -5299,6 +5745,7 @@
    "contested": [],
    "group": null,
    "span": "or to control the frequency of the update",
+   "term": "",
    "note": "",
    "act": [],
    "act_detect_approved": false,
@@ -5322,6 +5769,7 @@
    "contested": [],
    "group": null,
    "span": "part of an activity where it is essential",
+   "term": "",
    "note": "",
    "act": [],
    "act_detect_approved": false,
@@ -5345,6 +5793,7 @@
    "contested": [],
    "group": null,
    "span": "for any auto-updating information that (1) starts automatically and (2) is presented in parallel with other content",
+   "term": "",
    "note": "",
    "act": [],
    "act_detect_approved": false,
@@ -5368,7 +5817,56 @@
    "contested": [],
    "group": null,
    "span": "unless the auto-updating is part of an activity where it is essential",
+   "term": "",
    "note": "",
+   "act": [],
+   "act_detect_approved": false,
+   "act_detect_any": false,
+   "act_establish_approved": false,
+   "act_establish_any": false,
+   "act_tools": [],
+   "formal_level": "",
+   "formal_names": [],
+   "formal_proved": [],
+   "composes_proved": [],
+   "composes_counterexample": [],
+   "composes_condition": ""
+  },
+  {
+   "id": "2.2.2g",
+   "sc": "2.2.2",
+   "level": "A",
+   "kind": "req",
+   "mode": "det-behaviour",
+   "contested": [],
+   "group": null,
+   "span": "not resumed until requested by user",
+   "term": "dfn-pause",
+   "note": "a paused animation must stay paused",
+   "act": [],
+   "act_detect_approved": false,
+   "act_detect_any": false,
+   "act_establish_approved": false,
+   "act_establish_any": false,
+   "act_tools": [],
+   "formal_level": "",
+   "formal_names": [],
+   "formal_proved": [],
+   "composes_proved": [],
+   "composes_counterexample": [],
+   "composes_condition": ""
+  },
+  {
+   "id": "2.2.2h",
+   "sc": "2.2.2",
+   "level": "A",
+   "kind": "app",
+   "mode": "sem-instance",
+   "contested": [],
+   "group": null,
+   "span": "in a way that is meant to draw attention",
+   "term": "dfn-blinking",
+   "note": "whether something blinks, in WCAG's sense, turns on intent",
    "act": [],
    "act_detect_approved": false,
    "act_detect_any": false,
@@ -5391,6 +5889,7 @@
    "contested": [],
    "group": null,
    "span": "timing is not an essential part of the event or activity presented by the content",
+   "term": "",
    "note": "",
    "act": [],
    "act_detect_approved": false,
@@ -5414,6 +5913,7 @@
    "contested": [],
    "group": null,
    "span": "except for non-interactive synchronized media and real-time events",
+   "term": "",
    "note": "",
    "act": [],
    "act_detect_approved": false,
@@ -5437,6 +5937,7 @@
    "contested": [],
    "group": null,
    "span": "interruptions can be postponed or suppressed by the user",
+   "term": "",
    "note": "",
    "act": [
     "bisz58"
@@ -5469,6 +5970,7 @@
    "contested": [],
    "group": null,
    "span": "except interruptions involving an emergency",
+   "term": "",
    "note": "",
    "act": [],
    "act_detect_approved": false,
@@ -5492,6 +5994,7 @@
    "contested": [],
    "group": null,
    "span": "the user can continue the activity without loss of data after re-authenticating",
+   "term": "",
    "note": "",
    "act": [],
    "act_detect_approved": false,
@@ -5515,6 +6018,7 @@
    "contested": [],
    "group": null,
    "span": "any user inactivity that could cause data loss",
+   "term": "",
    "note": "",
    "act": [],
    "act_detect_approved": false,
@@ -5540,6 +6044,7 @@
    ],
    "group": null,
    "span": "users are warned of the duration of any user inactivity that could cause data loss",
+   "term": "",
    "note": "",
    "act": [],
    "act_detect_approved": false,
@@ -5563,6 +6068,7 @@
    "contested": [],
    "group": null,
    "span": "the data is preserved for more than 20 hours",
+   "term": "",
    "note": "",
    "act": [],
    "act_detect_approved": false,
@@ -5586,6 +6092,7 @@
    "contested": [],
    "group": null,
    "span": "do not contain anything that flashes more than three times in any one second period",
+   "term": "",
    "note": "",
    "act": [],
    "act_detect_approved": false,
@@ -5609,6 +6116,7 @@
    "contested": [],
    "group": null,
    "span": "the flash is below the general flash and red flash thresholds",
+   "term": "",
    "note": "",
    "act": [],
    "act_detect_approved": false,
@@ -5632,6 +6140,7 @@
    "contested": [],
    "group": null,
    "span": "do not contain anything that flashes more than three times in any one second period",
+   "term": "",
    "note": "",
    "act": [],
    "act_detect_approved": false,
@@ -5655,6 +6164,7 @@
    "contested": [],
    "group": null,
    "span": "motion animation triggered by interaction",
+   "term": "",
    "note": "",
    "act": [],
    "act_detect_approved": false,
@@ -5678,6 +6188,7 @@
    "contested": [],
    "group": null,
    "span": "can be disabled",
+   "term": "",
    "note": "",
    "act": [],
    "act_detect_approved": false,
@@ -5701,6 +6212,7 @@
    "contested": [],
    "group": null,
    "span": "unless the animation is essential to the functionality or the information being conveyed",
+   "term": "",
    "note": "",
    "act": [],
    "act_detect_approved": false,
@@ -5724,6 +6236,7 @@
    "contested": [],
    "group": null,
    "span": "blocks of content that are repeated on multiple web pages",
+   "term": "",
    "note": "a comparison across pages",
    "act": [],
    "act_detect_approved": false,
@@ -5747,6 +6260,7 @@
    "contested": [],
    "group": null,
    "span": "a mechanism is available to bypass blocks of content",
+   "term": "",
    "note": "",
    "act": [
     "cf77f2"
@@ -5772,6 +6286,7 @@
    "contested": [],
    "group": null,
    "span": "web pages have titles",
+   "term": "",
    "note": "",
    "act": [
     "2779a5"
@@ -5805,6 +6320,7 @@
    "contested": [],
    "group": null,
    "span": "that describe topic or purpose",
+   "term": "",
    "note": "",
    "act": [
     "c4a8a4"
@@ -5832,6 +6348,7 @@
    "contested": [],
    "group": null,
    "span": "the navigation sequences affect meaning or operation",
+   "term": "",
    "note": "",
    "act": [],
    "act_detect_approved": false,
@@ -5857,6 +6374,7 @@
    ],
    "group": null,
    "span": "focusable components receive focus in an order that preserves meaning and operability",
+   "term": "",
    "note": "focusOrder defines the order; nothing formalises whether it preserves meaning or operability",
    "act": [],
    "act_detect_approved": false,
@@ -5882,6 +6400,7 @@
    "contested": [],
    "group": null,
    "span": "link text together with its programmatically determined link context",
+   "term": "",
    "note": "that link text or context exists",
    "act": [
     "c487ae"
@@ -5916,6 +6435,7 @@
    "contested": [],
    "group": null,
    "span": "the purpose of each link can be determined",
+   "term": "",
    "note": "",
    "act": [
     "5effbb",
@@ -5945,6 +6465,7 @@
    "contested": [],
    "group": null,
    "span": "except where the purpose of the link would be ambiguous to users in general",
+   "term": "",
    "note": "",
    "act": [],
    "act_detect_approved": false,
@@ -5970,6 +6491,7 @@
    ],
    "group": null,
    "span": "more than one way is available to locate a web page within a set of web pages",
+   "term": "",
    "note": "",
    "act": [],
    "act_detect_approved": false,
@@ -5993,7 +6515,32 @@
    "contested": [],
    "group": null,
    "span": "the web page is the result of, or a step in, a process",
+   "term": "",
    "note": "",
+   "act": [],
+   "act_detect_approved": false,
+   "act_detect_any": false,
+   "act_establish_approved": false,
+   "act_establish_any": false,
+   "act_tools": [],
+   "formal_level": "",
+   "formal_names": [],
+   "formal_proved": [],
+   "composes_proved": [],
+   "composes_counterexample": [],
+   "composes_condition": ""
+  },
+  {
+   "id": "2.4.5c",
+   "sc": "2.4.5",
+   "level": "AA",
+   "kind": "app",
+   "mode": "sem-component",
+   "contested": [],
+   "group": null,
+   "span": "share a common purpose and that are created by the same author, group or organization",
+   "term": "dfn-set-of-web-pages",
+   "note": "deciding which pages form the set",
    "act": [],
    "act_detect_approved": false,
    "act_detect_any": false,
@@ -6016,6 +6563,7 @@
    "contested": [],
    "group": null,
    "span": "headings and labels describe topic or purpose",
+   "term": "",
    "note": "",
    "act": [
     "b49b2e",
@@ -6036,6 +6584,30 @@
    "composes_condition": ""
   },
   {
+   "id": "2.4.6b",
+   "sc": "2.4.6",
+   "level": "AA",
+   "kind": "app",
+   "mode": "det-render",
+   "contested": [],
+   "group": null,
+   "span": "that is presented to a user to identify a component",
+   "term": "dfn-labels",
+   "note": "labels in WCAG's sense are presented to users; a name exposed only to software is not a label",
+   "act": [],
+   "act_detect_approved": false,
+   "act_detect_any": false,
+   "act_establish_approved": false,
+   "act_establish_any": false,
+   "act_tools": [],
+   "formal_level": "",
+   "formal_names": [],
+   "formal_proved": [],
+   "composes_proved": [],
+   "composes_counterexample": [],
+   "composes_condition": ""
+  },
+  {
    "id": "2.4.7a",
    "sc": "2.4.7",
    "level": "AA",
@@ -6044,6 +6616,7 @@
    "contested": [],
    "group": null,
    "span": "the keyboard focus indicator is visible",
+   "term": "",
    "note": "",
    "act": [
     "oj04fd"
@@ -6073,6 +6646,7 @@
    "contested": [],
    "group": null,
    "span": "any keyboard operable user interface",
+   "term": "",
    "note": "",
    "act": [],
    "act_detect_approved": false,
@@ -6096,7 +6670,32 @@
    "contested": [],
    "group": null,
    "span": "information about the user's location within a set of web pages is available",
+   "term": "",
    "note": "",
+   "act": [],
+   "act_detect_approved": false,
+   "act_detect_any": false,
+   "act_establish_approved": false,
+   "act_establish_any": false,
+   "act_tools": [],
+   "formal_level": "",
+   "formal_names": [],
+   "formal_proved": [],
+   "composes_proved": [],
+   "composes_counterexample": [],
+   "composes_condition": ""
+  },
+  {
+   "id": "2.4.8b",
+   "sc": "2.4.8",
+   "level": "AAA",
+   "kind": "app",
+   "mode": "sem-component",
+   "contested": [],
+   "group": null,
+   "span": "share a common purpose and that are created by the same author, group or organization",
+   "term": "dfn-set-of-web-pages",
+   "note": "deciding which pages form the set",
    "act": [],
    "act_detect_approved": false,
    "act_detect_any": false,
@@ -6119,6 +6718,7 @@
    "contested": [],
    "group": null,
    "span": "a mechanism is available to allow the purpose of each link to be identified from link text alone",
+   "term": "",
    "note": "",
    "act": [
     "c487ae"
@@ -6153,6 +6753,7 @@
    "contested": [],
    "group": null,
    "span": "the purpose of each link to be identified from link text alone",
+   "term": "",
    "note": "",
    "act": [
     "aizyf1",
@@ -6181,6 +6782,7 @@
    "contested": [],
    "group": null,
    "span": "except where the purpose of the link would be ambiguous to users in general",
+   "term": "",
    "note": "",
    "act": [],
    "act_detect_approved": false,
@@ -6204,6 +6806,7 @@
    "contested": [],
    "group": null,
    "span": "section headings",
+   "term": "",
    "note": "identifying the sections of the content",
    "act": [],
    "act_detect_approved": false,
@@ -6227,6 +6830,7 @@
    "contested": [],
    "group": null,
    "span": "are used to organize the content",
+   "term": "",
    "note": "",
    "act": [],
    "act_detect_approved": false,
@@ -6250,6 +6854,7 @@
    "contested": [],
    "group": null,
    "span": "the component is not entirely hidden due to author-created content",
+   "term": "",
    "note": "",
    "act": [],
    "act_detect_approved": false,
@@ -6273,7 +6878,32 @@
    "contested": [],
    "group": null,
    "span": "when a user interface component receives keyboard focus",
+   "term": "",
    "note": "",
+   "act": [],
+   "act_detect_approved": false,
+   "act_detect_any": false,
+   "act_establish_approved": false,
+   "act_establish_any": false,
+   "act_tools": [],
+   "formal_level": "",
+   "formal_names": [],
+   "formal_proved": [],
+   "composes_proved": [],
+   "composes_counterexample": [],
+   "composes_condition": ""
+  },
+  {
+   "id": "2.4.11c",
+   "sc": "2.4.11",
+   "level": "AA",
+   "kind": "app",
+   "mode": "sem-component",
+   "contested": [],
+   "group": null,
+   "span": "perceived by users as a single control for a distinct function",
+   "term": "dfn-user-interface-components",
+   "note": "what counts as a component is perceptual, not what the tree exposes",
    "act": [],
    "act_detect_approved": false,
    "act_detect_any": false,
@@ -6296,6 +6926,7 @@
    "contested": [],
    "group": null,
    "span": "no part of the component is hidden by author-created content",
+   "term": "",
    "note": "",
    "act": [],
    "act_detect_approved": false,
@@ -6319,7 +6950,32 @@
    "contested": [],
    "group": null,
    "span": "when a user interface component receives keyboard focus",
+   "term": "",
    "note": "",
+   "act": [],
+   "act_detect_approved": false,
+   "act_detect_any": false,
+   "act_establish_approved": false,
+   "act_establish_any": false,
+   "act_tools": [],
+   "formal_level": "",
+   "formal_names": [],
+   "formal_proved": [],
+   "composes_proved": [],
+   "composes_counterexample": [],
+   "composes_condition": ""
+  },
+  {
+   "id": "2.4.12c",
+   "sc": "2.4.12",
+   "level": "AAA",
+   "kind": "app",
+   "mode": "sem-component",
+   "contested": [],
+   "group": null,
+   "span": "perceived by users as a single control for a distinct function",
+   "term": "dfn-user-interface-components",
+   "note": "what counts as a component is perceptual, not what the tree exposes",
    "act": [],
    "act_detect_approved": false,
    "act_detect_any": false,
@@ -6342,6 +6998,7 @@
    "contested": [],
    "group": null,
    "span": "is at least as large as the area of a 2 css pixel thick perimeter",
+   "term": "",
    "note": "",
    "act": [],
    "act_detect_approved": false,
@@ -6365,6 +7022,7 @@
    "contested": [],
    "group": null,
    "span": "has a contrast ratio of at least 3:1 between the same pixels in the focused and unfocused states",
+   "term": "",
    "note": "",
    "act": [],
    "act_detect_approved": false,
@@ -6388,6 +7046,7 @@
    "contested": [],
    "group": null,
    "span": "the focus indicator and the indicator's background color are not modified by the author",
+   "term": "",
    "note": "",
    "act": [],
    "act_detect_approved": false,
@@ -6411,6 +7070,7 @@
    "contested": [],
    "group": null,
    "span": "the focus indicator is determined by the user agent and cannot be adjusted by the author",
+   "term": "",
    "note": "",
    "act": [],
    "act_detect_approved": false,
@@ -6434,6 +7094,7 @@
    "contested": [],
    "group": null,
    "span": "all functionality that uses multipoint or path-based gestures for operation",
+   "term": "",
    "note": "",
    "act": [],
    "act_detect_approved": false,
@@ -6457,6 +7118,7 @@
    "contested": [],
    "group": null,
    "span": "can be operated with a single pointer without a path-based gesture",
+   "term": "",
    "note": "",
    "act": [],
    "act_detect_approved": false,
@@ -6480,6 +7142,7 @@
    "contested": [],
    "group": null,
    "span": "unless a multipoint or path-based gesture is essential",
+   "term": "",
    "note": "",
    "act": [],
    "act_detect_approved": false,
@@ -6503,6 +7166,7 @@
    "contested": [],
    "group": 1,
    "span": "the down-event of the pointer is not used to execute any part of the function",
+   "term": "",
    "note": "",
    "act": [],
    "act_detect_approved": false,
@@ -6526,6 +7190,7 @@
    "contested": [],
    "group": 1,
    "span": "a mechanism is available to abort the function before completion or to undo the function after completion",
+   "term": "",
    "note": "",
    "act": [],
    "act_detect_approved": false,
@@ -6549,6 +7214,7 @@
    "contested": [],
    "group": 1,
    "span": "the up-event reverses any outcome of the preceding down-event",
+   "term": "",
    "note": "",
    "act": [],
    "act_detect_approved": false,
@@ -6572,6 +7238,7 @@
    "contested": [],
    "group": null,
    "span": "completing the function on the down-event is essential",
+   "term": "",
    "note": "",
    "act": [],
    "act_detect_approved": false,
@@ -6595,6 +7262,7 @@
    "contested": [],
    "group": null,
    "span": "for functionality that can be operated using a single pointer",
+   "term": "",
    "note": "",
    "act": [],
    "act_detect_approved": false,
@@ -6620,6 +7288,7 @@
    ],
    "group": null,
    "span": "for user interface components with labels that include text or images of text",
+   "term": "",
    "note": "",
    "act": [],
    "act_detect_approved": false,
@@ -6643,6 +7312,7 @@
    "contested": [],
    "group": null,
    "span": "the name contains the text that is presented visually",
+   "term": "",
    "note": "",
    "act": [
     "2ee8b8"
@@ -6664,6 +7334,30 @@
    "composes_condition": ""
   },
   {
+   "id": "2.5.3c",
+   "sc": "2.5.3",
+   "level": "A",
+   "kind": "app",
+   "mode": "sem-instance",
+   "contested": [],
+   "group": null,
+   "span": "where the sequence is expressing something in human language",
+   "term": "dfn-text",
+   "note": "a label of symbols or icon glyphs is not text, so the criterion does not apply to it",
+   "act": [],
+   "act_detect_approved": false,
+   "act_detect_any": false,
+   "act_establish_approved": false,
+   "act_establish_any": false,
+   "act_tools": [],
+   "formal_level": "",
+   "formal_names": [],
+   "formal_proved": [],
+   "composes_proved": [],
+   "composes_counterexample": [],
+   "composes_condition": ""
+  },
+  {
    "id": "2.5.4a",
    "sc": "2.5.4",
    "level": "A",
@@ -6672,6 +7366,7 @@
    "contested": [],
    "group": null,
    "span": "functionality that can be operated by device motion or user motion",
+   "term": "",
    "note": "",
    "act": [],
    "act_detect_approved": false,
@@ -6695,6 +7390,7 @@
    "contested": [],
    "group": null,
    "span": "can also be operated by user interface components",
+   "term": "",
    "note": "",
    "act": [
     "7677a9"
@@ -6720,6 +7416,7 @@
    "contested": [],
    "group": null,
    "span": "responding to the motion can be disabled to prevent accidental actuation",
+   "term": "",
    "note": "",
    "act": [
     "c249d5"
@@ -6745,6 +7442,7 @@
    "contested": [],
    "group": null,
    "span": "the motion is essential for the function and doing so would invalidate the activity",
+   "term": "",
    "note": "",
    "act": [],
    "act_detect_approved": false,
@@ -6768,7 +7466,32 @@
    "contested": [],
    "group": null,
    "span": "the motion is used to operate functionality through an accessibility supported interface",
+   "term": "",
    "note": "",
+   "act": [],
+   "act_detect_approved": false,
+   "act_detect_any": false,
+   "act_establish_approved": false,
+   "act_establish_any": false,
+   "act_tools": [],
+   "formal_level": "",
+   "formal_names": [],
+   "formal_proved": [],
+   "composes_proved": [],
+   "composes_counterexample": [],
+   "composes_condition": ""
+  },
+  {
+   "id": "2.5.4f",
+   "sc": "2.5.4",
+   "level": "A",
+   "kind": "exc",
+   "mode": "empirical",
+   "contested": [],
+   "group": null,
+   "span": "tested for interoperability with users' assistive technology in the human language(s) of the content",
+   "term": "dfn-accessibility-supported",
+   "note": "the exception needs an accessibility-supported interface, which the definition makes an empirical matter",
    "act": [],
    "act_detect_approved": false,
    "act_detect_any": false,
@@ -6791,6 +7514,7 @@
    "contested": [],
    "group": null,
    "span": "the size of the target for pointer inputs is at least 44 by 44 css pixels",
+   "term": "",
    "note": "",
    "act": [],
    "act_detect_approved": false,
@@ -6814,6 +7538,7 @@
    "contested": [],
    "group": null,
    "span": "the target is available through an equivalent link or control on the same page",
+   "term": "",
    "note": "",
    "act": [],
    "act_detect_approved": false,
@@ -6837,6 +7562,7 @@
    "contested": [],
    "group": null,
    "span": "the target is in a sentence or block of text",
+   "term": "",
    "note": "",
    "act": [],
    "act_detect_approved": false,
@@ -6860,6 +7586,7 @@
    "contested": [],
    "group": null,
    "span": "a particular presentation of the target is essential to the information being conveyed",
+   "term": "",
    "note": "",
    "act": [],
    "act_detect_approved": false,
@@ -6883,6 +7610,7 @@
    "contested": [],
    "group": null,
    "span": "the size of the target is determined by the user agent and is not modified by the author",
+   "term": "",
    "note": "",
    "act": [],
    "act_detect_approved": false,
@@ -6906,6 +7634,7 @@
    "contested": [],
    "group": null,
    "span": "web content does not restrict use of input modalities available on a platform",
+   "term": "",
    "note": "",
    "act": [],
    "act_detect_approved": false,
@@ -6929,6 +7658,7 @@
    "contested": [],
    "group": null,
    "span": "except where the restriction is essential, required to ensure the security of the content, or required to respect user settings",
+   "term": "",
    "note": "",
    "act": [],
    "act_detect_approved": false,
@@ -6952,6 +7682,7 @@
    "contested": [],
    "group": null,
    "span": "all functionality that uses a dragging movement for operation",
+   "term": "",
    "note": "",
    "act": [],
    "act_detect_approved": false,
@@ -6975,6 +7706,7 @@
    "contested": [],
    "group": null,
    "span": "can be achieved by a single pointer without dragging",
+   "term": "",
    "note": "",
    "act": [],
    "act_detect_approved": false,
@@ -6998,6 +7730,7 @@
    "contested": [],
    "group": null,
    "span": "unless dragging is essential",
+   "term": "",
    "note": "",
    "act": [],
    "act_detect_approved": false,
@@ -7021,6 +7754,7 @@
    "contested": [],
    "group": null,
    "span": "the functionality is determined by the user agent and not modified by the author",
+   "term": "",
    "note": "",
    "act": [],
    "act_detect_approved": false,
@@ -7044,6 +7778,7 @@
    "contested": [],
    "group": null,
    "span": "the size of the target for pointer inputs is at least 24 by 24 css pixels",
+   "term": "",
    "note": "",
    "act": [],
    "act_detect_approved": false,
@@ -7067,6 +7802,7 @@
    "contested": [],
    "group": null,
    "span": "if a 24 css pixel diameter circle is centered on the bounding box of each, the circles do not intersect another target",
+   "term": "",
    "note": "",
    "act": [],
    "act_detect_approved": false,
@@ -7090,6 +7826,7 @@
    "contested": [],
    "group": null,
    "span": "the function can be achieved through a different control on the same page that meets this criterion",
+   "term": "",
    "note": "",
    "act": [],
    "act_detect_approved": false,
@@ -7113,6 +7850,7 @@
    "contested": [],
    "group": null,
    "span": "the target is in a sentence or its size is otherwise constrained by the line-height of non-target text",
+   "term": "",
    "note": "",
    "act": [],
    "act_detect_approved": false,
@@ -7136,6 +7874,7 @@
    "contested": [],
    "group": null,
    "span": "a particular presentation of the target is essential or is legally required",
+   "term": "",
    "note": "",
    "act": [],
    "act_detect_approved": false,
@@ -7159,6 +7898,7 @@
    "contested": [],
    "group": null,
    "span": "the size of the target is determined by the user agent and is not modified by the author",
+   "term": "",
    "note": "",
    "act": [],
    "act_detect_approved": false,
@@ -7182,6 +7922,7 @@
    "contested": [],
    "group": null,
    "span": "the default human language of each web page can be programmatically determined",
+   "term": "",
    "note": "",
    "act": [
     "b5c3f8",
@@ -7218,6 +7959,7 @@
    ],
    "group": null,
    "span": "the default human language of each web page",
+   "term": "",
    "note": "that the declared language is the page's language",
    "act": [
     "ucwvc8"
@@ -7246,6 +7988,7 @@
    "contested": [],
    "group": null,
    "span": "the human language of each passage or phrase in the content can be programmatically determined",
+   "term": "",
    "note": "",
    "act": [
     "de46e4"
@@ -7286,6 +8029,7 @@
    "contested": [],
    "group": null,
    "span": "the human language of each passage or phrase",
+   "term": "",
    "note": "finding passages in another language, and that the declared language is right",
    "act": [
     "off6ek"
@@ -7314,6 +8058,7 @@
    "contested": [],
    "group": null,
    "span": "except for proper names, technical terms, words of indeterminate language",
+   "term": "",
    "note": "",
    "act": [],
    "act_detect_approved": false,
@@ -7337,6 +8082,7 @@
    "contested": [],
    "group": null,
    "span": "words or phrases used in an unusual or restricted way, including idioms and jargon",
+   "term": "",
    "note": "",
    "act": [],
    "act_detect_approved": false,
@@ -7360,6 +8106,7 @@
    "contested": [],
    "group": null,
    "span": "a mechanism is available for identifying specific definitions",
+   "term": "",
    "note": "",
    "act": [],
    "act_detect_approved": false,
@@ -7383,6 +8130,7 @@
    "contested": [],
    "group": null,
    "span": "abbreviations",
+   "term": "",
    "note": "",
    "act": [],
    "act_detect_approved": false,
@@ -7406,6 +8154,7 @@
    "contested": [],
    "group": null,
    "span": "a mechanism for identifying the expanded form or meaning of abbreviations is available",
+   "term": "",
    "note": "",
    "act": [],
    "act_detect_approved": false,
@@ -7429,6 +8178,7 @@
    "contested": [],
    "group": null,
    "span": "requires reading ability more advanced than the lower secondary education level",
+   "term": "",
    "note": "",
    "act": [],
    "act_detect_approved": false,
@@ -7452,6 +8202,7 @@
    "contested": [],
    "group": null,
    "span": "supplemental content, or a version that does not require reading ability more advanced than the lower secondary education level, is available",
+   "term": "",
    "note": "",
    "act": [],
    "act_detect_approved": false,
@@ -7475,6 +8226,7 @@
    "contested": [],
    "group": null,
    "span": "where meaning of the words, in context, is ambiguous without knowing the pronunciation",
+   "term": "",
    "note": "",
    "act": [],
    "act_detect_approved": false,
@@ -7498,6 +8250,7 @@
    "contested": [],
    "group": null,
    "span": "a mechanism is available for identifying specific pronunciation of words",
+   "term": "",
    "note": "",
    "act": [],
    "act_detect_approved": false,
@@ -7521,7 +8274,56 @@
    "contested": [],
    "group": null,
    "span": "when any user interface component receives focus, it does not initiate a change of context",
+   "term": "",
    "note": "",
+   "act": [],
+   "act_detect_approved": false,
+   "act_detect_any": false,
+   "act_establish_approved": false,
+   "act_establish_any": false,
+   "act_tools": [],
+   "formal_level": "",
+   "formal_names": [],
+   "formal_proved": [],
+   "composes_proved": [],
+   "composes_counterexample": [],
+   "composes_condition": ""
+  },
+  {
+   "id": "3.2.1b",
+   "sc": "3.2.1",
+   "level": "A",
+   "kind": "req",
+   "mode": "sem-instance",
+   "contested": [],
+   "group": null,
+   "span": "content that changes the meaning of the web page",
+   "term": "dfn-change-of-context",
+   "note": "one kind of change of context is judged by meaning",
+   "act": [],
+   "act_detect_approved": false,
+   "act_detect_any": false,
+   "act_establish_approved": false,
+   "act_establish_any": false,
+   "act_tools": [],
+   "formal_level": "",
+   "formal_names": [],
+   "formal_proved": [],
+   "composes_proved": [],
+   "composes_counterexample": [],
+   "composes_condition": ""
+  },
+  {
+   "id": "3.2.1c",
+   "sc": "3.2.1",
+   "level": "A",
+   "kind": "app",
+   "mode": "sem-component",
+   "contested": [],
+   "group": null,
+   "span": "perceived by users as a single control for a distinct function",
+   "term": "dfn-user-interface-components",
+   "note": "what counts as a component is perceptual",
    "act": [],
    "act_detect_approved": false,
    "act_detect_any": false,
@@ -7544,6 +8346,7 @@
    "contested": [],
    "group": null,
    "span": "changing the setting of any user interface component does not automatically cause a change of context",
+   "term": "",
    "note": "",
    "act": [],
    "act_detect_approved": false,
@@ -7567,7 +8370,56 @@
    "contested": [],
    "group": null,
    "span": "unless the user has been advised of the behavior before using the component",
+   "term": "",
    "note": "",
+   "act": [],
+   "act_detect_approved": false,
+   "act_detect_any": false,
+   "act_establish_approved": false,
+   "act_establish_any": false,
+   "act_tools": [],
+   "formal_level": "",
+   "formal_names": [],
+   "formal_proved": [],
+   "composes_proved": [],
+   "composes_counterexample": [],
+   "composes_condition": ""
+  },
+  {
+   "id": "3.2.2c",
+   "sc": "3.2.2",
+   "level": "A",
+   "kind": "req",
+   "mode": "sem-instance",
+   "contested": [],
+   "group": null,
+   "span": "content that changes the meaning of the web page",
+   "term": "dfn-change-of-context",
+   "note": "one kind of change of context is judged by meaning",
+   "act": [],
+   "act_detect_approved": false,
+   "act_detect_any": false,
+   "act_establish_approved": false,
+   "act_establish_any": false,
+   "act_tools": [],
+   "formal_level": "",
+   "formal_names": [],
+   "formal_proved": [],
+   "composes_proved": [],
+   "composes_counterexample": [],
+   "composes_condition": ""
+  },
+  {
+   "id": "3.2.2d",
+   "sc": "3.2.2",
+   "level": "A",
+   "kind": "app",
+   "mode": "sem-component",
+   "contested": [],
+   "group": null,
+   "span": "perceived by users as a single control for a distinct function",
+   "term": "dfn-user-interface-components",
+   "note": "what counts as a component is perceptual",
    "act": [],
    "act_detect_approved": false,
    "act_detect_any": false,
@@ -7590,6 +8442,7 @@
    "contested": [],
    "group": null,
    "span": "navigational mechanisms that are repeated on multiple web pages within a set of web pages",
+   "term": "",
    "note": "",
    "act": [],
    "act_detect_approved": false,
@@ -7613,6 +8466,7 @@
    "contested": [],
    "group": null,
    "span": "occur in the same relative order each time they are repeated",
+   "term": "",
    "note": "",
    "act": [],
    "act_detect_approved": false,
@@ -7636,7 +8490,32 @@
    "contested": [],
    "group": null,
    "span": "unless a change is initiated by the user",
+   "term": "",
    "note": "",
+   "act": [],
+   "act_detect_approved": false,
+   "act_detect_any": false,
+   "act_establish_approved": false,
+   "act_establish_any": false,
+   "act_tools": [],
+   "formal_level": "",
+   "formal_names": [],
+   "formal_proved": [],
+   "composes_proved": [],
+   "composes_counterexample": [],
+   "composes_condition": ""
+  },
+  {
+   "id": "3.2.3d",
+   "sc": "3.2.3",
+   "level": "AA",
+   "kind": "app",
+   "mode": "sem-component",
+   "contested": [],
+   "group": null,
+   "span": "share a common purpose and that are created by the same author, group or organization",
+   "term": "dfn-set-of-web-pages",
+   "note": "deciding which pages form the set",
    "act": [],
    "act_detect_approved": false,
    "act_detect_any": false,
@@ -7661,6 +8540,7 @@
    ],
    "group": null,
    "span": "components that have the same functionality within a set of web pages",
+   "term": "",
    "note": "",
    "act": [],
    "act_detect_approved": false,
@@ -7686,7 +8566,32 @@
    ],
    "group": null,
    "span": "are identified consistently",
+   "term": "",
    "note": "",
+   "act": [],
+   "act_detect_approved": false,
+   "act_detect_any": false,
+   "act_establish_approved": false,
+   "act_establish_any": false,
+   "act_tools": [],
+   "formal_level": "",
+   "formal_names": [],
+   "formal_proved": [],
+   "composes_proved": [],
+   "composes_counterexample": [],
+   "composes_condition": ""
+  },
+  {
+   "id": "3.2.4c",
+   "sc": "3.2.4",
+   "level": "AA",
+   "kind": "app",
+   "mode": "sem-component",
+   "contested": [],
+   "group": null,
+   "span": "share a common purpose and that are created by the same author, group or organization",
+   "term": "dfn-set-of-web-pages",
+   "note": "deciding which pages form the set",
    "act": [],
    "act_detect_approved": false,
    "act_detect_any": false,
@@ -7709,6 +8614,7 @@
    "contested": [],
    "group": 1,
    "span": "changes of context are initiated only by user request",
+   "term": "",
    "note": "",
    "act": [
     "bisz58"
@@ -7741,7 +8647,32 @@
    "contested": [],
    "group": 1,
    "span": "a mechanism is available to turn off such changes",
+   "term": "",
    "note": "",
+   "act": [],
+   "act_detect_approved": false,
+   "act_detect_any": false,
+   "act_establish_approved": false,
+   "act_establish_any": false,
+   "act_tools": [],
+   "formal_level": "",
+   "formal_names": [],
+   "formal_proved": [],
+   "composes_proved": [],
+   "composes_counterexample": [],
+   "composes_condition": ""
+  },
+  {
+   "id": "3.2.5c",
+   "sc": "3.2.5",
+   "level": "AAA",
+   "kind": "req",
+   "mode": "sem-instance",
+   "contested": [],
+   "group": null,
+   "span": "content that changes the meaning of the web page",
+   "term": "dfn-change-of-context",
+   "note": "one kind of change of context is judged by meaning",
    "act": [],
    "act_detect_approved": false,
    "act_detect_any": false,
@@ -7764,6 +8695,7 @@
    "contested": [],
    "group": null,
    "span": "human contact details; human contact mechanism; self-help option; a fully automated contact mechanism",
+   "term": "",
    "note": "",
    "act": [],
    "act_detect_approved": false,
@@ -7787,6 +8719,7 @@
    "contested": [],
    "group": null,
    "span": "they occur in the same order relative to other page content",
+   "term": "",
    "note": "",
    "act": [],
    "act_detect_approved": false,
@@ -7810,6 +8743,7 @@
    "contested": [],
    "group": null,
    "span": "unless a change is initiated by the user",
+   "term": "",
    "note": "",
    "act": [],
    "act_detect_approved": false,
@@ -7833,7 +8767,32 @@
    "contested": [],
    "group": null,
    "span": "those mechanisms are repeated on multiple web pages within a set of web pages",
+   "term": "",
    "note": "",
+   "act": [],
+   "act_detect_approved": false,
+   "act_detect_any": false,
+   "act_establish_approved": false,
+   "act_establish_any": false,
+   "act_tools": [],
+   "formal_level": "",
+   "formal_names": [],
+   "formal_proved": [],
+   "composes_proved": [],
+   "composes_counterexample": [],
+   "composes_condition": ""
+  },
+  {
+   "id": "3.2.6e",
+   "sc": "3.2.6",
+   "level": "A",
+   "kind": "app",
+   "mode": "sem-component",
+   "contested": [],
+   "group": null,
+   "span": "share a common purpose and that are created by the same author, group or organization",
+   "term": "dfn-set-of-web-pages",
+   "note": "deciding which pages form the set",
    "act": [],
    "act_detect_approved": false,
    "act_detect_any": false,
@@ -7856,6 +8815,7 @@
    "contested": [],
    "group": null,
    "span": "if an input error is automatically detected",
+   "term": "",
    "note": "",
    "act": [],
    "act_detect_approved": false,
@@ -7879,6 +8839,7 @@
    "contested": [],
    "group": null,
    "span": "the item that is in error is identified",
+   "term": "",
    "note": "",
    "act": [],
    "act_detect_approved": false,
@@ -7904,6 +8865,7 @@
    ],
    "group": null,
    "span": "the error is described to the user in text",
+   "term": "",
    "note": "",
    "act": [
     "36b590"
@@ -7929,6 +8891,7 @@
    "contested": [],
    "group": null,
    "span": "when content requires user input",
+   "term": "",
    "note": "",
    "act": [],
    "act_detect_approved": false,
@@ -7952,6 +8915,7 @@
    "contested": [],
    "group": null,
    "span": "labels or instructions are provided",
+   "term": "",
    "note": "",
    "act": [],
    "act_detect_approved": false,
@@ -7977,7 +8941,32 @@
    ],
    "group": null,
    "span": "labels or instructions",
+   "term": "",
    "note": "that they are enough to complete the input",
+   "act": [],
+   "act_detect_approved": false,
+   "act_detect_any": false,
+   "act_establish_approved": false,
+   "act_establish_any": false,
+   "act_tools": [],
+   "formal_level": "",
+   "formal_names": [],
+   "formal_proved": [],
+   "composes_proved": [],
+   "composes_counterexample": [],
+   "composes_condition": ""
+  },
+  {
+   "id": "3.3.2d",
+   "sc": "3.3.2",
+   "level": "A",
+   "kind": "req",
+   "mode": "det-render",
+   "contested": [],
+   "group": null,
+   "span": "that is presented to a user to identify a component",
+   "term": "dfn-labels",
+   "note": "a label must be presented to users; one exposed only to software does not meet the criterion",
    "act": [],
    "act_detect_approved": false,
    "act_detect_any": false,
@@ -8000,6 +8989,7 @@
    "contested": [],
    "group": null,
    "span": "suggestions for correction are known",
+   "term": "",
    "note": "",
    "act": [],
    "act_detect_approved": false,
@@ -8023,6 +9013,7 @@
    "contested": [],
    "group": null,
    "span": "the suggestions are provided to the user",
+   "term": "",
    "note": "",
    "act": [],
    "act_detect_approved": false,
@@ -8046,6 +9037,7 @@
    "contested": [],
    "group": null,
    "span": "unless it would jeopardize the security or purpose of the content",
+   "term": "",
    "note": "",
    "act": [],
    "act_detect_approved": false,
@@ -8069,6 +9061,7 @@
    "contested": [],
    "group": null,
    "span": "cause legal commitments or financial transactions for the user to occur",
+   "term": "",
    "note": "",
    "act": [],
    "act_detect_approved": false,
@@ -8092,6 +9085,7 @@
    "contested": [],
    "group": 1,
    "span": "submissions are reversible",
+   "term": "",
    "note": "",
    "act": [],
    "act_detect_approved": false,
@@ -8115,6 +9109,7 @@
    "contested": [],
    "group": 1,
    "span": "data entered by the user is checked for input errors and the user is provided an opportunity to correct them",
+   "term": "",
    "note": "",
    "act": [],
    "act_detect_approved": false,
@@ -8138,6 +9133,7 @@
    "contested": [],
    "group": 1,
    "span": "a mechanism is available for reviewing, confirming, and correcting information before finalizing the submission",
+   "term": "",
    "note": "",
    "act": [],
    "act_detect_approved": false,
@@ -8161,6 +9157,7 @@
    "contested": [],
    "group": null,
    "span": "context-sensitive help is available",
+   "term": "",
    "note": "",
    "act": [],
    "act_detect_approved": false,
@@ -8184,6 +9181,7 @@
    "contested": [],
    "group": null,
    "span": "for web pages that require the user to submit information",
+   "term": "",
    "note": "",
    "act": [],
    "act_detect_approved": false,
@@ -8207,6 +9205,7 @@
    "contested": [],
    "group": 1,
    "span": "submissions are reversible",
+   "term": "",
    "note": "",
    "act": [],
    "act_detect_approved": false,
@@ -8230,6 +9229,7 @@
    "contested": [],
    "group": 1,
    "span": "data entered by the user is checked for input errors and the user is provided an opportunity to correct them",
+   "term": "",
    "note": "",
    "act": [],
    "act_detect_approved": false,
@@ -8253,6 +9253,7 @@
    "contested": [],
    "group": 1,
    "span": "a mechanism is available for reviewing, confirming, and correcting information before finalizing the submission",
+   "term": "",
    "note": "",
    "act": [],
    "act_detect_approved": false,
@@ -8276,6 +9277,7 @@
    "contested": [],
    "group": null,
    "span": "information previously entered by or provided to the user that is required to be entered again in the same process",
+   "term": "",
    "note": "",
    "act": [],
    "act_detect_approved": false,
@@ -8299,6 +9301,7 @@
    "contested": [],
    "group": null,
    "span": "auto-populated",
+   "term": "",
    "note": "",
    "act": [],
    "act_detect_approved": false,
@@ -8322,6 +9325,7 @@
    "contested": [],
    "group": null,
    "span": "available for the user to select",
+   "term": "",
    "note": "",
    "act": [],
    "act_detect_approved": false,
@@ -8345,6 +9349,7 @@
    "contested": [],
    "group": null,
    "span": "re-entering the information is essential",
+   "term": "",
    "note": "",
    "act": [],
    "act_detect_approved": false,
@@ -8368,6 +9373,7 @@
    "contested": [],
    "group": null,
    "span": "the information is required to ensure the security of the content",
+   "term": "",
    "note": "",
    "act": [],
    "act_detect_approved": false,
@@ -8391,6 +9397,7 @@
    "contested": [],
    "group": null,
    "span": "previously entered information is no longer valid",
+   "term": "",
    "note": "",
    "act": [],
    "act_detect_approved": false,
@@ -8414,6 +9421,7 @@
    "contested": [],
    "group": null,
    "span": "a cognitive function test (such as remembering a password or solving a puzzle) is not required for any step in an authentication process",
+   "term": "",
    "note": "",
    "act": [],
    "act_detect_approved": false,
@@ -8437,6 +9445,7 @@
    "contested": [],
    "group": 1,
    "span": "another authentication method that does not rely on a cognitive function test",
+   "term": "",
    "note": "",
    "act": [],
    "act_detect_approved": false,
@@ -8460,6 +9469,7 @@
    "contested": [],
    "group": 1,
    "span": "a mechanism is available to assist the user in completing the cognitive function test",
+   "term": "",
    "note": "",
    "act": [],
    "act_detect_approved": false,
@@ -8483,6 +9493,7 @@
    "contested": [],
    "group": null,
    "span": "the cognitive function test is to recognize objects",
+   "term": "",
    "note": "",
    "act": [],
    "act_detect_approved": false,
@@ -8506,7 +9517,32 @@
    "contested": [],
    "group": null,
    "span": "the cognitive function test is to identify non-text content the user provided to the website",
+   "term": "",
    "note": "",
+   "act": [],
+   "act_detect_approved": false,
+   "act_detect_any": false,
+   "act_establish_approved": false,
+   "act_establish_any": false,
+   "act_tools": [],
+   "formal_level": "",
+   "formal_names": [],
+   "formal_proved": [],
+   "composes_proved": [],
+   "composes_counterexample": [],
+   "composes_condition": ""
+  },
+  {
+   "id": "3.3.8f",
+   "sc": "3.3.8",
+   "level": "AA",
+   "kind": "exc",
+   "mode": "det-tree",
+   "contested": [],
+   "group": null,
+   "span": "the common identifiers name, e-mail, and phone number are not considered cognitive function tests",
+   "term": "dfn-cognitive-function-test",
+   "note": "an exception the criterion text omits",
    "act": [],
    "act_detect_approved": false,
    "act_detect_any": false,
@@ -8529,6 +9565,7 @@
    "contested": [],
    "group": null,
    "span": "a cognitive function test (such as remembering a password or solving a puzzle) is not required for any step in an authentication process",
+   "term": "",
    "note": "",
    "act": [],
    "act_detect_approved": false,
@@ -8552,6 +9589,7 @@
    "contested": [],
    "group": 1,
    "span": "another authentication method that does not rely on a cognitive function test",
+   "term": "",
    "note": "",
    "act": [],
    "act_detect_approved": false,
@@ -8575,7 +9613,32 @@
    "contested": [],
    "group": 1,
    "span": "a mechanism is available to assist the user in completing the cognitive function test",
+   "term": "",
    "note": "",
+   "act": [],
+   "act_detect_approved": false,
+   "act_detect_any": false,
+   "act_establish_approved": false,
+   "act_establish_any": false,
+   "act_tools": [],
+   "formal_level": "",
+   "formal_names": [],
+   "formal_proved": [],
+   "composes_proved": [],
+   "composes_counterexample": [],
+   "composes_condition": ""
+  },
+  {
+   "id": "3.3.9d",
+   "sc": "3.3.9",
+   "level": "AAA",
+   "kind": "exc",
+   "mode": "det-tree",
+   "contested": [],
+   "group": null,
+   "span": "the common identifiers name, e-mail, and phone number are not considered cognitive function tests",
+   "term": "dfn-cognitive-function-test",
+   "note": "an exception the criterion text omits",
    "act": [],
    "act_detect_approved": false,
    "act_detect_any": false,
@@ -8600,6 +9663,7 @@
    ],
    "group": null,
    "span": "for all user interface components",
+   "term": "",
    "note": "as the tree exposes them; controls it fails to expose need the rendering",
    "act": [],
    "act_detect_approved": false,
@@ -8623,6 +9687,7 @@
    "contested": [],
    "group": null,
    "span": "the name and role can be programmatically determined",
+   "term": "",
    "note": "",
    "act": [
     "97a4e1",
@@ -8671,6 +9736,7 @@
    "contested": [],
    "group": null,
    "span": "states, properties, and values that can be set by the user can be programmatically set",
+   "term": "",
    "note": "",
    "act": [
     "6cfa84",
@@ -8712,7 +9778,56 @@
    "contested": [],
    "group": null,
    "span": "notification of changes to these items is available to user agents",
+   "term": "",
    "note": "",
+   "act": [],
+   "act_detect_approved": false,
+   "act_detect_any": false,
+   "act_establish_approved": false,
+   "act_establish_any": false,
+   "act_tools": [],
+   "formal_level": "",
+   "formal_names": [],
+   "formal_proved": [],
+   "composes_proved": [],
+   "composes_counterexample": [],
+   "composes_condition": ""
+  },
+  {
+   "id": "4.1.2e",
+   "sc": "4.1.2",
+   "level": "A",
+   "kind": "req",
+   "mode": "sem-instance",
+   "contested": [],
+   "group": null,
+   "span": "text by which software can identify a component within web content to the user",
+   "term": "dfn-name",
+   "note": "a name is text, and text expresses something in human language; a name like a file name or code does not qualify",
+   "act": [],
+   "act_detect_approved": false,
+   "act_detect_any": false,
+   "act_establish_approved": false,
+   "act_establish_any": false,
+   "act_tools": [],
+   "formal_level": "",
+   "formal_names": [],
+   "formal_proved": [],
+   "composes_proved": [],
+   "composes_counterexample": [],
+   "composes_condition": ""
+  },
+  {
+   "id": "4.1.2f",
+   "sc": "4.1.2",
+   "level": "A",
+   "kind": "app",
+   "mode": "sem-component",
+   "contested": [],
+   "group": null,
+   "span": "perceived by users as a single control for a distinct function",
+   "term": "dfn-user-interface-components",
+   "note": "what counts as a component is perceptual, not what the tree exposes",
    "act": [],
    "act_detect_approved": false,
    "act_detect_any": false,
@@ -8737,6 +9852,7 @@
    ],
    "group": null,
    "span": "status messages",
+   "term": "",
    "note": "deciding which changes are status messages",
    "act": [],
    "act_detect_approved": false,
@@ -8760,6 +9876,7 @@
    "contested": [],
    "group": null,
    "span": "can be programmatically determined through role or properties",
+   "term": "",
    "note": "",
    "act": [],
    "act_detect_approved": false,
@@ -8783,6 +9900,7 @@
    "contested": [],
    "group": null,
    "span": "presented to the user by assistive technologies without receiving focus",
+   "term": "",
    "note": "",
    "act": [],
    "act_detect_approved": false,
