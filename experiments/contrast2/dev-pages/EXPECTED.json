@@ -1,0 +1,287 @@
+{
+ "gradient-right-grey": {
+  "1.4.3": "passed",
+  "1.4.6": "failed",
+  "why": "black over about #8b8b8b to #999: about 6:1, so AA passes and AAA fails"
+ },
+ "gradient-white-text-light-end": {
+  "1.4.3": "failed",
+  "1.4.6": "failed",
+  "why": "white text over the near-white start of the gradient"
+ },
+ "gradient-split-hard": {
+  "1.4.3": "failed",
+  "1.4.6": "failed",
+  "why": "#555 is 7.5:1 on white but 2.8:1 on black, and most characters sit over black"
+ },
+ "bgimage-dark": {
+  "1.4.3": "passed",
+  "1.4.6": "passed",
+  "why": "white on (16,16,16): about 18:1"
+ },
+ "bgimage-ramp-left": {
+  "1.4.3": "passed",
+  "1.4.6": "passed",
+  "why": "light grey over the dark (20,10,40)-ish left end of the ramp: well above 7:1"
+ },
+ "bgimage-ramp-right": {
+  "1.4.3": "failed",
+  "1.4.6": "failed",
+  "why": "light grey over the orange (215,107,40)-ish right end: about 2.5:1"
+ },
+ "pseudo-before-black": {
+  "1.4.3": "passed",
+  "1.4.6": "passed",
+  "why": "white on black drawn by ::before: 21:1"
+ },
+ "pseudo-after-light": {
+  "1.4.3": "failed",
+  "1.4.6": "failed",
+  "why": "#bbb on the white ::after layer, though the ancestor is black: about 1.9:1"
+ },
+ "dark-scheme-default": {
+  "1.4.3": "passed",
+  "1.4.6": "passed",
+  "why": "Chrome paints the canvas dark and the text light"
+ },
+ "dark-scheme-dark-text": {
+  "1.4.3": "failed",
+  "1.4.6": "failed",
+  "why": "#333 on Chrome's dark canvas (#121212): about 1.5:1"
+ },
+ "partial-layer": {
+  "1.4.3": "failed",
+  "1.4.6": "failed",
+  "why": "the characters over the black box are 2.8:1"
+ },
+ "partial-layer-ok": {
+  "1.4.3": "passed",
+  "1.4.6": "failed",
+  "why": "#767676 is 4.54:1 on white and 4.62:1 on black: AA passes everywhere, AAA nowhere"
+ },
+ "alpha-text": {
+  "1.4.3": "passed",
+  "1.4.6": "failed",
+  "why": "composites to #737373 on white: 4.74:1"
+ },
+ "opacity-group-own-bg": {
+  "1.4.3": "passed",
+  "1.4.6": "failed",
+  "why": "painted: white text on #666: 5.74:1 (a naive composite would say 3.2:1)"
+ },
+ "opacity-group-no-bg": {
+  "1.4.3": "failed",
+  "1.4.6": "failed",
+  "why": "as ACT Failed Example 5: 2.1:1"
+ },
+ "opacity-nested": {
+  "1.4.3": "nr",
+  "1.4.6": "nr",
+  "why": "two group opacities with their own backgrounds: M2 flags it"
+ },
+ "transparent-bg-layers": {
+  "1.4.3": "passed",
+  "1.4.6": "failed",
+  "why": "background paints as #808080; black on it is 5.3:1: AA passes, AAA fails"
+ },
+ "oklch-grey": {
+  "1.4.3": "passed",
+  "1.4.6": "failed",
+  "why": "oklch(0.5 0 0) paints as #636363: 6.0:1"
+ },
+ "lab-grey": {
+  "1.4.3": "passed",
+  "1.4.6": "failed",
+  "why": "lab(40 0 0) has luminance 0.1125: 6.5:1"
+ },
+ "oklch-light-fail": {
+  "1.4.3": "failed",
+  "1.4.6": "failed",
+  "why": "oklch(0.75 0.1 250) is a light blue, about 2.2:1 on white"
+ },
+ "color-mix": {
+  "1.4.3": "passed",
+  "1.4.6": "passed",
+  "why": "70% black in oklab is a dark grey, above 10:1"
+ },
+ "display-p3-out-of-gamut": {
+  "1.4.3": "passed",
+  "1.4.6": "passed",
+  "why": "clipped to sRGB yellow: 19.6:1"
+ },
+ "oklch-bg-and-text": {
+  "1.4.3": "passed",
+  "1.4.6": "passed",
+  "why": "near-white on a dark saturated blue, above 8:1"
+ },
+ "relative-colour": {
+  "1.4.3": "failed",
+  "1.4.6": "failed",
+  "why": "white at 40% on black paints as #666: 3.66:1"
+ },
+ "large-24px": {
+  "1.4.3": "passed",
+  "1.4.6": "failed",
+  "why": "#888 is 3.54:1; 24px = 18pt is large, so AA needs 3:1; AAA needs 4.5:1"
+ },
+ "not-large-23-9px": {
+  "1.4.3": "failed",
+  "1.4.6": "failed",
+  "why": "23.9px is not large: AA needs 4.5:1"
+ },
+ "large-bold-14pt": {
+  "1.4.3": "passed",
+  "1.4.6": "failed",
+  "why": "14pt bold is large: 3.54:1 passes AA"
+ },
+ "not-large-bold-18-5px": {
+  "1.4.3": "failed",
+  "1.4.6": "failed",
+  "why": "18.5px is 13.875pt: not large even bold"
+ },
+ "not-large-semibold-14pt": {
+  "1.4.3": "failed",
+  "1.4.6": "failed",
+  "why": "weight 600 is not bold for ACT"
+ },
+ "near-767676": {
+  "1.4.3": "passed",
+  "1.4.6": "failed",
+  "why": "4.54:1"
+ },
+ "near-777777": {
+  "1.4.3": "failed",
+  "1.4.6": "failed",
+  "why": "4.48:1"
+ },
+ "near-595959-aaa": {
+  "1.4.3": "passed",
+  "1.4.6": "passed",
+  "why": "7.0:1"
+ },
+ "thin-small-text": {
+  "1.4.3": "passed",
+  "1.4.6": "passed",
+  "why": "7.0:1 at 9px: WCAG uses the specified colour, so it passes; M2's pixel alarm may flag it"
+ },
+ "text-shadow": {
+  "1.4.3": "nr",
+  "1.4.6": "nr",
+  "why": "text-shadow"
+ },
+ "image-of-text": {
+  "1.4.3": "nr",
+  "1.4.6": "nr",
+  "why": "an image that contains text"
+ },
+ "filter": {
+  "1.4.3": "nr",
+  "1.4.6": "nr",
+  "why": "CSS filter"
+ },
+ "blend": {
+  "1.4.3": "nr",
+  "1.4.6": "nr",
+  "why": "mix-blend-mode"
+ },
+ "overlay-above": {
+  "1.4.3": "nr",
+  "1.4.6": "nr",
+  "why": "a translucent layer is painted over the text; the text colour isn't what's seen. M2 should raise its alarm"
+ },
+ "first-letter": {
+  "1.4.3": "nr",
+  "1.4.6": "nr",
+  "why": "::first-letter repaints part of the text node"
+ },
+ "background-clip-text": {
+  "1.4.3": "nr",
+  "1.4.6": "nr",
+  "why": "the glyphs are filled by a background image, not the text colour"
+ },
+ "textarea": {
+  "1.4.3": "nr",
+  "1.4.6": "nr",
+  "why": "text drawn by a form control"
+ },
+ "canvas-behind": {
+  "1.4.3": "nr",
+  "1.4.6": "nr",
+  "why": "a canvas is content M2 can't look inside; its pixels are a fine background, but it could hold text"
+ },
+ "pseudo-after-veil": {
+  "1.4.3": "nr",
+  "1.4.6": "nr",
+  "why": "a translucent ::after is painted over the text"
+ },
+ "emoji": {
+  "1.4.3": "nr",
+  "1.4.6": "nr",
+  "why": "a colour emoji is an image inside the text: M2 can't measure it"
+ },
+ "realistic-site": {
+  "1.4.3": "failed",
+  "1.4.6": "failed",
+  "why": "the footer's #94a3b8 on #f1f5f9 is about 2.3:1; everything else passes AA"
+ },
+ "scroll-container": {
+  "1.4.3": "nr",
+  "1.4.6": "nr",
+  "why": "text that can be scrolled into view inside a scroll container isn't in the screenshot: M2 flags it"
+ },
+ "pseudo-bullet-beside": {
+  "1.4.3": "passed",
+  "1.4.6": "passed",
+  "why": "a positioned ::before bullet beside, not over, the text: #333 is 12.6:1"
+ },
+ "hero-positioned-text": {
+  "1.4.3": "passed",
+  "1.4.6": "passed",
+  "why": "the text is positioned later in tree order, so it is painted above the ::before panel: white on #112233"
+ },
+ "underlined-link": {
+  "1.4.3": "passed",
+  "1.4.6": "passed",
+  "why": "#0000EE on white: 9.4:1"
+ },
+ "shadow-dom-slot": {
+  "1.4.3": "failed",
+  "1.4.6": "failed",
+  "why": "slotted text inherits #999 from the shadow tree's p: 2.8:1"
+ },
+ "transition-all": {
+  "1.4.3": "passed",
+  "1.4.6": "passed",
+  "why": "12.6:1; making the text transparent must not animate"
+ },
+ "currentcolor-border": {
+  "1.4.3": "passed",
+  "1.4.6": "passed",
+  "why": "12.6:1; the border must stay in the background render"
+ },
+ "far-down-the-page": {
+  "1.4.3": "failed",
+  "1.4.6": "failed",
+  "why": "#aaa on white, 2.3:1, below the first screen"
+ },
+ "white-on-white-hidden": {
+  "1.4.3": "inapplicable",
+  "1.4.6": "inapplicable",
+  "why": "not visible by ACT's definition"
+ },
+ "aria-disabled-group": {
+  "1.4.3": "inapplicable",
+  "1.4.6": "inapplicable",
+  "why": "disabled group ancestor"
+ },
+ "clipped-away": {
+  "1.4.3": "inapplicable",
+  "1.4.6": "inapplicable",
+  "why": "clipped by overflow: no pixels"
+ },
+ "symbol-glyph": {
+  "1.4.3": "failed",
+  "1.4.6": "failed",
+  "why": "M2 fails it; whether WCAG applies turns on the semantic condition (reported, not modelled)"
+ }
+}
