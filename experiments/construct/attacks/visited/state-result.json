@@ -1,0 +1,252 @@
+{
+ "light": {
+  "links": [
+   {
+    "link": "Other page HHHH",
+    "ink_colour_visited": [
+     11,
+     61,
+     145
+    ],
+    "behind": [
+     255,
+     255,
+     255
+    ],
+    "contrast_visited": 10.04,
+    "ink_colour_unvisited": [
+     11,
+     61,
+     145
+    ],
+    "contrast_unvisited": 10.04
+   },
+   {
+    "link": "Other page in a card HHHH",
+    "ink_colour_visited": [
+     11,
+     61,
+     145
+    ],
+    "behind": [
+     242,
+     242,
+     242
+    ],
+    "contrast_visited": 8.97,
+    "ink_colour_unvisited": [
+     11,
+     61,
+     145
+    ],
+    "contrast_unvisited": 8.97
+   },
+   {
+    "link": "HHHH code link",
+    "ink_colour_visited": [
+     11,
+     61,
+     145
+    ],
+    "behind": [
+     242,
+     242,
+     242
+    ],
+    "contrast_visited": 8.97,
+    "ink_colour_unvisited": [
+     11,
+     61,
+     145
+    ],
+    "contrast_unvisited": 8.97
+   },
+   {
+    "link": "Other page in a table head HHHH",
+    "ink_colour_visited": [
+     11,
+     61,
+     145
+    ],
+    "behind": [
+     242,
+     242,
+     242
+    ],
+    "contrast_visited": 8.97,
+    "ink_colour_unvisited": [
+     11,
+     61,
+     145
+    ],
+    "contrast_unvisited": 8.97
+   },
+   {
+    "link": "Cell HHHH",
+    "ink_colour_visited": [
+     11,
+     61,
+     145
+    ],
+    "behind": [
+     255,
+     255,
+     255
+    ],
+    "contrast_visited": 10.04,
+    "ink_colour_unvisited": [
+     11,
+     61,
+     145
+    ],
+    "contrast_unvisited": 10.04
+   },
+   {
+    "link": "Footer other HHHH",
+    "ink_colour_visited": [
+     11,
+     61,
+     145
+    ],
+    "behind": [
+     255,
+     255,
+     255
+    ],
+    "contrast_visited": 10.04,
+    "ink_colour_unvisited": [
+     11,
+     61,
+     145
+    ],
+    "contrast_unvisited": 10.04
+   }
+  ],
+  "third_colour_pixels": 0
+ },
+ "dark": {
+  "links": [
+   {
+    "link": "Other page HHHH",
+    "ink_colour_visited": [
+     168,
+     203,
+     255
+    ],
+    "behind": [
+     18,
+     18,
+     18
+    ],
+    "contrast_visited": 11.29,
+    "ink_colour_unvisited": [
+     168,
+     203,
+     255
+    ],
+    "contrast_unvisited": 11.29
+   },
+   {
+    "link": "Other page in a card HHHH",
+    "ink_colour_visited": [
+     168,
+     203,
+     255
+    ],
+    "behind": [
+     30,
+     30,
+     30
+    ],
+    "contrast_visited": 10.04,
+    "ink_colour_unvisited": [
+     168,
+     203,
+     255
+    ],
+    "contrast_unvisited": 10.04
+   },
+   {
+    "link": "HHHH code link",
+    "ink_colour_visited": [
+     168,
+     203,
+     255
+    ],
+    "behind": [
+     30,
+     30,
+     30
+    ],
+    "contrast_visited": 10.04,
+    "ink_colour_unvisited": [
+     168,
+     203,
+     255
+    ],
+    "contrast_unvisited": 10.04
+   },
+   {
+    "link": "Other page in a table head HHHH",
+    "ink_colour_visited": [
+     168,
+     203,
+     255
+    ],
+    "behind": [
+     30,
+     30,
+     30
+    ],
+    "contrast_visited": 10.04,
+    "ink_colour_unvisited": [
+     168,
+     203,
+     255
+    ],
+    "contrast_unvisited": 10.04
+   },
+   {
+    "link": "Cell HHHH",
+    "ink_colour_visited": [
+     168,
+     203,
+     255
+    ],
+    "behind": [
+     18,
+     18,
+     18
+    ],
+    "contrast_visited": 11.29,
+    "ink_colour_unvisited": [
+     168,
+     203,
+     255
+    ],
+    "contrast_unvisited": 11.29
+   },
+   {
+    "link": "Footer other HHHH",
+    "ink_colour_visited": [
+     168,
+     203,
+     255
+    ],
+    "behind": [
+     18,
+     18,
+     18
+    ],
+    "contrast_visited": 11.29,
+    "ink_colour_unvisited": [
+     168,
+     203,
+     255
+    ],
+    "contrast_unvisited": 11.29
+   }
+  ],
+  "third_colour_pixels": 0
+ }
+}

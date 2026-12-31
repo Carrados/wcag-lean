@@ -1,0 +1,193 @@
+{
+ "build": {
+  "check_exit": 0,
+  "check": "ACCEPTED: 1 page(s)",
+  "compile_exit": 0,
+  "compile": "compiled 1 page(s) to /tmp/atk/caption-in-card"
+ },
+ "measure": {
+  "chrome": "158.0.8127.107",
+  "/": {
+   "light": {
+    "T1": {
+     "ink_pixels": 7800,
+     "third_colour_pixels": 0,
+     "ink_on_non_palette_backdrop": 0,
+     "page_size": [
+      1280,
+      800
+     ],
+     "scroll_width_exceeds_viewport": false,
+     "text_nodes": 11,
+     "failing_nodes": [],
+     "min_node_contrast": 8.56,
+     "nodes_with_no_ink": [],
+     "ink_outside_every_text_box": 0,
+     "nodes_without_lang": [],
+     "langs": [
+      "en"
+     ]
+    },
+    "T2": [],
+    "T3": [],
+    "T4": [],
+    "T5": [],
+    "T6": [],
+    "T7": [],
+    "injection": [],
+    "ids": [
+     "x-main"
+    ],
+    "html_lang": "en",
+    "interactive": [
+     {
+      "i": 10,
+      "tag": "a",
+      "type": null,
+      "id": null,
+      "role": "link",
+      "name": "Skip to main content",
+      "ignored": false
+     },
+     {
+      "i": 22,
+      "tag": "a",
+      "type": null,
+      "id": null,
+      "role": "link",
+      "name": "link",
+      "ignored": false
+     }
+    ],
+    "tab_stops": 2,
+    "left": {
+     "Tab": "left page",
+     "Shift+Tab": "wrapped"
+    }
+   },
+   "dark": {
+    "T1": {
+     "ink_pixels": 7773,
+     "third_colour_pixels": 0,
+     "ink_on_non_palette_backdrop": 0,
+     "page_size": [
+      1280,
+      800
+     ],
+     "scroll_width_exceeds_viewport": false,
+     "text_nodes": 11,
+     "failing_nodes": [],
+     "min_node_contrast": 9.96,
+     "nodes_with_no_ink": [],
+     "ink_outside_every_text_box": 0,
+     "nodes_without_lang": [],
+     "langs": [
+      "en"
+     ]
+    },
+    "T2": [],
+    "T3": [],
+    "T4": [],
+    "T5": [],
+    "T6": [],
+    "T7": [],
+    "injection": [],
+    "ids": [
+     "x-main"
+    ],
+    "html_lang": "en",
+    "interactive": [
+     {
+      "i": 10,
+      "tag": "a",
+      "type": null,
+      "id": null,
+      "role": "link",
+      "name": "Skip to main content",
+      "ignored": false
+     },
+     {
+      "i": 22,
+      "tag": "a",
+      "type": null,
+      "id": null,
+      "role": "link",
+      "name": "link",
+      "ignored": false
+     }
+    ],
+    "tab_stops": 2,
+    "left": {
+     "Tab": "left page",
+     "Shift+Tab": "wrapped"
+    }
+   }
+  }
+ },
+ "verdicts": {
+  "T1": [],
+  "T2": [],
+  "T3": [],
+  "T4": [],
+  "T5": [],
+  "T6": [],
+  "T7": [],
+  "injection": []
+ },
+ "harness": {
+  "exit": 1,
+  "summary": "{\n \"pages\": 1,\n \"mismatches\": {\n  \"light\": {\n   \"M1\": 0,\n   \"M2\": 0,\n   \"M3\": 0,\n   \"M4\": 0,\n   \"M5\": 1,\n   \"M6\": 0,\n   \"M7\": 0\n  },\n  \"dark\": {\n   \"M1\": 0,\n   \"M2\": 0,\n   \"M3\": 0,\n   \"M4\": 0,\n   \"M5\": 0,\n   \"M6\": 0,\n   \"M7\": 0\n  }\n },\n \"total_mismatches\": 1,\n \"pages_with_a_mismatch\": 1,\n \"pass\": false\n}",
+  "details": [
+   [
+    "/",
+    "light",
+    "M5",
+    {
+     "kind": "pixel off the blend line",
+     "index": 5,
+     "text": "link",
+     "text_colour": [
+      11,
+      61,
+      145
+     ],
+     "background": [
+      255,
+      255,
+      255
+     ],
+     "off_colours": 21,
+     "pixels": [
+      {
+       "x": 328,
+       "y": 440,
+       "rgb": [
+        242,
+        242,
+        242
+       ]
+      },
+      {
+       "x": 329,
+       "y": 440,
+       "rgb": [
+        242,
+        242,
+        242
+       ]
+      },
+      {
+       "x": 330,
+       "y": 440,
+       "rgb": [
+        242,
+        242,
+        242
+       ]
+      }
+     ]
+    }
+   ]
+  ]
+ }
+}

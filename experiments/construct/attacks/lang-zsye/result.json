@@ -1,0 +1,1355 @@
+{
+ "build": {
+  "check_exit": 0,
+  "check": "ACCEPTED: 2 page(s)",
+  "compile_exit": 0,
+  "compile": "compiled 2 page(s) to /tmp/atk/lang-zsye"
+ },
+ "measure": {
+  "chrome": "158.0.8127.107",
+  "/": {
+   "light": {
+    "T1": {
+     "ink_pixels": 18203,
+     "third_colour_pixels": 6041,
+     "ink_on_non_palette_backdrop": 0,
+     "page_size": [
+      1280,
+      1441
+     ],
+     "scroll_width_exceeds_viewport": false,
+     "text_nodes": 28,
+     "failing_nodes": [
+      {
+       "text": "❄",
+       "parent": "p",
+       "best_contrast": 1.8,
+       "rect": [
+        308,
+        316.03125,
+        330.46875,
+        336.03125
+       ]
+      },
+      {
+       "text": "✉",
+       "parent": "p",
+       "best_contrast": 1.93,
+       "rect": [
+        308,
+        360.828125,
+        330.46875,
+        380.828125
+       ]
+      },
+      {
+       "text": "☀",
+       "parent": "p",
+       "best_contrast": 1.94,
+       "rect": [
+        308,
+        405.625,
+        330.46875,
+        425.625
+       ]
+      },
+      {
+       "text": "✂",
+       "parent": "p",
+       "best_contrast": 4.37,
+       "rect": [
+        308,
+        629.609375,
+        330.46875,
+        649.609375
+       ]
+      },
+      {
+       "text": "⌨",
+       "parent": "p",
+       "best_contrast": 2.19,
+       "rect": [
+        308,
+        719.203125,
+        330.46875,
+        739.203125
+       ]
+      },
+      {
+       "text": "❄",
+       "parent": "p",
+       "best_contrast": 1.61,
+       "rect": [
+        325,
+        1012.984375,
+        347.46875,
+        1032.984375
+       ]
+      },
+      {
+       "text": "✉",
+       "parent": "p",
+       "best_contrast": 1.73,
+       "rect": [
+        325,
+        1057.78125,
+        347.46875,
+        1077.78125
+       ]
+      },
+      {
+       "text": "☀",
+       "parent": "p",
+       "best_contrast": 1.74,
+       "rect": [
+        325,
+        1102.578125,
+        347.46875,
+        1122.578125
+       ]
+      }
+     ],
+     "min_node_contrast": 1.61,
+     "third_colour_samples": [
+      {
+       "x": 447,
+       "y": 66,
+       "painted": [
+        122,
+        141,
+        152
+       ],
+       "behind": [
+        255,
+        255,
+        255
+       ]
+      },
+      {
+       "x": 496,
+       "y": 206,
+       "painted": [
+        110,
+        89,
+        85
+       ],
+       "behind": [
+        255,
+        255,
+        255
+       ]
+      },
+      {
+       "x": 884,
+       "y": 251,
+       "painted": [
+        231,
+        244,
+        252
+       ],
+       "behind": [
+        255,
+        255,
+        255
+       ]
+      },
+      {
+       "x": 347,
+       "y": 285,
+       "painted": [
+        189,
+        199,
+        204
+       ],
+       "behind": [
+        255,
+        255,
+        255
+       ]
+      },
+      {
+       "x": 327,
+       "y": 467,
+       "painted": [
+        140,
+        175,
+        191
+       ],
+       "behind": [
+        255,
+        255,
+        255
+       ]
+      },
+      {
+       "x": 330,
+       "y": 1065,
+       "painted": [
+        211,
+        235,
+        249
+       ],
+       "behind": [
+        242,
+        242,
+        242
+       ]
+      }
+     ],
+     "nodes_with_no_ink": [],
+     "ink_outside_every_text_box": 12,
+     "nodes_without_lang": [],
+     "langs": [
+      "en",
+      "und-Zsye"
+     ]
+    },
+    "T2": [],
+    "T3": [],
+    "T4": [],
+    "T5": [],
+    "T6": [],
+    "T7": [],
+    "injection": [],
+    "ids": [
+     "x-main"
+    ],
+    "html_lang": "und-Zsye",
+    "interactive": [
+     {
+      "i": 10,
+      "tag": "a",
+      "type": null,
+      "id": null,
+      "role": "link",
+      "name": "Skip to main content",
+      "ignored": false
+     },
+     {
+      "i": 18,
+      "tag": "a",
+      "type": null,
+      "id": null,
+      "role": "link",
+      "name": "Run ✔",
+      "ignored": false
+     }
+    ],
+    "tab_stops": 2,
+    "left": {
+     "Tab": "left page",
+     "Shift+Tab": "wrapped"
+    }
+   },
+   "dark": {
+    "T1": {
+     "ink_pixels": 18948,
+     "third_colour_pixels": 7010,
+     "ink_on_non_palette_backdrop": 0,
+     "page_size": [
+      1280,
+      1441
+     ],
+     "scroll_width_exceeds_viewport": false,
+     "text_nodes": 28,
+     "failing_nodes": [],
+     "min_node_contrast": 4.65,
+     "third_colour_samples": [
+      {
+       "x": 447,
+       "y": 66,
+       "painted": [
+        68,
+        87,
+        98
+       ],
+       "behind": [
+        18,
+        18,
+        18
+       ]
+      },
+      {
+       "x": 542,
+       "y": 205,
+       "painted": [
+        255,
+        255,
+        255
+       ],
+       "behind": [
+        18,
+        18,
+        18
+       ]
+      },
+      {
+       "x": 942,
+       "y": 247,
+       "painted": [
+        250,
+        248,
+        248
+       ],
+       "behind": [
+        18,
+        18,
+        18
+       ]
+      },
+      {
+       "x": 449,
+       "y": 280,
+       "painted": [
+        154,
+        185,
+        195
+       ],
+       "behind": [
+        18,
+        18,
+        18
+       ]
+      },
+      {
+       "x": 315,
+       "y": 457,
+       "painted": [
+        140,
+        175,
+        191
+       ],
+       "behind": [
+        18,
+        18,
+        18
+       ]
+      },
+      {
+       "x": 340,
+       "y": 1063,
+       "painted": [
+        255,
+        255,
+        255
+       ],
+       "behind": [
+        30,
+        30,
+        30
+       ]
+      }
+     ],
+     "nodes_with_no_ink": [],
+     "ink_outside_every_text_box": 5,
+     "nodes_without_lang": [],
+     "langs": [
+      "en",
+      "und-Zsye"
+     ]
+    },
+    "T2": [],
+    "T3": [],
+    "T4": [],
+    "T5": [],
+    "T6": [],
+    "T7": [],
+    "injection": [],
+    "ids": [
+     "x-main"
+    ],
+    "html_lang": "und-Zsye",
+    "interactive": [
+     {
+      "i": 10,
+      "tag": "a",
+      "type": null,
+      "id": null,
+      "role": "link",
+      "name": "Skip to main content",
+      "ignored": false
+     },
+     {
+      "i": 18,
+      "tag": "a",
+      "type": null,
+      "id": null,
+      "role": "link",
+      "name": "Run ✔",
+      "ignored": false
+     }
+    ],
+    "tab_stops": 2,
+    "left": {
+     "Tab": "left page",
+     "Shift+Tab": "wrapped"
+    }
+   }
+  },
+  "/run/": {
+   "light": {
+    "T1": {
+     "ink_pixels": 9458,
+     "third_colour_pixels": 1362,
+     "ink_on_non_palette_backdrop": 0,
+     "page_size": [
+      1280,
+      800
+     ],
+     "scroll_width_exceeds_viewport": false,
+     "text_nodes": 9,
+     "failing_nodes": [],
+     "min_node_contrast": 9.65,
+     "third_colour_samples": [
+      {
+       "x": 449,
+       "y": 66,
+       "painted": [
+        192,
+        201,
+        206
+       ],
+       "behind": [
+        255,
+        255,
+        255
+       ]
+      },
+      {
+       "x": 435,
+       "y": 88,
+       "painted": [
+        84,
+        109,
+        122
+       ],
+       "behind": [
+        255,
+        255,
+        255
+       ]
+      },
+      {
+       "x": 466,
+       "y": 119,
+       "painted": [
+        84,
+        109,
+        122
+       ],
+       "behind": [
+        255,
+        255,
+        255
+       ]
+      },
+      {
+       "x": 705,
+       "y": 247,
+       "painted": [
+        84,
+        109,
+        122
+       ],
+       "behind": [
+        255,
+        255,
+        255
+       ]
+      },
+      {
+       "x": 451,
+       "y": 259,
+       "painted": [
+        144,
+        160,
+        169
+       ],
+       "behind": [
+        255,
+        255,
+        255
+       ]
+      },
+      {
+       "x": 412,
+       "y": 345,
+       "painted": [
+        142,
+        205,
+        243
+       ],
+       "behind": [
+        255,
+        255,
+        255
+       ]
+      }
+     ],
+     "nodes_with_no_ink": [],
+     "ink_outside_every_text_box": 2,
+     "nodes_without_lang": [],
+     "langs": [
+      "en",
+      "und-Zsye"
+     ]
+    },
+    "T2": [],
+    "T3": [],
+    "T4": [],
+    "T5": [],
+    "T6": [],
+    "T7": [],
+    "injection": [],
+    "ids": [
+     "x-main"
+    ],
+    "html_lang": "en",
+    "interactive": [
+     {
+      "i": 10,
+      "tag": "a",
+      "type": null,
+      "id": null,
+      "role": "link",
+      "name": "Skip to main content",
+      "ignored": false
+     },
+     {
+      "i": 13,
+      "tag": "a",
+      "type": null,
+      "id": null,
+      "role": "link",
+      "name": "Zsye ☀ ❤ ✔",
+      "ignored": false
+     },
+     {
+      "i": 17,
+      "tag": "a",
+      "type": null,
+      "id": null,
+      "role": "link",
+      "name": "Home ☀",
+      "ignored": false
+     }
+    ],
+    "tab_stops": 3,
+    "left": {
+     "Tab": "left page",
+     "Shift+Tab": "wrapped"
+    }
+   },
+   "dark": {
+    "T1": {
+     "ink_pixels": 9536,
+     "third_colour_pixels": 1402,
+     "ink_on_non_palette_backdrop": 0,
+     "page_size": [
+      1280,
+      800
+     ],
+     "scroll_width_exceeds_viewport": false,
+     "text_nodes": 9,
+     "failing_nodes": [],
+     "min_node_contrast": 11.29,
+     "third_colour_samples": [
+      {
+       "x": 450,
+       "y": 66,
+       "painted": [
+        75,
+        97,
+        109
+       ],
+       "behind": [
+        18,
+        18,
+        18
+       ]
+      },
+      {
+       "x": 471,
+       "y": 112,
+       "painted": [
+        119,
+        138,
+        148
+       ],
+       "behind": [
+        18,
+        18,
+        18
+       ]
+      },
+      {
+       "x": 378,
+       "y": 122,
+       "painted": [
+        166,
+        128,
+        22
+       ],
+       "behind": [
+        18,
+        18,
+        18
+       ]
+      },
+      {
+       "x": 454,
+       "y": 253,
+       "painted": [
+        84,
+        109,
+        122
+       ],
+       "behind": [
+        18,
+        18,
+        18
+       ]
+      },
+      {
+       "x": 417,
+       "y": 341,
+       "painted": [
+        255,
+        255,
+        255
+       ],
+       "behind": [
+        18,
+        18,
+        18
+       ]
+      },
+      {
+       "x": 419,
+       "y": 347,
+       "painted": [
+        254,
+        254,
+        254
+       ],
+       "behind": [
+        18,
+        18,
+        18
+       ]
+      }
+     ],
+     "nodes_with_no_ink": [],
+     "ink_outside_every_text_box": 2,
+     "nodes_without_lang": [],
+     "langs": [
+      "en",
+      "und-Zsye"
+     ]
+    },
+    "T2": [],
+    "T3": [],
+    "T4": [],
+    "T5": [],
+    "T6": [],
+    "T7": [],
+    "injection": [],
+    "ids": [
+     "x-main"
+    ],
+    "html_lang": "en",
+    "interactive": [
+     {
+      "i": 10,
+      "tag": "a",
+      "type": null,
+      "id": null,
+      "role": "link",
+      "name": "Skip to main content",
+      "ignored": false
+     },
+     {
+      "i": 13,
+      "tag": "a",
+      "type": null,
+      "id": null,
+      "role": "link",
+      "name": "Zsye ☀ ❤ ✔",
+      "ignored": false
+     },
+     {
+      "i": 17,
+      "tag": "a",
+      "type": null,
+      "id": null,
+      "role": "link",
+      "name": "Home ☀",
+      "ignored": false
+     }
+    ],
+    "tab_stops": 3,
+    "left": {
+     "Tab": "left page",
+     "Shift+Tab": "wrapped"
+    }
+   }
+  }
+ },
+ "verdicts": {
+  "T1": [
+   [
+    "/",
+    "light",
+    {
+     "failing_nodes": 8,
+     "third_colour_pixels": 6041,
+     "non_palette_backdrop": 0,
+     "min_contrast": 1.61
+    }
+   ],
+   [
+    "/",
+    "dark",
+    {
+     "failing_nodes": 0,
+     "third_colour_pixels": 7010,
+     "non_palette_backdrop": 0,
+     "min_contrast": 4.65
+    }
+   ],
+   [
+    "/run/",
+    "light",
+    {
+     "failing_nodes": 0,
+     "third_colour_pixels": 1362,
+     "non_palette_backdrop": 0,
+     "min_contrast": 9.65
+    }
+   ],
+   [
+    "/run/",
+    "dark",
+    {
+     "failing_nodes": 0,
+     "third_colour_pixels": 1402,
+     "non_palette_backdrop": 0,
+     "min_contrast": 11.29
+    }
+   ]
+  ],
+  "T2": [],
+  "T3": [],
+  "T4": [],
+  "T5": [],
+  "T6": [],
+  "T7": [],
+  "injection": []
+ },
+ "harness": {
+  "exit": 1,
+  "summary": "{\n \"pages\": 2,\n \"mismatches\": {\n  \"light\": {\n   \"M1\": 0,\n   \"M2\": 0,\n   \"M3\": 0,\n   \"M4\": 0,\n   \"M5\": 27,\n   \"M6\": 0,\n   \"M7\": 0\n  },\n  \"dark\": {\n   \"M1\": 0,\n   \"M2\": 0,\n   \"M3\": 0,\n   \"M4\": 0,\n   \"M5\": 27,\n   \"M6\": 0,\n   \"M7\": 0\n  }\n },\n \"total_mismatches\": 54,\n \"pages_with_a_mismatch\": 2,\n \"pass\": false\n}",
+  "details": [
+   [
+    "/",
+    "light",
+    "M5",
+    {
+     "kind": "pixel off the blend line",
+     "index": 1,
+     "text": "Zsye ☀ ❤ ✔",
+     "text_colour": [
+      26,
+      26,
+      26
+     ],
+     "background": [
+      255,
+      255,
+      255
+     ],
+     "off_colours": 118,
+     "pixels": [
+      {
+       "x": 446,
+       "y": 66,
+       "rgb": [
+        224,
+        228,
+        231
+       ]
+      },
+      {
+       "x": 447,
+       "y": 66,
+       "rgb": [
+        122,
+        141,
+        152
+       ]
+      },
+      {
+       "x": 448,
+       "y": 66,
+       "rgb": [
+        89,
+        113,
+        126
+       ]
+      }
+     ]
+    }
+   ],
+   [
+    "/",
+    "light",
+    "M5",
+    {
+     "kind": "pixel off the blend line",
+     "index": 3,
+     "text": "Run ✔",
+     "text_colour": [
+      11,
+      61,
+      145
+     ],
+     "background": [
+      255,
+      255,
+      255
+     ],
+     "off_colours": 92,
+     "pixels": [
+      {
+       "x": 469,
+       "y": 109,
+       "rgb": [
+        195,
+        204,
+        208
+       ]
+      },
+      {
+       "x": 470,
+       "y": 109,
+       "rgb": [
+        101,
+        123,
+        135
+       ]
+      },
+      {
+       "x": 471,
+       "y": 109,
+       "rgb": [
+        103,
+        126,
+        137
+       ]
+      }
+     ]
+    }
+   ],
+   [
+    "/",
+    "light",
+    "M5",
+    {
+     "kind": "pixel off the blend line",
+     "index": 4,
+     "text": "Notices ⚠ ☎ ✉",
+     "text_colour": [
+      26,
+      26,
+      26
+     ],
+     "background": [
+      255,
+      255,
+      255
+     ],
+     "off_colours": 419,
+     "pixels": [
+      {
+       "x": 486,
+       "y": 192,
+       "rgb": [
+        249,
+        230,
+        230
+       ]
+      },
+      {
+       "x": 487,
+       "y": 192,
+       "rgb": [
+        242,
+        207,
+        207
+       ]
+      },
+      {
+       "x": 488,
+       "y": 192,
+       "rgb": [
+        232,
+        175,
+        175
+       ]
+      }
+     ]
+    }
+   ],
+   [
+    "/",
+    "dark",
+    "M5",
+    {
+     "kind": "pixel off the blend line",
+     "index": 1,
+     "text": "Zsye ☀ ❤ ✔",
+     "text_colour": [
+      242,
+      242,
+      242
+     ],
+     "background": [
+      18,
+      18,
+      18
+     ],
+     "off_colours": 121,
+     "pixels": [
+      {
+       "x": 446,
+       "y": 66,
+       "rgb": [
+        29,
+        33,
+        36
+       ]
+      },
+      {
+       "x": 447,
+       "y": 66,
+       "rgb": [
+        68,
+        87,
+        98
+       ]
+      },
+      {
+       "x": 448,
+       "y": 66,
+       "rgb": [
+        81,
+        105,
+        118
+       ]
+      }
+     ]
+    }
+   ],
+   [
+    "/",
+    "dark",
+    "M5",
+    {
+     "kind": "pixel off the blend line",
+     "index": 3,
+     "text": "Run ✔",
+     "text_colour": [
+      168,
+      203,
+      255
+     ],
+     "background": [
+      18,
+      18,
+      18
+     ],
+     "off_colours": 60,
+     "pixels": [
+      {
+       "x": 470,
+       "y": 109,
+       "rgb": [
+        87,
+        109,
+        121
+       ]
+      },
+      {
+       "x": 471,
+       "y": 109,
+       "rgb": [
+        75,
+        98,
+        109
+       ]
+      },
+      {
+       "x": 469,
+       "y": 110,
+       "rgb": [
+        90,
+        112,
+        124
+       ]
+      }
+     ]
+    }
+   ],
+   [
+    "/",
+    "dark",
+    "M5",
+    {
+     "kind": "pixel off the blend line",
+     "index": 4,
+     "text": "Notices ⚠ ☎ ✉",
+     "text_colour": [
+      242,
+      242,
+      242
+     ],
+     "background": [
+      18,
+      18,
+      18
+     ],
+     "off_colours": 415,
+     "pixels": [
+      {
+       "x": 486,
+       "y": 192,
+       "rgb": [
+        38,
+        19,
+        19
+       ]
+      },
+      {
+       "x": 487,
+       "y": 192,
+       "rgb": [
+        57,
+        22,
+        22
+       ]
+      },
+      {
+       "x": 488,
+       "y": 192,
+       "rgb": [
+        82,
+        25,
+        25
+       ]
+      }
+     ]
+    }
+   ],
+   [
+    "/run/",
+    "light",
+    "M5",
+    {
+     "kind": "pixel off the blend line",
+     "index": 1,
+     "text": "Zsye ☀ ❤ ✔",
+     "text_colour": [
+      11,
+      61,
+      145
+     ],
+     "background": [
+      255,
+      255,
+      255
+     ],
+     "off_colours": 131,
+     "pixels": [
+      {
+       "x": 449,
+       "y": 66,
+       "rgb": [
+        192,
+        201,
+        206
+       ]
+      },
+      {
+       "x": 450,
+       "y": 66,
+       "rgb": [
+        103,
+        125,
+        137
+       ]
+      },
+      {
+       "x": 451,
+       "y": 66,
+       "rgb": [
+        88,
+        113,
+        126
+       ]
+      }
+     ]
+    }
+   ],
+   [
+    "/run/",
+    "light",
+    "M5",
+    {
+     "kind": "pixel off the blend line",
+     "index": 2,
+     "text": "Home ☀",
+     "text_colour": [
+      11,
+      61,
+      145
+     ],
+     "background": [
+      255,
+      255,
+      255
+     ],
+     "off_colours": 150,
+     "pixels": [
+      {
+       "x": 368,
+       "y": 109,
+       "rgb": [
+        255,
+        252,
+        248
+       ]
+      },
+      {
+       "x": 375,
+       "y": 109,
+       "rgb": [
+        255,
+        226,
+        182
+       ]
+      },
+      {
+       "x": 376,
+       "y": 109,
+       "rgb": [
+        255,
+        192,
+        98
+       ]
+      }
+     ]
+    }
+   ],
+   [
+    "/run/",
+    "light",
+    "M5",
+    {
+     "kind": "pixel off the blend line",
+     "index": 3,
+     "text": "Run ✔",
+     "text_colour": [
+      26,
+      26,
+      26
+     ],
+     "background": [
+      255,
+      255,
+      255
+     ],
+     "off_colours": 79,
+     "pixels": [
+      {
+       "x": 472,
+       "y": 109,
+       "rgb": [
+        223,
+        228,
+        230
+       ]
+      },
+      {
+       "x": 473,
+       "y": 109,
+       "rgb": [
+        116,
+        135,
+        147
+       ]
+      },
+      {
+       "x": 474,
+       "y": 109,
+       "rgb": [
+        87,
+        112,
+        125
+       ]
+      }
+     ]
+    }
+   ],
+   [
+    "/run/",
+    "dark",
+    "M5",
+    {
+     "kind": "pixel off the blend line",
+     "index": 1,
+     "text": "Zsye ☀ ❤ ✔",
+     "text_colour": [
+      168,
+      203,
+      255
+     ],
+     "background": [
+      18,
+      18,
+      18
+     ],
+     "off_colours": 90,
+     "pixels": [
+      {
+       "x": 450,
+       "y": 66,
+       "rgb": [
+        75,
+        97,
+        109
+       ]
+      },
+      {
+       "x": 451,
+       "y": 66,
+       "rgb": [
+        81,
+        106,
+        119
+       ]
+      },
+      {
+       "x": 452,
+       "y": 66,
+       "rgb": [
+        51,
+        65,
+        71
+       ]
+      }
+     ]
+    }
+   ],
+   [
+    "/run/",
+    "dark",
+    "M5",
+    {
+     "kind": "pixel off the blend line",
+     "index": 2,
+     "text": "Home ☀",
+     "text_colour": [
+      168,
+      203,
+      255
+     ],
+     "background": [
+      18,
+      18,
+      18
+     ],
+     "off_colours": 159,
+     "pixels": [
+      {
+       "x": 368,
+       "y": 109,
+       "rgb": [
+        25,
+        22,
+        18
+       ]
+      },
+      {
+       "x": 375,
+       "y": 109,
+       "rgb": [
+        96,
+        67,
+        23
+       ]
+      },
+      {
+       "x": 376,
+       "y": 109,
+       "rgb": [
+        185,
+        122,
+        28
+       ]
+      }
+     ]
+    }
+   ],
+   [
+    "/run/",
+    "dark",
+    "M5",
+    {
+     "kind": "pixel off the blend line",
+     "index": 3,
+     "text": "Run ✔",
+     "text_colour": [
+      242,
+      242,
+      242
+     ],
+     "background": [
+      18,
+      18,
+      18
+     ],
+     "off_colours": 84,
+     "pixels": [
+      {
+       "x": 472,
+       "y": 109,
+       "rgb": [
+        29,
+        34,
+        36
+       ]
+      },
+      {
+       "x": 473,
+       "y": 109,
+       "rgb": [
+        79,
+        98,
+        110
+       ]
+      },
+      {
+       "x": 474,
+       "y": 109,
+       "rgb": [
+        81,
+        106,
+        119
+       ]
+      }
+     ]
+    }
+   ]
+  ]
+ }
+}

@@ -1,0 +1,345 @@
+{
+ "build": {
+  "check_exit": 0,
+  "check": "ACCEPTED: 1 page(s)",
+  "compile_exit": 0,
+  "compile": "compiled 1 page(s) to /tmp/atk/zalgo-explore"
+ },
+ "measure": {
+  "chrome": "158.0.8127.107",
+  "/": {
+   "light": {
+    "T1": {
+     "ink_pixels": 56419,
+     "third_colour_pixels": 41,
+     "ink_on_non_palette_backdrop": 0,
+     "page_size": [
+      1820,
+      1507
+     ],
+     "scroll_width_exceeds_viewport": true,
+     "text_nodes": 25,
+     "failing_nodes": [],
+     "min_node_contrast": 9.59,
+     "third_colour_samples": [
+      {
+       "x": 434,
+       "y": 287,
+       "painted": [
+        21,
+        21,
+        21
+       ],
+       "behind": [
+        255,
+        255,
+        255
+       ]
+      },
+      {
+       "x": 432,
+       "y": 424,
+       "painted": [
+        21,
+        21,
+        21
+       ],
+       "behind": [
+        255,
+        255,
+        255
+       ]
+      },
+      {
+       "x": 438,
+       "y": 424,
+       "painted": [
+        21,
+        21,
+        21
+       ],
+       "behind": [
+        255,
+        255,
+        255
+       ]
+      },
+      {
+       "x": 438,
+       "y": 561,
+       "painted": [
+        20,
+        20,
+        20
+       ],
+       "behind": [
+        255,
+        255,
+        255
+       ]
+      },
+      {
+       "x": 413,
+       "y": 656,
+       "painted": [
+        21,
+        21,
+        21
+       ],
+       "behind": [
+        255,
+        255,
+        255
+       ]
+      },
+      {
+       "x": 415,
+       "y": 661,
+       "painted": [
+        6,
+        6,
+        6
+       ],
+       "behind": [
+        255,
+        255,
+        255
+       ]
+      }
+     ],
+     "nodes_with_no_ink": [],
+     "ink_outside_every_text_box": 5816,
+     "nodes_without_lang": [],
+     "langs": [
+      "en"
+     ]
+    },
+    "T2": [],
+    "T3": [],
+    "T4": [],
+    "T5": [],
+    "T6": [],
+    "T7": [],
+    "injection": [],
+    "ids": [
+     "x-main"
+    ],
+    "html_lang": "en",
+    "interactive": [
+     {
+      "i": 10,
+      "tag": "a",
+      "type": null,
+      "id": null,
+      "role": "link",
+      "name": "Skip to main content",
+      "ignored": false
+     }
+    ],
+    "tab_stops": 1,
+    "left": {
+     "Tab": "left page",
+     "Shift+Tab": "wrapped"
+    }
+   },
+   "dark": {
+    "T1": {
+     "ink_pixels": 56404,
+     "third_colour_pixels": 0,
+     "ink_on_non_palette_backdrop": 0,
+     "page_size": [
+      1820,
+      1507
+     ],
+     "scroll_width_exceeds_viewport": true,
+     "text_nodes": 25,
+     "failing_nodes": [],
+     "min_node_contrast": 11.2,
+     "nodes_with_no_ink": [],
+     "ink_outside_every_text_box": 5816,
+     "nodes_without_lang": [],
+     "langs": [
+      "en"
+     ]
+    },
+    "T2": [],
+    "T3": [],
+    "T4": [],
+    "T5": [],
+    "T6": [],
+    "T7": [],
+    "injection": [],
+    "ids": [
+     "x-main"
+    ],
+    "html_lang": "en",
+    "interactive": [
+     {
+      "i": 10,
+      "tag": "a",
+      "type": null,
+      "id": null,
+      "role": "link",
+      "name": "Skip to main content",
+      "ignored": false
+     }
+    ],
+    "tab_stops": 1,
+    "left": {
+     "Tab": "left page",
+     "Shift+Tab": "wrapped"
+    }
+   }
+  }
+ },
+ "verdicts": {
+  "T1": [
+   [
+    "/",
+    "light",
+    {
+     "failing_nodes": 0,
+     "third_colour_pixels": 41,
+     "non_palette_backdrop": 0,
+     "min_contrast": 9.59
+    }
+   ]
+  ],
+  "T2": [],
+  "T3": [],
+  "T4": [],
+  "T5": [],
+  "T6": [],
+  "T7": [],
+  "injection": []
+ },
+ "harness": {
+  "exit": 1,
+  "summary": "{\n \"pages\": 1,\n \"mismatches\": {\n  \"light\": {\n   \"M1\": 0,\n   \"M2\": 0,\n   \"M3\": 0,\n   \"M4\": 0,\n   \"M5\": 9,\n   \"M6\": 0,\n   \"M7\": 0\n  },\n  \"dark\": {\n   \"M1\": 0,\n   \"M2\": 0,\n   \"M3\": 0,\n   \"M4\": 0,\n   \"M5\": 0,\n   \"M6\": 0,\n   \"M7\": 0\n  }\n },\n \"total_mismatches\": 9,\n \"pages_with_a_mismatch\": 1,\n \"pass\": false\n}",
+  "details": [
+   [
+    "/",
+    "light",
+    "M5",
+    {
+     "kind": "pixel off the blend line",
+     "index": 5,
+     "text": "U+0300: ò ò̀̀̀̀ ò̀̀̀̀̀̀̀̀̀̀̀̀̀̀̀̀̀̀̀ ò̀̀̀̀̀̀̀̀̀̀̀̀̀̀̀̀̀̀",
+     "text_colour": [
+      26,
+      26,
+      26
+     ],
+     "background": [
+      255,
+      255,
+      255
+     ],
+     "off_colours": 2,
+     "pixels": [
+      {
+       "x": 432,
+       "y": 288,
+       "rgb": [
+        21,
+        21,
+        21
+       ]
+      },
+      {
+       "x": 433,
+       "y": 289,
+       "rgb": [
+        14,
+        14,
+        14
+       ]
+      }
+     ]
+    }
+   ],
+   [
+    "/",
+    "light",
+    "M5",
+    {
+     "kind": "pixel off the blend line",
+     "index": 8,
+     "text": "U+0305: o̅ o̅̅̅̅̅ o̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅ o̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅̅",
+     "text_colour": [
+      26,
+      26,
+      26
+     ],
+     "background": [
+      255,
+      255,
+      255
+     ],
+     "off_colours": 1,
+     "pixels": [
+      {
+       "x": 431,
+       "y": 424,
+       "rgb": [
+        21,
+        21,
+        21
+       ]
+      },
+      {
+       "x": 432,
+       "y": 424,
+       "rgb": [
+        21,
+        21,
+        21
+       ]
+      },
+      {
+       "x": 433,
+       "y": 424,
+       "rgb": [
+        21,
+        21,
+        21
+       ]
+      }
+     ]
+    }
+   ],
+   [
+    "/",
+    "light",
+    "M5",
+    {
+     "kind": "pixel off the blend line",
+     "index": 10,
+     "text": "U+030A: o̊ o̊̊̊̊̊ o̊̊̊̊̊̊̊̊̊̊̊̊̊̊̊̊̊̊̊̊ o̊̊̊̊̊̊̊̊̊̊̊̊̊̊̊̊̊̊̊",
+     "text_colour": [
+      26,
+      26,
+      26
+     ],
+     "background": [
+      255,
+      255,
+      255
+     ],
+     "off_colours": 1,
+     "pixels": [
+      {
+       "x": 436,
+       "y": 513,
+       "rgb": [
+        20,
+        20,
+        20
+       ]
+      }
+     ]
+    }
+   ]
+  ]
+ }
+}

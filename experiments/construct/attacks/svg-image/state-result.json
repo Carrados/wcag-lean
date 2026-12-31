@@ -1,0 +1,48 @@
+{
+ "light": {
+  "image_text": {
+   "line 1 (fill #eeeeee)": {
+    "ink_pixels": 4363,
+    "best_contrast_against_page": 1.16
+   },
+   "line 2 (fill #000000)": {
+    "ink_pixels": 3372,
+    "best_contrast_against_page": 21.0
+   }
+  },
+  "third_tab_stop_in_page": "<body>\n<p class=\"x-skip\" lang=\"en\"><a href=\"#x-main\">Skip to main content</a></p",
+  "csp_violations_or_script_in_page": "An SVG file as an image — SVG",
+  "after_clicking_the_link": {
+   "url": "/img/words.svg",
+   "origin_same": true,
+   "root": "svg",
+   "script_ran": "yes",
+   "title": "SCRIPT RAN on http://127.0.0.1:45763",
+   "focused": "input",
+   "lang": null
+  }
+ },
+ "dark": {
+  "image_text": {
+   "line 1 (fill #eeeeee)": {
+    "ink_pixels": 4886,
+    "best_contrast_against_page": 16.15
+   },
+   "line 2 (fill #000000)": {
+    "ink_pixels": 3011,
+    "best_contrast_against_page": 1.12
+   }
+  },
+  "third_tab_stop_in_page": "<body>\n<p class=\"x-skip\" lang=\"en\"><a href=\"#x-main\">Skip to main content</a></p",
+  "csp_violations_or_script_in_page": "An SVG file as an image — SVG",
+  "after_clicking_the_link": {
+   "url": "/img/words.svg",
+   "origin_same": true,
+   "root": "svg",
+   "script_ran": "yes",
+   "title": "SCRIPT RAN on http://127.0.0.1:45763",
+   "focused": "input",
+   "lang": null
+  }
+ }
+}

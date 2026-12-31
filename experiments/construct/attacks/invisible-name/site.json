@@ -1,0 +1,93 @@
+{
+ "name": "\ud834\udd59",
+ "lang": "en",
+ "nav": [
+  {
+   "text": "\ud834\udd59",
+   "href": "/other/"
+  }
+ ],
+ "footer": [
+  {
+   "p": [
+    "Footer text"
+   ]
+  }
+ ],
+ "pages": [
+  {
+   "path": "/",
+   "title": "\ud834\udd59",
+   "blocks": [
+    {
+     "h": 2,
+     "content": [
+      "\ud834\udd59"
+     ]
+    },
+    {
+     "p": [
+      "Before the link [",
+      {
+       "link": [
+        "\ud834\udd59"
+       ],
+       "href": "https://example.com/"
+      },
+      "] after the link. Image link: [",
+      {
+       "link": [],
+       "href": "https://example.com/2",
+       "image": {
+        "src": "/img/red.png",
+        "alt": "\ud834\udd59",
+        "width": 40,
+        "height": 20
+       }
+      },
+      "]"
+     ]
+    },
+    {
+     "form": {
+      "action": "/",
+      "method": "get",
+      "fields": [
+       {
+        "kind": "text",
+        "label": "\ud834\udd59",
+        "name": "a"
+       },
+       {
+        "kind": "checkbox",
+        "label": "\ud834\udd59",
+        "name": "b"
+       },
+       {
+        "kind": "radio",
+        "label": "\ud834\udd59",
+        "name": "c",
+        "options": [
+         "\ud834\udd59",
+         "\ud834\udd59"
+        ]
+       }
+      ],
+      "submit": "\ud834\udd59"
+     }
+    }
+   ]
+  },
+  {
+   "path": "/other/",
+   "title": "Other",
+   "blocks": [
+    {
+     "p": [
+      "Other page"
+     ]
+    }
+   ]
+  }
+ ]
+}

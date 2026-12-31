@@ -1,0 +1,436 @@
+{
+ "name": "Keys",
+ "lang": "en",
+ "nav": [
+  {
+   "text": "Home",
+   "href": "/"
+  }
+ ],
+ "footer": [
+  {
+   "form": {
+    "action": "/",
+    "method": "post",
+    "fields": [
+     {
+      "kind": "text",
+      "label": "Name 9",
+      "name": "name",
+      "required": true
+     },
+     {
+      "kind": "radio",
+      "label": "Colour 9",
+      "name": "colour",
+      "options": [
+       "Red",
+       "Green",
+       "Blue"
+      ]
+     },
+     {
+      "kind": "radio",
+      "label": "Size 9",
+      "name": "size",
+      "options": [
+       "Only one"
+      ]
+     },
+     {
+      "kind": "checkbox",
+      "label": "Agree 9",
+      "name": "agree",
+      "required": true
+     },
+     {
+      "kind": "textarea",
+      "label": "Message 9",
+      "name": "message"
+     },
+     {
+      "kind": "email",
+      "label": "Email 9",
+      "name": "email"
+     },
+     {
+      "kind": "tel",
+      "label": "Tel 9",
+      "name": "tel"
+     },
+     {
+      "kind": "url",
+      "label": "Url 9",
+      "name": "url"
+     }
+    ],
+    "submit": "Send 9"
+   }
+  }
+ ],
+ "pages": [
+  {
+   "path": "/",
+   "title": "Forms",
+   "blocks": [
+    {
+     "h": 2,
+     "content": [
+      "Top"
+     ],
+     "anchor": "top"
+    },
+    {
+     "form": {
+      "action": "/",
+      "method": "post",
+      "fields": [
+       {
+        "kind": "text",
+        "label": "Name 1",
+        "name": "name",
+        "required": true
+       },
+       {
+        "kind": "radio",
+        "label": "Colour 1",
+        "name": "colour",
+        "options": [
+         "Red",
+         "Green",
+         "Blue"
+        ]
+       },
+       {
+        "kind": "radio",
+        "label": "Size 1",
+        "name": "size",
+        "options": [
+         "Only one"
+        ]
+       },
+       {
+        "kind": "checkbox",
+        "label": "Agree 1",
+        "name": "agree",
+        "required": true
+       },
+       {
+        "kind": "textarea",
+        "label": "Message 1",
+        "name": "message"
+       },
+       {
+        "kind": "email",
+        "label": "Email 1",
+        "name": "email"
+       },
+       {
+        "kind": "tel",
+        "label": "Tel 1",
+        "name": "tel"
+       },
+       {
+        "kind": "url",
+        "label": "Url 1",
+        "name": "url"
+       }
+      ],
+      "submit": "Send 1"
+     }
+    },
+    {
+     "p": [
+      {
+       "link": [
+        "between"
+       ],
+       "href": "#top"
+      }
+     ]
+    },
+    {
+     "form": {
+      "action": "/",
+      "method": "post",
+      "fields": [
+       {
+        "kind": "text",
+        "label": "Name 2",
+        "name": "name",
+        "required": true
+       },
+       {
+        "kind": "radio",
+        "label": "Colour 2",
+        "name": "colour",
+        "options": [
+         "Red",
+         "Green",
+         "Blue"
+        ]
+       },
+       {
+        "kind": "radio",
+        "label": "Size 2",
+        "name": "size",
+        "options": [
+         "Only one"
+        ]
+       },
+       {
+        "kind": "checkbox",
+        "label": "Agree 2",
+        "name": "agree",
+        "required": true
+       },
+       {
+        "kind": "textarea",
+        "label": "Message 2",
+        "name": "message"
+       },
+       {
+        "kind": "email",
+        "label": "Email 2",
+        "name": "email"
+       },
+       {
+        "kind": "tel",
+        "label": "Tel 2",
+        "name": "tel"
+       },
+       {
+        "kind": "url",
+        "label": "Url 2",
+        "name": "url"
+       }
+      ],
+      "submit": "Send 2"
+     }
+    },
+    {
+     "card": [
+      {
+       "list": [
+        [
+         {
+          "form": {
+           "action": "/",
+           "method": "post",
+           "fields": [
+            {
+             "kind": "text",
+             "label": "Name 3",
+             "name": "name",
+             "required": true
+            },
+            {
+             "kind": "radio",
+             "label": "Colour 3",
+             "name": "colour",
+             "options": [
+              "Red",
+              "Green",
+              "Blue"
+             ]
+            },
+            {
+             "kind": "radio",
+             "label": "Size 3",
+             "name": "size",
+             "options": [
+              "Only one"
+             ]
+            },
+            {
+             "kind": "checkbox",
+             "label": "Agree 3",
+             "name": "agree",
+             "required": true
+            },
+            {
+             "kind": "textarea",
+             "label": "Message 3",
+             "name": "message"
+            },
+            {
+             "kind": "email",
+             "label": "Email 3",
+             "name": "email"
+            },
+            {
+             "kind": "tel",
+             "label": "Tel 3",
+             "name": "tel"
+            },
+            {
+             "kind": "url",
+             "label": "Url 3",
+             "name": "url"
+            }
+           ],
+           "submit": "Send 3"
+          }
+         }
+        ],
+        [
+         {
+          "quote": [
+           {
+            "form": {
+             "action": "/",
+             "method": "post",
+             "fields": [
+              {
+               "kind": "text",
+               "label": "Name 4",
+               "name": "name",
+               "required": true
+              },
+              {
+               "kind": "radio",
+               "label": "Colour 4",
+               "name": "colour",
+               "options": [
+                "Red",
+                "Green",
+                "Blue"
+               ]
+              },
+              {
+               "kind": "radio",
+               "label": "Size 4",
+               "name": "size",
+               "options": [
+                "Only one"
+               ]
+              },
+              {
+               "kind": "checkbox",
+               "label": "Agree 4",
+               "name": "agree",
+               "required": true
+              },
+              {
+               "kind": "textarea",
+               "label": "Message 4",
+               "name": "message"
+              },
+              {
+               "kind": "email",
+               "label": "Email 4",
+               "name": "email"
+              },
+              {
+               "kind": "tel",
+               "label": "Tel 4",
+               "name": "tel"
+              },
+              {
+               "kind": "url",
+               "label": "Url 4",
+               "name": "url"
+              }
+             ],
+             "submit": "Send 4"
+            }
+           }
+          ]
+         }
+        ]
+       ],
+       "ordered": true
+      }
+     ]
+    },
+    {
+     "table": {
+      "caption": [
+       {
+        "link": [
+         "caption link"
+        ],
+        "href": "/"
+       }
+      ],
+      "head": [
+       [
+        {
+         "link": [
+          "head link"
+         ],
+         "href": "/"
+        }
+       ]
+      ],
+      "rows": [
+       [
+        [
+         {
+          "link": [
+           "cell link"
+          ],
+          "href": "/x"
+         }
+        ]
+       ]
+      ]
+     }
+    },
+    {
+     "figure": {
+      "src": "/img/red.png",
+      "decorative": true,
+      "width": 40,
+      "height": 20
+     },
+     "caption": [
+      {
+       "link": [
+        "figure link"
+       ],
+       "href": "/y"
+      }
+     ]
+    },
+    {
+     "p": [
+      {
+       "link": [
+        "self"
+       ],
+       "href": "/"
+      },
+      " ",
+      {
+       "link": [
+        "mail"
+       ],
+       "href": "mailto:a@example.com"
+      },
+      " ",
+      {
+       "link": [
+        "tel"
+       ],
+       "href": "tel:+441"
+      },
+      " ",
+      {
+       "link": [
+        "dec"
+       ],
+       "href": "/z",
+       "image": {
+        "src": "/img/red.png",
+        "decorative": true,
+        "width": 40,
+        "height": 20
+       }
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

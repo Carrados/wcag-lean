@@ -1,0 +1,43 @@
+{
+ "name": "SVG",
+ "lang": "en",
+ "nav": [
+  {
+   "text": "Home",
+   "href": "/"
+  }
+ ],
+ "footer": [
+  {
+   "p": [
+    "Footer text"
+   ]
+  }
+ ],
+ "pages": [
+  {
+   "path": "/",
+   "title": "An SVG file as an image",
+   "blocks": [
+    {
+     "image": {
+      "src": "/img/words.svg",
+      "alt": "Opening hours have changed: closed Mondays",
+      "width": 640,
+      "height": 120
+     }
+    },
+    {
+     "p": [
+      {
+       "link": [
+        "Open the picture on its own"
+       ],
+       "href": "/img/words.svg"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

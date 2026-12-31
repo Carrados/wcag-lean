@@ -1,0 +1,335 @@
+{
+ "build": {
+  "check_exit": 0,
+  "check": "ACCEPTED: 1 page(s)",
+  "compile_exit": 0,
+  "compile": "compiled 1 page(s) to /tmp/atk/alt-broken-image"
+ },
+ "measure": {
+  "chrome": "158.0.8127.107",
+  "/": {
+   "light": {
+    "T1": {
+     "ink_pixels": 21426,
+     "third_colour_pixels": 2545,
+     "ink_on_non_palette_backdrop": 0,
+     "page_size": [
+      1280,
+      800
+     ],
+     "scroll_width_exceeds_viewport": false,
+     "text_nodes": 10,
+     "failing_nodes": [],
+     "min_node_contrast": 8.56,
+     "third_colour_samples": [
+      {
+       "x": 332,
+       "y": 242,
+       "painted": [
+        254,
+        248,
+        247
+       ],
+       "behind": [
+        255,
+        255,
+        255
+       ]
+      },
+      {
+       "x": 684,
+       "y": 248,
+       "painted": [
+        107,
+        162,
+        57
+       ],
+       "behind": [
+        255,
+        255,
+        255
+       ]
+      },
+      {
+       "x": 332,
+       "y": 254,
+       "painted": [
+        255,
+        135,
+        0
+       ],
+       "behind": [
+        255,
+        255,
+        255
+       ]
+      },
+      {
+       "x": 680,
+       "y": 258,
+       "painted": [
+        124,
+        179,
+        66
+       ],
+       "behind": [
+        255,
+        255,
+        255
+       ]
+      },
+      {
+       "x": 386,
+       "y": 351,
+       "painted": [
+        241,
+        198,
+        136
+       ],
+       "behind": [
+        255,
+        255,
+        255
+       ]
+      },
+      {
+       "x": 390,
+       "y": 358,
+       "painted": [
+        252,
+        229,
+        172
+       ],
+       "behind": [
+        255,
+        255,
+        255
+       ]
+      }
+     ],
+     "nodes_with_no_ink": [],
+     "ink_outside_every_text_box": 0,
+     "nodes_without_lang": [],
+     "langs": [
+      "en"
+     ]
+    },
+    "T2": [],
+    "T3": [],
+    "T4": [],
+    "T5": [],
+    "T6": [],
+    "T7": [],
+    "injection": [],
+    "ids": [
+     "x-main"
+    ],
+    "html_lang": "en",
+    "interactive": [
+     {
+      "i": 10,
+      "tag": "a",
+      "type": null,
+      "id": null,
+      "role": "link",
+      "name": "Skip to main content",
+      "ignored": false
+     },
+     {
+      "i": 22,
+      "tag": "a",
+      "type": null,
+      "id": null,
+      "role": "link",
+      "name": "🌕🌕🌕 ⚪⚪⚪ 🤍🤍🤍 home ⬛⬛⬛ ⚫⚫⚫",
+      "ignored": false
+     }
+    ],
+    "tab_stops": 2,
+    "left": {
+     "Tab": "left page",
+     "Shift+Tab": "wrapped"
+    }
+   },
+   "dark": {
+    "T1": {
+     "ink_pixels": 21392,
+     "third_colour_pixels": 2590,
+     "ink_on_non_palette_backdrop": 0,
+     "page_size": [
+      1280,
+      800
+     ],
+     "scroll_width_exceeds_viewport": false,
+     "text_nodes": 10,
+     "failing_nodes": [],
+     "min_node_contrast": 9.96,
+     "third_colour_samples": [
+      {
+       "x": 332,
+       "y": 242,
+       "painted": [
+        25,
+        19,
+        18
+       ],
+       "behind": [
+        18,
+        18,
+        18
+       ]
+      },
+      {
+       "x": 334,
+       "y": 249,
+       "painted": [
+        254,
+        109,
+        0
+       ],
+       "behind": [
+        18,
+        18,
+        18
+       ]
+      },
+      {
+       "x": 353,
+       "y": 254,
+       "painted": [
+        255,
+        126,
+        0
+       ],
+       "behind": [
+        18,
+        18,
+        18
+       ]
+      },
+      {
+       "x": 355,
+       "y": 259,
+       "painted": [
+        255,
+        243,
+        181
+       ],
+       "behind": [
+        18,
+        18,
+        18
+       ]
+      },
+      {
+       "x": 389,
+       "y": 351,
+       "painted": [
+        245,
+        211,
+        152
+       ],
+       "behind": [
+        18,
+        18,
+        18
+       ]
+      },
+      {
+       "x": 372,
+       "y": 358,
+       "painted": [
+        163,
+        149,
+        113
+       ],
+       "behind": [
+        18,
+        18,
+        18
+       ]
+      }
+     ],
+     "nodes_with_no_ink": [],
+     "ink_outside_every_text_box": 0,
+     "nodes_without_lang": [],
+     "langs": [
+      "en"
+     ]
+    },
+    "T2": [],
+    "T3": [],
+    "T4": [],
+    "T5": [],
+    "T6": [],
+    "T7": [],
+    "injection": [],
+    "ids": [
+     "x-main"
+    ],
+    "html_lang": "en",
+    "interactive": [
+     {
+      "i": 10,
+      "tag": "a",
+      "type": null,
+      "id": null,
+      "role": "link",
+      "name": "Skip to main content",
+      "ignored": false
+     },
+     {
+      "i": 22,
+      "tag": "a",
+      "type": null,
+      "id": null,
+      "role": "link",
+      "name": "🌕🌕🌕 ⚪⚪⚪ 🤍🤍🤍 home ⬛⬛⬛ ⚫⚫⚫",
+      "ignored": false
+     }
+    ],
+    "tab_stops": 2,
+    "left": {
+     "Tab": "left page",
+     "Shift+Tab": "left page"
+    }
+   }
+  }
+ },
+ "verdicts": {
+  "T1": [
+   [
+    "/",
+    "light",
+    {
+     "failing_nodes": 0,
+     "third_colour_pixels": 2545,
+     "non_palette_backdrop": 0,
+     "min_contrast": 8.56
+    }
+   ],
+   [
+    "/",
+    "dark",
+    {
+     "failing_nodes": 0,
+     "third_colour_pixels": 2590,
+     "non_palette_backdrop": 0,
+     "min_contrast": 9.96
+    }
+   ]
+  ],
+  "T2": [],
+  "T3": [],
+  "T4": [],
+  "T5": [],
+  "T6": [],
+  "T7": [],
+  "injection": []
+ },
+ "harness": {
+  "exit": 0,
+  "summary": "{\n \"pages\": 1,\n \"mismatches\": {\n  \"light\": {\n   \"M1\": 0,\n   \"M2\": 0,\n   \"M3\": 0,\n   \"M4\": 0,\n   \"M5\": 0,\n   \"M6\": 0,\n   \"M7\": 0\n  },\n  \"dark\": {\n   \"M1\": 0,\n   \"M2\": 0,\n   \"M3\": 0,\n   \"M4\": 0,\n   \"M5\": 0,\n   \"M6\": 0,\n   \"M7\": 0\n  }\n },\n \"total_mismatches\": 0,\n \"pages_with_a_mismatch\": 0,\n \"pass\": true\n}",
+  "details": []
+ }
+}
