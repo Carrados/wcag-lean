@@ -1,0 +1,109 @@
+{
+ "name": "Visited",
+ "lang": "en",
+ "nav": [
+  {
+   "text": "Home",
+   "href": "/"
+  }
+ ],
+ "footer": [
+  {
+   "p": [
+    {
+     "link": [
+      "Footer other HHHH"
+     ],
+     "href": "/other/"
+    }
+   ]
+  }
+ ],
+ "pages": [
+  {
+   "path": "/",
+   "title": "Visited",
+   "blocks": [
+    {
+     "p": [
+      {
+       "link": [
+        "Other page HHHH"
+       ],
+       "href": "/other/"
+      }
+     ]
+    },
+    {
+     "card": [
+      {
+       "p": [
+        {
+         "link": [
+          "Other page in a card HHHH"
+         ],
+         "href": "/other/"
+        },
+        " and ",
+        {
+         "code": "code"
+        },
+        " ",
+        {
+         "link": [
+          {
+           "code": "HHHH code link"
+          }
+         ],
+         "href": "/other/"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "table": {
+      "head": [
+       [
+        {
+         "link": [
+          "Other page in a table head HHHH"
+         ],
+         "href": "/other/"
+        }
+       ]
+      ],
+      "rows": [
+       [
+        [
+         {
+          "link": [
+           "Cell HHHH"
+          ],
+          "href": "/other/"
+         }
+        ]
+       ]
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "path": "/other/",
+   "title": "Other",
+   "blocks": [
+    {
+     "p": [
+      {
+       "link": [
+        "Back home"
+       ],
+       "href": "/"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

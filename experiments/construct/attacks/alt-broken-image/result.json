@@ -291,7 +291,7 @@
     "tab_stops": 2,
     "left": {
      "Tab": "left page",
-     "Shift+Tab": "wrapped"
+     "Shift+Tab": "left page"
     }
    }
   }

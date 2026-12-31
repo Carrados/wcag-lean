@@ -1,0 +1,348 @@
+{
+ "light": [
+  {
+   "focused": "Skip to main content",
+   "outline_pixels": 1206,
+   "text_ink_repainted": 0,
+   "of_which_other_elements_text": 0,
+   "samples": []
+  },
+  {
+   "focused": "page-one",
+   "outline_pixels": 682,
+   "text_ink_repainted": 31,
+   "of_which_other_elements_text": 31,
+   "samples": [
+    {
+     "x": 347,
+     "y": 248,
+     "ink_before": [
+      100,
+      100,
+      100
+     ],
+     "painted_when_focused": [
+      26,
+      26,
+      26
+     ]
+    },
+    {
+     "x": 349,
+     "y": 253,
+     "ink_before": [
+      158,
+      158,
+      158
+     ],
+     "painted_when_focused": [
+      26,
+      26,
+      26
+     ]
+    },
+    {
+     "x": 435,
+     "y": 256,
+     "ink_before": [
+      83,
+      118,
+      177
+     ],
+     "painted_when_focused": [
+      26,
+      26,
+      26
+     ]
+    }
+   ]
+  },
+  {
+   "focused": "Jpage-two",
+   "outline_pixels": 729,
+   "text_ink_repainted": 42,
+   "of_which_other_elements_text": 42,
+   "samples": [
+    {
+     "x": 522,
+     "y": 245,
+     "ink_before": [
+      152,
+      152,
+      152
+     ],
+     "painted_when_focused": [
+      26,
+      26,
+      26
+     ]
+    },
+    {
+     "x": 427,
+     "y": 251,
+     "ink_before": [
+      161,
+      180,
+      213
+     ],
+     "painted_when_focused": [
+      26,
+      26,
+      26
+     ]
+    },
+    {
+     "x": 427,
+     "y": 255,
+     "ink_before": [
+      211,
+      220,
+      236
+     ],
+     "painted_when_focused": [
+      26,
+      26,
+      26
+     ]
+    }
+   ]
+  },
+  {
+   "focused": "a long link in a heading that has to wra",
+   "outline_pixels": 4218,
+   "text_ink_repainted": 0,
+   "of_which_other_elements_text": 0,
+   "samples": []
+  },
+  {
+   "focused": "In a card: a long link in a heading that",
+   "outline_pixels": 4224,
+   "text_ink_repainted": 0,
+   "of_which_other_elements_text": 0,
+   "samples": []
+  },
+  {
+   "focused": "footer-link",
+   "outline_pixels": 702,
+   "text_ink_repainted": 50,
+   "of_which_other_elements_text": 50,
+   "samples": [
+    {
+     "x": 439,
+     "y": 611,
+     "ink_before": [
+      230,
+      230,
+      230
+     ],
+     "painted_when_focused": [
+      26,
+      26,
+      26
+     ]
+    },
+    {
+     "x": 439,
+     "y": 615,
+     "ink_before": [
+      136,
+      136,
+      136
+     ],
+     "painted_when_focused": [
+      26,
+      26,
+      26
+     ]
+    },
+    {
+     "x": 529,
+     "y": 618,
+     "ink_before": [
+      191,
+      191,
+      191
+     ],
+     "painted_when_focused": [
+      26,
+      26,
+      26
+     ]
+    }
+   ]
+  }
+ ],
+ "dark": [
+  {
+   "focused": "Skip to main content",
+   "outline_pixels": 1206,
+   "text_ink_repainted": 0,
+   "of_which_other_elements_text": 0,
+   "samples": []
+  },
+  {
+   "focused": "page-one",
+   "outline_pixels": 682,
+   "text_ink_repainted": 31,
+   "of_which_other_elements_text": 31,
+   "samples": [
+    {
+     "x": 347,
+     "y": 248,
+     "ink_before": [
+      182,
+      182,
+      182
+     ],
+     "painted_when_focused": [
+      242,
+      242,
+      242
+     ]
+    },
+    {
+     "x": 349,
+     "y": 253,
+     "ink_before": [
+      128,
+      128,
+      128
+     ],
+     "painted_when_focused": [
+      242,
+      242,
+      242
+     ]
+    },
+    {
+     "x": 435,
+     "y": 256,
+     "ink_before": [
+      127,
+      153,
+      191
+     ],
+     "painted_when_focused": [
+      242,
+      242,
+      242
+     ]
+    }
+   ]
+  },
+  {
+   "focused": "Jpage-two",
+   "outline_pixels": 729,
+   "text_ink_repainted": 41,
+   "of_which_other_elements_text": 41,
+   "samples": [
+    {
+     "x": 522,
+     "y": 245,
+     "ink_before": [
+      132,
+      132,
+      132
+     ],
+     "painted_when_focused": [
+      242,
+      242,
+      242
+     ]
+    },
+    {
+     "x": 524,
+     "y": 250,
+     "ink_before": [
+      88,
+      88,
+      88
+     ],
+     "painted_when_focused": [
+      242,
+      242,
+      242
+     ]
+    },
+    {
+     "x": 522,
+     "y": 253,
+     "ink_before": [
+      224,
+      224,
+      224
+     ],
+     "painted_when_focused": [
+      242,
+      242,
+      242
+     ]
+    }
+   ]
+  },
+  {
+   "focused": "a long link in a heading that has to wra",
+   "outline_pixels": 4218,
+   "text_ink_repainted": 0,
+   "of_which_other_elements_text": 0,
+   "samples": []
+  },
+  {
+   "focused": "In a card: a long link in a heading that",
+   "outline_pixels": 4224,
+   "text_ink_repainted": 0,
+   "of_which_other_elements_text": 0,
+   "samples": []
+  },
+  {
+   "focused": "footer-link",
+   "outline_pixels": 702,
+   "text_ink_repainted": 50,
+   "of_which_other_elements_text": 50,
+   "samples": [
+    {
+     "x": 439,
+     "y": 611,
+     "ink_before": [
+      45,
+      45,
+      45
+     ],
+     "painted_when_focused": [
+      242,
+      242,
+      242
+     ]
+    },
+    {
+     "x": 439,
+     "y": 615,
+     "ink_before": [
+      138,
+      138,
+      138
+     ],
+     "painted_when_focused": [
+      242,
+      242,
+      242
+     ]
+    },
+    {
+     "x": 529,
+     "y": 618,
+     "ink_before": [
+      85,
+      85,
+      85
+     ],
+     "painted_when_focused": [
+      242,
+      242,
+      242
+     ]
+    }
+   ]
+  }
+ ]
+}

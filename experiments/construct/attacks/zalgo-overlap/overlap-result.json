@@ -1,0 +1,18 @@
+{
+ "light": {
+  "victim_core_pixels": 3968,
+  "backdrop_not_a_palette_background": 0.878,
+  "contrast_against_backdrop_below_4.5": 0.535,
+  "contrast_against_backdrop_below_3": 0.339,
+  "lowest_contrast": 1.85,
+  "painted_over_in_the_served_page": 0.45
+ },
+ "dark": {
+  "victim_core_pixels": 4098,
+  "backdrop_not_a_palette_background": 0.852,
+  "contrast_against_backdrop_below_4.5": 0.62,
+  "contrast_against_backdrop_below_3": 0.534,
+  "lowest_contrast": 1.58,
+  "painted_over_in_the_served_page": 0.425
+ }
+}

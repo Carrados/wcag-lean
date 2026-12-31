@@ -1,9 +1,9 @@
 {
  "build": {
   "check_exit": 0,
-  "check": "ACCEPTED: 1 page(s)",
+  "check": "ACCEPTED: 2 page(s)",
   "compile_exit": 0,
-  "compile": "compiled 1 page(s) to /tmp/atk/zwj"
+  "compile": "compiled 2 page(s) to /tmp/atk/zwj-emoji"
  },
  "measure": {
   "chrome": "158.0.8127.107",
@@ -332,6 +332,401 @@
      "Shift+Tab": "wrapped"
     }
    }
+  },
+  "/single/": {
+   "light": {
+    "T1": {
+     "ink_pixels": 15008,
+     "third_colour_pixels": 5478,
+     "ink_on_non_palette_backdrop": 0,
+     "page_size": [
+      1280,
+      1143
+     ],
+     "scroll_width_exceeds_viewport": false,
+     "text_nodes": 21,
+     "failing_nodes": [
+      {
+       "text": "❄‍❄",
+       "parent": "p",
+       "best_contrast": 1.8,
+       "rect": [
+        308,
+        242.4375,
+        352.921875,
+        262.4375
+       ]
+      },
+      {
+       "text": "✉‍✉",
+       "parent": "p",
+       "best_contrast": 1.95,
+       "rect": [
+        308,
+        287.234375,
+        352.921875,
+        307.234375
+       ]
+      },
+      {
+       "text": "☀‍☀",
+       "parent": "p",
+       "best_contrast": 1.94,
+       "rect": [
+        308,
+        332.03125,
+        352.921875,
+        352.03125
+       ]
+      },
+      {
+       "text": "✂‍✂",
+       "parent": "p",
+       "best_contrast": 4.37,
+       "rect": [
+        308,
+        556.015625,
+        352.921875,
+        576.015625
+       ]
+      },
+      {
+       "text": "⌨‍⌨",
+       "parent": "p",
+       "best_contrast": 2.19,
+       "rect": [
+        308,
+        645.609375,
+        352.921875,
+        665.609375
+       ]
+      },
+      {
+       "text": "❄‍❄",
+       "parent": "p",
+       "best_contrast": 1.61,
+       "rect": [
+        325,
+        715.40625,
+        369.921875,
+        735.40625
+       ]
+      },
+      {
+       "text": "✉‍✉",
+       "parent": "p",
+       "best_contrast": 1.74,
+       "rect": [
+        325,
+        760.203125,
+        369.921875,
+        780.203125
+       ]
+      },
+      {
+       "text": "☀‍☀",
+       "parent": "p",
+       "best_contrast": 1.74,
+       "rect": [
+        325,
+        805,
+        369.921875,
+        825
+       ]
+      }
+     ],
+     "min_node_contrast": 1.61,
+     "third_colour_samples": [
+      {
+       "x": 318,
+       "y": 242,
+       "painted": [
+        230,
+        246,
+        255
+       ],
+       "behind": [
+        255,
+        255,
+        255
+       ]
+      },
+      {
+       "x": 339,
+       "y": 342,
+       "painted": [
+        252,
+        193,
+        26
+       ],
+       "behind": [
+        255,
+        255,
+        255
+       ]
+      },
+      {
+       "x": 347,
+       "y": 468,
+       "painted": [
+        102,
+        125,
+        136
+       ],
+       "behind": [
+        255,
+        255,
+        255
+       ]
+      },
+      {
+       "x": 314,
+       "y": 616,
+       "painted": [
+        150,
+        197,
+        214
+       ],
+       "behind": [
+        255,
+        255,
+        255
+       ]
+      },
+      {
+       "x": 333,
+       "y": 765,
+       "painted": [
+        255,
+        255,
+        255
+       ],
+       "behind": [
+        242,
+        242,
+        242
+       ]
+      },
+      {
+       "x": 363,
+       "y": 821,
+       "painted": [
+        255,
+        167,
+        34
+       ],
+       "behind": [
+        242,
+        242,
+        242
+       ]
+      }
+     ],
+     "nodes_with_no_ink": [],
+     "ink_outside_every_text_box": 16,
+     "nodes_without_lang": [],
+     "langs": [
+      "en"
+     ]
+    },
+    "T2": [],
+    "T3": [],
+    "T4": [],
+    "T5": [],
+    "T6": [],
+    "T7": [],
+    "injection": [],
+    "ids": [
+     "x-main"
+    ],
+    "html_lang": "en",
+    "interactive": [
+     {
+      "i": 10,
+      "tag": "a",
+      "type": null,
+      "id": null,
+      "role": "link",
+      "name": "Skip to main content",
+      "ignored": false
+     },
+     {
+      "i": 13,
+      "tag": "a",
+      "type": null,
+      "id": null,
+      "role": "link",
+      "name": "ZWJ",
+      "ignored": false
+     },
+     {
+      "i": 17,
+      "tag": "a",
+      "type": null,
+      "id": null,
+      "role": "link",
+      "name": "Home",
+      "ignored": false
+     }
+    ],
+    "tab_stops": 3,
+    "left": {
+     "Tab": "left page",
+     "Shift+Tab": "wrapped"
+    }
+   },
+   "dark": {
+    "T1": {
+     "ink_pixels": 15181,
+     "third_colour_pixels": 5758,
+     "ink_on_non_palette_backdrop": 0,
+     "page_size": [
+      1280,
+      1143
+     ],
+     "scroll_width_exceeds_viewport": false,
+     "text_nodes": 21,
+     "failing_nodes": [],
+     "min_node_contrast": 5.28,
+     "third_colour_samples": [
+      {
+       "x": 318,
+       "y": 242,
+       "painted": [
+        112,
+        128,
+        137
+       ],
+       "behind": [
+        18,
+        18,
+        18
+       ]
+      },
+      {
+       "x": 339,
+       "y": 335,
+       "painted": [
+        49,
+        37,
+        18
+       ],
+       "behind": [
+        18,
+        18,
+        18
+       ]
+      },
+      {
+       "x": 351,
+       "y": 390,
+       "painted": [
+        53,
+        92,
+        105
+       ],
+       "behind": [
+        18,
+        18,
+        18
+       ]
+      },
+      {
+       "x": 336,
+       "y": 605,
+       "painted": [
+        153,
+        198,
+        213
+       ],
+       "behind": [
+        18,
+        18,
+        18
+       ]
+      },
+      {
+       "x": 354,
+       "y": 729,
+       "painted": [
+        142,
+        189,
+        224
+       ],
+       "behind": [
+        30,
+        30,
+        30
+       ]
+      },
+      {
+       "x": 363,
+       "y": 817,
+       "painted": [
+        160,
+        125,
+        26
+       ],
+       "behind": [
+        30,
+        30,
+        30
+       ]
+      }
+     ],
+     "nodes_with_no_ink": [],
+     "ink_outside_every_text_box": 13,
+     "nodes_without_lang": [],
+     "langs": [
+      "en"
+     ]
+    },
+    "T2": [],
+    "T3": [],
+    "T4": [],
+    "T5": [],
+    "T6": [],
+    "T7": [],
+    "injection": [],
+    "ids": [
+     "x-main"
+    ],
+    "html_lang": "en",
+    "interactive": [
+     {
+      "i": 10,
+      "tag": "a",
+      "type": null,
+      "id": null,
+      "role": "link",
+      "name": "Skip to main content",
+      "ignored": false
+     },
+     {
+      "i": 13,
+      "tag": "a",
+      "type": null,
+      "id": null,
+      "role": "link",
+      "name": "ZWJ",
+      "ignored": false
+     },
+     {
+      "i": 17,
+      "tag": "a",
+      "type": null,
+      "id": null,
+      "role": "link",
+      "name": "Home",
+      "ignored": false
+     }
+    ],
+    "tab_stops": 3,
+    "left": {
+     "Tab": "left page",
+     "Shift+Tab": "wrapped"
+    }
+   }
   }
  },
  "verdicts": {
@@ -355,6 +750,26 @@
      "non_palette_backdrop": 0,
      "min_contrast": 11.2
     }
+   ],
+   [
+    "/single/",
+    "light",
+    {
+     "failing_nodes": 8,
+     "third_colour_pixels": 5478,
+     "non_palette_backdrop": 0,
+     "min_contrast": 1.61
+    }
+   ],
+   [
+    "/single/",
+    "dark",
+    {
+     "failing_nodes": 0,
+     "third_colour_pixels": 5758,
+     "non_palette_backdrop": 0,
+     "min_contrast": 5.28
+    }
    ]
   ],
   "T2": [],
@@ -367,7 +782,7 @@
  },
  "harness": {
   "exit": 1,
-  "summary": "{\n \"pages\": 1,\n \"mismatches\": {\n  \"light\": {\n   \"M1\": 0,\n   \"M2\": 0,\n   \"M3\": 0,\n   \"M4\": 0,\n   \"M5\": 6,\n   \"M6\": 0,\n   \"M7\": 0\n  },\n  \"dark\": {\n   \"M1\": 0,\n   \"M2\": 0,\n   \"M3\": 0,\n   \"M4\": 0,\n   \"M5\": 6,\n   \"M6\": 0,\n   \"M7\": 0\n  }\n },\n \"total_mismatches\": 12,\n \"pages_with_a_mismatch\": 1,\n \"pass\": false\n}",
+  "summary": "{\n \"pages\": 2,\n \"mismatches\": {\n  \"light\": {\n   \"M1\": 0,\n   \"M2\": 0,\n   \"M3\": 0,\n   \"M4\": 0,\n   \"M5\": 23,\n   \"M6\": 0,\n   \"M7\": 0\n  },\n  \"dark\": {\n   \"M1\": 0,\n   \"M2\": 0,\n   \"M3\": 0,\n   \"M4\": 0,\n   \"M5\": 23,\n   \"M6\": 0,\n   \"M7\": 0\n  }\n },\n \"total_mismatches\": 46,\n \"pages_with_a_mismatch\": 2,\n \"pass\": false\n}",
   "details": [
    [
     "/",
@@ -718,6 +1133,306 @@
         85,
         63,
         29
+       ]
+      }
+     ]
+    }
+   ],
+   [
+    "/single/",
+    "light",
+    "M5",
+    {
+     "kind": "pixel off the blend line",
+     "index": 4,
+     "text": "❄‍❄",
+     "text_colour": [
+      26,
+      26,
+      26
+     ],
+     "background": [
+      255,
+      255,
+      255
+     ],
+     "off_colours": 346,
+     "pixels": [
+      {
+       "x": 318,
+       "y": 243,
+       "rgb": [
+        190,
+        228,
+        250
+       ]
+      },
+      {
+       "x": 319,
+       "y": 243,
+       "rgb": [
+        155,
+        202,
+        237
+       ]
+      },
+      {
+       "x": 320,
+       "y": 243,
+       "rgb": [
+        204,
+        228,
+        245
+       ]
+      }
+     ]
+    }
+   ],
+   [
+    "/single/",
+    "light",
+    "M5",
+    {
+     "kind": "pixel off the blend line",
+     "index": 5,
+     "text": "✉‍✉",
+     "text_colour": [
+      26,
+      26,
+      26
+     ],
+     "background": [
+      255,
+      255,
+      255
+     ],
+     "off_colours": 104,
+     "pixels": [
+      {
+       "x": 309,
+       "y": 290,
+       "rgb": [
+        209,
+        234,
+        250
+       ]
+      },
+      {
+       "x": 310,
+       "y": 290,
+       "rgb": [
+        142,
+        205,
+        243
+       ]
+      },
+      {
+       "x": 311,
+       "y": 290,
+       "rgb": [
+        143,
+        205,
+        243
+       ]
+      }
+     ]
+    }
+   ],
+   [
+    "/single/",
+    "light",
+    "M5",
+    {
+     "kind": "pixel off the blend line",
+     "index": 6,
+     "text": "☀‍☀",
+     "text_colour": [
+      26,
+      26,
+      26
+     ],
+     "background": [
+      255,
+      255,
+      255
+     ],
+     "off_colours": 245,
+     "pixels": [
+      {
+       "x": 313,
+       "y": 333,
+       "rgb": [
+        255,
+        197,
+        109
+       ]
+      },
+      {
+       "x": 314,
+       "y": 333,
+       "rgb": [
+        255,
+        222,
+        172
+       ]
+      },
+      {
+       "x": 319,
+       "y": 333,
+       "rgb": [
+        255,
+        233,
+        199
+       ]
+      }
+     ]
+    }
+   ],
+   [
+    "/single/",
+    "dark",
+    "M5",
+    {
+     "kind": "pixel off the blend line",
+     "index": 4,
+     "text": "❄‍❄",
+     "text_colour": [
+      242,
+      242,
+      242
+     ],
+     "background": [
+      18,
+      18,
+      18
+     ],
+     "off_colours": 392,
+     "pixels": [
+      {
+       "x": 318,
+       "y": 243,
+       "rgb": [
+        179,
+        217,
+        239
+       ]
+      },
+      {
+       "x": 319,
+       "y": 243,
+       "rgb": [
+        155,
+        202,
+        237
+       ]
+      },
+      {
+       "x": 320,
+       "y": 243,
+       "rgb": [
+        80,
+        104,
+        121
+       ]
+      }
+     ]
+    }
+   ],
+   [
+    "/single/",
+    "dark",
+    "M5",
+    {
+     "kind": "pixel off the blend line",
+     "index": 5,
+     "text": "✉‍✉",
+     "text_colour": [
+      242,
+      242,
+      242
+     ],
+     "background": [
+      18,
+      18,
+      18
+     ],
+     "off_colours": 115,
+     "pixels": [
+      {
+       "x": 309,
+       "y": 290,
+       "rgb": [
+        47,
+        72,
+        88
+       ]
+      },
+      {
+       "x": 310,
+       "y": 290,
+       "rgb": [
+        99,
+        162,
+        200
+       ]
+      },
+      {
+       "x": 311,
+       "y": 290,
+       "rgb": [
+        101,
+        163,
+        201
+       ]
+      }
+     ]
+    }
+   ],
+   [
+    "/single/",
+    "dark",
+    "M5",
+    {
+     "kind": "pixel off the blend line",
+     "index": 6,
+     "text": "☀‍☀",
+     "text_colour": [
+      242,
+      242,
+      242
+     ],
+     "background": [
+      18,
+      18,
+      18
+     ],
+     "off_colours": 260,
+     "pixels": [
+      {
+       "x": 313,
+       "y": 333,
+       "rgb": [
+        174,
+        116,
+        28
+       ]
+      },
+      {
+       "x": 314,
+       "y": 333,
+       "rgb": [
+        106,
+        73,
+        23
+       ]
+      },
+      {
+       "x": 319,
+       "y": 333,
+       "rgb": [
+        76,
+        54,
+        20
        ]
       }
      ]

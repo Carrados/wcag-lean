@@ -140,3 +140,31 @@ write('zalgo-overlap', base('Marks', [
         {"p": ["Medicine: take one tablet twice a day, never more than two in a day, with food."]},
         {"h": 2, "content": ["If you feel unwell, call 111"], "anchor": "victim-below"}]},
 ]))
+
+# --- 11. the focus outline (3px, offset 2px, text colour) painted over neighbouring text
+long_link = "a long link in a heading that has to wrap onto a second and a third line because it is long"
+write('focus-outline', base('Focus', [
+    {"path": "/", "title": "Focus outline", "blocks": [
+        {"p": ["Go to", {"link": ["page-one"], "href": "/one/"}, {"link": ["Jpage-two"], "href": "/two/"}, "Home and other words"]},
+        {"h": 2, "content": ["Before the link ", {"link": [long_link], "href": "/three/"}, " and after the link"]},
+        {"card": [{"p": [{"link": ["In a card: " + long_link + " " + long_link], "href": "/four/"}]}]}]},
+], footer=[{"p": ["Muted footer text", {"link": ["footer-link"], "href": "/five/"}, "more muted text"]}]))
+
+# --- 12. visited links, measured in pixels
+write('visited', base('Visited', [
+    {"path": "/", "title": "Visited", "blocks": [
+        {"p": [{"link": ["Other page HHHH"], "href": "/other/"}]},
+        {"card": [{"p": [{"link": ["Other page in a card HHHH"], "href": "/other/"}, " and ", {"code": "code"}, " ", {"link": [{"code": "HHHH code link"}], "href": "/other/"}]}]},
+        {"table": {"head": [[{"link": ["Other page in a table head HHHH"], "href": "/other/"}]], "rows": [[[{"link": ["Cell HHHH"], "href": "/other/"}]]]}}]},
+    {"path": "/other/", "title": "Other", "blocks": [{"p": [{"link": ["Back home"], "href": "/"}]}]},
+], footer=[{"p": [{"link": ["Footer other HHHH"], "href": "/other/"}]}]))
+
+# --- 13. a language tag with the script subtag Zsye (emoji): Chrome paints text symbols with the colour font
+sym = '❄✉☀☑〰✔✖✂☠⌨♠♥©®™'
+write('lang-zsye', base('Zsye ☀ ❤ ✔', [
+    {"path": "/", "title": "Notices ⚠ ☎ ✉", "blocks":
+        [{"p": ["Whole site declared und-Zsye. Digits 0123456789 # * and symbols " + ' '.join(sym)]}]
+        + [{"p": [c]} for c in sym] + [{"card": [{"p": [c]} for c in '❄✉☀〰✔✖']}]},
+    {"path": "/run/", "title": "Only one run", "lang": "en", "blocks": [
+        {"p": ["Plain: ❄ ✉ ☀ 〰 ✔ ✖. Marked run: ", {"t": "❄ ✉ ☀ 〰 ✔ ✖", "lang": "und-Zsye"}, "."]}]},
+], lang='und-Zsye', nav=[{"text": "Home ☀", "href": "/"}, {"text": "Run ✔", "href": "/run/"}], footer=[{"p": ["Footer © ☎ ✉"]}]))

@@ -1,0 +1,77 @@
+{
+ "name": "Focus",
+ "lang": "en",
+ "nav": [
+  {
+   "text": "Home",
+   "href": "/"
+  }
+ ],
+ "footer": [
+  {
+   "p": [
+    "Muted footer text",
+    {
+     "link": [
+      "footer-link"
+     ],
+     "href": "/five/"
+    },
+    "more muted text"
+   ]
+  }
+ ],
+ "pages": [
+  {
+   "path": "/",
+   "title": "Focus outline",
+   "blocks": [
+    {
+     "p": [
+      "Go to",
+      {
+       "link": [
+        "page-one"
+       ],
+       "href": "/one/"
+      },
+      {
+       "link": [
+        "Jpage-two"
+       ],
+       "href": "/two/"
+      },
+      "Home and other words"
+     ]
+    },
+    {
+     "h": 2,
+     "content": [
+      "Before the link ",
+      {
+       "link": [
+        "a long link in a heading that has to wrap onto a second and a third line because it is long"
+       ],
+       "href": "/three/"
+      },
+      " and after the link"
+     ]
+    },
+    {
+     "card": [
+      {
+       "p": [
+        {
+         "link": [
+          "In a card: a long link in a heading that has to wrap onto a second and a third line because it is long a long link in a heading that has to wrap onto a second and a third line because it is long"
+         ],
+         "href": "/four/"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
