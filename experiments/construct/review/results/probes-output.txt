@@ -1,0 +1,53 @@
+name-00 ['a\xadb'] {"check": "accept", "harness_total": 0, "details": []}
+name-01 ['a\u200bb'] {"check": "accept", "harness_total": 0, "details": []}
+name-02 ['a\u3000b'] {"check": "accept", "harness_total": 0, "details": []}
+name-03 ['a\u2028b'] {"check": "accept", "harness_total": 0, "details": []}
+name-04 ['a\u2029b'] {"check": "accept", "harness_total": 0, "details": []}
+name-05 ['a\x85b'] {"check": "reject", "why": "G1 at site.pages[0].blocks[0].p[0].link[0]: text contains control or non-characters: U+008"}
+name-06 ['a\ufeffb'] {"check": "accept", "harness_total": 0, "details": []}
+name-07 ['a\u180eb'] {"check": "accept", "harness_total": 0, "details": []}
+name-08 ['\u202eabc'] {"check": "accept", "harness_total": 0, "details": []}
+name-09 ['a\xa0b'] {"check": "accept", "harness_total": 0, "details": []}
+name-10 ['a\u2003b'] {"check": "accept", "harness_total": 0, "details": []}
+name-11 ['a\u2009b'] {"check": "accept", "harness_total": 0, "details": []}
+name-12 ['x\u0301'] {"check": "accept", "harness_total": 0, "details": []}
+name-13 ['a', {'br': True}, {'br': True}, 'b'] {"check": "reject", "why": "G11 at site.pages[0].blocks[0].p[0]: link text has white space at an end, a run of spaces,"}
+name-14 ['a', {'code': 'b'}, 'c'] {"check": "accept", "harness_total": 0, "details": []}
+name-15 ['a ', {'em': [' b ']}, ' c'] {"check": "reject", "why": "G11 at site.pages[0].blocks[0].p[0]: link text has white space at an end, a run of spaces,"}
+name-16 [{'em': [{'strong': ['a']}]}, {'code': ' '}, 'b'] {"check": "accept", "harness_total": 0, "details": []}
+name-17 [{'t': 'a', 'lang': 'fr'}, {'t': 'b', 'lang': 'de'}] {"check": "accept", "harness_total": 0, "details": []}
+name-18 ['\xa0a'] {"check": "accept", "harness_total": 0, "details": []}
+name-19 ['a\xa0'] {"check": "accept", "harness_total": 0, "details": []}
+name-20 ['\u200ba'] {"check": "accept", "harness_total": 0, "details": []}
+name-21 ['a\u200d'] {"check": "accept", "harness_total": 0, "details": []}
+name-22 ['\u2060a\u2060'] {"check": "accept", "harness_total": 0, "details": []}
+name-23 ['a\tb'] {"check": "reject", "why": "G11 at site.pages[0].blocks[0].p[0]: link text has white space at an end, a run of spaces,"}
+name-24 ['a\nb'] {"check": "reject", "why": "G11 at site.pages[0].blocks[0].p[0]: link text has white space at an end, a run of spaces,"}
+name-25 ['a  b'] {"check": "reject", "why": "G11 at site.pages[0].blocks[0].p[0]: link text has white space at an end, a run of spaces,"}
+name-26 [' a'] {"check": "reject", "why": "G11 at site.pages[0].blocks[0].p[0]: link text has white space at an end, a run of spaces,"}
+name-27 ['a\u200e'] {"check": "accept", "harness_total": 0, "details": []}
+name-28 ['\u061ca'] {"check": "accept", "harness_total": 0, "details": []}
+keys  {"check": "accept", "harness_total": 0, "details": []}
+
+TAB ORDER on /:
+   1 A  Skip to main content (outside main)
+   2 A  Empty (outside main)
+   3 A  first link in main (in main)
+   4 INPUT[radio] x-f1-1  (in main)
+   5 INPUT[checkbox] x-f2  (in main)
+   6 INPUT[text] x-f3  (in main)
+   7 BUTTON[submit]  Send one (in main)
+   8 INPUT[radio] x-f4-1  (in main)
+   9 INPUT[checkbox] x-f5  (in main)
+   10 INPUT[text] x-f6  (in main)
+   11 BUTTON[submit]  Send two (in main)
+   12 A  cap link (in main)
+   13 A  cell link (in main)
+   14 BODY
+radios: ['x-f1-1 name=colour form#0', 'x-f1-2 name=colour form#0', 'x-f1-3 name=colour form#0', 'x-f4-1 name=colour form#1', 'x-f4-2 name=colour form#1', 'x-f4-3 name=colour form#1']
+radios reached by Tab: ['x-f1-1', 'x-f4-1'] of 6
+ArrowDown from the first radio: ['INPUT[radio] x-f1-1  (in main)', 'INPUT[radio] x-f1-2  (in main)', 'INPUT[radio] x-f1-3  (in main)', 'INPUT[radio] x-f1-1  (in main)']
+checked after arrows, per form: [[True, False, False], [False, False, False]]
+SKIP LINK: first Tab -> A  Skip to main content (outside main) | Enter -> url /#x-main active BODY | next Tab -> A  first link in main (in main)
+EMPTY PAGE accessibility tree: [('RootWebArea', 'Empty — Probe'), ('paragraph', ''), ('banner', ''), ('main', ''), ('contentinfo', ''), ('link', 'Skip to main content'), ('paragraph', ''), ('navigation', 'Main'), ('heading', 'Empty'), ('paragraph', ''), ('StaticText', 'Skip to main content'), ('link', 'Probe'), ('list', ''), ('StaticText', 'Empty'), ('StaticText', 'Foot'), ('StaticText', 'Probe'), ('listitem', ''), ('listitem', ''), ('link', 'Home'), ('StaticText', 'Home'), ('StaticText', 'Empty')]
+EMPTY PAGE: skip link then Tab -> BODY

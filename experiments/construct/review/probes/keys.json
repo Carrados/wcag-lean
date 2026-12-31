@@ -1,0 +1,149 @@
+{
+ "name": "Probe",
+ "lang": "en",
+ "nav": [
+  {
+   "text": "Home",
+   "href": "/"
+  },
+  {
+   "text": "Empty",
+   "href": "/empty/"
+  }
+ ],
+ "footer": [
+  {
+   "p": [
+    "Foot"
+   ]
+  }
+ ],
+ "pages": [
+  {
+   "path": "/",
+   "title": "Keys",
+   "blocks": [
+    {
+     "p": [
+      {
+       "link": [
+        "first link in main"
+       ],
+       "href": "/empty/"
+      }
+     ]
+    },
+    {
+     "form": {
+      "action": "/",
+      "method": "post",
+      "submit": "Send one",
+      "fields": [
+       {
+        "kind": "radio",
+        "label": "Colour one",
+        "name": "colour",
+        "options": [
+         "Red",
+         "Blue",
+         "Green"
+        ]
+       },
+       {
+        "kind": "checkbox",
+        "label": "Agree one",
+        "name": "agree"
+       },
+       {
+        "kind": "text",
+        "label": "Name one",
+        "name": "name",
+        "required": true
+       }
+      ]
+     }
+    },
+    {
+     "quote": [
+      {
+       "list": [
+        [
+         {
+          "card": [
+           {
+            "form": {
+             "action": "/",
+             "method": "post",
+             "submit": "Send two",
+             "fields": [
+              {
+               "kind": "radio",
+               "label": "Colour two",
+               "name": "colour",
+               "options": [
+                "Red",
+                "Blue",
+                "Green"
+               ]
+              },
+              {
+               "kind": "checkbox",
+               "label": "Agree two",
+               "name": "agree"
+              },
+              {
+               "kind": "text",
+               "label": "Name two",
+               "name": "name",
+               "required": true
+              }
+             ]
+            }
+           }
+          ]
+         }
+        ]
+       ],
+       "ordered": true
+      }
+     ]
+    },
+    {
+     "table": {
+      "caption": [
+       "Cap ",
+       {
+        "link": [
+         "cap link"
+        ],
+        "href": "/empty/"
+       }
+      ],
+      "head": [
+       [
+        "H"
+       ]
+      ],
+      "rows": [
+       [
+        [
+         {
+          "link": [
+           "cell link"
+          ],
+          "href": "/empty/"
+         }
+        ]
+       ]
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "path": "/empty/",
+   "title": "Empty",
+   "blocks": []
+  }
+ ]
+}

@@ -1,0 +1,128 @@
+{
+ "/ light": {
+  "fonts": {
+   "Liberation Sans": 274,
+   "Noto Color Emoji": 102,
+   "Noto Sans CJK JP": 5,
+   "DejaVu Sans": 15,
+   "Inter": 6
+  },
+  "stray_pixels": 12925,
+  "stray_in_undecoded_image_boxes": 0,
+  "page_px": [
+   1280,
+   851
+  ],
+  "undecoded_images": 0,
+  "controls": 4,
+  "names_codepoints": [
+   [
+    "link",
+    "U+0053 U+006B U+0069 U+0070 U+0020 U+0074"
+   ],
+   [
+    "link",
+    "U+2665 U+200D U+2665 U+0020 U+006C U+0069"
+   ],
+   [
+    "textbox",
+    "U+004E U+0061 U+006D U+0065 U+0020 U+2764"
+   ],
+   [
+    "button",
+    "U+0053 U+0065 U+006E U+0064 U+0020 U+2714"
+   ]
+  ]
+ },
+ "/ dark": {
+  "fonts": {
+   "Liberation Sans": 274,
+   "Noto Color Emoji": 102,
+   "Noto Sans CJK JP": 5,
+   "DejaVu Sans": 15,
+   "Inter": 6
+  },
+  "stray_pixels": 15286,
+  "stray_in_undecoded_image_boxes": 0,
+  "page_px": [
+   1280,
+   851
+  ],
+  "undecoded_images": 0,
+  "controls": 4,
+  "names_codepoints": [
+   [
+    "link",
+    "U+0053 U+006B U+0069 U+0070 U+0020 U+0074"
+   ],
+   [
+    "link",
+    "U+2665 U+200D U+2665 U+0020 U+006C U+0069"
+   ],
+   [
+    "textbox",
+    "U+004E U+0061 U+006D U+0065 U+0020 U+2764"
+   ],
+   [
+    "button",
+    "U+0053 U+0065 U+006E U+0064 U+0020 U+2714"
+   ]
+  ]
+ },
+ "/single/ light": {
+  "fonts": {
+   "Liberation Sans": 60,
+   "Noto Color Emoji": 51
+  },
+  "stray_pixels": 3298,
+  "stray_in_undecoded_image_boxes": 0,
+  "page_px": [
+   1280,
+   1143
+  ],
+  "undecoded_images": 0,
+  "controls": 3,
+  "names_codepoints": [
+   [
+    "link",
+    "U+0053 U+006B U+0069 U+0070 U+0020 U+0074"
+   ],
+   [
+    "link",
+    "U+005A U+0057 U+004A"
+   ],
+   [
+    "link",
+    "U+0048 U+006F U+006D U+0065"
+   ]
+  ]
+ },
+ "/single/ dark": {
+  "fonts": {
+   "Liberation Sans": 60,
+   "Noto Color Emoji": 51
+  },
+  "stray_pixels": 3744,
+  "stray_in_undecoded_image_boxes": 0,
+  "page_px": [
+   1280,
+   1143
+  ],
+  "undecoded_images": 0,
+  "controls": 3,
+  "names_codepoints": [
+   [
+    "link",
+    "U+0053 U+006B U+0069 U+0070 U+0020 U+0074"
+   ],
+   [
+    "link",
+    "U+005A U+0057 U+004A"
+   ],
+   [
+    "link",
+    "U+0048 U+006F U+006D U+0065"
+   ]
+  ]
+ }
+}

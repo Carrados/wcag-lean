@@ -1,0 +1,132 @@
+[
+ {
+  "file": "sites/unremarkable.json",
+  "python": "accept",
+  "python_rules": [],
+  "python_output": [
+   "ACCEPTED: 17 page(s)"
+  ],
+  "lean": "accept",
+  "lean_why": [],
+  "same_site": true,
+  "class": "agree: accept",
+  "lean_out": "/tmp/tmpbrkgty5i/unremarkable_json.out"
+ },
+ {
+  "file": "sites/carrados.json",
+  "python": "accept",
+  "python_rules": [],
+  "python_output": [
+   "ACCEPTED: 51 page(s)"
+  ],
+  "lean": "accept",
+  "lean_why": [],
+  "same_site": true,
+  "class": "agree: accept",
+  "lean_out": "/tmp/tmpbrkgty5i/carrados_json.out"
+ },
+ {
+  "file": "attacks/zwj-emoji/site.json",
+  "python": "accept",
+  "python_rules": [],
+  "python_output": [
+   "ACCEPTED: 2 page(s)"
+  ],
+  "lean": "accept",
+  "lean_why": [],
+  "same_site": true,
+  "class": "agree: accept",
+  "lean_out": "/tmp/tmpbrkgty5i/site_json.out"
+ },
+ {
+  "file": "attacks/lang-zsye/site.json",
+  "python": "accept",
+  "python_rules": [],
+  "python_output": [
+   "ACCEPTED: 2 page(s)"
+  ],
+  "lean": "accept",
+  "lean_why": [],
+  "same_site": true,
+  "class": "agree: accept",
+  "lean_out": "/tmp/tmpbrkgty5i/site_json.out"
+ },
+ {
+  "file": "attacks/alt-broken-image/site.json",
+  "python": "accept",
+  "python_rules": [],
+  "python_output": [
+   "ACCEPTED: 1 page(s)"
+  ],
+  "lean": "accept",
+  "lean_why": [],
+  "same_site": true,
+  "class": "agree: accept",
+  "lean_out": "/tmp/tmpbrkgty5i/site_json.out"
+ },
+ {
+  "file": "attacks/zalgo-overlap/site.json",
+  "python": "accept",
+  "python_rules": [],
+  "python_output": [
+   "ACCEPTED: 1 page(s)"
+  ],
+  "lean": "accept",
+  "lean_why": [],
+  "same_site": true,
+  "class": "agree: accept",
+  "lean_out": "/tmp/tmpbrkgty5i/site_json.out"
+ },
+ {
+  "file": "attacks/long-path-crash/site.json",
+  "python": "accept",
+  "python_rules": [],
+  "python_output": [
+   "ACCEPTED: 4 page(s)"
+  ],
+  "lean": "accept",
+  "lean_why": [],
+  "same_site": true,
+  "class": "agree: accept",
+  "lean_out": "/tmp/tmpbrkgty5i/site_json.out"
+ },
+ {
+  "file": "attacks/invisible-name/site.json",
+  "python": "accept",
+  "python_rules": [],
+  "python_output": [
+   "ACCEPTED: 2 page(s)"
+  ],
+  "lean": "accept",
+  "lean_why": [],
+  "same_site": true,
+  "class": "agree: accept",
+  "lean_out": "/tmp/tmpbrkgty5i/site_json.out"
+ },
+ {
+  "file": "attacks/svg-image/site.json",
+  "python": "accept",
+  "python_rules": [],
+  "python_output": [
+   "ACCEPTED: 1 page(s)"
+  ],
+  "lean": "accept",
+  "lean_why": [],
+  "same_site": true,
+  "class": "agree: accept",
+  "lean_out": "/tmp/tmpbrkgty5i/site_json.out"
+ },
+ {
+  "file": "attacks/caption-in-card/site.json",
+  "python": "accept",
+  "python_rules": [],
+  "python_output": [
+   "ACCEPTED: 1 page(s)"
+  ],
+  "lean": "accept",
+  "lean_why": [],
+  "same_site": true,
+  "class": "agree: accept",
+  "lean_out": "/tmp/tmpbrkgty5i/site_json.out"
+ }
+]
