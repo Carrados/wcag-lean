@@ -15,7 +15,7 @@ My own code. It never reads `manifest.json` and shares nothing with `harness.py`
 - **T3.** `id` attributes in `DOM.getDocument`.
 - **T5.** `html lang`, and the nearest `lang` of every text node.
 - **T6.** Real Tab and Shift+Tab presses from a fresh load until focus leaves or wraps; arrow keys inside each radio group.
-- Baseline: the builder's `tests/valid/kitchen.json` passes all of these in my measurement and in the harness, in both schemes, at 1280 and 320 pixels wide. Lowest text contrast on it: 8.56 (light), 9.96 (dark).
+- Baseline: the builder's `tests/valid/kitchen.json` passes all of these in my measurement in both schemes at 1280 and 320 pixels wide, and passes the harness (which runs at 1280 only). Lowest text contrast on it: 8.56 (light), 9.96 (dark).
 
 To re-run anything: `python3 make_attacks.py` rewrites every `site.json` and asset; then `python3 measure.py --site <folder>/site.json --harness --shots <folder>/shots --json <folder>/result.json`. The extra scripts are named in each row.
 
@@ -131,7 +131,7 @@ The most telling ones. All accepted, all pass T1 to T7.
 
 ## Passes T1 to T7 and still bad
 
-Each of these is accepted, compiles, and passes all seven obligations in my measurement and the harness. `passes-but-bad/` holds most of them.
+Each of these is accepted, compiles, and passes all seven obligations in my measurement (I did not run the harness on `passes-but-bad/`; the one T1 flag there is the GIF, as noted above). `passes-but-bad/` holds most of them.
 
 | What | WCAG criterion it breaks |
 |---|---|
