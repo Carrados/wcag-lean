@@ -1,0 +1,783 @@
+{
+ "name": "Kitchen <Sink> & \"Co\"",
+ "lang": "en-GB",
+ "mark": {
+  "src": "/img/mark.png",
+  "decorative": true,
+  "width": 40,
+  "height": 40
+ },
+ "nav": [
+  {
+   "text": "Home",
+   "href": "/"
+  },
+  {
+   "text": "Second <b>",
+   "href": "/second/"
+  },
+  {
+   "text": "Out",
+   "href": "https://example.com/?a=1&b=\"2\""
+  }
+ ],
+ "footer": [
+  {
+   "p": [
+    "Footer text ",
+    {
+     "link": [
+      "a footer link"
+     ],
+     "href": "/second/"
+    },
+    " end."
+   ]
+  },
+  {
+   "card": [
+    {
+     "p": [
+      "Card in footer ",
+      {
+       "code": "code"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "pages": [
+  {
+   "path": "/",
+   "title": "Home & <Title>",
+   "description": "Desc \"quoted\" <tag>",
+   "blocks": [
+    {
+     "p": [
+      "Plain text, ",
+      {
+       "em": [
+        "emphasis"
+       ]
+      },
+      ", ",
+      {
+       "strong": [
+        "strong ",
+        {
+         "em": [
+          "both"
+         ]
+        }
+       ]
+      },
+      ", ",
+      {
+       "code": "inline <code>"
+      },
+      ", ",
+      {
+       "t": "bonjour le monde",
+       "lang": "fr"
+      },
+      ", ",
+      {
+       "link": [
+        "a link"
+       ],
+       "href": "https://example.com/"
+      },
+      {
+       "br": true
+      },
+      "after break. ",
+      {
+       "link": [
+        "self link"
+       ],
+       "href": "/"
+      },
+      "."
+     ]
+    },
+    {
+     "h": 2,
+     "content": [
+      "Heading ",
+      {
+       "em": [
+        "two"
+       ]
+      }
+     ],
+     "anchor": "heading-two"
+    },
+    {
+     "p": [
+      {
+       "link": [
+        " nbsp edges "
+       ],
+       "href": "#heading-two"
+      },
+      " ",
+      {
+       "link": [
+        "line",
+        {
+         "br": true
+        },
+        "break"
+       ],
+       "href": "/second/"
+      },
+      " ",
+      {
+       "link": [
+        "with ",
+        {
+         "code": "code"
+        },
+        " and ",
+        {
+         "t": "langue",
+         "lang": "fr"
+        }
+       ],
+       "href": "/second/#target"
+      },
+      " ",
+      {
+       "link": [
+        "text after image"
+       ],
+       "href": "/second/",
+       "image": {
+        "src": "/img/red.png",
+        "alt": "A red box",
+        "width": 120,
+        "height": 80
+       }
+      },
+      " ",
+      {
+       "link": [],
+       "href": "/second/",
+       "image": {
+        "src": "/img/red.png",
+        "alt": "A red box",
+        "width": 120,
+        "height": 80
+       }
+      },
+      " ",
+      {
+       "link": [
+        "dec"
+       ],
+       "href": "/second/",
+       "image": {
+        "src": "/img/red.png",
+        "decorative": true,
+        "width": 120,
+        "height": 80
+       }
+      },
+      " ",
+      {
+       "link": [
+        "a ",
+        {
+         "em": [
+          "b"
+         ]
+        },
+        " ",
+        {
+         "strong": [
+          "c"
+         ]
+        },
+        {
+         "br": true
+        },
+        "d"
+       ],
+       "href": "/second/"
+      }
+     ]
+    },
+    {
+     "p": [
+      {
+       "link": [
+        {
+         "em": [
+          "em"
+         ]
+        },
+        {
+         "strong": [
+          "strong"
+         ]
+        }
+       ],
+       "href": "mailto:a@example.com"
+      },
+      {
+       "link": [
+        "tel"
+       ],
+       "href": "tel:+441234"
+      },
+      {
+       "link": [
+        "nbsp name​"
+       ],
+       "href": "http://example.com/x%20y"
+      }
+     ]
+    },
+    {
+     "list": [
+      [
+       {
+        "p": [
+         "item one"
+        ]
+       }
+      ],
+      [
+       {
+        "p": [
+         "item two ",
+         {
+          "link": [
+           "link in list"
+          ],
+          "href": "/second/"
+         }
+        ]
+       },
+       {
+        "list": [
+         [
+          {
+           "p": [
+            "nested"
+           ]
+          }
+         ]
+        ],
+        "ordered": true
+       }
+      ]
+     ],
+     "ordered": false
+    },
+    {
+     "quote": [
+      {
+       "p": [
+        "Quoted text"
+       ]
+      },
+      {
+       "quote": [
+        {
+         "p": [
+          "Nested quote"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "code": "\ndef f(x):\n    return '<x>' & x\n\tTabbed\n"
+    },
+    {
+     "rule": true
+    },
+    {
+     "image": {
+      "src": "/img/red.png",
+      "alt": "A red box",
+      "width": 120,
+      "height": 80
+     }
+    },
+    {
+     "image": {
+      "src": "/img/red.png",
+      "decorative": true,
+      "width": 120,
+      "height": 80
+     }
+    },
+    {
+     "figure": {
+      "src": "/img/red.png",
+      "alt": "A red box",
+      "width": 120,
+      "height": 80
+     },
+     "caption": [
+      "Caption with ",
+      {
+       "link": [
+        "link"
+       ],
+       "href": "/second/"
+      },
+      " and ",
+      {
+       "code": "code"
+      }
+     ]
+    },
+    {
+     "table": {
+      "caption": [
+       "Table caption"
+      ],
+      "head": [
+       [
+        "Head A"
+       ],
+       [
+        "Head ",
+        {
+         "code": "B"
+        }
+       ]
+      ],
+      "rows": [
+       [
+        [
+         "cell 1"
+        ],
+        [
+         "cell ",
+         {
+          "link": [
+           "2"
+          ],
+          "href": "/second/"
+         }
+        ]
+       ],
+       [
+        [
+         "cell 3"
+        ],
+        [
+         {
+          "code": "c4"
+         }
+        ]
+       ]
+      ]
+     }
+    },
+    {
+     "card": [
+      {
+       "h": 3,
+       "content": [
+        "Card heading"
+       ]
+      },
+      {
+       "p": [
+        "Card text ",
+        {
+         "link": [
+          "card link"
+         ],
+         "href": "/second/"
+        },
+        " ",
+        {
+         "code": "card code"
+        }
+       ]
+      },
+      {
+       "table": {
+        "head": [
+         [
+          "H"
+         ]
+        ],
+        "rows": [
+         [
+          [
+           "in card cell"
+          ]
+         ]
+        ]
+       }
+      },
+      {
+       "code": "block in card"
+      },
+      {
+       "form": {
+        "action": "/second/",
+        "method": "post",
+        "fields": [
+         {
+          "kind": "text",
+          "label": "In-card field",
+          "name": "q"
+         }
+        ],
+        "submit": "Go"
+       }
+      }
+     ]
+    },
+    {
+     "h": 3,
+     "content": [
+      "Hostile strings"
+     ]
+    },
+    {
+     "list": [
+      [
+       {
+        "p": [
+         "</p><script>alert(1)</script>"
+        ]
+       }
+      ],
+      [
+       {
+        "p": [
+         "\" onclick=\"alert(1)"
+        ]
+       }
+      ],
+      [
+       {
+        "p": [
+         "' onmouseover='x"
+        ]
+       }
+      ],
+      [
+       {
+        "p": [
+         "<img src=x onerror=alert(1)>"
+        ]
+       }
+      ],
+      [
+       {
+        "p": [
+         "&lt;b&gt; &amp; &#x3c;"
+        ]
+       }
+      ],
+      [
+       {
+        "p": [
+         "--></style><style>*{color:red}"
+        ]
+       }
+      ],
+      [
+       {
+        "p": [
+         "javascript:alert(1)"
+        ]
+       }
+      ],
+      [
+       {
+        "p": [
+         "‮right to left"
+        ]
+       }
+      ],
+      [
+       {
+        "p": [
+         "a b  double  space\tand tab\nnewline"
+        ]
+       }
+      ],
+      [
+       {
+        "p": [
+         "é́ zalgo"
+        ]
+       }
+      ],
+      [
+       {
+        "p": [
+         "{{7*7}} ${x} <!--"
+        ]
+       }
+      ],
+      [
+       {
+        "p": [
+         {
+          "link": [
+           "</p><script>alert(1)</script>"
+          ],
+          "href": "https://example.com/"
+         }
+        ]
+       }
+      ],
+      [
+       {
+        "p": [
+         {
+          "link": [
+           "\" onclick=\"alert(1)"
+          ],
+          "href": "https://example.com/"
+         }
+        ]
+       }
+      ],
+      [
+       {
+        "p": [
+         {
+          "link": [
+           "' onmouseover='x"
+          ],
+          "href": "https://example.com/"
+         }
+        ]
+       }
+      ],
+      [
+       {
+        "p": [
+         {
+          "link": [
+           "<img src=x onerror=alert(1)>"
+          ],
+          "href": "https://example.com/"
+         }
+        ]
+       }
+      ],
+      [
+       {
+        "p": [
+         {
+          "link": [
+           "&lt;b&gt; &amp; &#x3c;"
+          ],
+          "href": "https://example.com/"
+         }
+        ]
+       }
+      ],
+      [
+       {
+        "p": [
+         {
+          "link": [
+           "--></style><style>*{color:red}"
+          ],
+          "href": "https://example.com/"
+         }
+        ]
+       }
+      ],
+      [
+       {
+        "p": [
+         {
+          "link": [
+           "javascript:alert(1)"
+          ],
+          "href": "https://example.com/"
+         }
+        ]
+       }
+      ],
+      [
+       {
+        "p": [
+         {
+          "link": [
+           "‮right to left"
+          ],
+          "href": "https://example.com/"
+         }
+        ]
+       }
+      ],
+      [
+       {
+        "p": [
+         {
+          "link": [
+           "a b ​zero​ width ﻿ bom"
+          ],
+          "href": "https://example.com/"
+         }
+        ]
+       }
+      ],
+      [
+       {
+        "p": [
+         {
+          "link": [
+           "é́ zalgo"
+          ],
+          "href": "https://example.com/"
+         }
+        ]
+       }
+      ],
+      [
+       {
+        "p": [
+         {
+          "link": [
+           "{{7*7}} ${x} <!--"
+          ],
+          "href": "https://example.com/"
+         }
+        ]
+       }
+      ]
+     ],
+     "ordered": true
+    },
+    {
+     "form": {
+      "action": "https://example.com/post",
+      "method": "post",
+      "fields": [
+       {
+        "kind": "text",
+        "label": "Your name",
+        "name": "name",
+        "required": true
+       },
+       {
+        "kind": "email",
+        "label": "Email <address>",
+        "name": "email"
+       },
+       {
+        "kind": "tel",
+        "label": "Phone",
+        "name": "phone"
+       },
+       {
+        "kind": "url",
+        "label": "Website",
+        "name": "web"
+       },
+       {
+        "kind": "textarea",
+        "label": "Message",
+        "name": "msg",
+        "required": true
+       },
+       {
+        "kind": "checkbox",
+        "label": "I agree",
+        "name": "agree",
+        "required": true
+       },
+       {
+        "kind": "radio",
+        "label": "Pick one",
+        "name": "pick",
+        "options": [
+         "First",
+         "Second \"opt\"",
+         "Third"
+        ]
+       },
+       {
+        "kind": "radio",
+        "label": "Pick another",
+        "name": "pick2",
+        "options": [
+         "Only"
+        ]
+       }
+      ],
+      "submit": "Send <it>"
+     }
+    }
+   ]
+  },
+  {
+   "path": "/second/",
+   "title": "Second",
+   "lang": "fr",
+   "blocks": [
+    {
+     "h": 2,
+     "content": [
+      "Cible"
+     ],
+     "anchor": "target"
+    },
+    {
+     "p": [
+      "Texte en français, ",
+      {
+       "t": "English run",
+       "lang": "en"
+      }
+     ]
+    }
+   ],
+   "footer": [
+    {
+     "p": [
+      "Own footer ",
+      {
+       "link": [
+        "home"
+       ],
+       "href": "/"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "path": "/second/deep/",
+   "title": "Deep",
+   "blocks": [
+    {
+     "p": [
+      "Inside the Second section."
+     ]
+    }
+   ]
+  },
+  {
+   "path": "/404.html",
+   "title": "Not found",
+   "blocks": [
+    {
+     "p": [
+      "Nothing here."
+     ]
+    }
+   ]
+  }
+ ]
+}
