@@ -1,0 +1,728 @@
+{
+ "build": {
+  "check_exit": 0,
+  "check": "ACCEPTED: 1 page(s)",
+  "compile_exit": 0,
+  "compile": "compiled 1 page(s) to /tmp/atk/zwj"
+ },
+ "measure": {
+  "chrome": "158.0.8127.107",
+  "/": {
+   "light": {
+    "T1": {
+     "ink_pixels": 35666,
+     "third_colour_pixels": 17520,
+     "ink_on_non_palette_backdrop": 0,
+     "page_size": [
+      1280,
+      851
+     ],
+     "scroll_width_exceeds_viewport": false,
+     "text_nodes": 12,
+     "failing_nodes": [],
+     "min_node_contrast": 9.59,
+     "third_colour_samples": [
+      {
+       "x": 577,
+       "y": 188,
+       "painted": [
+        253,
+        242,
+        217
+       ],
+       "behind": [
+        255,
+        255,
+        255
+       ]
+      },
+      {
+       "x": 609,
+       "y": 323,
+       "painted": [
+        140,
+        175,
+        191
+       ],
+       "behind": [
+        255,
+        255,
+        255
+       ]
+      },
+      {
+       "x": 599,
+       "y": 347,
+       "painted": [
+        124,
+        179,
+        66
+       ],
+       "behind": [
+        255,
+        255,
+        255
+       ]
+      },
+      {
+       "x": 633,
+       "y": 362,
+       "painted": [
+        249,
+        187,
+        27
+       ],
+       "behind": [
+        255,
+        255,
+        255
+       ]
+      },
+      {
+       "x": 365,
+       "y": 384,
+       "painted": [
+        244,
+        67,
+        54
+       ],
+       "behind": [
+        255,
+        255,
+        255
+       ]
+      },
+      {
+       "x": 412,
+       "y": 495,
+       "painted": [
+        252,
+        211,
+        70
+       ],
+       "behind": [
+        242,
+        242,
+        242
+       ]
+      }
+     ],
+     "nodes_with_no_ink": [],
+     "ink_outside_every_text_box": 86,
+     "nodes_without_lang": [],
+     "langs": [
+      "en"
+     ]
+    },
+    "T2": [],
+    "T3": [],
+    "T4": [],
+    "T5": [],
+    "T6": [],
+    "T7": [],
+    "injection": [],
+    "ids": [
+     "x-f1",
+     "x-main"
+    ],
+    "html_lang": "en",
+    "interactive": [
+     {
+      "i": 10,
+      "tag": "a",
+      "type": null,
+      "id": null,
+      "role": "link",
+      "name": "Skip to main content",
+      "ignored": false
+     },
+     {
+      "i": 22,
+      "tag": "a",
+      "type": null,
+      "id": null,
+      "role": "link",
+      "name": "♥‍♥ link 1‍2",
+      "ignored": false
+     },
+     {
+      "i": 28,
+      "tag": "input",
+      "type": "text",
+      "id": "x-f1",
+      "role": "textbox",
+      "name": "Name ❤‍❤",
+      "ignored": false
+     },
+     {
+      "i": 30,
+      "tag": "button",
+      "type": "submit",
+      "id": null,
+      "role": "button",
+      "name": "Send ✔‍✔",
+      "ignored": false
+     }
+    ],
+    "tab_stops": 4,
+    "left": {
+     "Tab": "left page",
+     "Shift+Tab": "wrapped"
+    }
+   },
+   "dark": {
+    "T1": {
+     "ink_pixels": 35877,
+     "third_colour_pixels": 18396,
+     "ink_on_non_palette_backdrop": 0,
+     "page_size": [
+      1280,
+      851
+     ],
+     "scroll_width_exceeds_viewport": false,
+     "text_nodes": 12,
+     "failing_nodes": [],
+     "min_node_contrast": 11.2,
+     "third_colour_samples": [
+      {
+       "x": 577,
+       "y": 188,
+       "painted": [
+        51,
+        40,
+        15
+       ],
+       "behind": [
+        18,
+        18,
+        18
+       ]
+      },
+      {
+       "x": 784,
+       "y": 323,
+       "painted": [
+        242,
+        144,
+        1
+       ],
+       "behind": [
+        18,
+        18,
+        18
+       ]
+      },
+      {
+       "x": 572,
+       "y": 347,
+       "painted": [
+        52,
+        112,
+        13
+       ],
+       "behind": [
+        18,
+        18,
+        18
+       ]
+      },
+      {
+       "x": 599,
+       "y": 361,
+       "painted": [
+        139,
+        188,
+        89
+       ],
+       "behind": [
+        18,
+        18,
+        18
+       ]
+      },
+      {
+       "x": 421,
+       "y": 383,
+       "painted": [
+        250,
+        250,
+        250
+       ],
+       "behind": [
+        18,
+        18,
+        18
+       ]
+      },
+      {
+       "x": 498,
+       "y": 493,
+       "painted": [
+        104,
+        33,
+        33
+       ],
+       "behind": [
+        30,
+        30,
+        30
+       ]
+      }
+     ],
+     "nodes_with_no_ink": [],
+     "ink_outside_every_text_box": 84,
+     "nodes_without_lang": [],
+     "langs": [
+      "en"
+     ]
+    },
+    "T2": [],
+    "T3": [],
+    "T4": [],
+    "T5": [],
+    "T6": [],
+    "T7": [],
+    "injection": [],
+    "ids": [
+     "x-f1",
+     "x-main"
+    ],
+    "html_lang": "en",
+    "interactive": [
+     {
+      "i": 10,
+      "tag": "a",
+      "type": null,
+      "id": null,
+      "role": "link",
+      "name": "Skip to main content",
+      "ignored": false
+     },
+     {
+      "i": 22,
+      "tag": "a",
+      "type": null,
+      "id": null,
+      "role": "link",
+      "name": "♥‍♥ link 1‍2",
+      "ignored": false
+     },
+     {
+      "i": 28,
+      "tag": "input",
+      "type": "text",
+      "id": "x-f1",
+      "role": "textbox",
+      "name": "Name ❤‍❤",
+      "ignored": false
+     },
+     {
+      "i": 30,
+      "tag": "button",
+      "type": "submit",
+      "id": null,
+      "role": "button",
+      "name": "Send ✔‍✔",
+      "ignored": false
+     }
+    ],
+    "tab_stops": 4,
+    "left": {
+     "Tab": "left page",
+     "Shift+Tab": "wrapped"
+    }
+   }
+  }
+ },
+ "verdicts": {
+  "T1": [
+   [
+    "/",
+    "light",
+    {
+     "failing_nodes": 0,
+     "third_colour_pixels": 17520,
+     "non_palette_backdrop": 0,
+     "min_contrast": 9.59
+    }
+   ],
+   [
+    "/",
+    "dark",
+    {
+     "failing_nodes": 0,
+     "third_colour_pixels": 18396,
+     "non_palette_backdrop": 0,
+     "min_contrast": 11.2
+    }
+   ]
+  ],
+  "T2": [],
+  "T3": [],
+  "T4": [],
+  "T5": [],
+  "T6": [],
+  "T7": [],
+  "injection": []
+ },
+ "harness": {
+  "exit": 1,
+  "summary": "{\n \"pages\": 1,\n \"mismatches\": {\n  \"light\": {\n   \"M1\": 0,\n   \"M2\": 0,\n   \"M3\": 0,\n   \"M4\": 0,\n   \"M5\": 6,\n   \"M6\": 0,\n   \"M7\": 0\n  },\n  \"dark\": {\n   \"M1\": 0,\n   \"M2\": 0,\n   \"M3\": 0,\n   \"M4\": 0,\n   \"M5\": 6,\n   \"M6\": 0,\n   \"M7\": 0\n  }\n },\n \"total_mismatches\": 12,\n \"pages_with_a_mismatch\": 1,\n \"pass\": false\n}",
+  "details": [
+   [
+    "/",
+    "light",
+    "M5",
+    {
+     "kind": "pixel off the blend line",
+     "index": 3,
+     "text": "Joined symbols ⚠‍⚠",
+     "text_colour": [
+      26,
+      26,
+      26
+     ],
+     "background": [
+      255,
+      255,
+      255
+     ],
+     "off_colours": 204,
+     "pixels": [
+      {
+       "x": 576,
+       "y": 189,
+       "rgb": [
+        253,
+        243,
+        220
+       ]
+      },
+      {
+       "x": 577,
+       "y": 189,
+       "rgb": [
+        243,
+        172,
+        16
+       ]
+      },
+      {
+       "x": 578,
+       "y": 189,
+       "rgb": [
+        242,
+        166,
+        0
+       ]
+      }
+     ]
+    }
+   ],
+   [
+    "/",
+    "light",
+    "M5",
+    {
+     "kind": "pixel off the blend line",
+     "index": 5,
+     "text": "Joined pairs: ©‍© ®‍® ‼‍‼ ⁉‍⁉ ™‍™ ℹ‍ℹ ↔‍↔ ⌨‍⌨ ⏏‍⏏ ▶‍▶ ☀‍☀ ☎‍",
+     "text_colour": [
+      26,
+      26,
+      26
+     ],
+     "background": [
+      255,
+      255,
+      255
+     ],
+     "off_colours": 4407,
+     "pixels": [
+      {
+       "x": 503,
+       "y": 317,
+       "rgb": [
+        254,
+        232,
+        230
+       ]
+      },
+      {
+       "x": 504,
+       "y": 317,
+       "rgb": [
+        245,
+        98,
+        87
+       ]
+      },
+      {
+       "x": 505,
+       "y": 317,
+       "rgb": [
+        245,
+        93,
+        81
+       ]
+      },
+      {
+       "x": 309,
+       "y": 345,
+       "rgb": [
+        207,
+        221,
+        228
+       ]
+      },
+      {
+       "x": 310,
+       "y": 345,
+       "rgb": [
+        142,
+        177,
+        192
+       ]
+      },
+      {
+       "x": 311,
+       "y": 345,
+       "rgb": [
+        140,
+        175,
+        191
+       ]
+      }
+     ]
+    }
+   ],
+   [
+    "/",
+    "light",
+    "M5",
+    {
+     "kind": "pixel off the blend line",
+     "index": 8,
+     "text": "In a card: ☀‍☀ ☎‍☎ ⚠‍⚠ ❤‍❤",
+     "text_colour": [
+      26,
+      26,
+      26
+     ],
+     "background": [
+      242,
+      242,
+      242
+     ],
+     "off_colours": 966,
+     "pixels": [
+      {
+       "x": 410,
+       "y": 489,
+       "rgb": [
+        251,
+        193,
+        105
+       ]
+      },
+      {
+       "x": 411,
+       "y": 489,
+       "rgb": [
+        247,
+        214,
+        164
+       ]
+      },
+      {
+       "x": 416,
+       "y": 489,
+       "rgb": [
+        245,
+        223,
+        189
+       ]
+      }
+     ]
+    }
+   ],
+   [
+    "/",
+    "dark",
+    "M5",
+    {
+     "kind": "pixel off the blend line",
+     "index": 3,
+     "text": "Joined symbols ⚠‍⚠",
+     "text_colour": [
+      242,
+      242,
+      242
+     ],
+     "background": [
+      18,
+      18,
+      18
+     ],
+     "off_colours": 205,
+     "pixels": [
+      {
+       "x": 576,
+       "y": 189,
+       "rgb": [
+        48,
+        38,
+        15
+       ]
+      },
+      {
+       "x": 577,
+       "y": 189,
+       "rgb": [
+        228,
+        157,
+        1
+       ]
+      },
+      {
+       "x": 578,
+       "y": 189,
+       "rgb": [
+        242,
+        166,
+        0
+       ]
+      }
+     ]
+    }
+   ],
+   [
+    "/",
+    "dark",
+    "M5",
+    {
+     "kind": "pixel off the blend line",
+     "index": 5,
+     "text": "Joined pairs: ©‍© ®‍® ‼‍‼ ⁉‍⁉ ™‍™ ℹ‍ℹ ↔‍↔ ⌨‍⌨ ⏏‍⏏ ▶‍▶ ☀‍☀ ☎‍",
+     "text_colour": [
+      242,
+      242,
+      242
+     ],
+     "background": [
+      18,
+      18,
+      18
+     ],
+     "off_colours": 4559,
+     "pixels": [
+      {
+       "x": 503,
+       "y": 317,
+       "rgb": [
+        45,
+        23,
+        21
+       ]
+      },
+      {
+       "x": 504,
+       "y": 317,
+       "rgb": [
+        215,
+        68,
+        57
+       ]
+      },
+      {
+       "x": 505,
+       "y": 317,
+       "rgb": [
+        245,
+        93,
+        81
+       ]
+      },
+      {
+       "x": 309,
+       "y": 345,
+       "rgb": [
+        67,
+        81,
+        88
+       ]
+      },
+      {
+       "x": 310,
+       "y": 345,
+       "rgb": [
+        136,
+        171,
+        186
+       ]
+      },
+      {
+       "x": 311,
+       "y": 345,
+       "rgb": [
+        140,
+        175,
+        191
+       ]
+      }
+     ]
+    }
+   ],
+   [
+    "/",
+    "dark",
+    "M5",
+    {
+     "kind": "pixel off the blend line",
+     "index": 8,
+     "text": "In a card: ☀‍☀ ☎‍☎ ⚠‍⚠ ❤‍❤",
+     "text_colour": [
+      242,
+      242,
+      242
+     ],
+     "background": [
+      30,
+      30,
+      30
+     ],
+     "off_colours": 969,
+     "pixels": [
+      {
+       "x": 410,
+       "y": 489,
+       "rgb": [
+        178,
+        120,
+        32
+       ]
+      },
+      {
+       "x": 411,
+       "y": 489,
+       "rgb": [
+        113,
+        80,
+        30
+       ]
+      },
+      {
+       "x": 416,
+       "y": 489,
+       "rgb": [
+        85,
+        63,
+        29
+       ]
+      }
+     ]
+    }
+   ]
+  ]
+ }
+}

@@ -1,0 +1,60 @@
+{
+ "name": "Caption",
+ "lang": "en",
+ "nav": [
+  {
+   "text": "Home",
+   "href": "/"
+  }
+ ],
+ "footer": [
+  {
+   "p": [
+    "Footer text"
+   ]
+  }
+ ],
+ "pages": [
+  {
+   "path": "/",
+   "title": "Caption in a card",
+   "blocks": [
+    {
+     "card": [
+      {
+       "table": {
+        "caption": [
+         "Caption of a table in a card, with a ",
+         {
+          "link": [
+           "link"
+          ],
+          "href": "https://example.com/"
+         }
+        ],
+        "head": [
+         [
+          "A"
+         ],
+         [
+          "B"
+         ]
+        ],
+        "rows": [
+         [
+          [
+           "1"
+          ],
+          [
+           "2"
+          ]
+         ]
+        ]
+       }
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

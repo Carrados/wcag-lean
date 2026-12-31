@@ -1,0 +1,63 @@
+{
+ "name": "Long",
+ "lang": "en",
+ "nav": [
+  {
+   "text": "Home",
+   "href": "/"
+  }
+ ],
+ "footer": [
+  {
+   "p": [
+    "Footer text"
+   ]
+  }
+ ],
+ "pages": [
+  {
+   "path": "/",
+   "title": "Home",
+   "blocks": [
+    {
+     "p": [
+      "Home page"
+     ]
+    }
+   ]
+  },
+  {
+   "path": "/first/",
+   "title": "First",
+   "blocks": [
+    {
+     "p": [
+      "First page"
+     ]
+    }
+   ]
+  },
+  {
+   "path": "/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/",
+   "title": "Long",
+   "blocks": [
+    {
+     "p": [
+      "A page whose path has a 300-letter segment"
+     ]
+    }
+   ]
+  },
+  {
+   "path": "/last/",
+   "title": "Last",
+   "blocks": [
+    {
+     "p": [
+      "Last page"
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,63 @@
+{
+ "name": "Alt",
+ "lang": "en",
+ "nav": [
+  {
+   "text": "Home",
+   "href": "/"
+  }
+ ],
+ "footer": [
+  {
+   "p": [
+    "Footer text"
+   ]
+  }
+ ],
+ "pages": [
+  {
+   "path": "/",
+   "title": "Alt text that gets painted",
+   "blocks": [
+    {
+     "image": {
+      "src": "/img/notice.png",
+      "alt": "\ud83d\udd25\ud83d\udd25\ud83d\udd25 Fire exit: the \ud83d\udfe5 red door, not the \ud83d\udfe9 green door \u2744\u2600\u2709",
+      "width": 640,
+      "height": 60
+     }
+    },
+    {
+     "p": [
+      "A link whose only content is that image: ",
+      {
+       "link": [],
+       "href": "/",
+       "image": {
+        "src": "/img/notice.png",
+        "alt": "\ud83c\udf15\ud83c\udf15\ud83c\udf15 \u26aa\u26aa\u26aa \ud83e\udd0d\ud83e\udd0d\ud83e\udd0d home \u2b1b\u2b1b\u2b1b \u26ab\u26ab\u26ab",
+        "width": 400,
+        "height": 40
+       }
+      }
+     ]
+    },
+    {
+     "card": [
+      {
+       "figure": {
+        "src": "/img/notice.png",
+        "alt": "\u2b1c\u2b1c\u2b1c \ud83c\udff3\ud83c\udff3 \u2601\u2601 white on a card \u2b1b\ud83d\udda4",
+        "width": 500,
+        "height": 40
+       },
+       "caption": [
+        "Caption"
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
