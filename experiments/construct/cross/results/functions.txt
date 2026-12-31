@@ -1,0 +1,7 @@
+ANCHOR    16105 strings, 149 accepted by both, 0 differences (0 accepted by Python only)
+FIELD     16105 strings, 312 accepted by both, 0 differences (0 accepted by Python only)
+PATH      16105 strings, 386 accepted by both, 0 differences (0 accepted by Python only)
+LANGA     88573 strings, 730 accepted by both, 0 differences (0 accepted by Python only)
+LANGB     19608 strings, 48 accepted by both, 0 differences (0 accepted by Python only)
+BLANK   66 characters blank to Lean; 147168 visible to Python; 0 visible to Python but blank to Lean; 964830 visible to Lean but blank to Python
+CLASSES Lean isLower is exactly a-z: True; Lean isAlphanum is exactly A-Za-z0-9: True

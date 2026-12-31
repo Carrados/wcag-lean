@@ -1,0 +1,97 @@
+{
+ "site": "sites/carrados.json",
+ "pages": 51,
+ "lean_ok": true,
+ "totals": {
+  "interactive elements in the manifest": 1257,
+  "interactive nodes in the Lean model": 1251,
+  "interactive elements the same in both (role, name, position)": 1207,
+  "tab stops in the manifest": 1257,
+  "tab stops in the Lean keyboard model": 1251,
+  "ids in the manifest": 301,
+  "images in the manifest": 63,
+  "text characters (not white space) in the manifest": 270188,
+  "text runs in the manifest": 4320
+ },
+ "differences": [
+  {
+   "kind": "current navigation item: a link in the Lean model, plain text in the compiled page",
+   "count": 44,
+   "pages": 44,
+   "example": {
+    "page": "/about/",
+    "lean": [
+     "link",
+     "About"
+    ]
+   }
+  },
+  {
+   "kind": "language: Lean en-GB, compiler en (characters)",
+   "count": 867,
+   "pages": 51,
+   "example": null
+  },
+  {
+   "kind": "language: Lean en-GB, compiler en (text runs)",
+   "count": 51,
+   "pages": 51,
+   "example": {
+    "page": "/",
+    "run": "Skip to main content"
+   }
+  },
+  {
+   "kind": "site-name home link: in the compiled page, not in the Lean model",
+   "count": 50,
+   "pages": 50,
+   "example": {
+    "page": "/404.html",
+    "manifest": [
+     "link",
+     "Carrados Insight Without Sight"
+    ]
+   }
+  },
+  {
+   "kind": "tab stop count differs on the page",
+   "count": 6,
+   "pages": 6,
+   "example": {
+    "page": "/404.html",
+    "lean": 15,
+    "manifest": 16
+   }
+  },
+  {
+   "kind": "text colour role: Lean link, compiler text (characters)",
+   "count": 427,
+   "pages": 44,
+   "example": null
+  },
+  {
+   "kind": "text colour role: Lean link, compiler text (text runs)",
+   "count": 44,
+   "pages": 44,
+   "example": {
+    "page": "/about/",
+    "run": "About"
+   }
+  },
+  {
+   "kind": "text colour role: Lean text, compiler link (characters)",
+   "count": 1350,
+   "pages": 50,
+   "example": null
+  },
+  {
+   "kind": "text colour role: Lean text, compiler link (text runs)",
+   "count": 50,
+   "pages": 50,
+   "example": {
+    "page": "/404.html",
+    "run": "Carrados Insight Without Sight"
+   }
+  }
+ ]
+}
