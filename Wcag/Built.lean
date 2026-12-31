@@ -506,11 +506,13 @@ def itemOk : Item → Bool
   | .submit text => hasInk text
   | .formStart _ => true
 
+/-- The author anchor a leaf carries, if any. Only headings can. -/
+def itemAnchor : Item → Option String
+  | .heading _ _ anchor => anchor
+  | _ => none
+
 /-- The author anchors on a page, in order. -/
-def anchorsOf : List Item → List String
-  | [] => []
-  | .heading _ _ (some a) :: rest => a :: anchorsOf rest
-  | _ :: rest => anchorsOf rest
+def anchorsOf (items : List Item) : List String := items.filterMap itemAnchor
 
 /-- No string appears twice. -/
 def nodupB : List String → Bool
@@ -654,5 +656,542 @@ visited. -/
 def roleStates : TextRole → List TextRole
   | .link => [.link, .visited]
   | r => [r]
+
+/-! ## 6. Lemmas -/
+
+theorem mem_flatFrom {α : Type} (f : Nat → Item → List α) :
+    ∀ (items : List Item) (k : Nat) (x : α), x ∈ flatFrom f k items →
+      ∃ j it, it ∈ items ∧ x ∈ f j it ∧ ∀ y, y ∈ f j it → y ∈ flatFrom f k items
+  | [], _, _, h => by simp [flatFrom] at h
+  | it :: rest, k, x, h => by
+    simp only [flatFrom, List.mem_append] at h
+    cases h with
+    | inl h =>
+      exact ⟨k, it, List.mem_cons_self .., h, fun y hy => by
+        simp only [flatFrom, List.mem_append]; exact Or.inl hy⟩
+    | inr h =>
+      obtain ⟨j, it', hit, hx, hall⟩ := mem_flatFrom f rest (k + 1) x h
+      exact ⟨j, it', List.mem_cons_of_mem _ hit, hx, fun y hy => by
+        simp only [flatFrom, List.mem_append]; exact Or.inr (hall y hy)⟩
+
+theorem flatFrom_append {α : Type} (f : Nat → Item → List α) :
+    ∀ (a b : List Item) (k : Nat),
+      flatFrom f k (a ++ b) = flatFrom f k a ++ flatFrom f (k + a.length) b
+  | [], b, k => by simp [flatFrom]
+  | it :: a, b, k => by
+    simp only [List.cons_append, flatFrom, List.length_cons, List.append_assoc]
+    rw [flatFrom_append f a b (k + 1)]
+    have e : k + 1 + a.length = k + (a.length + 1) := by omega
+    rw [e]
+
+/-- Everything on an assembled page is the main region, or comes from one
+of the page's leaves. -/
+theorem mem_assemble {α : Type} (f : Nat → Item → List α) (mid : α) (s : Site) (pg : Page)
+    (x : α) (h : x ∈ assemble f mid s pg) :
+    x = mid ∨ ∃ j it, it ∈ pageItems s pg ∧ x ∈ f j it ∧
+      ∀ y, y ∈ f j it → y ∈ assemble f mid s pg := by
+  simp only [assemble, List.mem_append, List.mem_cons] at h
+  rcases h with h | h | h
+  · obtain ⟨j, it, hit, hx, hall⟩ := mem_flatFrom f _ _ x h
+    refine Or.inr ⟨j, it, ?_, hx, fun y hy => ?_⟩
+    · simp only [pageItems, List.mem_append]; exact Or.inl hit
+    · simp only [assemble, List.mem_append, List.mem_cons]; exact Or.inl (hall y hy)
+  · exact Or.inl h
+  · obtain ⟨j, it, hit, hx, hall⟩ := mem_flatFrom f _ _ x h
+    refine Or.inr ⟨j, it, ?_, hx, fun y hy => ?_⟩
+    · simp only [pageItems, List.mem_append]; exact Or.inr hit
+    · simp only [assemble, List.mem_append, List.mem_cons]; exact Or.inr (Or.inr (hall y hy))
+
+theorem ok_page (s : Site) (h : ok s = true) (pg : Page) (hpg : pg ∈ s.pages) :
+    pageOk s pg = true := by
+  simp only [ok, Bool.and_eq_true, List.all_eq_true] at h
+  exact h.2 pg hpg
+
+theorem pageOk_items (s : Site) (pg : Page) (h : pageOk s pg = true) :
+    ∀ it, it ∈ pageItems s pg → itemOk it = true := by
+  simp only [pageOk, Bool.and_eq_true, List.all_eq_true] at h
+  exact h.1.1.1.1.1.1.1
+
+theorem pageOk_anchors (s : Site) (pg : Page) (h : pageOk s pg = true) :
+    nodupB (anchorsOf (pageItems s pg)) = true := by
+  simp only [pageOk, Bool.and_eq_true] at h
+  exact h.1.1.1.1.1.1.2
+
+theorem pageOk_lang (s : Site) (pg : Page) (h : pageOk s pg = true) :
+    langOptOk pg.lang = true := by
+  simp only [pageOk, Bool.and_eq_true] at h
+  exact h.1.1.2
+
+theorem nodupB_sound : ∀ l : List String, nodupB l = true → l.Nodup
+  | [], _ => List.nodup_nil
+  | a :: l, h => by
+    simp only [nodupB, Bool.and_eq_true, Bool.not_eq_true', decide_eq_false_iff_not] at h
+    exact List.nodup_cons.mpr ⟨h.1, nodupB_sound l h.2⟩
+
+/-- The checker's non-blank test is at least as strict as `Model.nonBlank`. -/
+theorem hasInk_nonBlank (s : String) (h : hasInk s = true) :
+    Model.nonBlank (some s) = true := by
+  unfold hasInk at h
+  rw [List.any_eq_true] at h
+  obtain ⟨c, hc, hv⟩ := h
+  have hne : s ≠ "" := by
+    intro e
+    subst e
+    simp at hc
+  have hw : c.isWhitespace = false := by
+    simp only [visible, Bool.and_eq_true, Bool.not_eq_true'] at hv
+    exact hv.1
+  simp only [Model.nonBlank, Model.nonEmpty, Bool.and_eq_true, decide_eq_true_eq,
+    List.any_eq_true]
+  exact ⟨hne, c, hc, by simp [hw]⟩
+
+theorem startsX_cid (j : Nat) : startsX (cid j) = true := rfl
+
+theorem cid_inj (a b : Nat) (h : cid a = cid b) : a = b := by
+  have h2 := congrArg (fun s => s.data.length) h
+  simpa [cid] using h2
+
+theorem mainId_ne_cid (j : Nat) : mainId ≠ cid j := by
+  intro h
+  have hm : 'm' ∈ mainId.data := by decide
+  rw [h] at hm
+  simp [cid] at hm
+
+theorem anchorOk_not_x (a : String) (h : anchorOk a = true) : startsX a = false := by
+  simp only [anchorOk, Bool.and_eq_true, Bool.not_eq_true'] at h
+  exact h.2
+
+/-! ## 7. Names and roles (T2) -/
+
+/-- On a leaf the checker accepts, a node whose id is a compiler leaf id is
+a label with something in it. -/
+theorem item_label_text (j k : Nat) (it : Item) (hok : itemOk it = true) (m : Model.Node)
+    (hm : m ∈ itemNodes k it) (hid : m.domId = some (cid j)) :
+    Model.nonBlank m.text = true := by
+  cases it with
+  | text s lang fg bg =>
+    simp only [itemNodes, List.mem_singleton] at hm
+    subst hm
+    simp at hid
+  | heading level name anchor =>
+    simp only [itemNodes, List.mem_singleton] at hm
+    subst hm
+    simp only at hid
+    subst hid
+    simp only [itemOk, anchorOptOk, Bool.and_eq_true] at hok
+    have := anchorOk_not_x _ hok.2
+    rw [startsX_cid] at this
+    simp at this
+  | link name href nested =>
+    simp only [itemNodes, List.mem_singleton] at hm
+    subst hm
+    simp at hid
+  | image img =>
+    simp only [itemNodes] at hm
+    split at hm <;> (simp only [List.mem_singleton] at hm; subst hm; simp at hid)
+  | field kind label name fg bg =>
+    simp only [itemNodes, List.mem_cons, List.mem_singleton, List.not_mem_nil, or_false] at hm
+    simp only [itemOk, Bool.and_eq_true] at hok
+    rcases hm with hm | hm
+    · subst hm
+      exact hasInk_nonBlank _ hok.1
+    · subst hm
+      simp at hid
+  | legend label fg bg =>
+    simp only [itemNodes, List.mem_singleton] at hm
+    subst hm
+    simp at hid
+  | radio first name option fg bg =>
+    simp only [itemNodes, List.mem_cons, List.mem_singleton, List.not_mem_nil, or_false] at hm
+    simp only [itemOk, Bool.and_eq_true] at hok
+    rcases hm with hm | hm
+    · subst hm
+      exact hasInk_nonBlank _ hok.1
+    · subst hm
+      simp at hid
+  | submit text =>
+    simp only [itemNodes, List.mem_singleton] at hm
+    subst hm
+    simp at hid
+  | formStart action =>
+    simp [itemNodes] at hm
+
+/-- On an accepted page, any node whose id is a compiler leaf id is a label
+with something in it. -/
+theorem page_label_text (s : Site) (pg : Page)
+    (hall : ∀ it, it ∈ pageItems s pg → itemOk it = true) :
+    ∀ m, m ∈ pageNodes s pg → ∀ j, m.domId = some (cid j) →
+      Model.nonBlank m.text = true := by
+  intro m hm j hid
+  rcases mem_assemble itemNodes mainNode s pg m hm with h | ⟨k, it, hit, hx, _⟩
+  · subst h
+    simp only [mainNode, Option.some.injEq] at hid
+    exact absurd hid (mainId_ne_cid j)
+  · exact item_label_text j k it (hall it hit) m hx hid
+
+/-- If some node of the page carries the id `r`, and every node carrying
+`r` has non-blank text, then looking `r` up gives non-blank text. -/
+theorem lookup_label (p : Model.Page) (r : String) (lbl : Model.Node)
+    (hmem : lbl ∈ p) (hid : lbl.domId = some r)
+    (hB : ∀ m, m ∈ p → m.domId = some r → Model.nonBlank m.text = true) :
+    Model.nonBlank ((Model.lookup p r).bind (·.text)) = true := by
+  unfold Model.lookup
+  cases hf : p.find? (fun m => m.domId == some r) with
+  | none =>
+    rw [List.find?_eq_none] at hf
+    have := hf lbl hmem
+    simp [hid] at this
+  | some m =>
+    have h1 := List.find?_some hf
+    have h2 := List.mem_of_find?_eq_some hf
+    have h3 : m.domId = some r := by simpa using h1
+    simpa using hB m h2 h3
+
+theorem link_is_widget : Model.widgetRoles.contains "link" = true := by decide +kernel
+theorem button_is_widget : Model.widgetRoles.contains "button" = true := by decide +kernel
+theorem radio_is_widget : Model.widgetRoles.contains "radio" = true := by decide +kernel
+theorem roleOf_is_widget (kind : InputKind) :
+    Model.widgetRoles.contains (roleOf kind) = true := by
+  cases kind <;> decide +kernel
+
+/-- One node of an accepted leaf passes the strict name-and-role test, when
+names are looked up in a page `p` that holds the leaf's nodes and in which
+compiler leaf ids only ever sit on non-blank labels. -/
+theorem item_strict (p : Model.Page) (k : Nat) (it : Item) (hok : itemOk it = true)
+    (hsub : ∀ y, y ∈ itemNodes k it → y ∈ p)
+    (hB : ∀ m, m ∈ p → ∀ j, m.domId = some (cid j) → Model.nonBlank m.text = true)
+    (n : Model.Node) (hn : n ∈ itemNodes k it) :
+    (!n.isComponent || (Model.nonBlank (Model.nameIn p n) && n.hasWidgetRole)) = true := by
+  cases it with
+  | text s lang fg bg =>
+    simp only [itemNodes, List.mem_singleton] at hn
+    subst hn
+    rfl
+  | heading level name anchor =>
+    simp only [itemNodes, List.mem_singleton] at hn
+    subst hn
+    rfl
+  | link name href nested =>
+    simp only [itemNodes, List.mem_singleton] at hn
+    subst hn
+    simp only [itemOk, Bool.and_eq_true] at hok
+    simp only [Model.Node.isComponent, Model.nameIn, Model.Node.hasWidgetRole,
+      hasInk_nonBlank _ hok.1, link_is_widget, Bool.not_true, Bool.false_or, Bool.and_self]
+  | image img =>
+    simp only [itemNodes] at hn
+    split at hn <;> (simp only [List.mem_singleton] at hn; subst hn; rfl)
+  | field kind label name fg bg =>
+    simp only [itemOk, Bool.and_eq_true] at hok
+    have hlbl : Model.nonBlank ((Model.lookup p (cid k)).bind (·.text)) = true :=
+      lookup_label p (cid k) ⟨none, none, none, some (cid k), some label, false, false⟩
+        (hsub _ (by simp [itemNodes])) rfl (fun m hm hid => hB m hm k hid)
+    simp only [itemNodes, List.mem_cons, List.mem_singleton, List.not_mem_nil, or_false] at hn
+    rcases hn with hn | hn
+    · subst hn
+      rfl
+    · subst hn
+      simp only [Model.Node.isComponent, Model.nameIn, Model.Node.hasWidgetRole, hlbl,
+        roleOf_is_widget, Bool.not_true, Bool.false_or, Bool.and_self]
+  | legend label fg bg =>
+    simp only [itemNodes, List.mem_singleton] at hn
+    subst hn
+    rfl
+  | radio first name option fg bg =>
+    simp only [itemOk, Bool.and_eq_true] at hok
+    have hlbl : Model.nonBlank ((Model.lookup p (cid k)).bind (·.text)) = true :=
+      lookup_label p (cid k) ⟨none, none, none, some (cid k), some option, false, false⟩
+        (hsub _ (by simp [itemNodes])) rfl (fun m hm hid => hB m hm k hid)
+    simp only [itemNodes, List.mem_cons, List.mem_singleton, List.not_mem_nil, or_false] at hn
+    rcases hn with hn | hn
+    · subst hn
+      rfl
+    · subst hn
+      simp only [Model.Node.isComponent, Model.nameIn, Model.Node.hasWidgetRole, hlbl,
+        radio_is_widget, Bool.not_true, Bool.false_or, Bool.and_self]
+  | submit text =>
+    simp only [itemNodes, List.mem_singleton] at hn
+    subst hn
+    simp only [itemOk] at hok
+    simp only [Model.Node.isComponent, Model.nameIn, Model.Node.hasWidgetRole,
+      hasInk_nonBlank _ hok, button_is_widget, Bool.not_true, Bool.false_or, Bool.and_self]
+  | formStart action =>
+    simp [itemNodes] at hn
+
+/-- **T2. Proved, for every site.** If the checker accepts a site, then for
+every page of it, `Model.namesAndRolesStrict` holds of `pageNodes`: every
+node the model marks interactive (each link, each field control, each radio
+button, each submit button, the skip link and the navigation links) has a
+computed name with a character that is not ASCII whitespace, and a role in
+`Model.widgetRoles`. A field's name is computed by looking its label's id
+up in the whole page, as `Model.nameIn` does.
+
+It is about the model `pageNodes`, not about HTML or a browser. It does
+not say the name is meaningful, or that it equals the string a browser
+would compute. -/
+theorem t2_names_and_roles (s : Site) (h : ok s = true) :
+    ∀ pg, pg ∈ s.pages → Model.namesAndRolesStrict (pageNodes s pg) = true := by
+  intro pg hpg
+  have hall := pageOk_items s pg (ok_page s h pg hpg)
+  have hB := page_label_text s pg hall
+  simp only [Model.namesAndRolesStrict, List.all_eq_true]
+  intro n hn
+  rcases mem_assemble itemNodes mainNode s pg n hn with hmain | ⟨j, it, hit, hx, hsub⟩
+  · subst hmain
+    rfl
+  · exact item_strict (pageNodes s pg) j it (hall it hit) hsub hB n hx
+
+/-! ## 8. Ids (T3) -/
+
+/-- The ids on a page, in document order. -/
+def idsOf (p : Model.Page) : List String := p.filterMap (·.domId)
+
+/-- What ids an accepted leaf at position `k` puts on the page: none; or
+its compiler id; or its author anchor, which does not start `x-`. -/
+theorem item_ids (k : Nat) (it : Item) (hok : itemOk it = true) :
+    (idsOf (itemNodes k it) = [] ∧ itemAnchor it = none)
+    ∨ (idsOf (itemNodes k it) = [cid k] ∧ itemAnchor it = none)
+    ∨ (∃ a, idsOf (itemNodes k it) = [a] ∧ itemAnchor it = some a ∧ startsX a = false) := by
+  cases it with
+  | text s lang fg bg => exact Or.inl ⟨rfl, rfl⟩
+  | heading level name anchor =>
+    cases anchor with
+    | none => exact Or.inl ⟨rfl, rfl⟩
+    | some a =>
+      simp only [itemOk, anchorOptOk, Bool.and_eq_true] at hok
+      exact Or.inr (Or.inr ⟨a, rfl, rfl, anchorOk_not_x a hok.2⟩)
+  | link name href nested => exact Or.inl ⟨rfl, rfl⟩
+  | image img =>
+    refine Or.inl ⟨?_, rfl⟩
+    simp only [itemNodes]
+    split <;> rfl
+  | field kind label name fg bg => exact Or.inr (Or.inl ⟨rfl, rfl⟩)
+  | legend label fg bg => exact Or.inl ⟨rfl, rfl⟩
+  | radio first name option fg bg => exact Or.inr (Or.inl ⟨rfl, rfl⟩)
+  | submit text => exact Or.inl ⟨rfl, rfl⟩
+  | formStart action => exact Or.inl ⟨rfl, rfl⟩
+
+/-- For accepted leaves with distinct anchors, laid out from position `k`:
+the ids are pairwise distinct, and each is an author anchor that does not
+start `x-`, or the compiler id of a position from `k` on. -/
+theorem ids_flat : ∀ (items : List Item) (k : Nat),
+    (∀ it, it ∈ items → itemOk it = true) → (anchorsOf items).Nodup →
+    (idsOf (flatFrom itemNodes k items)).Nodup ∧
+    ∀ x, x ∈ idsOf (flatFrom itemNodes k items) →
+      (x ∈ anchorsOf items ∧ startsX x = false) ∨ ∃ j, k ≤ j ∧ x = cid j
+  | [], _, _, _ => by
+    refine ⟨List.nodup_nil, ?_⟩
+    intro x hx
+    simp [flatFrom, idsOf] at hx
+  | it :: rest, k, hok, hnd => by
+    have hokit := hok it (List.mem_cons_self ..)
+    have hokrest : ∀ it', it' ∈ rest → itemOk it' = true :=
+      fun it' h' => hok it' (List.mem_cons_of_mem _ h')
+    have hsplit : idsOf (flatFrom itemNodes k (it :: rest))
+        = idsOf (itemNodes k it) ++ idsOf (flatFrom itemNodes (k + 1) rest) := by
+      simp only [flatFrom, idsOf, List.filterMap_append]
+    rw [hsplit]
+    rcases item_ids k it hokit with ⟨hids, hanc⟩ | ⟨hids, hanc⟩ | ⟨a, hids, hanc, hax⟩
+    · have hanch : anchorsOf (it :: rest) = anchorsOf rest := by
+        simp only [anchorsOf, List.filterMap_cons, hanc]
+      rw [hanch] at hnd ⊢
+      obtain ⟨ih1, ih2⟩ := ids_flat rest (k + 1) hokrest hnd
+      rw [hids, List.nil_append]
+      refine ⟨ih1, ?_⟩
+      intro x hx
+      rcases ih2 x hx with h | ⟨j, hj, hxj⟩
+      · exact Or.inl h
+      · exact Or.inr ⟨j, by omega, hxj⟩
+    · have hanch : anchorsOf (it :: rest) = anchorsOf rest := by
+        simp only [anchorsOf, List.filterMap_cons, hanc]
+      rw [hanch] at hnd ⊢
+      obtain ⟨ih1, ih2⟩ := ids_flat rest (k + 1) hokrest hnd
+      rw [hids, List.singleton_append]
+      refine ⟨List.nodup_cons.mpr ⟨?_, ih1⟩, ?_⟩
+      · intro hmem
+        rcases ih2 (cid k) hmem with ⟨_, hx⟩ | ⟨j, hj, hxj⟩
+        · rw [startsX_cid] at hx
+          simp at hx
+        · have := cid_inj k j hxj
+          omega
+      · intro x hx
+        rcases List.mem_cons.mp hx with hx | hx
+        · exact Or.inr ⟨k, Nat.le_refl k, hx⟩
+        · rcases ih2 x hx with h | ⟨j, hj, hxj⟩
+          · exact Or.inl h
+          · exact Or.inr ⟨j, by omega, hxj⟩
+    · have hanch : anchorsOf (it :: rest) = a :: anchorsOf rest := by
+        simp only [anchorsOf, List.filterMap_cons, hanc]
+      rw [hanch] at hnd ⊢
+      obtain ⟨hanot, hndrest⟩ := List.nodup_cons.mp hnd
+      obtain ⟨ih1, ih2⟩ := ids_flat rest (k + 1) hokrest hndrest
+      rw [hids, List.singleton_append]
+      refine ⟨List.nodup_cons.mpr ⟨?_, ih1⟩, ?_⟩
+      · intro hmem
+        rcases ih2 a hmem with ⟨hin, _⟩ | ⟨j, _, hxj⟩
+        · exact hanot hin
+        · rw [hxj, startsX_cid] at hax
+          simp at hax
+      · intro x hx
+        rcases List.mem_cons.mp hx with hx | hx
+        · subst hx
+          exact Or.inl ⟨List.mem_cons_self .., hax⟩
+        · rcases ih2 x hx with ⟨hin, hxx⟩ | ⟨j, hj, hxj⟩
+          · exact Or.inl ⟨List.mem_cons_of_mem _ hin, hxx⟩
+          · exact Or.inr ⟨j, by omega, hxj⟩
+
+theorem startsX_mainId : startsX mainId = true := rfl
+
+/-- **T3. Proved, for every site.** If the checker accepts a site, then on
+every page of it the ids carried by the nodes of `pageNodes` are pairwise
+distinct. Those ids are: the main region's id, every author anchor, and
+the compiler's id for every field and radio button.
+
+It is about the model's ids. The model's compiler ids are `x-` followed by
+a run of the letter `i`; a real compiler's ids are spelt differently, and
+whether they are distinct is tested, not proved. -/
+theorem t3_ids_distinct (s : Site) (h : ok s = true) :
+    ∀ pg, pg ∈ s.pages → (idsOf (pageNodes s pg)).Nodup := by
+  intro pg hpg
+  have hpok := ok_page s h pg hpg
+  have hall := pageOk_items s pg hpok
+  have hnd := nodupB_sound _ (pageOk_anchors s pg hpok)
+  obtain ⟨h1, h2⟩ := ids_flat (pageItems s pg) 1 hall hnd
+  have hflat : flatFrom itemNodes 1 (pageItems s pg)
+      = flatFrom itemNodes 1 (headItems s)
+        ++ flatFrom itemNodes (1 + (headItems s).length) (bodyItems s pg) := by
+    simp only [pageItems]
+    exact flatFrom_append itemNodes (headItems s) (bodyItems s pg) 1
+  rw [hflat] at h1 h2
+  have hshape : idsOf (pageNodes s pg)
+      = idsOf (flatFrom itemNodes 1 (headItems s))
+        ++ mainId :: idsOf (flatFrom itemNodes (1 + (headItems s).length) (bodyItems s pg)) := by
+    simp only [pageNodes, assemble, idsOf, List.filterMap_append, List.filterMap_cons, mainNode]
+  rw [hshape]
+  simp only [idsOf, List.filterMap_append] at h1 h2
+  simp only [idsOf]
+  unfold List.Nodup
+  rw [List.pairwise_middle (fun hxy => Ne.symm hxy)]
+  refine List.nodup_cons.mpr ⟨?_, h1⟩
+  intro hmem
+  rcases h2 mainId hmem with ⟨_, hx⟩ | ⟨j, _, hxj⟩
+  · rw [startsX_mainId] at hx
+    simp at hx
+  · exact mainId_ne_cid j hxj
+
+/-! ## 9. Text alternatives (T7) -/
+
+theorem roleOf_not_img (kind : InputKind) : (some (roleOf kind) == some "img") = false := by
+  cases kind <;> decide
+
+/-- One node of an accepted leaf passes the text-alternative test. -/
+theorem item_alt (p : Model.Page) (k : Nat) (it : Item) (hok : itemOk it = true)
+    (n : Model.Node) (hn : n ∈ itemNodes k it) :
+    (!n.isImage || Model.nonEmpty (Model.nameIn p n)) = true := by
+  cases it with
+  | text s lang fg bg =>
+    simp only [itemNodes, List.mem_singleton] at hn
+    subst hn
+    rfl
+  | heading level name anchor =>
+    simp only [itemNodes, List.mem_singleton] at hn
+    subst hn
+    rfl
+  | link name href nested =>
+    simp only [itemNodes, List.mem_singleton] at hn
+    subst hn
+    rfl
+  | image img =>
+    simp only [itemNodes] at hn
+    split at hn
+    · simp only [List.mem_singleton] at hn
+      subst hn
+      rfl
+    · rename_i hdec
+      simp only [List.mem_singleton] at hn
+      subst hn
+      simp only [itemOk, imageOk, Bool.and_eq_true] at hok
+      have h2 := hok.2
+      cases halt : img.alt with
+      | none =>
+        cases hd : img.decorative with
+        | true => exact absurd hd hdec
+        | false => simp [halt, hd] at h2
+      | some a =>
+        cases hd : img.decorative with
+        | true => exact absurd hd hdec
+        | false =>
+          simp only [halt, hd] at h2
+          have hnb := hasInk_nonBlank a h2
+          have hne := Compose.nonBlank_nonEmpty _ hnb
+          simp only [Model.Node.isImage, Model.nameIn, hne, Bool.or_true]
+  | field kind label name fg bg =>
+    simp only [itemNodes, List.mem_cons, List.mem_singleton, List.not_mem_nil, or_false] at hn
+    rcases hn with hn | hn
+    · subst hn
+      rfl
+    · subst hn
+      simp only [Model.Node.isImage, roleOf_not_img, Bool.not_false, Bool.true_or]
+  | legend label fg bg =>
+    simp only [itemNodes, List.mem_singleton] at hn
+    subst hn
+    rfl
+  | radio first name option fg bg =>
+    simp only [itemNodes, List.mem_cons, List.mem_singleton, List.not_mem_nil, or_false] at hn
+    rcases hn with hn | hn
+    · subst hn
+      rfl
+    · subst hn
+      rfl
+  | submit text =>
+    simp only [itemNodes, List.mem_singleton] at hn
+    subst hn
+    rfl
+  | formStart action =>
+    simp [itemNodes] at hn
+
+/-- **T7. Proved, for every site.** If the checker accepts a site, then for
+every page of it, `Model.textAlternativesPresent` holds of `pageNodes`:
+every node with role `img` has a non-empty computed name. In this model
+the nodes with role `img` are exactly the images not marked decorative,
+and the name is the `alt` the author wrote.
+
+It does not say the alternative describes the picture. A decorative image
+has no role in the model, so this theorem says nothing about it; see
+`t7_images_alt_or_decorative`. -/
+theorem t7_text_alternatives (s : Site) (h : ok s = true) :
+    ∀ pg, pg ∈ s.pages → Model.textAlternativesPresent (pageNodes s pg) = true := by
+  intro pg hpg
+  have hall := pageOk_items s pg (ok_page s h pg hpg)
+  simp only [Model.textAlternativesPresent, List.all_eq_true]
+  intro n hn
+  rcases mem_assemble itemNodes mainNode s pg n hn with hmain | ⟨j, it, hit, hx, _⟩
+  · subst hmain
+    rfl
+  · exact item_alt (pageNodes s pg) j it (hall it hit) n hx
+
+/-- **Proved, for every site.** If the checker accepts a site, every image
+leaf on every page (in the content, the footer, inside a link, or the
+site's mark) is exactly one of: marked decorative with no `alt`; or not
+marked decorative, with an `alt` that has a character that is not blank.
+This restates checker rule 3 for the leaves of `pageItems`. -/
+theorem t7_images_alt_or_decorative (s : Site) (h : ok s = true) :
+    ∀ pg, pg ∈ s.pages → ∀ img, Item.image img ∈ pageItems s pg →
+      (img.decorative = true ∧ img.alt = none)
+      ∨ (img.decorative = false ∧ ∃ a, img.alt = some a ∧ hasInk a = true) := by
+  intro pg hpg img himg
+  have hok := pageOk_items s pg (ok_page s h pg hpg) _ himg
+  simp only [itemOk, imageOk, Bool.and_eq_true] at hok
+  have h2 := hok.2
+  cases halt : img.alt with
+  | none =>
+    cases hd : img.decorative with
+    | true => exact Or.inl ⟨rfl, rfl⟩
+    | false => simp [halt, hd] at h2
+  | some a =>
+    cases hd : img.decorative with
+    | true => simp [halt, hd] at h2
+    | false =>
+      simp only [halt, hd] at h2
+      exact Or.inr ⟨rfl, a, rfl, h2⟩
 
 end Wcag.Built
