@@ -22,7 +22,7 @@ Started by Charli-Jo Tyrer, December 2026. Inspired by Lexifina's formalisation 
 
 **Notes:** the findings about WCAG's own text are written up one at a time, each with its evidence and its limits, in [`notes/`](notes/README.md).
 
-**Where this stands (31 December 2026):** the strongest results are about WCAG's text, not about websites. Two experiments on judging contrast by inspecting finished pages both failed. The by-construction idea is inferred from those failures and has **not yet been tested**. Everything here was built over two days (9 and 10 December 2026) by AI agents, directed by the author, and reviewed by other AI agents. No human expert has yet read the Lean statements or the obligation readings.
+**Where this stands (31 December 2026):** the strongest results are about WCAG's text, not about websites. Three pre-registered experiments have now failed. Two tried to judge contrast by inspecting finished pages. The third tried to guarantee seven requirements by restricting what an author can write, and to rebuild two real sites that way; it failed on both counts, though nobody broke its structural guarantees. Everything here was built by AI agents, directed by the author, and reviewed by other AI agents. No human expert has yet read the Lean statements or the obligation readings.
 
 **Status:** every proof compiles with no gaps. GitHub Actions re-extracts WCAG 2.2 and the W3C ACT Rules data, re-checks everything, regenerates every figure and rebuilds every proof on each push.
 
@@ -133,13 +133,29 @@ Pre-registered in [`experiments/EXPERIMENT-2.md`](experiments/EXPERIMENT-2.md); 
 - Four of those five came from the semantic condition (symbols aren't "text"), and one from a rounding defect that Experiment 1's review had flagged and the coordinator hadn't fixed. On rendering itself, it made no confident errors on either test set.
 - The reviewer then wrote 21 attack pages ([`experiments/contrast2/attack-pages/`](experiments/contrast2/attack-pages/)) and found **6 more confident errors**: a watermark behind text, a closed shadow root, three kinds of translucent veil, and an overlay between sample points.
 
-## What the two experiments suggest
+## Experiment 3: accessibility by construction (failed)
 
-Each round of modelling fixed the failures it was aimed at, and an independent attacker then found new ones. That's how testing behaves, not proof. Judging contrast by inspecting an arbitrary finished page means modelling every way a browser can paint, and nothing guarantees the list is complete.
+Pre-registered in [`experiments/EXPERIMENT-3.md`](experiments/EXPERIMENT-3.md); results in [`experiments/construct/RESULTS.md`](experiments/construct/RESULTS.md); independent review in [`experiments/construct/REVIEW.md`](experiments/construct/REVIEW.md). Six fresh agents: a Lean builder, a tool builder, a rebuilder, an attacker, a cross-checker and a reviewer.
 
-The untested alternative is construction: build pages only from parts that can't express those failures (flat colours from a palette whose contrast is proved, no overlays), and check them against the formal rules directly. **That is a hypothesis, not a result.** Experiment 3 is planned to test it, and is designed so it can fail in two ways: the restricted parts might not be able to rebuild a real site, or an attacker might still express a failing page.
+The idea: a small page language in which authors write only data, never markup or colours; a checker; a compiler to HTML; and Lean theorems saying that every accepted site meets seven mechanical obligations. Then two tests of whether it is any use: rebuild carrados.com (51 pages) and, held out from the builders, unremarkable.me (17 pages).
 
-Two experiments, on one criterion: enough to change direction, not to settle anything.
+- **Rebuilding failed.** Carrados kept every word, heading and image, but 1 of 51 pages counted as fully preserved (95% required), over one comma in a hidden label. The held-out site scored 0 of 17 (90% required). Part of that is the measuring tool. Part is real: the language couldn't express hints in forms, tick-box groups, a panel that opens and closes, named regions, or `autocomplete`, which WCAG itself requires.
+- **The attacker broke the contrast guarantee four ways,** each with a site the checker accepts: symbols that Chrome redraws as colour emoji, the same through a language code, alternative text painted when an image fails, and stacked accent marks that spill over neighbouring lines. All depend on the fonts installed.
+- **Nobody broke the structural guarantees.** No injected markup, no duplicate id, no hidden focusable element, no keyboard trap, no missing image alternative, from the attacker or the reviewer. One browser, one machine.
+- **Chrome matched the compiler's predictions** on all 68 rebuilt pages in both colour schemes.
+- **The proofs are true and narrower than they sound.** Lean's contrast theorem holds for all four winning attack sites, because its model keeps only a colour label for each piece of text and throws the text away. Three of the seven theorems (names and roles, distinct ids, image alternatives) depend on the checker and say something. Three more are true of any site whatever. All seven are about a model, and the model differs from the compiled page.
+
+## What the three experiments suggest
+
+Experiments 1 and 2 tried to work out what a browser paints by modelling it, and each time an attacker found pages the model got wrong. Experiment 3 tried to avoid the question by controlling what goes in. It controlled the stylesheet, and still lost, because text is itself an open-ended instruction to the browser: which font, which colours, where the ink lands.
+
+So the line that matters is not "inspection or construction". It is between properties that live in a page's **structure**, where a proof, a checker and the page stay close together, and properties that depend on **what gets painted**, where the browser's text machinery sits between any rule and the screen.
+
+For structure, construction looks promising: nothing broke, though that is an absence of a found break and not a proof about pages. For paint, three attempts have failed. Whether shipping a single known font and limiting stacking would close the gap is a hypothesis for another test.
+
+The language was also too poor to rebuild an ordinary, carefully made site. Most of what it lacked looks addable. That too is a hypothesis.
+
+Three experiments, on a handful of criteria and two sites: enough to change direction, not to settle anything.
 
 ## Layout
 
@@ -147,7 +163,7 @@ Two experiments, on one criterion: enough to change direction, not to settle any
 - `obligations/`: the obligation decomposition, the logic formulas, and the pinned ACT Rules and axe-core commits.
 - `tests/`: adversarial regression tests for the pipeline.
 - `reports/`: generated figures, adversarial test results, and `history/` (earlier versions).
-- `Wcag/`: Lean. `Checks` (the text), `Kinds` (glossary terms by verification mode), `Criteria` (criteria by mode), `Model` (page model), `Compose` (composition), `Keyboard` (2.1.2), `Obligations` (measurement), `Contrast` and `ContrastCases` (the contrast formula and Experiment 1's verdicts).
+- `Wcag/`: Lean. `Checks` (the text), `Kinds` (glossary terms by verification mode), `Criteria` (criteria by mode), `Model` (page model), `Compose` (composition), `Keyboard` (2.1.2), `Obligations` (measurement), `Contrast` and `ContrastCases` (the contrast formula and Experiment 1's verdicts), `Built` (Experiment 3's page language and its theorems).
 - `experiments/`: pre-registrations, and for each experiment its code, results and independent review.
 - `notes/`: one short note per finding about WCAG's text.
 
@@ -168,10 +184,9 @@ lake build
 
 ## Next
 
-- **Experiment 3: by construction.** Rebuild one real site from restricted parts that enforce the proved rules (unique ids, no hidden focusable content, declared language, a proved palette). It fails if the site can't be rebuilt, or if an attacker can express a failing page.
+- **Decide whether a fourth experiment is worth it.** If so: the page language's second version, with the nine defects listed at the end of Experiment 3's results fixed first, and a new held-out site.
 - **Human readers.** One person who knows Lean and one who knows WCAG, to read the statements and the obligation readings.
 - **A fuller literature search**, including the paywalled databases, before any claim of novelty.
-- Test whether more obligations compose. Look for counterexamples first.
 - Invite challenges to the obligation readings. Each one is a single line in a YAML file.
 
-**Not planned:** more models that judge arbitrary finished pages. Two attempts failed, for reasons that look structural.
+**Not planned:** more models that judge arbitrary finished pages.

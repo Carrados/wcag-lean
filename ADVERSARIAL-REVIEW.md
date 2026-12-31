@@ -179,3 +179,17 @@ Three weeks after the work stopped, the coordinator reviewed the whole repositor
 
 **What changed.** The README, the wording above, the new `notes/` folder, and the attack pages. No figure, proof or experimental result changed.
 
+## Review 5: Experiment 3, 31 December 2026
+
+A fresh reviewer recomputed every figure, re-ran every attack, read every theorem and probed again. Full review: [`experiments/construct/REVIEW.md`](experiments/construct/REVIEW.md). Results, incorporating it: [`experiments/construct/RESULTS.md`](experiments/construct/RESULTS.md).
+
+- **Confirmed:** the pre-registered verdict (E fails, S fails, M passes), every figure, the order of commits, and that the frozen tools were unchanged.
+- **Upheld, fatal to any claim that contrast was established for pages:** the Lean contrast theorem never mentions a character of text. Its conclusion holds for any site, accepted or not. Lean accepts the attacker's sites.
+- **Upheld, serious:** three of the seven theorems don't depend on the checker. The browser check compared Chrome with the compiler's prediction, not with Lean's model, and the two models differ.
+- **Upheld, serious:** every pixel result depends on the test machine's fonts. Two of the four attacks vanish with the colour emoji font hidden.
+- **Upheld, serious:** the zero-mismatch result depends on content. An ordinary captioned table in a card gives a mismatch. And the Carrados zero came after the stylesheet was changed to remove 16 mismatches.
+- **Upheld, serious for interpretation:** the comparer was too harsh in places and too lenient in others. The verdict stands either way.
+- **Corrected in the results before publication:** the coordinator's first draft said all seven obligations were "proved for every accepted site" and that structure "survived". The first is true only in letter. The second is an absence of a found break, not a pass.
+
+**What this does to the project's claims.** "Verifiable by construction, not by inspection", the conclusion drawn after Experiment 2, is **withdrawn as stated**. What the evidence supports is narrower: structural properties were not broken under construction; painted properties were, as they were under inspection.
+
