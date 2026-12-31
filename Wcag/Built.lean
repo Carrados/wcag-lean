@@ -1194,4 +1194,437 @@ theorem t7_images_alt_or_decorative (s : Site) (h : ok s = true) :
       simp only [halt, hd] at h2
       exact Or.inr ⟨rfl, a, rfl, h2⟩
 
+/-! ## 10. Nothing focusable is hidden (T4) -/
+
+/-- **T4. Proved, for every site, accepted or not.** For every page,
+`Compose.focusableNotHidden` holds of `pageHNodes`: no node is both hidden
+from assistive technology and focusable. In this model the only hidden
+nodes are decorative images, and the model makes no image focusable.
+
+It holds without the checker because the language has no construct that
+hides anything else (rule 7). It is about the model: it does not show that
+a compiler emits nothing hidden, or that a style sheet hides nothing. -/
+theorem t4_any_site (s : Site) (pg : Page) :
+    Compose.focusableNotHidden (pageHNodes s pg) = true := by
+  simp only [Compose.focusableNotHidden, List.all_eq_true]
+  intro hn hmem
+  rcases mem_assemble itemHNodes ⟨mainNode, false⟩ s pg hn hmem with hmain | ⟨j, it, _, hx, _⟩
+  · subst hmain
+    rfl
+  · simp only [itemHNodes, List.mem_map] at hx
+    obtain ⟨n, hnmem, rfl⟩ := hx
+    cases it with
+    | image img =>
+      simp only [itemNodes] at hnmem
+      split at hnmem <;> (simp only [List.mem_singleton] at hnmem; subst hnmem; simp)
+    | text s lang fg bg => rfl
+    | heading level name anchor => rfl
+    | link name href nested => rfl
+    | field kind label name fg bg => rfl
+    | legend label fg bg => rfl
+    | radio first name option fg bg => rfl
+    | submit text => rfl
+    | formStart action => rfl
+
+/-- **T4, in the pre-registered form.** For every site the checker accepts
+and every page of it, `Compose.focusableNotHidden (pageHNodes s pg)`. The
+hypothesis is not needed; see `t4_any_site`. -/
+theorem t4_focusable_not_hidden (s : Site) (_h : ok s = true) :
+    ∀ pg, pg ∈ s.pages → Compose.focusableNotHidden (pageHNodes s pg) = true :=
+  fun pg _ => t4_any_site s pg
+
+/-! ## 11. Language (T5) -/
+
+theorem page_lang_ok (s : Site) (h : ok s = true) (pg : Page) (hpg : pg ∈ s.pages) :
+    langOk (pg.langOf s) = true := by
+  have hl := pageOk_lang s pg (ok_page s h pg hpg)
+  simp only [ok, Bool.and_eq_true] at h
+  unfold Page.langOf
+  cases hpl : pg.lang with
+  | none => exact h.1
+  | some l =>
+    rw [hpl] at hl
+    exact hl
+
+/-- **T5. Proved, for every site.** If the checker accepts a site, then for
+every page of it, in the language model `pageLPage`: the page has a
+language, and it matches the pattern of rule 6; and every node that has
+text is read in some language (its own if the author gave one, otherwise
+the page's), and that language matches the pattern of rule 6.
+
+It does not say that any declared language is the language the text is
+really written in. -/
+theorem t5_language (s : Site) (h : ok s = true) :
+    ∀ pg, pg ∈ s.pages →
+      (∃ l, (pageLPage s pg).lang = some l ∧ langOk l = true)
+      ∧ ∀ n, n ∈ (pageLPage s pg).nodes → n.hasText = true →
+          ∃ l, Compose.effLang (pageLPage s pg).lang n = some l ∧ langOk l = true := by
+  intro pg hpg
+  have hL := page_lang_ok s h pg hpg
+  have hall := pageOk_items s pg (ok_page s h pg hpg)
+  refine ⟨⟨pg.langOf s, rfl, hL⟩, ?_⟩
+  intro n hn _
+  simp only [pageLPage] at hn
+  obtain ⟨j, it, hit, hx, _⟩ := mem_flatFrom _ _ _ n hn
+  have hok := hall it hit
+  cases it with
+  | text t lang fg bg =>
+    cases lang with
+    | none =>
+      simp only [itemLNodes, List.mem_singleton] at hx
+      subst hx
+      exact ⟨pg.langOf s, rfl, hL⟩
+    | some l =>
+      simp only [itemLNodes, List.mem_singleton] at hx
+      subst hx
+      simp only [itemOk, langOptOk] at hok
+      exact ⟨l, rfl, hok⟩
+  | heading level name anchor => simp [itemLNodes] at hx
+  | link name href nested => simp [itemLNodes] at hx
+  | image img =>
+    simp only [itemLNodes] at hx
+    split at hx
+    · simp at hx
+    · simp only [List.mem_singleton] at hx
+      subst hx
+      exact ⟨pg.langOf s, rfl, hL⟩
+  | field kind label name fg bg =>
+    simp only [itemLNodes, List.mem_singleton] at hx
+    subst hx
+    exact ⟨pg.langOf s, rfl, hL⟩
+  | legend label fg bg =>
+    simp only [itemLNodes, List.mem_singleton] at hx
+    subst hx
+    exact ⟨pg.langOf s, rfl, hL⟩
+  | radio first name option fg bg =>
+    simp only [itemLNodes, List.mem_singleton] at hx
+    subst hx
+    exact ⟨pg.langOf s, rfl, hL⟩
+  | submit text =>
+    simp only [itemLNodes, List.mem_singleton] at hx
+    subst hx
+    exact ⟨pg.langOf s, rfl, hL⟩
+  | formStart action => simp [itemLNodes] at hx
+
+/-- **Proved, for every site, accepted or not, and it says very little.**
+`Compose.langsCorrect` holds of `pageLPage`. That predicate compares the
+language each passage is read in with the language it is really written
+in. The model *assumes* the second equals the first (see `itemLNodes`), so
+this holds by construction. It is here only to show the existing predicate
+is satisfied under that assumption; it is no evidence that any author's
+declaration is right. -/
+theorem t5_langsCorrect_if_declarations_true (s : Site) (pg : Page) :
+    Compose.langsCorrect (pageLPage s pg) = true := by
+  simp only [Compose.langsCorrect, List.all_eq_true, pageLPage]
+  intro n hn
+  obtain ⟨j, it, _, hx, _⟩ := mem_flatFrom _ _ _ n hn
+  cases it with
+  | text t lang fg bg =>
+    cases lang with
+    | none =>
+      simp only [itemLNodes, List.mem_singleton] at hx
+      subst hx
+      simp [Compose.effLang]
+    | some l =>
+      simp only [itemLNodes, List.mem_singleton] at hx
+      subst hx
+      simp [Compose.effLang]
+  | heading level name anchor => simp [itemLNodes] at hx
+  | link name href nested => simp [itemLNodes] at hx
+  | image img =>
+    simp only [itemLNodes] at hx
+    split at hx
+    · simp at hx
+    · simp only [List.mem_singleton] at hx
+      subst hx
+      simp [Compose.effLang]
+  | field kind label name fg bg =>
+    simp only [itemLNodes, List.mem_singleton] at hx
+    subst hx
+    simp [Compose.effLang]
+  | legend label fg bg =>
+    simp only [itemLNodes, List.mem_singleton] at hx
+    subst hx
+    simp [Compose.effLang]
+  | radio first name option fg bg =>
+    simp only [itemLNodes, List.mem_singleton] at hx
+    subst hx
+    simp [Compose.effLang]
+  | submit text =>
+    simp only [itemLNodes, List.mem_singleton] at hx
+    subst hx
+    simp [Compose.effLang]
+  | formStart action => simp [itemLNodes] at hx
+
+/-! ## 12. Keyboard (T6)
+
+**The model, and what it assumes.** A page's tab stops are, in reading
+order: every link (the skip link and navigation links included), every
+single-control field, every submit button, and each group of radio buttons
+counted once (browsers give a radio group one tab stop; moving between its
+buttons with the arrow keys happens inside that stop and is not modelled).
+
+Focus has one state for each tab stop, numbered from 1 in reading order,
+and one more, state 0, for "outside the page": the browser's own
+interface, where focus starts and where it goes after the last stop. Tab
+moves to the next state and wraps round; Shift+Tab moves to the previous
+state and wraps round; every other key leaves focus where it is. Each
+state is its own component.
+
+Assumed, not proved: that the browser's interface passes focus on rather
+than keeping it; that no key but Tab and Shift+Tab moves focus (following
+a link or sending a form leaves the page and is not modelled); that focus
+order is reading order, which holds if nothing reorders it (rule 8 and the
+stylesheet rules forbid `tabindex` and positioning). -/
+
+/-- Does this leaf make a tab stop? -/
+def isStop : Item → Bool
+  | .link _ _ _ => true
+  | .field _ _ _ _ _ => true
+  | .radio first _ _ _ _ => first
+  | .submit _ => true
+  | _ => false
+
+/-- The number of tab stops among some leaves. -/
+def stops (items : List Item) : Nat := (items.filter isStop).length
+
+def tabStep (m : Nat) (s : Nat) : Keyboard.Key → Nat
+  | .tab => (s + 1) % (m + 1)
+  | .shiftTab => (s + m) % (m + 1)
+  | _ => s
+
+/-- A ring of `m` tab stops plus the outside state 0. -/
+def ringPage (m : Nat) : Keyboard.KeyPage := ⟨m + 1, fun s => s, tabStep m⟩
+
+/-- **The keyboard model of a page** (`Keyboard.KeyPage`). -/
+def pageKeys (s : Site) (pg : Page) : Keyboard.KeyPage := ringPage (stops (pageItems s pg))
+
+theorem ring_valid (m : Nat) : Keyboard.Valid (ringPage m) := by
+  intro s hs k _
+  cases k
+  · exact Nat.mod_lt _ (Nat.succ_pos m)
+  · exact Nat.mod_lt _ (Nat.succ_pos m)
+  all_goals exact hs
+
+theorem ring_tab_moves (m s : Nat) (hm : 0 < m) (hs : s < m + 1) :
+    (s + 1) % (m + 1) ≠ s := by
+  by_cases h : s + 1 < m + 1
+  · rw [Nat.mod_eq_of_lt h]
+    omega
+  · have e : s + 1 = m + 1 := by omega
+    rw [e, Nat.mod_self]
+    omega
+
+/-- A ring with at least one tab stop has no keyboard trap. -/
+theorem ring_no_trap (m : Nat) (hm : 0 < m) : Keyboard.NoKeyboardTrap (ringPage m) :=
+  Keyboard.escape_certificate_sound (ringPage m) (Nat.succ_pos m) (ring_valid m)
+    (fun _ => [.tab]) (fun s hs => ring_tab_moves m s hm hs)
+
+theorem ring_run_tabs (m : Nat) : ∀ (t a : Nat), a + t < m + 1 →
+    Keyboard.run (ringPage m) a (List.replicate t .tab) = a + t
+  | 0, _, _ => rfl
+  | t + 1, a, h => by
+    have hstep : (ringPage m).step a .tab = a + 1 := by
+      show (a + 1) % (m + 1) = a + 1
+      exact Nat.mod_eq_of_lt (by omega)
+    simp only [List.replicate_succ, Keyboard.run, hstep]
+    rw [ring_run_tabs m t (a + 1) (by omega)]
+    omega
+
+/-- Every state of a ring is reached by pressing Tab that many times. -/
+theorem ring_all_reachable (m : Nat) : Keyboard.AllReachable (ringPage m) := by
+  intro s hs
+  refine ⟨List.replicate s .tab, ?_⟩
+  have h := ring_run_tabs m s 0 (by simpa [ringPage] using hs)
+  simpa using h
+
+/-- Shift+Tab undoes Tab, from every state of a ring. -/
+theorem ring_shiftTab_undoes_tab (m s : Nat) (hs : s < m + 1) :
+    (ringPage m).step ((ringPage m).step s .tab) .shiftTab = s := by
+  show ((s + 1) % (m + 1) + m) % (m + 1) = s
+  by_cases h : s + 1 < m + 1
+  · rw [Nat.mod_eq_of_lt h]
+    have e : s + 1 + m = s + (m + 1) := by omega
+    rw [e, Nat.add_mod_right]
+    exact Nat.mod_eq_of_lt (by omega)
+  · have e : s + 1 = m + 1 := by omega
+    rw [e, Nat.mod_self, Nat.zero_add]
+    rw [Nat.mod_eq_of_lt (by omega)]
+    omega
+
+/-- Every page has a tab stop: the skip link. -/
+theorem stops_pos (s : Site) (pg : Page) : 0 < stops (pageItems s pg) := by
+  simp [stops, pageItems, headItems, isStop, List.filter_cons]
+
+/-- **T6. Proved, for every site, accepted or not.** For every page, the
+keyboard model `pageKeys` satisfies `Keyboard.NoKeyboardTrap` (from any
+state that keys can reach, some keys move focus to a different state) and
+`Keyboard.AllReachable` (every state, so every tab stop, can be reached
+from the start by keys).
+
+This is a statement about a ring of states built from a count of the
+page's tab stops. The ring shape is the model's assumption, set out above;
+the theorem does not derive it from HTML or from a browser. -/
+theorem t6_any_site (s : Site) (pg : Page) :
+    Keyboard.NoKeyboardTrap (pageKeys s pg) ∧ Keyboard.AllReachable (pageKeys s pg) :=
+  ⟨ring_no_trap _ (stops_pos s pg), ring_all_reachable _⟩
+
+/-- **T6, in the pre-registered form.** For every site the checker accepts
+and every page of it, the keyboard model has no trap and every state is
+reachable. The hypothesis is not needed; see `t6_any_site`. -/
+theorem t6_keyboard (s : Site) (_h : ok s = true) :
+    ∀ pg, pg ∈ s.pages →
+      Keyboard.NoKeyboardTrap (pageKeys s pg) ∧ Keyboard.AllReachable (pageKeys s pg) :=
+  fun pg _ => t6_any_site s pg
+
+/-! ## 13. Contrast for every piece of text (T1) -/
+
+/-- The colour table of LANGUAGE.md written out again as numbers: for each
+scheme, the eight text-and-background pairs. -/
+def palettePairs : Scheme → List (Contrast.RGB × Contrast.RGB)
+  | .light =>
+    [(⟨26, 26, 26⟩, ⟨255, 255, 255⟩), (⟨26, 26, 26⟩, ⟨242, 242, 242⟩),
+     (⟨69, 69, 69⟩, ⟨255, 255, 255⟩), (⟨69, 69, 69⟩, ⟨242, 242, 242⟩),
+     (⟨11, 61, 145⟩, ⟨255, 255, 255⟩), (⟨11, 61, 145⟩, ⟨242, 242, 242⟩),
+     (⟨91, 42, 134⟩, ⟨255, 255, 255⟩), (⟨91, 42, 134⟩, ⟨242, 242, 242⟩)]
+  | .dark =>
+    [(⟨242, 242, 242⟩, ⟨18, 18, 18⟩), (⟨242, 242, 242⟩, ⟨30, 30, 30⟩),
+     (⟨200, 200, 200⟩, ⟨18, 18, 18⟩), (⟨200, 200, 200⟩, ⟨30, 30, 30⟩),
+     (⟨168, 203, 255⟩, ⟨18, 18, 18⟩), (⟨168, 203, 255⟩, ⟨30, 30, 30⟩),
+     (⟨220, 198, 248⟩, ⟨18, 18, 18⟩), (⟨220, 198, 248⟩, ⟨30, 30, 30⟩)]
+
+/-- **Proved.** Each of the sixteen listed pairs passes at 4.5 to 1 and at
+7 to 1. -/
+theorem palettePairs_pass (sch : Scheme) :
+    ∀ pr, pr ∈ palettePairs sch →
+      Contrast.verdict pr.1 pr.2 9 2 = .pass ∧ Contrast.verdict pr.1 pr.2 7 1 = .pass := by
+  cases sch <;> decide +kernel
+
+/-- **T1, every piece of text is a palette pair. Proved, for every site,
+accepted or not.** For every page, every piece of text in the colour model
+`pageRuns`, each colour its text role can show in (a link is unvisited or
+visited) and each scheme: the pair of text colour and background colour is
+one of the eight listed in `palettePairs` for that scheme.
+
+The colour model says which roles the stylesheet is meant to give each
+leaf. That a real stylesheet does so is tested, not proved. -/
+theorem t1_text_uses_palette (s : Site) (pg : Page) :
+    ∀ run, run ∈ pageRuns s pg → ∀ role, role ∈ roleStates run.1 → ∀ sch : Scheme,
+      (textColour sch role, bgColour sch run.2) ∈ palettePairs sch := by
+  intro run _ role _ sch
+  cases sch <;> cases role <;> cases run.2 <;> decide
+
+/-- **T1. Proved, for every site, accepted or not.** For every page, every
+piece of text in the colour model `pageRuns`, each colour its text role
+can show in and each scheme: the decision procedure of `Contrast.lean`
+gives `pass` at 4.5 to 1, and also at 7 to 1.
+
+It is about the colours of the table, assigned by the model. It says
+nothing about what a browser paints. -/
+theorem t1_any_site (s : Site) (pg : Page) :
+    ∀ run, run ∈ pageRuns s pg → ∀ role, role ∈ roleStates run.1 → ∀ sch : Scheme,
+      Contrast.verdict (textColour sch role) (bgColour sch run.2) 9 2 = .pass
+      ∧ Contrast.verdict (textColour sch role) (bgColour sch run.2) 7 1 = .pass :=
+  fun run _ role _ sch => ⟨palette_passes_4_5 sch role run.2, palette_passes_7 sch role run.2⟩
+
+/-- **T1, in the pre-registered form.** For every site the checker accepts
+and every page of it, every piece of text in `pageRuns` passes at 4.5 to 1
+in both schemes. The hypothesis is not needed; see `t1_any_site`. -/
+theorem t1_contrast (s : Site) (_h : ok s = true) :
+    ∀ pg, pg ∈ s.pages → ∀ run, run ∈ pageRuns s pg → ∀ role, role ∈ roleStates run.1 →
+      ∀ sch : Scheme,
+        Contrast.verdict (textColour sch role) (bgColour sch run.2) 9 2 = .pass :=
+  fun pg _ run hrun role hrole sch => (t1_any_site s pg run hrun role hrole sch).1
+
+/-- **Proved.** What the verdict means for true values: for any true
+linearised channel values within the bounds of `Contrast.lean`'s tables,
+the contrast ratio of every palette pair is at least 4.5 to 1. The
+assumptions of `Contrast.pass_sound` carry over unchanged. -/
+theorem palette_true_ratio (sch : Scheme) (t : TextRole) (b : BgRole) (m : Nat)
+    (f : Nat → Nat) (hm : 0 < m) (hf : Contrast.Bounded m f) :
+    Contrast.Meets (Contrast.weighM m f (textColour sch t))
+      (Contrast.weighM m f (bgColour sch b)) 9 2 :=
+  Contrast.pass_sound _ _ 9 2 m f hm hf (textColour_valid sch t) (bgColour_valid sch b)
+    (palette_passes_4_5 sch t b)
+
+/-! ## 14. The checker is not empty: examples
+
+These are single sites, so they prove nothing about the language. They
+are here to show that the checker accepts something with every kind of
+leaf in it, and rejects the things the rules name. -/
+
+def one (b : Block) : Blocks := .cons b .nil
+def txt (s : String) : Inlines := .cons (.text s) .nil
+
+def demoBlocks : Blocks :=
+  .cons (.h 2 (txt "Hello") (some "hello"))
+  (.cons (.p (.cons (.text "Go ") (.cons (.link (txt "back up") "#hello" none)
+    (.cons (.span " s'il vous plaît" "fr") .nil))))
+  (.cons (.card (one (.figure ⟨"/img/cat.png", some "A cat asleep", false, 40, 30⟩ (txt "Fig. 1"))))
+  (.cons (.list (.cons (one (.p (txt "One"))) (.cons (one (.image ⟨"/img/dot.png", none, true, 4, 4⟩)) .nil)) false)
+  (.cons (.table ⟨some (txt "Sizes"), [txt "Name", txt "Size"], [[txt "A", txt "1"]]⟩)
+  (one (.form ⟨"/send", .post,
+    [.input .email "Email" "email" true, .radio "Colour" "colour" ["Red", "Blue"]], "Send"⟩))))))
+
+def siteWith (bs : Blocks) : Site :=
+  ⟨"Demo", "en-GB", some ⟨"/img/mark.png", some "Demo", false, 32, 32⟩, [⟨"Home", "/"⟩],
+    one (.p (.cons (.link (txt "Licence") "https://example.org/licence" none) .nil)),
+    [⟨"/", "Home", none, none, bs, none⟩]⟩
+
+theorem demo_accepted : ok (siteWith demoBlocks) = true := by decide +kernel
+
+theorem rejects_blank_link :
+    ok (siteWith (one (.p (.cons (.link (txt " \t") "/x" none) .nil)))) = false := by
+  decide +kernel
+
+theorem rejects_no_break_space_heading :
+    ok (siteWith (one (.h 2 (txt "\u00A0\u200B") none))) = false := by decide +kernel
+
+theorem rejects_link_with_only_decorative_image :
+    ok (siteWith (one (.p (.cons
+      (.link .nil "/x" (some ⟨"/img/dot.png", none, true, 4, 4⟩)) .nil)))) = false := by
+  decide +kernel
+
+theorem rejects_link_in_link :
+    ok (siteWith (one (.p (.cons
+      (.link (.cons (.link (txt "inner") "/a" none) .nil) "/b" none) .nil)))) = false := by
+  decide +kernel
+
+theorem rejects_image_with_neither :
+    ok (siteWith (one (.image ⟨"/img/cat.png", none, false, 4, 4⟩))) = false := by
+  decide +kernel
+
+theorem rejects_image_with_both :
+    ok (siteWith (one (.image ⟨"/img/cat.png", some "A cat", true, 4, 4⟩))) = false := by
+  decide +kernel
+
+theorem rejects_compiler_style_anchor :
+    ok (siteWith (one (.h 2 (txt "Top") (some "x-main")))) = false := by decide +kernel
+
+theorem rejects_repeated_anchor :
+    ok (siteWith (.cons (.h 2 (txt "One") (some "part")) (one (.h 3 (txt "Two") (some "part")))))
+      = false := by
+  decide +kernel
+
+theorem rejects_script_href :
+    ok (siteWith (one (.p (.cons (.link (txt "Go") "javascript:alert(1)" none) .nil))))
+      = false := by
+  decide +kernel
+
+theorem rejects_missing_anchor_target :
+    ok (siteWith (one (.p (.cons (.link (txt "Go") "#nowhere" none) .nil)))) = false := by
+  decide +kernel
+
+theorem rejects_bad_language :
+    ok (siteWith (one (.p (.cons (.span "Bonjour" "french!") .nil)))) = false := by
+  decide +kernel
+
+theorem rejects_blank_field_label :
+    ok (siteWith (one (.form ⟨"/send", .post, [.input .text "" "q" false], "Send"⟩)))
+      = false := by
+  decide +kernel
+
+theorem rejects_heading_level_1 :
+    ok (siteWith (one (.h 1 (txt "Second title") none))) = false := by decide +kernel
+
 end Wcag.Built
