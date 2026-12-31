@@ -51,6 +51,7 @@ These make the Lean checker reject things `LANGUAGE.md` doesn't plainly reject. 
 3. **Heading level** must be 2, 3 or 4 (the grammar says so; the rules don't repeat it).
 4. **An image's `src`** must pass rule 11 (it is typed `path`).
 5. **A form's `action`** must pass rule 5 (it is typed `href`). So must each navigation item's `href`, checked against the anchors of each page it appears on.
+6. **The site's own parts are checked even when unused.** A site footer that every page replaces, and the header and navigation of a site with no pages, must still pass the leaf rules and the depth rule (`sitePartsOk`). A link to an `#anchor` in them can only be checked on a page, and is.
 
 ## Not checked, though one might expect it
 
@@ -189,7 +190,7 @@ On every page of every accepted site, every node with role `img` has a non-empty
 ## Things a reviewer or attacker may want to know
 
 - T1, T4 and T6 need nothing from the checker. They hold of every site the types allow. That is the language doing the work, as the hypothesis says it should, but it also means those three say nothing about the checker.
-- T2, T3, T5 and T7 do use the checker: `demo_accepted` and the `rejects_…` examples at the end of the file show it accepts a site with every kind of leaf and rejects fourteen named faults.
+- T2, T3, T5 and T7 do use the checker: `demo_accepted` and the `rejects_…` examples at the end of the file show it accepts a site with every kind of leaf and rejects thirteen named faults.
 - Two radio fields with the same `name` in one form are one group to a browser. The keyboard model would count two stops where a browser has one. The rules don't forbid it and nor does this checker.
 
 ## How it was compiled

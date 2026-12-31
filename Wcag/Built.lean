@@ -194,6 +194,7 @@ theorem textColour_valid (sch : Scheme) (t : TextRole) :
     Contrast.Valid (textColour sch t) := by
   cases sch <;> cases t <;> decide
 
+/-- Every palette background is a valid 8-bit colour. -/
 theorem bgColour_valid (sch : Scheme) (b : BgRole) :
     Contrast.Valid (bgColour sch b) := by
   cases sch <;> cases b <;> decide
@@ -546,9 +547,17 @@ def pageOk (s : Site) (pg : Page) : Bool :=
   && decide (Blocks.depth pg.blocks ≤ 6)
   && decide (Blocks.depth (pg.footerBlocks s) ≤ 6)
 
-/-- **The checker.** A site is accepted when its language is well formed
-and every page passes. -/
-def ok (s : Site) : Bool := langOk s.lang && s.pages.all (pageOk s)
+/-- The site's own parts, checked even if no page uses them: the header and
+navigation leaves, and the site footer's leaves and depth. A link to an
+`#anchor` in them is checked on each page it appears on, by `pageOk`. -/
+def sitePartsOk (s : Site) : Bool :=
+  (headItems s ++ Blocks.items footCtx s.footer).all itemOk
+  && (Blocks.items footCtx s.footer).all itemLevelOk
+  && decide (Blocks.depth s.footer ≤ 6)
+
+/-- **The checker.** A site is accepted when its language is well formed,
+every page passes, and its own parts pass. -/
+def ok (s : Site) : Bool := langOk s.lang && s.pages.all (pageOk s) && sitePartsOk s
 
 /-! ## 5. The models -/
 
@@ -674,6 +683,7 @@ theorem mem_flatFrom {α : Type} (f : Nat → Item → List α) :
       exact ⟨j, it', List.mem_cons_of_mem _ hit, hx, fun y hy => by
         simp only [flatFrom, List.mem_append]; exact Or.inr (hall y hy)⟩
 
+/-- Laying out two lists of leaves one after the other is laying out the first, then the second numbered on from where the first stopped. -/
 theorem flatFrom_append {α : Type} (f : Nat → Item → List α) :
     ∀ (a b : List Item) (k : Nat),
       flatFrom f k (a ++ b) = flatFrom f k a ++ flatFrom f (k + a.length) b
@@ -702,26 +712,31 @@ theorem mem_assemble {α : Type} (f : Nat → Item → List α) (mid : α) (s : 
     · simp only [pageItems, List.mem_append]; exact Or.inr hit
     · simp only [assemble, List.mem_append, List.mem_cons]; exact Or.inr (Or.inr (hall y hy))
 
+/-- If the checker accepts a site, each of its pages passes `pageOk`. -/
 theorem ok_page (s : Site) (h : ok s = true) (pg : Page) (hpg : pg ∈ s.pages) :
     pageOk s pg = true := by
   simp only [ok, Bool.and_eq_true, List.all_eq_true] at h
-  exact h.2 pg hpg
+  exact h.1.2 pg hpg
 
+/-- On a page that passes `pageOk`, every leaf passes `itemOk`. -/
 theorem pageOk_items (s : Site) (pg : Page) (h : pageOk s pg = true) :
     ∀ it, it ∈ pageItems s pg → itemOk it = true := by
   simp only [pageOk, Bool.and_eq_true, List.all_eq_true] at h
   exact h.1.1.1.1.1.1.1
 
+/-- On a page that passes `pageOk`, the anchor list passes `nodupB`. -/
 theorem pageOk_anchors (s : Site) (pg : Page) (h : pageOk s pg = true) :
     nodupB (anchorsOf (pageItems s pg)) = true := by
   simp only [pageOk, Bool.and_eq_true] at h
   exact h.1.1.1.1.1.1.2
 
+/-- On a page that passes `pageOk`, the page's own language, if it has one, has the shape of rule 6. -/
 theorem pageOk_lang (s : Site) (pg : Page) (h : pageOk s pg = true) :
     langOptOk pg.lang = true := by
   simp only [pageOk, Bool.and_eq_true] at h
   exact h.1.1.2
 
+/-- If `nodupB` says yes, the strings are pairwise distinct. -/
 theorem nodupB_sound : ∀ l : List String, nodupB l = true → l.Nodup
   | [], _ => List.nodup_nil
   | a :: l, h => by
@@ -745,18 +760,22 @@ theorem hasInk_nonBlank (s : String) (h : hasInk s = true) :
     List.any_eq_true]
   exact ⟨hne, c, hc, by simp [hw]⟩
 
+/-- Every compiler leaf id starts `x-`. -/
 theorem startsX_cid (j : Nat) : startsX (cid j) = true := rfl
 
+/-- Compiler leaf ids for different positions are different strings. -/
 theorem cid_inj (a b : Nat) (h : cid a = cid b) : a = b := by
   have h2 := congrArg (fun s => s.data.length) h
   simpa [cid] using h2
 
+/-- The main region's id is not a compiler leaf id. -/
 theorem mainId_ne_cid (j : Nat) : mainId ≠ cid j := by
   intro h
   have hm : 'm' ∈ mainId.data := by decide
   rw [h] at hm
   simp [cid] at hm
 
+/-- An anchor the checker accepts does not start `x-`. -/
 theorem anchorOk_not_x (a : String) (h : anchorOk a = true) : startsX a = false := by
   simp only [anchorOk, Bool.and_eq_true, Bool.not_eq_true'] at h
   exact h.2
@@ -847,9 +866,13 @@ theorem lookup_label (p : Model.Page) (r : String) (lbl : Model.Node)
     have h3 : m.domId = some r := by simpa using h1
     simpa using hB m h2 h3
 
+/-- `link` is in `Model.widgetRoles`. -/
 theorem link_is_widget : Model.widgetRoles.contains "link" = true := by decide +kernel
+/-- `button` is in `Model.widgetRoles`. -/
 theorem button_is_widget : Model.widgetRoles.contains "button" = true := by decide +kernel
+/-- `radio` is in `Model.widgetRoles`. -/
 theorem radio_is_widget : Model.widgetRoles.contains "radio" = true := by decide +kernel
+/-- The role of every single-control field is in `Model.widgetRoles`. -/
 theorem roleOf_is_widget (kind : InputKind) :
     Model.widgetRoles.contains (roleOf kind) = true := by
   cases kind <;> decide +kernel
@@ -1039,6 +1062,7 @@ theorem ids_flat : ∀ (items : List Item) (k : Nat),
           · exact Or.inl ⟨List.mem_cons_of_mem _ hin, hxx⟩
           · exact Or.inr ⟨j, by omega, hxj⟩
 
+/-- The main region's id starts `x-`. -/
 theorem startsX_mainId : startsX mainId = true := rfl
 
 /-- **T3. Proved, for every site.** If the checker accepts a site, then on
@@ -1241,7 +1265,7 @@ theorem page_lang_ok (s : Site) (h : ok s = true) (pg : Page) (hpg : pg ∈ s.pa
   simp only [ok, Bool.and_eq_true] at h
   unfold Page.langOf
   cases hpl : pg.lang with
-  | none => exact h.1
+  | none => exact h.1.1
   | some l =>
     rw [hpl] at hl
     exact hl
@@ -1399,6 +1423,7 @@ def ringPage (m : Nat) : Keyboard.KeyPage := ⟨m + 1, fun s => s, tabStep m⟩
 /-- **The keyboard model of a page** (`Keyboard.KeyPage`). -/
 def pageKeys (s : Site) (pg : Page) : Keyboard.KeyPage := ringPage (stops (pageItems s pg))
 
+/-- No key takes focus outside a ring's states. -/
 theorem ring_valid (m : Nat) : Keyboard.Valid (ringPage m) := by
   intro s hs k _
   cases k
@@ -1406,6 +1431,7 @@ theorem ring_valid (m : Nat) : Keyboard.Valid (ringPage m) := by
   · exact Nat.mod_lt _ (Nat.succ_pos m)
   all_goals exact hs
 
+/-- In a ring with at least one tab stop, Tab always moves focus to a different state. -/
 theorem ring_tab_moves (m s : Nat) (hm : 0 < m) (hs : s < m + 1) :
     (s + 1) % (m + 1) ≠ s := by
   by_cases h : s + 1 < m + 1
@@ -1420,6 +1446,7 @@ theorem ring_no_trap (m : Nat) (hm : 0 < m) : Keyboard.NoKeyboardTrap (ringPage 
   Keyboard.escape_certificate_sound (ringPage m) (Nat.succ_pos m) (ring_valid m)
     (fun _ => [.tab]) (fun s hs => ring_tab_moves m s hm hs)
 
+/-- Pressing Tab `t` times from state `a` reaches state `a + t`, while that is still a state of the ring. -/
 theorem ring_run_tabs (m : Nat) : ∀ (t a : Nat), a + t < m + 1 →
     Keyboard.run (ringPage m) a (List.replicate t .tab) = a + t
   | 0, _, _ => rfl
@@ -1571,59 +1598,73 @@ def siteWith (bs : Blocks) : Site :=
     one (.p (.cons (.link (txt "Licence") "https://example.org/licence" none) .nil)),
     [⟨"/", "Home", none, none, bs, none⟩]⟩
 
+/-- One site, with every kind of leaf, that the checker accepts. About this one site only. -/
 theorem demo_accepted : ok (siteWith demoBlocks) = true := by decide +kernel
 
+/-- One site: a link whose text is a space and a tab is rejected. -/
 theorem rejects_blank_link :
     ok (siteWith (one (.p (.cons (.link (txt " \t") "/x" none) .nil)))) = false := by
   decide +kernel
 
+/-- One site: a heading made of a no-break space and a zero-width space is rejected. -/
 theorem rejects_no_break_space_heading :
     ok (siteWith (one (.h 2 (txt "\u00A0\u200B") none))) = false := by decide +kernel
 
+/-- One site: a link holding only a decorative image is rejected. -/
 theorem rejects_link_with_only_decorative_image :
     ok (siteWith (one (.p (.cons
       (.link .nil "/x" (some ⟨"/img/dot.png", none, true, 4, 4⟩)) .nil)))) = false := by
   decide +kernel
 
+/-- One site: a link inside a link is rejected. -/
 theorem rejects_link_in_link :
     ok (siteWith (one (.p (.cons
       (.link (.cons (.link (txt "inner") "/a" none) .nil) "/b" none) .nil)))) = false := by
   decide +kernel
 
+/-- One site: an image with no `alt` and not decorative is rejected. -/
 theorem rejects_image_with_neither :
     ok (siteWith (one (.image ⟨"/img/cat.png", none, false, 4, 4⟩))) = false := by
   decide +kernel
 
+/-- One site: an image with an `alt` and marked decorative is rejected. -/
 theorem rejects_image_with_both :
     ok (siteWith (one (.image ⟨"/img/cat.png", some "A cat", true, 4, 4⟩))) = false := by
   decide +kernel
 
+/-- One site: an author anchor starting `x-` is rejected. -/
 theorem rejects_compiler_style_anchor :
     ok (siteWith (one (.h 2 (txt "Top") (some "x-main")))) = false := by decide +kernel
 
+/-- One site: the same anchor twice on a page is rejected. -/
 theorem rejects_repeated_anchor :
     ok (siteWith (.cons (.h 2 (txt "One") (some "part")) (one (.h 3 (txt "Two") (some "part")))))
       = false := by
   decide +kernel
 
+/-- One site: a `javascript:` link is rejected. -/
 theorem rejects_script_href :
     ok (siteWith (one (.p (.cons (.link (txt "Go") "javascript:alert(1)" none) .nil))))
       = false := by
   decide +kernel
 
+/-- One site: a link to an anchor the page does not have is rejected. -/
 theorem rejects_missing_anchor_target :
     ok (siteWith (one (.p (.cons (.link (txt "Go") "#nowhere" none) .nil)))) = false := by
   decide +kernel
 
+/-- One site: a language that does not fit rule 6 is rejected. -/
 theorem rejects_bad_language :
     ok (siteWith (one (.p (.cons (.span "Bonjour" "french!") .nil)))) = false := by
   decide +kernel
 
+/-- One site: a field with an empty label is rejected. -/
 theorem rejects_blank_field_label :
     ok (siteWith (one (.form ⟨"/send", .post, [.input .text "" "q" false], "Send"⟩)))
       = false := by
   decide +kernel
 
+/-- One site: an author heading of level 1 is rejected. -/
 theorem rejects_heading_level_1 :
     ok (siteWith (one (.h 1 (txt "Second title") none))) = false := by decide +kernel
 
