@@ -1,0 +1,5246 @@
+{
+ "compiled_dir": "carrados-rebuilt",
+ "tolerance_per_channel": 3,
+ "viewport": {
+  "width": 1280,
+  "height": 800
+ },
+ "chrome_args": [
+  "--no-sandbox",
+  "--disable-lcd-text",
+  "--font-render-hinting=none",
+  "--force-color-profile=srgb",
+  "--hide-scrollbars"
+ ],
+ "pages": {
+  "/": {
+   "light": {
+    "M1": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "M2": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "M3": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "M4": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "M5": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "M6": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "M7": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "notes": {
+     "scheme_seen": "light",
+     "link_runs_painted": {
+      "link": 23,
+      "visited": 0
+     },
+     "tab_stops": 23,
+     "tab_left_by": {
+      "Tab": "body",
+      "Shift+Tab": "wrapped"
+     },
+     "focusable": 23
+    }
+   },
+   "dark": {
+    "M1": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "M2": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "M3": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "M4": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "M5": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "M6": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "M7": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "notes": {
+     "scheme_seen": "dark",
+     "link_runs_painted": {
+      "link": 23,
+      "visited": 0
+     },
+     "tab_stops": 23,
+     "tab_left_by": {
+      "Tab": "body",
+      "Shift+Tab": "wrapped"
+     },
+     "focusable": 23
+    }
+   }
+  },
+  "/404.html": {
+   "light": {
+    "M1": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "M2": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "M3": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "M4": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "M5": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "M6": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "M7": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "notes": {
+     "scheme_seen": "light",
+     "link_runs_painted": {
+      "link": 16,
+      "visited": 0
+     },
+     "tab_stops": 16,
+     "tab_left_by": {
+      "Tab": "body",
+      "Shift+Tab": "wrapped"
+     },
+     "focusable": 16
+    }
+   },
+   "dark": {
+    "M1": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "M2": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "M3": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "M4": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "M5": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "M6": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "M7": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "notes": {
+     "scheme_seen": "dark",
+     "link_runs_painted": {
+      "link": 16,
+      "visited": 0
+     },
+     "tab_stops": 16,
+     "tab_left_by": {
+      "Tab": "body",
+      "Shift+Tab": "wrapped"
+     },
+     "focusable": 16
+    }
+   }
+  },
+  "/about/": {
+   "light": {
+    "M1": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "M2": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "M3": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "M4": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "M5": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "M6": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "M7": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "notes": {
+     "scheme_seen": "light",
+     "link_runs_painted": {
+      "link": 22,
+      "visited": 0
+     },
+     "tab_stops": 22,
+     "tab_left_by": {
+      "Tab": "body",
+      "Shift+Tab": "wrapped"
+     },
+     "focusable": 22
+    }
+   },
+   "dark": {
+    "M1": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "M2": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "M3": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "M4": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "M5": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "M6": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "M7": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "notes": {
+     "scheme_seen": "dark",
+     "link_runs_painted": {
+      "link": 22,
+      "visited": 0
+     },
+     "tab_stops": 22,
+     "tab_left_by": {
+      "Tab": "body",
+      "Shift+Tab": "wrapped"
+     },
+     "focusable": 22
+    }
+   }
+  },
+  "/accessibility/": {
+   "light": {
+    "M1": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "M2": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "M3": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "M4": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "M5": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "M6": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "M7": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "notes": {
+     "scheme_seen": "light",
+     "link_runs_painted": {
+      "link": 17,
+      "visited": 0
+     },
+     "tab_stops": 17,
+     "tab_left_by": {
+      "Tab": "body",
+      "Shift+Tab": "wrapped"
+     },
+     "focusable": 17
+    }
+   },
+   "dark": {
+    "M1": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "M2": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "M3": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "M4": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "M5": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "M6": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "M7": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "notes": {
+     "scheme_seen": "dark",
+     "link_runs_painted": {
+      "link": 17,
+      "visited": 0
+     },
+     "tab_stops": 17,
+     "tab_left_by": {
+      "Tab": "body",
+      "Shift+Tab": "wrapped"
+     },
+     "focusable": 17
+    }
+   }
+  },
+  "/blind-ai/a-singularity-of-ones-own/": {
+   "light": {
+    "M1": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "M2": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "M3": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "M4": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "M5": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "M6": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "M7": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "notes": {
+     "scheme_seen": "light",
+     "link_runs_painted": {
+      "link": 21,
+      "visited": 0
+     },
+     "tab_stops": 21,
+     "tab_left_by": {
+      "Tab": "body",
+      "Shift+Tab": "wrapped"
+     },
+     "focusable": 21
+    }
+   },
+   "dark": {
+    "M1": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "M2": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "M3": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "M4": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "M5": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "M6": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "M7": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "notes": {
+     "scheme_seen": "dark",
+     "link_runs_painted": {
+      "link": 21,
+      "visited": 0
+     },
+     "tab_stops": 21,
+     "tab_left_by": {
+      "Tab": "body",
+      "Shift+Tab": "wrapped"
+     },
+     "focusable": 21
+    }
+   }
+  },
+  "/blind-ai/a-tale-of-two-emails/": {
+   "light": {
+    "M1": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "M2": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "M3": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "M4": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "M5": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "M6": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "M7": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "notes": {
+     "scheme_seen": "light",
+     "link_runs_painted": {
+      "link": 21,
+      "visited": 0
+     },
+     "tab_stops": 21,
+     "tab_left_by": {
+      "Tab": "body",
+      "Shift+Tab": "wrapped"
+     },
+     "focusable": 21
+    }
+   },
+   "dark": {
+    "M1": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "M2": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "M3": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "M4": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "M5": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "M6": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "M7": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "notes": {
+     "scheme_seen": "dark",
+     "link_runs_painted": {
+      "link": 21,
+      "visited": 0
+     },
+     "tab_stops": 21,
+     "tab_left_by": {
+      "Tab": "body",
+      "Shift+Tab": "wrapped"
+     },
+     "focusable": 21
+    }
+   }
+  },
+  "/blind-ai/agents-provocateurs/": {
+   "light": {
+    "M1": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "M2": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "M3": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "M4": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "M5": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "M6": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "M7": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "notes": {
+     "scheme_seen": "light",
+     "link_runs_painted": {
+      "link": 19,
+      "visited": 0
+     },
+     "tab_stops": 19,
+     "tab_left_by": {
+      "Tab": "body",
+      "Shift+Tab": "wrapped"
+     },
+     "focusable": 19
+    }
+   },
+   "dark": {
+    "M1": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "M2": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "M3": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "M4": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "M5": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "M6": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "M7": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "notes": {
+     "scheme_seen": "dark",
+     "link_runs_painted": {
+      "link": 19,
+      "visited": 0
+     },
+     "tab_stops": 19,
+     "tab_left_by": {
+      "Tab": "body",
+      "Shift+Tab": "wrapped"
+     },
+     "focusable": 19
+    }
+   }
+  },
+  "/blind-ai/already-in-the-game/": {
+   "light": {
+    "M1": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "M2": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "M3": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "M4": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "M5": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "M6": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "M7": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "notes": {
+     "scheme_seen": "light",
+     "link_runs_painted": {
+      "link": 21,
+      "visited": 0
+     },
+     "tab_stops": 21,
+     "tab_left_by": {
+      "Tab": "body",
+      "Shift+Tab": "wrapped"
+     },
+     "focusable": 21
+    }
+   },
+   "dark": {
+    "M1": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "M2": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "M3": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "M4": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "M5": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "M6": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "M7": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "notes": {
+     "scheme_seen": "dark",
+     "link_runs_painted": {
+      "link": 21,
+      "visited": 0
+     },
+     "tab_stops": 21,
+     "tab_left_by": {
+      "Tab": "body",
+      "Shift+Tab": "wrapped"
+     },
+     "focusable": 21
+    }
+   }
+  },
+  "/blind-ai/any-agent-any-screen/": {
+   "light": {
+    "M1": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "M2": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "M3": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "M4": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "M5": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "M6": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "M7": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "notes": {
+     "scheme_seen": "light",
+     "link_runs_painted": {
+      "link": 28,
+      "visited": 0
+     },
+     "tab_stops": 28,
+     "tab_left_by": {
+      "Tab": "body",
+      "Shift+Tab": "wrapped"
+     },
+     "focusable": 28
+    }
+   },
+   "dark": {
+    "M1": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "M2": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "M3": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "M4": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "M5": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "M6": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "M7": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "notes": {
+     "scheme_seen": "dark",
+     "link_runs_painted": {
+      "link": 28,
+      "visited": 0
+     },
+     "tab_stops": 28,
+     "tab_left_by": {
+      "Tab": "body",
+      "Shift+Tab": "wrapped"
+     },
+     "focusable": 28
+    }
+   }
+  },
+  "/blind-ai/apparently-were-doing-this-now/": {
+   "light": {
+    "M1": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "M2": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "M3": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "M4": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "M5": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "M6": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "M7": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "notes": {
+     "scheme_seen": "light",
+     "link_runs_painted": {
+      "link": 19,
+      "visited": 0
+     },
+     "tab_stops": 19,
+     "tab_left_by": {
+      "Tab": "body",
+      "Shift+Tab": "wrapped"
+     },
+     "focusable": 19
+    }
+   },
+   "dark": {
+    "M1": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "M2": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "M3": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "M4": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "M5": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "M6": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "M7": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "notes": {
+     "scheme_seen": "dark",
+     "link_runs_painted": {
+      "link": 19,
+      "visited": 0
+     },
+     "tab_stops": 19,
+     "tab_left_by": {
+      "Tab": "body",
+      "Shift+Tab": "wrapped"
+     },
+     "focusable": 19
+    }
+   }
+  },
+  "/blind-ai/cloud-dancer-flo-and-phix/": {
+   "light": {
+    "M1": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "M2": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "M3": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "M4": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "M5": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "M6": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "M7": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "notes": {
+     "scheme_seen": "light",
+     "link_runs_painted": {
+      "link": 21,
+      "visited": 0
+     },
+     "tab_stops": 21,
+     "tab_left_by": {
+      "Tab": "body",
+      "Shift+Tab": "wrapped"
+     },
+     "focusable": 21
+    }
+   },
+   "dark": {
+    "M1": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "M2": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "M3": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "M4": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "M5": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "M6": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "M7": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "notes": {
+     "scheme_seen": "dark",
+     "link_runs_painted": {
+      "link": 21,
+      "visited": 0
+     },
+     "tab_stops": 21,
+     "tab_left_by": {
+      "Tab": "body",
+      "Shift+Tab": "wrapped"
+     },
+     "focusable": 21
+    }
+   }
+  },
+  "/blind-ai/drawing-the-tyrer-scale/": {
+   "light": {
+    "M1": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "M2": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "M3": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "M4": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "M5": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "M6": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "M7": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "notes": {
+     "scheme_seen": "light",
+     "link_runs_painted": {
+      "link": 22,
+      "visited": 0
+     },
+     "tab_stops": 22,
+     "tab_left_by": {
+      "Tab": "body",
+      "Shift+Tab": "wrapped"
+     },
+     "focusable": 22
+    }
+   },
+   "dark": {
+    "M1": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "M2": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "M3": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "M4": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "M5": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "M6": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "M7": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "notes": {
+     "scheme_seen": "dark",
+     "link_runs_painted": {
+      "link": 22,
+      "visited": 0
+     },
+     "tab_stops": 22,
+     "tab_left_by": {
+      "Tab": "body",
+      "Shift+Tab": "wrapped"
+     },
+     "focusable": 22
+    }
+   }
+  },
+  "/blind-ai/englobing/": {
+   "light": {
+    "M1": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "M2": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "M3": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "M4": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "M5": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "M6": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "M7": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "notes": {
+     "scheme_seen": "light",
+     "link_runs_painted": {
+      "link": 37,
+      "visited": 0
+     },
+     "tab_stops": 37,
+     "tab_left_by": {
+      "Tab": "body",
+      "Shift+Tab": "wrapped"
+     },
+     "focusable": 37
+    }
+   },
+   "dark": {
+    "M1": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "M2": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "M3": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "M4": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "M5": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "M6": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "M7": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "notes": {
+     "scheme_seen": "dark",
+     "link_runs_painted": {
+      "link": 37,
+      "visited": 0
+     },
+     "tab_stops": 37,
+     "tab_left_by": {
+      "Tab": "body",
+      "Shift+Tab": "wrapped"
+     },
+     "focusable": 37
+    }
+   }
+  },
+  "/blind-ai/except-why-id-want-one/": {
+   "light": {
+    "M1": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "M2": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "M3": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "M4": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "M5": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "M6": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "M7": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "notes": {
+     "scheme_seen": "light",
+     "link_runs_painted": {
+      "link": 24,
+      "visited": 0
+     },
+     "tab_stops": 24,
+     "tab_left_by": {
+      "Tab": "body",
+      "Shift+Tab": "wrapped"
+     },
+     "focusable": 24
+    }
+   },
+   "dark": {
+    "M1": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "M2": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "M3": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "M4": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "M5": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "M6": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "M7": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "notes": {
+     "scheme_seen": "dark",
+     "link_runs_painted": {
+      "link": 24,
+      "visited": 0
+     },
+     "tab_stops": 24,
+     "tab_left_by": {
+      "Tab": "body",
+      "Shift+Tab": "wrapped"
+     },
+     "focusable": 24
+    }
+   }
+  },
+  "/blind-ai/flip-the-ai-toggle-and-feel-righteous/": {
+   "light": {
+    "M1": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "M2": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "M3": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "M4": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "M5": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "M6": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "M7": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "notes": {
+     "scheme_seen": "light",
+     "link_runs_painted": {
+      "link": 23,
+      "visited": 0
+     },
+     "tab_stops": 23,
+     "tab_left_by": {
+      "Tab": "body",
+      "Shift+Tab": "wrapped"
+     },
+     "focusable": 23
+    }
+   },
+   "dark": {
+    "M1": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "M2": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "M3": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "M4": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "M5": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "M6": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "M7": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "notes": {
+     "scheme_seen": "dark",
+     "link_runs_painted": {
+      "link": 23,
+      "visited": 0
+     },
+     "tab_stops": 23,
+     "tab_left_by": {
+      "Tab": "body",
+      "Shift+Tab": "wrapped"
+     },
+     "focusable": 23
+    }
+   }
+  },
+  "/blind-ai/forty-one-years-blind/": {
+   "light": {
+    "M1": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "M2": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "M3": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "M4": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "M5": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "M6": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "M7": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "notes": {
+     "scheme_seen": "light",
+     "link_runs_painted": {
+      "link": 20,
+      "visited": 0
+     },
+     "tab_stops": 20,
+     "tab_left_by": {
+      "Tab": "body",
+      "Shift+Tab": "wrapped"
+     },
+     "focusable": 20
+    }
+   },
+   "dark": {
+    "M1": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "M2": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "M3": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "M4": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "M5": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "M6": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "M7": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "notes": {
+     "scheme_seen": "dark",
+     "link_runs_painted": {
+      "link": 20,
+      "visited": 0
+     },
+     "tab_stops": 20,
+     "tab_left_by": {
+      "Tab": "body",
+      "Shift+Tab": "wrapped"
+     },
+     "focusable": 20
+    }
+   }
+  },
+  "/blind-ai/give-it-a-tuesday/": {
+   "light": {
+    "M1": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "M2": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "M3": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "M4": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "M5": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "M6": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "M7": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "notes": {
+     "scheme_seen": "light",
+     "link_runs_painted": {
+      "link": 29,
+      "visited": 0
+     },
+     "tab_stops": 29,
+     "tab_left_by": {
+      "Tab": "body",
+      "Shift+Tab": "wrapped"
+     },
+     "focusable": 29
+    }
+   },
+   "dark": {
+    "M1": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "M2": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "M3": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "M4": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "M5": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "M6": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "M7": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "notes": {
+     "scheme_seen": "dark",
+     "link_runs_painted": {
+      "link": 29,
+      "visited": 0
+     },
+     "tab_stops": 29,
+     "tab_left_by": {
+      "Tab": "body",
+      "Shift+Tab": "wrapped"
+     },
+     "focusable": 29
+    }
+   }
+  },
+  "/blind-ai/glide-walks-liverpool/": {
+   "light": {
+    "M1": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "M2": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "M3": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "M4": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "M5": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "M6": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "M7": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "notes": {
+     "scheme_seen": "light",
+     "link_runs_painted": {
+      "link": 24,
+      "visited": 0
+     },
+     "tab_stops": 24,
+     "tab_left_by": {
+      "Tab": "body",
+      "Shift+Tab": "wrapped"
+     },
+     "focusable": 24
+    }
+   },
+   "dark": {
+    "M1": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "M2": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "M3": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "M4": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "M5": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "M6": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "M7": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "notes": {
+     "scheme_seen": "dark",
+     "link_runs_painted": {
+      "link": 24,
+      "visited": 0
+     },
+     "tab_stops": 24,
+     "tab_left_by": {
+      "Tab": "body",
+      "Shift+Tab": "wrapped"
+     },
+     "focusable": 24
+    }
+   }
+  },
+  "/blind-ai/how-much-can-blind-ais-see/": {
+   "light": {
+    "M1": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "M2": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "M3": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "M4": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "M5": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "M6": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "M7": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "notes": {
+     "scheme_seen": "light",
+     "link_runs_painted": {
+      "link": 17,
+      "visited": 0
+     },
+     "tab_stops": 17,
+     "tab_left_by": {
+      "Tab": "body",
+      "Shift+Tab": "wrapped"
+     },
+     "focusable": 17
+    }
+   },
+   "dark": {
+    "M1": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "M2": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "M3": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "M4": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "M5": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "M6": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "M7": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "notes": {
+     "scheme_seen": "dark",
+     "link_runs_painted": {
+      "link": 17,
+      "visited": 0
+     },
+     "tab_stops": 17,
+     "tab_left_by": {
+      "Tab": "body",
+      "Shift+Tab": "wrapped"
+     },
+     "focusable": 17
+    }
+   }
+  },
+  "/blind-ai/how-to-treat-accessibility-like-engineering/": {
+   "light": {
+    "M1": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "M2": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "M3": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "M4": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "M5": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "M6": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "M7": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "notes": {
+     "scheme_seen": "light",
+     "link_runs_painted": {
+      "link": 27,
+      "visited": 0
+     },
+     "tab_stops": 27,
+     "tab_left_by": {
+      "Tab": "body",
+      "Shift+Tab": "wrapped"
+     },
+     "focusable": 27
+    }
+   },
+   "dark": {
+    "M1": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "M2": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "M3": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "M4": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "M5": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "M6": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "M7": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "notes": {
+     "scheme_seen": "dark",
+     "link_runs_painted": {
+      "link": 27,
+      "visited": 0
+     },
+     "tab_stops": 27,
+     "tab_left_by": {
+      "Tab": "body",
+      "Shift+Tab": "wrapped"
+     },
+     "focusable": 27
+    }
+   }
+  },
+  "/blind-ai/human-in-the-loop-human-at-the-laptop/": {
+   "light": {
+    "M1": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "M2": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "M3": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "M4": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "M5": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "M6": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "M7": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "notes": {
+     "scheme_seen": "light",
+     "link_runs_painted": {
+      "link": 27,
+      "visited": 0
+     },
+     "tab_stops": 27,
+     "tab_left_by": {
+      "Tab": "body",
+      "Shift+Tab": "wrapped"
+     },
+     "focusable": 27
+    }
+   },
+   "dark": {
+    "M1": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "M2": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "M3": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "M4": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "M5": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "M6": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "M7": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "notes": {
+     "scheme_seen": "dark",
+     "link_runs_painted": {
+      "link": 27,
+      "visited": 0
+     },
+     "tab_stops": 27,
+     "tab_left_by": {
+      "Tab": "body",
+      "Shift+Tab": "wrapped"
+     },
+     "focusable": 27
+    }
+   }
+  },
+  "/blind-ai/human-in-the-loop-human-in-bed/": {
+   "light": {
+    "M1": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "M2": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "M3": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "M4": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "M5": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "M6": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "M7": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "notes": {
+     "scheme_seen": "light",
+     "link_runs_painted": {
+      "link": 23,
+      "visited": 0
+     },
+     "tab_stops": 23,
+     "tab_left_by": {
+      "Tab": "body",
+      "Shift+Tab": "wrapped"
+     },
+     "focusable": 23
+    }
+   },
+   "dark": {
+    "M1": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "M2": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "M3": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "M4": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "M5": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "M6": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "M7": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "notes": {
+     "scheme_seen": "dark",
+     "link_runs_painted": {
+      "link": 23,
+      "visited": 0
+     },
+     "tab_stops": 23,
+     "tab_left_by": {
+      "Tab": "body",
+      "Shift+Tab": "wrapped"
+     },
+     "focusable": 23
+    }
+   }
+  },
+  "/blind-ai/human-in-the-loop-human-with-the-final-word/": {
+   "light": {
+    "M1": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "M2": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "M3": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "M4": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "M5": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "M6": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "M7": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "notes": {
+     "scheme_seen": "light",
+     "link_runs_painted": {
+      "link": 24,
+      "visited": 0
+     },
+     "tab_stops": 24,
+     "tab_left_by": {
+      "Tab": "body",
+      "Shift+Tab": "wrapped"
+     },
+     "focusable": 24
+    }
+   },
+   "dark": {
+    "M1": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "M2": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "M3": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "M4": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "M5": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "M6": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "M7": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "notes": {
+     "scheme_seen": "dark",
+     "link_runs_painted": {
+      "link": 24,
+      "visited": 0
+     },
+     "tab_stops": 24,
+     "tab_left_by": {
+      "Tab": "body",
+      "Shift+Tab": "wrapped"
+     },
+     "focusable": 24
+    }
+   }
+  },
+  "/blind-ai/if-accessibility-was-engineering/": {
+   "light": {
+    "M1": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "M2": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "M3": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "M4": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "M5": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "M6": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "M7": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "notes": {
+     "scheme_seen": "light",
+     "link_runs_painted": {
+      "link": 22,
+      "visited": 0
+     },
+     "tab_stops": 22,
+     "tab_left_by": {
+      "Tab": "body",
+      "Shift+Tab": "wrapped"
+     },
+     "focusable": 22
+    }
+   },
+   "dark": {
+    "M1": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "M2": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "M3": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "M4": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "M5": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "M6": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "M7": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "notes": {
+     "scheme_seen": "dark",
+     "link_runs_painted": {
+      "link": 22,
+      "visited": 0
+     },
+     "tab_stops": 22,
+     "tab_left_by": {
+      "Tab": "body",
+      "Shift+Tab": "wrapped"
+     },
+     "focusable": 22
+    }
+   }
+  },
+  "/blind-ai/": {
+   "light": {
+    "M1": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "M2": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "M3": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "M4": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "M5": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "M6": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "M7": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "notes": {
+     "scheme_seen": "light",
+     "link_runs_painted": {
+      "link": 54,
+      "visited": 0
+     },
+     "tab_stops": 54,
+     "tab_left_by": {
+      "Tab": "body",
+      "Shift+Tab": "wrapped"
+     },
+     "focusable": 54
+    }
+   },
+   "dark": {
+    "M1": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "M2": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "M3": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "M4": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "M5": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "M6": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "M7": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "notes": {
+     "scheme_seen": "dark",
+     "link_runs_painted": {
+      "link": 54,
+      "visited": 0
+     },
+     "tab_stops": 54,
+     "tab_left_by": {
+      "Tab": "body",
+      "Shift+Tab": "wrapped"
+     },
+     "focusable": 54
+    }
+   }
+  },
+  "/blind-ai/inside-since-or-until/": {
+   "light": {
+    "M1": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "M2": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "M3": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "M4": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "M5": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "M6": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "M7": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "notes": {
+     "scheme_seen": "light",
+     "link_runs_painted": {
+      "link": 29,
+      "visited": 0
+     },
+     "tab_stops": 29,
+     "tab_left_by": {
+      "Tab": "body",
+      "Shift+Tab": "wrapped"
+     },
+     "focusable": 29
+    }
+   },
+   "dark": {
+    "M1": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "M2": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "M3": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "M4": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "M5": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "M6": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "M7": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "notes": {
+     "scheme_seen": "dark",
+     "link_runs_painted": {
+      "link": 29,
+      "visited": 0
+     },
+     "tab_stops": 29,
+     "tab_left_by": {
+      "Tab": "body",
+      "Shift+Tab": "wrapped"
+     },
+     "focusable": 29
+    }
+   }
+  },
+  "/blind-ai/mcp-the-new-pdf/": {
+   "light": {
+    "M1": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "M2": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "M3": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "M4": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "M5": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "M6": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "M7": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "notes": {
+     "scheme_seen": "light",
+     "link_runs_painted": {
+      "link": 20,
+      "visited": 0
+     },
+     "tab_stops": 20,
+     "tab_left_by": {
+      "Tab": "body",
+      "Shift+Tab": "wrapped"
+     },
+     "focusable": 20
+    }
+   },
+   "dark": {
+    "M1": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "M2": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "M3": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "M4": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "M5": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "M6": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "M7": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "notes": {
+     "scheme_seen": "dark",
+     "link_runs_painted": {
+      "link": 20,
+      "visited": 0
+     },
+     "tab_stops": 20,
+     "tab_left_by": {
+      "Tab": "body",
+      "Shift+Tab": "wrapped"
+     },
+     "focusable": 20
+    }
+   }
+  },
+  "/blind-ai/playing-the-game/": {
+   "light": {
+    "M1": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "M2": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "M3": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "M4": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "M5": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "M6": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "M7": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "notes": {
+     "scheme_seen": "light",
+     "link_runs_painted": {
+      "link": 25,
+      "visited": 0
+     },
+     "tab_stops": 25,
+     "tab_left_by": {
+      "Tab": "body",
+      "Shift+Tab": "wrapped"
+     },
+     "focusable": 25
+    }
+   },
+   "dark": {
+    "M1": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "M2": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "M3": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "M4": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "M5": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "M6": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "M7": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "notes": {
+     "scheme_seen": "dark",
+     "link_runs_painted": {
+      "link": 25,
+      "visited": 0
+     },
+     "tab_stops": 25,
+     "tab_left_by": {
+      "Tab": "body",
+      "Shift+Tab": "wrapped"
+     },
+     "focusable": 25
+    }
+   }
+  },
+  "/blind-ai/please-state-the-nature-of-the-accessibility-emergency/": {
+   "light": {
+    "M1": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "M2": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "M3": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "M4": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "M5": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "M6": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "M7": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "notes": {
+     "scheme_seen": "light",
+     "link_runs_painted": {
+      "link": 22,
+      "visited": 0
+     },
+     "tab_stops": 22,
+     "tab_left_by": {
+      "Tab": "body",
+      "Shift+Tab": "wrapped"
+     },
+     "focusable": 22
+    }
+   },
+   "dark": {
+    "M1": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "M2": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "M3": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "M4": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "M5": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "M6": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "M7": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "notes": {
+     "scheme_seen": "dark",
+     "link_runs_painted": {
+      "link": 22,
+      "visited": 0
+     },
+     "tab_stops": 22,
+     "tab_left_by": {
+      "Tab": "body",
+      "Shift+Tab": "wrapped"
+     },
+     "focusable": 22
+    }
+   }
+  },
+  "/blind-ai/price-both-columns-peak-cluster/": {
+   "light": {
+    "M1": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "M2": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "M3": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "M4": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "M5": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "M6": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "M7": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "notes": {
+     "scheme_seen": "light",
+     "link_runs_painted": {
+      "link": 30,
+      "visited": 0
+     },
+     "tab_stops": 30,
+     "tab_left_by": {
+      "Tab": "body",
+      "Shift+Tab": "wrapped"
+     },
+     "focusable": 30
+    }
+   },
+   "dark": {
+    "M1": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "M2": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "M3": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "M4": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "M5": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "M6": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "M7": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "notes": {
+     "scheme_seen": "dark",
+     "link_runs_painted": {
+      "link": 30,
+      "visited": 0
+     },
+     "tab_stops": 30,
+     "tab_left_by": {
+      "Tab": "body",
+      "Shift+Tab": "wrapped"
+     },
+     "focusable": 30
+    }
+   }
+  },
+  "/blind-ai/sloppy-thinking/": {
+   "light": {
+    "M1": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "M2": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "M3": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "M4": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "M5": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "M6": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "M7": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "notes": {
+     "scheme_seen": "light",
+     "link_runs_painted": {
+      "link": 20,
+      "visited": 0
+     },
+     "tab_stops": 20,
+     "tab_left_by": {
+      "Tab": "body",
+      "Shift+Tab": "wrapped"
+     },
+     "focusable": 20
+    }
+   },
+   "dark": {
+    "M1": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "M2": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "M3": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "M4": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "M5": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "M6": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "M7": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "notes": {
+     "scheme_seen": "dark",
+     "link_runs_painted": {
+      "link": 20,
+      "visited": 0
+     },
+     "tab_stops": 20,
+     "tab_left_by": {
+      "Tab": "body",
+      "Shift+Tab": "wrapped"
+     },
+     "focusable": 20
+    }
+   }
+  },
+  "/blind-ai/the-day-the-earth-fell-silent/": {
+   "light": {
+    "M1": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "M2": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "M3": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "M4": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "M5": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "M6": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "M7": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "notes": {
+     "scheme_seen": "light",
+     "link_runs_painted": {
+      "link": 26,
+      "visited": 0
+     },
+     "tab_stops": 26,
+     "tab_left_by": {
+      "Tab": "body",
+      "Shift+Tab": "wrapped"
+     },
+     "focusable": 26
+    }
+   },
+   "dark": {
+    "M1": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "M2": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "M3": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "M4": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "M5": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "M6": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "M7": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "notes": {
+     "scheme_seen": "dark",
+     "link_runs_painted": {
+      "link": 26,
+      "visited": 0
+     },
+     "tab_stops": 26,
+     "tab_left_by": {
+      "Tab": "body",
+      "Shift+Tab": "wrapped"
+     },
+     "focusable": 26
+    }
+   }
+  },
+  "/blind-ai/the-making-of-gent/": {
+   "light": {
+    "M1": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "M2": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "M3": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "M4": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "M5": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "M6": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "M7": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "notes": {
+     "scheme_seen": "light",
+     "link_runs_painted": {
+      "link": 42,
+      "visited": 0
+     },
+     "tab_stops": 42,
+     "tab_left_by": {
+      "Tab": "body",
+      "Shift+Tab": "wrapped"
+     },
+     "focusable": 42
+    }
+   },
+   "dark": {
+    "M1": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "M2": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "M3": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "M4": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "M5": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "M6": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "M7": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "notes": {
+     "scheme_seen": "dark",
+     "link_runs_painted": {
+      "link": 42,
+      "visited": 0
+     },
+     "tab_stops": 42,
+     "tab_left_by": {
+      "Tab": "body",
+      "Shift+Tab": "wrapped"
+     },
+     "focusable": 42
+    }
+   }
+  },
+  "/blind-ai/the-persistence-of-vision/": {
+   "light": {
+    "M1": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "M2": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "M3": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "M4": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "M5": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "M6": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "M7": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "notes": {
+     "scheme_seen": "light",
+     "link_runs_painted": {
+      "link": 22,
+      "visited": 0
+     },
+     "tab_stops": 22,
+     "tab_left_by": {
+      "Tab": "body",
+      "Shift+Tab": "wrapped"
+     },
+     "focusable": 22
+    }
+   },
+   "dark": {
+    "M1": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "M2": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "M3": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "M4": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "M5": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "M6": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "M7": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "notes": {
+     "scheme_seen": "dark",
+     "link_runs_painted": {
+      "link": 22,
+      "visited": 0
+     },
+     "tab_stops": 22,
+     "tab_left_by": {
+      "Tab": "body",
+      "Shift+Tab": "wrapped"
+     },
+     "focusable": 22
+    }
+   }
+  },
+  "/blind-ai/the-stories-were-true/": {
+   "light": {
+    "M1": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "M2": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "M3": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "M4": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "M5": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "M6": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "M7": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "notes": {
+     "scheme_seen": "light",
+     "link_runs_painted": {
+      "link": 24,
+      "visited": 0
+     },
+     "tab_stops": 24,
+     "tab_left_by": {
+      "Tab": "body",
+      "Shift+Tab": "wrapped"
+     },
+     "focusable": 24
+    }
+   },
+   "dark": {
+    "M1": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "M2": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "M3": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "M4": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "M5": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "M6": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "M7": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "notes": {
+     "scheme_seen": "dark",
+     "link_runs_painted": {
+      "link": 24,
+      "visited": 0
+     },
+     "tab_stops": 24,
+     "tab_left_by": {
+      "Tab": "body",
+      "Shift+Tab": "wrapped"
+     },
+     "focusable": 24
+    }
+   }
+  },
+  "/blind-ai/thirty-minutes-four-changes-no-laptop/": {
+   "light": {
+    "M1": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "M2": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "M3": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "M4": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "M5": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "M6": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "M7": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "notes": {
+     "scheme_seen": "light",
+     "link_runs_painted": {
+      "link": 22,
+      "visited": 0
+     },
+     "tab_stops": 22,
+     "tab_left_by": {
+      "Tab": "body",
+      "Shift+Tab": "wrapped"
+     },
+     "focusable": 22
+    }
+   },
+   "dark": {
+    "M1": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "M2": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "M3": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "M4": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "M5": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "M6": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "M7": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "notes": {
+     "scheme_seen": "dark",
+     "link_runs_painted": {
+      "link": 22,
+      "visited": 0
+     },
+     "tab_stops": 22,
+     "tab_left_by": {
+      "Tab": "body",
+      "Shift+Tab": "wrapped"
+     },
+     "focusable": 22
+    }
+   }
+  },
+  "/blind-ai/three-stars-no-consent/": {
+   "light": {
+    "M1": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "M2": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "M3": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "M4": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "M5": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "M6": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "M7": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "notes": {
+     "scheme_seen": "light",
+     "link_runs_painted": {
+      "link": 22,
+      "visited": 0
+     },
+     "tab_stops": 22,
+     "tab_left_by": {
+      "Tab": "body",
+      "Shift+Tab": "wrapped"
+     },
+     "focusable": 22
+    }
+   },
+   "dark": {
+    "M1": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "M2": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "M3": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "M4": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "M5": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "M6": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "M7": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "notes": {
+     "scheme_seen": "dark",
+     "link_runs_painted": {
+      "link": 22,
+      "visited": 0
+     },
+     "tab_stops": 22,
+     "tab_left_by": {
+      "Tab": "body",
+      "Shift+Tab": "wrapped"
+     },
+     "focusable": 22
+    }
+   }
+  },
+  "/blind-ai/try-gent/": {
+   "light": {
+    "M1": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "M2": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "M3": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "M4": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "M5": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "M6": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "M7": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "notes": {
+     "scheme_seen": "light",
+     "link_runs_painted": {
+      "link": 24,
+      "visited": 0
+     },
+     "tab_stops": 24,
+     "tab_left_by": {
+      "Tab": "body",
+      "Shift+Tab": "wrapped"
+     },
+     "focusable": 24
+    }
+   },
+   "dark": {
+    "M1": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "M2": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "M3": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "M4": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "M5": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "M6": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "M7": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "notes": {
+     "scheme_seen": "dark",
+     "link_runs_painted": {
+      "link": 24,
+      "visited": 0
+     },
+     "tab_stops": 24,
+     "tab_left_by": {
+      "Tab": "body",
+      "Shift+Tab": "wrapped"
+     },
+     "focusable": 24
+    }
+   }
+  },
+  "/blind-ai/whats-a-girl-to-do/": {
+   "light": {
+    "M1": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "M2": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "M3": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "M4": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "M5": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "M6": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "M7": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "notes": {
+     "scheme_seen": "light",
+     "link_runs_painted": {
+      "link": 25,
+      "visited": 0
+     },
+     "tab_stops": 25,
+     "tab_left_by": {
+      "Tab": "body",
+      "Shift+Tab": "wrapped"
+     },
+     "focusable": 25
+    }
+   },
+   "dark": {
+    "M1": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "M2": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "M3": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "M4": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "M5": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "M6": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "M7": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "notes": {
+     "scheme_seen": "dark",
+     "link_runs_painted": {
+      "link": 25,
+      "visited": 0
+     },
+     "tab_stops": 25,
+     "tab_left_by": {
+      "Tab": "body",
+      "Shift+Tab": "wrapped"
+     },
+     "focusable": 25
+    }
+   }
+  },
+  "/blind-ai/who-pays-for-the-first-mile/": {
+   "light": {
+    "M1": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "M2": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "M3": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "M4": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "M5": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "M6": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "M7": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "notes": {
+     "scheme_seen": "light",
+     "link_runs_painted": {
+      "link": 19,
+      "visited": 0
+     },
+     "tab_stops": 19,
+     "tab_left_by": {
+      "Tab": "body",
+      "Shift+Tab": "wrapped"
+     },
+     "focusable": 19
+    }
+   },
+   "dark": {
+    "M1": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "M2": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "M3": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "M4": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "M5": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "M6": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "M7": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "notes": {
+     "scheme_seen": "dark",
+     "link_runs_painted": {
+      "link": 19,
+      "visited": 0
+     },
+     "tab_stops": 19,
+     "tab_left_by": {
+      "Tab": "body",
+      "Shift+Tab": "wrapped"
+     },
+     "focusable": 19
+    }
+   }
+  },
+  "/blind-ai/works-for-me/": {
+   "light": {
+    "M1": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "M2": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "M3": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "M4": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "M5": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "M6": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "M7": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "notes": {
+     "scheme_seen": "light",
+     "link_runs_painted": {
+      "link": 25,
+      "visited": 0
+     },
+     "tab_stops": 25,
+     "tab_left_by": {
+      "Tab": "body",
+      "Shift+Tab": "wrapped"
+     },
+     "focusable": 25
+    }
+   },
+   "dark": {
+    "M1": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "M2": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "M3": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "M4": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "M5": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "M6": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "M7": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "notes": {
+     "scheme_seen": "dark",
+     "link_runs_painted": {
+      "link": 25,
+      "visited": 0
+     },
+     "tab_stops": 25,
+     "tab_left_by": {
+      "Tab": "body",
+      "Shift+Tab": "wrapped"
+     },
+     "focusable": 25
+    }
+   }
+  },
+  "/desks/banksy/": {
+   "light": {
+    "M1": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "M2": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "M3": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "M4": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "M5": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "M6": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "M7": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "notes": {
+     "scheme_seen": "light",
+     "link_runs_painted": {
+      "link": 17,
+      "visited": 0
+     },
+     "tab_stops": 17,
+     "tab_left_by": {
+      "Tab": "body",
+      "Shift+Tab": "wrapped"
+     },
+     "focusable": 17
+    }
+   },
+   "dark": {
+    "M1": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "M2": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "M3": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "M4": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "M5": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "M6": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "M7": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "notes": {
+     "scheme_seen": "dark",
+     "link_runs_painted": {
+      "link": 17,
+      "visited": 0
+     },
+     "tab_stops": 17,
+     "tab_left_by": {
+      "Tab": "body",
+      "Shift+Tab": "wrapped"
+     },
+     "focusable": 17
+    }
+   }
+  },
+  "/desks/charli/": {
+   "light": {
+    "M1": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "M2": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "M3": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "M4": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "M5": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "M6": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "M7": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "notes": {
+     "scheme_seen": "light",
+     "link_runs_painted": {
+      "link": 34,
+      "visited": 0
+     },
+     "tab_stops": 34,
+     "tab_left_by": {
+      "Tab": "body",
+      "Shift+Tab": "wrapped"
+     },
+     "focusable": 34
+    }
+   },
+   "dark": {
+    "M1": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "M2": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "M3": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "M4": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "M5": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "M6": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "M7": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "notes": {
+     "scheme_seen": "dark",
+     "link_runs_painted": {
+      "link": 34,
+      "visited": 0
+     },
+     "tab_stops": 34,
+     "tab_left_by": {
+      "Tab": "body",
+      "Shift+Tab": "wrapped"
+     },
+     "focusable": 34
+    }
+   }
+  },
+  "/desks/dice/": {
+   "light": {
+    "M1": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "M2": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "M3": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "M4": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "M5": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "M6": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "M7": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "notes": {
+     "scheme_seen": "light",
+     "link_runs_painted": {
+      "link": 24,
+      "visited": 0
+     },
+     "tab_stops": 24,
+     "tab_left_by": {
+      "Tab": "body",
+      "Shift+Tab": "wrapped"
+     },
+     "focusable": 24
+    }
+   },
+   "dark": {
+    "M1": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "M2": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "M3": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "M4": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "M5": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "M6": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "M7": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "notes": {
+     "scheme_seen": "dark",
+     "link_runs_painted": {
+      "link": 24,
+      "visited": 0
+     },
+     "tab_stops": 24,
+     "tab_left_by": {
+      "Tab": "body",
+      "Shift+Tab": "wrapped"
+     },
+     "focusable": 24
+    }
+   }
+  },
+  "/desks/lucy/": {
+   "light": {
+    "M1": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "M2": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "M3": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "M4": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "M5": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "M6": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "M7": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "notes": {
+     "scheme_seen": "light",
+     "link_runs_painted": {
+      "link": 23,
+      "visited": 0
+     },
+     "tab_stops": 23,
+     "tab_left_by": {
+      "Tab": "body",
+      "Shift+Tab": "wrapped"
+     },
+     "focusable": 23
+    }
+   },
+   "dark": {
+    "M1": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "M2": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "M3": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "M4": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "M5": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "M6": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "M7": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "notes": {
+     "scheme_seen": "dark",
+     "link_runs_painted": {
+      "link": 23,
+      "visited": 0
+     },
+     "tab_stops": 23,
+     "tab_left_by": {
+      "Tab": "body",
+      "Shift+Tab": "wrapped"
+     },
+     "focusable": 23
+    }
+   }
+  },
+  "/desks/madison/": {
+   "light": {
+    "M1": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "M2": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "M3": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "M4": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "M5": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "M6": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "M7": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "notes": {
+     "scheme_seen": "light",
+     "link_runs_painted": {
+      "link": 19,
+      "visited": 0
+     },
+     "tab_stops": 19,
+     "tab_left_by": {
+      "Tab": "body",
+      "Shift+Tab": "wrapped"
+     },
+     "focusable": 19
+    }
+   },
+   "dark": {
+    "M1": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "M2": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "M3": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "M4": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "M5": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "M6": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "M7": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "notes": {
+     "scheme_seen": "dark",
+     "link_runs_painted": {
+      "link": 19,
+      "visited": 0
+     },
+     "tab_stops": 19,
+     "tab_left_by": {
+      "Tab": "body",
+      "Shift+Tab": "wrapped"
+     },
+     "focusable": 19
+    }
+   }
+  },
+  "/papers/classical-and-generative-accessibility/": {
+   "light": {
+    "M1": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "M2": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "M3": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "M4": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "M5": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "M6": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "M7": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "notes": {
+     "scheme_seen": "light",
+     "link_runs_painted": {
+      "link": 22,
+      "visited": 0
+     },
+     "tab_stops": 22,
+     "tab_left_by": {
+      "Tab": "body",
+      "Shift+Tab": "wrapped"
+     },
+     "focusable": 22
+    }
+   },
+   "dark": {
+    "M1": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "M2": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "M3": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "M4": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "M5": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "M6": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "M7": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "notes": {
+     "scheme_seen": "dark",
+     "link_runs_painted": {
+      "link": 22,
+      "visited": 0
+     },
+     "tab_stops": 22,
+     "tab_left_by": {
+      "Tab": "body",
+      "Shift+Tab": "wrapped"
+     },
+     "focusable": 22
+    }
+   }
+  },
+  "/papers/": {
+   "light": {
+    "M1": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "M2": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "M3": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "M4": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "M5": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "M6": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "M7": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "notes": {
+     "scheme_seen": "light",
+     "link_runs_painted": {
+      "link": 20,
+      "visited": 0
+     },
+     "tab_stops": 20,
+     "tab_left_by": {
+      "Tab": "body",
+      "Shift+Tab": "wrapped"
+     },
+     "focusable": 20
+    }
+   },
+   "dark": {
+    "M1": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "M2": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "M3": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "M4": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "M5": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "M6": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "M7": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "notes": {
+     "scheme_seen": "dark",
+     "link_runs_painted": {
+      "link": 20,
+      "visited": 0
+     },
+     "tab_stops": 20,
+     "tab_left_by": {
+      "Tab": "body",
+      "Shift+Tab": "wrapped"
+     },
+     "focusable": 20
+    }
+   }
+  },
+  "/papers/the-api-is-the-ui-now/": {
+   "light": {
+    "M1": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "M2": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "M3": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "M4": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "M5": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "M6": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "M7": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "notes": {
+     "scheme_seen": "light",
+     "link_runs_painted": {
+      "link": 23,
+      "visited": 0
+     },
+     "tab_stops": 23,
+     "tab_left_by": {
+      "Tab": "body",
+      "Shift+Tab": "wrapped"
+     },
+     "focusable": 23
+    }
+   },
+   "dark": {
+    "M1": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "M2": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "M3": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "M4": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "M5": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "M6": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "M7": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "notes": {
+     "scheme_seen": "dark",
+     "link_runs_painted": {
+      "link": 23,
+      "visited": 0
+     },
+     "tab_stops": 23,
+     "tab_left_by": {
+      "Tab": "body",
+      "Shift+Tab": "wrapped"
+     },
+     "focusable": 23
+    }
+   }
+  },
+  "/papers/the-insurance-that-never-pays-out/": {
+   "light": {
+    "M1": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "M2": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "M3": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "M4": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "M5": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "M6": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "M7": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "notes": {
+     "scheme_seen": "light",
+     "link_runs_painted": {
+      "link": 22,
+      "visited": 0
+     },
+     "tab_stops": 22,
+     "tab_left_by": {
+      "Tab": "body",
+      "Shift+Tab": "wrapped"
+     },
+     "focusable": 22
+    }
+   },
+   "dark": {
+    "M1": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "M2": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "M3": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "M4": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "M5": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "M6": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "M7": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "notes": {
+     "scheme_seen": "dark",
+     "link_runs_painted": {
+      "link": 22,
+      "visited": 0
+     },
+     "tab_stops": 22,
+     "tab_left_by": {
+      "Tab": "body",
+      "Shift+Tab": "wrapped"
+     },
+     "focusable": 22
+    }
+   }
+  },
+  "/papers/tyrer-framework/": {
+   "light": {
+    "M1": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "M2": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "M3": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "M4": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "M5": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "M6": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "M7": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "notes": {
+     "scheme_seen": "light",
+     "link_runs_painted": {
+      "link": 55,
+      "visited": 0
+     },
+     "tab_stops": 55,
+     "tab_left_by": {
+      "Tab": "body",
+      "Shift+Tab": "wrapped"
+     },
+     "focusable": 55
+    }
+   },
+   "dark": {
+    "M1": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "M2": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "M3": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "M4": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "M5": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "M6": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "M7": {
+     "pass": true,
+     "mismatches": 0,
+     "details": []
+    },
+    "notes": {
+     "scheme_seen": "dark",
+     "link_runs_painted": {
+      "link": 55,
+      "visited": 0
+     },
+     "tab_stops": 55,
+     "tab_left_by": {
+      "Tab": "body",
+      "Shift+Tab": "wrapped"
+     },
+     "focusable": 55
+    }
+   }
+  }
+ },
+ "summary": {
+  "pages": 51,
+  "mismatches": {
+   "light": {
+    "M1": 0,
+    "M2": 0,
+    "M3": 0,
+    "M4": 0,
+    "M5": 0,
+    "M6": 0,
+    "M7": 0
+   },
+   "dark": {
+    "M1": 0,
+    "M2": 0,
+    "M3": 0,
+    "M4": 0,
+    "M5": 0,
+    "M6": 0,
+    "M7": 0
+   }
+  },
+  "total_mismatches": 0,
+  "pages_with_a_mismatch": 0,
+  "pass": true
+ },
+ "chrome": "158.0.8127.107"
+}

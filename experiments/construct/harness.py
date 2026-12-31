@@ -109,6 +109,10 @@ JS_FOCUS_PROBE = r'''
   for (let i = 0; i < all.length; i++) {
     const e = all[i];
     if (typeof e.focus !== 'function') continue;
+    // body and html are where focus rests when nothing is focused, so the
+    // probe cannot tell; they are only probed if they ask to be focusable.
+    if ((e === document.body || e === document.documentElement) &&
+        !e.hasAttribute('tabindex') && !e.hasAttribute('contenteditable')) continue;
     e.focus({preventScroll: true});
     if (document.activeElement === e) { out.push(i); e.blur(); }
   }

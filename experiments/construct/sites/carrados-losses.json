@@ -1,0 +1,250 @@
+[
+ {
+  "loss": "the tagline \"Insight Without Sight\" as its own smaller italic line: written as part of the site name",
+  "pages": 51,
+  "where": [
+   "/",
+   "/404.html",
+   "/about/",
+   "/accessibility/",
+   "/blind-ai/a-singularity-of-ones-own/",
+   "/blind-ai/a-tale-of-two-emails/",
+   "... and 45 more"
+  ]
+ },
+ {
+  "loss": "head metadata dropped: meta dcterms.license",
+  "pages": 51,
+  "where": [
+   "/",
+   "/404.html",
+   "/about/",
+   "/accessibility/",
+   "/blind-ai/a-singularity-of-ones-own/",
+   "/blind-ai/a-tale-of-two-emails/",
+   "... and 45 more"
+  ]
+ },
+ {
+  "loss": "head metadata dropped: meta og:title",
+  "pages": 51,
+  "where": [
+   "/",
+   "/404.html",
+   "/about/",
+   "/accessibility/",
+   "/blind-ai/a-singularity-of-ones-own/",
+   "/blind-ai/a-tale-of-two-emails/",
+   "... and 45 more"
+  ]
+ },
+ {
+  "loss": "head metadata dropped: meta og:description",
+  "pages": 51,
+  "where": [
+   "/",
+   "/404.html",
+   "/about/",
+   "/accessibility/",
+   "/blind-ai/a-singularity-of-ones-own/",
+   "/blind-ai/a-tale-of-two-emails/",
+   "... and 45 more"
+  ]
+ },
+ {
+  "loss": "head metadata dropped: meta og:url",
+  "pages": 51,
+  "where": [
+   "/",
+   "/404.html",
+   "/about/",
+   "/accessibility/",
+   "/blind-ai/a-singularity-of-ones-own/",
+   "/blind-ai/a-tale-of-two-emails/",
+   "... and 45 more"
+  ]
+ },
+ {
+  "loss": "head metadata dropped: meta og:site_name",
+  "pages": 51,
+  "where": [
+   "/",
+   "/404.html",
+   "/about/",
+   "/accessibility/",
+   "/blind-ai/a-singularity-of-ones-own/",
+   "/blind-ai/a-tale-of-two-emails/",
+   "... and 45 more"
+  ]
+ },
+ {
+  "loss": "head metadata dropped: link rel=canonical",
+  "pages": 51,
+  "where": [
+   "/",
+   "/404.html",
+   "/about/",
+   "/accessibility/",
+   "/blind-ai/a-singularity-of-ones-own/",
+   "/blind-ai/a-tale-of-two-emails/",
+   "... and 45 more"
+  ]
+ },
+ {
+  "loss": "head metadata dropped: link rel=alternate",
+  "pages": 51,
+  "where": [
+   "/",
+   "/404.html",
+   "/about/",
+   "/accessibility/",
+   "/blind-ai/a-singularity-of-ones-own/",
+   "/blind-ai/a-tale-of-two-emails/",
+   "... and 45 more"
+  ]
+ },
+ {
+  "loss": "head metadata dropped: link rel=license",
+  "pages": 51,
+  "where": [
+   "/",
+   "/404.html",
+   "/about/",
+   "/accessibility/",
+   "/blind-ai/a-singularity-of-ones-own/",
+   "/blind-ai/a-tale-of-two-emails/",
+   "... and 45 more"
+  ]
+ },
+ {
+  "loss": "the home page h1 was visually hidden text behind a logo drawing: now a visible text h1 followed by the drawing as a decorative image",
+  "pages": 1,
+  "where": [
+   "/"
+  ]
+ },
+ {
+  "loss": "paragraph class unremarkable (styling)",
+  "pages": 51,
+  "where": [
+   "/",
+   "/404.html",
+   "/about/",
+   "/accessibility/",
+   "/blind-ai/a-singularity-of-ones-own/",
+   "/blind-ai/a-tale-of-two-emails/",
+   "... and 45 more"
+  ]
+ },
+ {
+  "loss": "the <title> text changes (the compiler writes \"page title — site name\")",
+  "pages": 51,
+  "where": [
+   "/",
+   "/404.html",
+   "/about/",
+   "/accessibility/",
+   "/blind-ai/a-singularity-of-ones-own/",
+   "/blind-ai/a-tale-of-two-emails/",
+   "... and 45 more"
+  ]
+ },
+ {
+  "loss": "the header link's aria-label 'Carrados, Insight Without Sight': the language names a link by its visible text, 'Carrados Insight Without Sight'",
+  "pages": 50,
+  "where": [
+   "/404.html",
+   "/about/",
+   "/accessibility/",
+   "/blind-ai/a-singularity-of-ones-own/",
+   "/blind-ai/a-tale-of-two-emails/",
+   "/blind-ai/agents-provocateurs/",
+   "... and 44 more"
+  ]
+ },
+ {
+  "loss": "head metadata dropped: meta article:published_time",
+  "pages": 39,
+  "where": [
+   "/blind-ai/a-singularity-of-ones-own/",
+   "/blind-ai/a-tale-of-two-emails/",
+   "/blind-ai/agents-provocateurs/",
+   "/blind-ai/already-in-the-game/",
+   "/blind-ai/any-agent-any-screen/",
+   "/blind-ai/apparently-were-doing-this-now/",
+   "... and 33 more"
+  ]
+ },
+ {
+  "loss": "paragraph class page-meta (styling)",
+  "pages": 44,
+  "where": [
+   "/blind-ai/a-singularity-of-ones-own/",
+   "/blind-ai/a-tale-of-two-emails/",
+   "/blind-ai/agents-provocateurs/",
+   "/blind-ai/already-in-the-game/",
+   "/blind-ai/any-agent-any-screen/",
+   "/blind-ai/apparently-were-doing-this-now/",
+   "... and 38 more"
+  ]
+ },
+ {
+  "loss": "paragraph class orient (styling)",
+  "pages": 36,
+  "where": [
+   "/blind-ai/a-singularity-of-ones-own/",
+   "/blind-ai/a-tale-of-two-emails/",
+   "/blind-ai/agents-provocateurs/",
+   "/blind-ai/already-in-the-game/",
+   "/blind-ai/any-agent-any-screen/",
+   "/blind-ai/apparently-were-doing-this-now/",
+   "... and 30 more"
+  ]
+ },
+ {
+  "loss": "paragraph class character-note (styling)",
+  "pages": 17,
+  "where": [
+   "/blind-ai/a-tale-of-two-emails/",
+   "/blind-ai/agents-provocateurs/",
+   "/blind-ai/already-in-the-game/",
+   "/blind-ai/except-why-id-want-one/",
+   "/blind-ai/flip-the-ai-toggle-and-feel-righteous/",
+   "/blind-ai/give-it-a-tuesday/",
+   "... and 11 more"
+  ]
+ },
+ {
+  "loss": "image class section-mark (sizing and placement)",
+  "pages": 6,
+  "where": [
+   "/blind-ai/",
+   "/desks/banksy/",
+   "/desks/charli/",
+   "/desks/dice/",
+   "/desks/lucy/",
+   "/desks/madison/"
+  ]
+ },
+ {
+  "loss": "heading id '1-fragmentation-the-many-worlds-problem' is not an anchor the language allows; dropped",
+  "pages": 1,
+  "where": [
+   "/papers/classical-and-generative-accessibility/"
+  ]
+ },
+ {
+  "loss": "heading id '2-silent-failure' is not an anchor the language allows; dropped",
+  "pages": 1,
+  "where": [
+   "/papers/classical-and-generative-accessibility/"
+  ]
+ },
+ {
+  "loss": "heading id '3-the-verification-burden' is not an anchor the language allows; dropped",
+  "pages": 1,
+  "where": [
+   "/papers/classical-and-generative-accessibility/"
+  ]
+ }
+]
