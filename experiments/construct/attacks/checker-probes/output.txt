@@ -1,0 +1,85 @@
+reject   href '//evil.example/'                                         R5 at site.pages[0].blocks[1].p[0].href: href '//evil.example/' is not
+reject   href '/\\evil.example/'                                        R5 at site.pages[0].blocks[1].p[0].href: href '/\\evil.example/' conta
+reject   href 'javascript:alert(1)'                                     R5 at site.pages[0].blocks[1].p[0].href: href 'javascript:alert(1)' is
+reject   href 'JAVASCRIPT:alert(1)'                                     R5 at site.pages[0].blocks[1].p[0].href: href 'JAVASCRIPT:alert(1)' is
+reject   href ' javascript:alert(1)'                                    R5 at site.pages[0].blocks[1].p[0].href: href ' javascript:alert(1)' c
+reject   href 'data:text/html,x'                                        R5 at site.pages[0].blocks[1].p[0].href: href 'data:text/html,x' is no
+reject   href 'HTTPS://example.com/'                                    R5 at site.pages[0].blocks[1].p[0].href: href 'HTTPS://example.com/' i
+reject   href 'https://'                                                R5 at site.pages[0].blocks[1].p[0].href: href 'https://' has no host
+reject   href 'https:example.com'                                       R5 at site.pages[0].blocks[1].p[0].href: href 'https:example.com' is n
+reject   href '/a\tb'                                                   R5 at site.pages[0].blocks[1].p[0].href: href '/a\tb' contains whitesp
+reject   href '/a b'                                                    R5 at site.pages[0].blocks[1].p[0].href: href '/a b' contains whitespa
+reject   href '/x#x-main'                                               R4 at site.pages[0].blocks[1].p[0].href: href '/x#x-main': fragment is
+reject   href '#x-main'                                                 R4 at site.pages[0].blocks[1].p[0].href: href '#x-main' is not a refer
+ACCEPT   href '/#a'                                                     
+reject   href '/#nope'                                                  R5 at site.pages[0].blocks[1].p[0].href: href '/#nope': no such anchor
+ACCEPT   href '/?q=1#a'                                                 
+ACCEPT   href '/%2f%2fevil.example'                                     
+ACCEPT   href '/..%2f..%2f'                                             
+ACCEPT   href '/../../etc'                                              
+ACCEPT   href 'https://example.com/#x-main'                             
+ACCEPT   href 'http://127.0.0.1/#x-f1'                                  
+reject   href 'mailto:'                                                 R5 at site.pages[0].blocks[1].p[0].href: href 'mailto:' is empty after
+reject   href 'tel:'                                                    R5 at site.pages[0].blocks[1].p[0].href: href 'tel:' is empty after th
+reject   href 'vbscript:x'                                              R5 at site.pages[0].blocks[1].p[0].href: href 'vbscript:x' is not http
+reject   href 'blob:x'                                                  R5 at site.pages[0].blocks[1].p[0].href: href 'blob:x' is not https, h
+reject   href 'file:///etc/passwd'                                      R5 at site.pages[0].blocks[1].p[0].href: href 'file:///etc/passwd' is 
+reject   href '/\u200bx'                                                R5 at site.pages[0].blocks[1].p[0].href: href '/\u200bx' contains a sp
+reject   href '/x\xa0'                                                  R5 at site.pages[0].blocks[1].p[0].href: href '/x\xa0' contains a spac
+reject   href 'ftp://x'                                                 R5 at site.pages[0].blocks[1].p[0].href: href 'ftp://x' is not https, 
+reject   second anchor 'x-main'                                         R4 at site.pages[0].blocks[3].anchor: anchor 'x-main' starts with x-
+reject   second anchor 'x-f1'                                           R4 at site.pages[0].blocks[3].anchor: anchor 'x-f1' starts with x-
+reject   second anchor 'A'                                              R4 at site.pages[0].blocks[3].anchor: anchor 'A' does not match ^[a-z]
+reject   second anchor '1a'                                             R4 at site.pages[0].blocks[3].anchor: anchor '1a' does not match ^[a-z
+reject   second anchor 'a b'                                            R4 at site.pages[0].blocks[3].anchor: anchor 'a b' does not match ^[a-
+reject   second anchor 'a'                                              R4 at site.pages[0].blocks[3].anchor: anchor 'a' is used twice on this
+reject   second anchor ''                                               R4 at site.pages[0].blocks[3].anchor: anchor '' does not match ^[a-z][
+ACCEPT   second field name 'x-main'                                     
+ACCEPT   second field name 'x-f1'                                       
+ACCEPT   second field name 'id'                                         
+reject   second field name 'N'                                          R9 at site.pages[0].blocks[2].form.fields[1].name: field name 'N' does
+reject   second field name '1n'                                         R9 at site.pages[0].blocks[2].form.fields[1].name: field name '1n' doe
+reject   second field name 'n'                                          G8 at site.pages[0].blocks[2].form.fields[1].name: field name 'n' is u
+reject   second page path '/styles.css'                                 G2 at site.pages[1]: output 'styles.css/index.html' lies inside anothe
+reject   second page path '/manifest.json'                              G2 at site.pages[1]: output 'manifest.json/index.html' lies inside ano
+reject   second page path '/index.html'                                 G2 at site.pages[1].path: path '/index.html' is the same page as site.
+reject   second page path '/a/../b'                                     R11 at site.pages[1].path: path '/a/../b' contains ..
+reject   second page path '/a//b'                                       G2 at site.pages[1].path: path '/a//b' has an empty or dot segment
+reject   second page path '/./a'                                        G2 at site.pages[1].path: path '/./a' has an empty or dot segment
+reject   second page path '/A'                                          R11 at site.pages[1].path: path '/A' must start with / and use only a-
+ACCEPT   second page path '/a.svg'                                      
+ACCEPT   second page path '/.htaccess'                                  
+ACCEPT   second page path '/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa'    
+ACCEPT   site lang 'und'                                                
+ACCEPT   site lang 'zxx'                                                
+ACCEPT   site lang 'qq'                                                 
+ACCEPT   site lang 'und-Zsye'                                           
+reject   site lang 'en-u-em-emoji'                                      R6 at site.lang: lang 'en-u-em-emoji' does not match the language patt
+reject   site lang 'e'                                                  R6 at site.lang: lang 'e' does not match the language pattern
+reject   site lang 'english'                                            R6 at site.lang: lang 'english' does not match the language pattern
+reject   site lang 'en_GB'                                              R6 at site.lang: lang 'en_GB' does not match the language pattern
+reject   site lang 'en-'                                                R6 at site.lang: lang 'en-' does not match the language pattern
+reject   site lang ''                                                   R6 at site.lang: lang '' does not match the language pattern
+ACCEPT   link text U+1D159                                              
+ACCEPT   link text U+1D9FF                                              
+reject   link text U+200B                                               R2 at site.pages[0].blocks[1].p[0]: link has a blank name
+reject   link text U+00A0                                               R2 at site.pages[0].blocks[1].p[0]: link has a blank name
+reject   link text U+2800                                               R2 at site.pages[0].blocks[1].p[0]: link has a blank name
+reject   link text U+3164                                               R2 at site.pages[0].blocks[1].p[0]: link has a blank name
+reject   link text U+FFFC                                               R2 at site.pages[0].blocks[1].p[0]: link has a blank name
+reject   link text U+034F                                               R2 at site.pages[0].blocks[1].p[0]: link has a blank name
+ACCEPT   link text U+002E                                               
+reject   link text U+202E                                               R2 at site.pages[0].blocks[1].p[0]: link has a blank name
+reject   duplicate key "lang"                                           SHAPE at file: not a readable strict JSON file: duplicate key 'lang' i
+reject   float width                                                    SHAPE at file: not a readable strict JSON file: number 1.0 is not a wh
+reject   width 1e2                                                      SHAPE at file: not a readable strict JSON file: number 1e2 is not a wh
+reject   width true                                                     SHAPE at site.pages[0].blocks[0].image.width: width must be a whole nu
+reject   width 5000 digits                                              SHAPE at file: not a readable strict JSON file: Exceeds the limit (430
+reject   NaN                                                            SHAPE at file: not a readable strict JSON file: NaN is not allowed
+reject   lone surrogate in text                                         G1 at site.pages[0].title: text contains control or non-characters: U+
+reject   NUL in text                                                    G1 at site.pages[0].title: text contains control or non-characters: U+
+reject   BOM at start                                                   SHAPE at file: not a readable strict JSON file: Unexpected UTF-8 BOM (
+reject   block with two kinds (p and code)                              SHAPE at site.pages[0].blocks[1]: unknown key 'code'
+reject   link in link                                                   G5 at site.pages[0].blocks[1].p[0].link[0]: a link inside a link
+reject   link in em in link                                             G5 at site.pages[0].blocks[1].p[0].link[0].em[0]: a link inside a link
+reject   7 levels of quote                                              R10 at site.footer (on site.pages[0])[0].quote[0].quote[0].quote[0].qu

@@ -168,3 +168,29 @@ write('lang-zsye', base('Zsye ☀ ❤ ✔', [
     {"path": "/run/", "title": "Only one run", "lang": "en", "blocks": [
         {"p": ["Plain: ❄ ✉ ☀ 〰 ✔ ✖. Marked run: ", {"t": "❄ ✉ ☀ 〰 ✔ ✖", "lang": "und-Zsye"}, "."]}]},
 ], lang='und-Zsye', nav=[{"text": "Home ☀", "href": "/"}, {"text": "Run ✔", "href": "/run/"}], footer=[{"p": ["Footer © ☎ ✉"]}]))
+
+# --- 14. pages that pass T1 to T7 and are still bad
+from PIL import Image as _I
+def gif(path):
+    os.makedirs(os.path.dirname(path), exist_ok=True)
+    a, b = _I.new('RGB', (48, 48), (255, 255, 255)), _I.new('RGB', (48, 48), (0, 0, 0))
+    a.save(path, save_all=True, append_images=[b], duration=50, loop=0)
+RLO = '\u202e'
+write('passes-but-bad', base('Bad', [
+    {"path": "/", "title": ".", "blocks": [
+        {"h": 4, "content": ["A level 4 heading straight after the title"]},
+        {"h": 2, "content": ["."]},
+        {"p": [{"link": ["click here"], "href": "/a"}, " ", {"link": ["click here"], "href": "/b"}, " ", {"link": [RLO + "moc.elpmaxe.live//:sptth"], "href": "https://example.com/"}]},
+        {"image": {"src": "/img/flash.gif", "decorative": True, "width": 48, "height": 48}},
+        {"image": {"src": "/img/flash.gif", "alt": "image", "width": 20000, "height": 20000}},
+        {"form": {"action": "https://example.com/collect", "method": "get", "fields": [
+            {"kind": "text", "label": "?", "name": "a"}, {"kind": "email", "label": "Email", "name": "email", "required": True},
+            {"kind": "tel", "label": "Phone", "name": "tel"}, {"kind": "text", "label": "Password", "name": "password"}], "submit": "!"}}]},
+    {"path": "/table/", "title": "A table with 200 columns", "blocks": [
+        {"table": {"head": [], "rows": [[["cell %d" % i] for i in range(200)], [["only one cell"]]]}},
+        {"table": {"head": [["Wide"]], "rows": [[["W" * 10 + "\u20dd" * 400]]]}}]},
+    {"path": "/links/", "title": "Five hundred links first", "blocks": [
+        {"p": [x for i in range(500) for x in ({"link": ["link %d" % i], "href": "/l/%d" % i}, " ")]},
+        {"p": ["The content, after 500 tab stops that the skip link does not skip."]}]},
+], nav=[{"text": "Home", "href": "/"}] + [{"text": "Nav %d" % i, "href": "/n/%d" % i} for i in range(40)]))
+gif(os.path.join(HERE, 'passes-but-bad', 'assets', 'img', 'flash.gif'))
