@@ -163,3 +163,19 @@ A fresh reviewer, with no stake in the build, recomputed every figure, reran eve
 - **Upheld, serious:** ACT's "highest possible contrast" lets text pass that mostly fails.
 
 **Process lesson:** a defect flagged by a review must be fixed or explicitly deferred, with a reason, before the next experiment is pre-registered. That now applies to every future experiment.
+
+## Review 4: a look back, 31 December 2026
+
+Three weeks after the work stopped, the coordinator reviewed the whole repository against its own claims. This was not independent: it was done by the same line of AI assistance that did the work.
+
+**What it found.**
+
+- **The README was out of date, and the author had been told otherwise.** It had no Experiment 2 section. Its "Next" list still recommended building a rendering model, the approach that had failed twice. It gave 20 adversarial tests where there are 22, and 204 uninvestigated obligations where there are 230. Fixed.
+- **"WCAG doesn't define 'component'" was too loose.** WCAG's glossary defines "user interface component": a part of the content perceived as a single control for a distinct function. SC 2.1.2 doesn't use that term. It says "a component of the page", unlinked. So the accurate statement is that 2.1.2 uses a word it doesn't tie to any definition, and that the outcome depends on whether a group of controls counts as one component. The Lean results are unchanged. The wording is corrected in the README and in [note 4](notes/04-component-in-2-1-2.md). The earlier wording stays in review 1 above, as it was written.
+- **"WCAG measures specified colours, not pixels" was also too neat.** The notes to WCAG's definition of contrast ratio point to specified colours. W3C's ACT rule for contrast measures painted pixels, including anti-aliased ones. The two can disagree on the same page. That's now stated in [note 5](notes/05-two-references-for-contrast.md).
+- **The reviewer's 21 attack pages from Experiment 2 were never committed.** They're now in `experiments/contrast2/attack-pages/`.
+- **The by-construction conclusion had been stated more firmly in conversation than the evidence supports.** It is an inference from two failed experiments. Nothing has been built by construction. The README now says so.
+- **Everything was built in two days and checked only by AI agents.** No human expert has read the Lean statements or the obligation readings. The README now says so.
+
+**What changed.** The README, the wording above, the new `notes/` folder, and the attack pages. No figure, proof or experimental result changed.
+

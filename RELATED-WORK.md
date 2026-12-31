@@ -91,7 +91,7 @@ Practitioners already know that accessible components don't guarantee accessible
 
 ## What appears new here, as far as this search found
 
-1. **WCAG's own text as the object of machine-checked proof**: its wiring, its glossary's single circular definition, its claims about its own numbering, and an interpretive dependency of 2.1.2 on an undefined word.
+1. **WCAG's own text as the object of machine-checked proof**: its wiring, its glossary's single circular definition, its claims about its own numbering, and an interpretive dependency of 2.1.2 on a word it uses without linking to a definition.
 2. **Proved composition conditions for accessibility properties**, with proved counterexamples, as a foundation for accessibility by construction.
 3. **A reproducible, adversarially tested measurement of verifiability**: obligations traced to the normative text, logic formulas, ACT-evidenced detection separated from establishment, sensitivity analysis, and regression tests that deliberately damage the method.
 

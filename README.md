@@ -10,6 +10,8 @@ Lifts aren't built that way. What we know about wheelchairs, turning circles and
 
 **The research question:** can digital accessibility move from verification after construction to accessibility by construction?
 
+**The aim, as a principle:** accessibility should be an established property of a digital system, not merely the professional opinion of its most recent evaluator. Where that is mathematically possible, we should pursue it. Where it isn't, we should be able to explain why.
+
 Formalising WCAG in the Lean proof assistant is a first step. This repository asks how precisely accessibility knowledge can be stated. Which properties can be established and kept true through construction? Which survive putting parts together? Where does verification genuinely need semantic, empirical or experiential evidence? We don't assume in advance that every implementation needs human testing.
 
 Started by Charli-Jo Tyrer, December 2026. Inspired by Lexifina's formalisation of the US tax code.
@@ -17,6 +19,10 @@ Started by Charli-Jo Tyrer, December 2026. Inspired by Lexifina's formalisation 
 **Related work:** what came before, what's borrowed, and what appears new, as far as a literature scan could find, is in [`RELATED-WORK.md`](RELATED-WORK.md). In particular, the keyboard model follows Chiou, Alotaibi and Halfond's Keyboard Focus Flow Graph, and the law-as-code idea comes from Catala (2021) and Lexifina (2026).
 
 **Review:** this project's results have been through an adversarial review. Every objection, what it found, and what changed are in [`ADVERSARIAL-REVIEW.md`](ADVERSARIAL-REVIEW.md). Version 1 is kept in `reports/history/`.
+
+**Notes:** the findings about WCAG's own text are written up one at a time, each with its evidence and its limits, in [`notes/`](notes/README.md).
+
+**Where this stands (31 December 2026):** the strongest results are about WCAG's text, not about websites. Two experiments on judging contrast by inspecting finished pages both failed. The by-construction idea is inferred from those failures and has **not yet been tested**. Everything here was built over two days (9 and 10 December 2026) by AI agents, directed by the author, and reviewed by other AI agents. No human expert has yet read the Lean statements or the obligation readings.
 
 **Status:** every proof compiles with no gaps. GitHub Actions re-extracts WCAG 2.2 and the W3C ACT Rules data, re-checks everything, regenerates every figure and rebuilds every proof on each push.
 
@@ -51,7 +57,7 @@ One side note: WCAG 2.2 removed 4.1.1 Parsing, which used to forbid duplicate id
 About SC 2.1.2 No Keyboard Trap (`Wcag/Keyboard.lean`):
 - Two certificate checkers, each proved sound: one establishes "no trap", the other establishes "trap".
 - 2.1.2 *on its own* does not guarantee escape: two components can pass focus back and forth forever (`cyclePage_satisfies_2_1_2`). That page fails 2.1.1 (`cyclePage_fails_2_1_1`), so WCAG as a whole catches it. *Version 1 overstated this as a gap in the criterion; see the review.*
-- **An open question about WCAG.** A page can pass 2.1.1 and 2.1.2 in the model, yet once focus leaves the first component it never returns (`oneWay_no_return`). Whether that's a trap depends on the word "component" in 2.1.2, which WCAG doesn't define. Read two components as one, and the page fails (`oneWay_coarse_traps`).
+- **An open question about WCAG.** A page can pass 2.1.1 and 2.1.2 in the model, yet once focus leaves the first component it never returns (`oneWay_no_return`). Whether that's a trap depends on the word "component" in 2.1.2. WCAG defines "user interface component" (a single control), but 2.1.2 says "a component of the page" and doesn't link to that definition. Read two components as one, and the page fails (`oneWay_coarse_traps`). *Earlier versions said WCAG doesn't define "component" at all; corrected on 31 December 2026. See [note 4](notes/04-component-in-2-1-2.md).*
 
 About the fidelity of the name model (`Wcag/Model.lean`):
 - The version 1 name check accepts a blank name and a made-up role (`namesAndRoles_accepts_blank`, `namesAndRoles_accepts_bogus_role`). The strengthened check rejects both, and still composes (`namesAndRolesStrict_compose`).
@@ -73,14 +79,14 @@ About the measurement (`Wcag/Obligations.lean`): the headline counts below match
 ### Unknown
 
 - Whether the decomposition into obligations is complete. It's checked, not proved; see the review.
-- Whether the other 204 Level A and AA obligations compose. Composition has been investigated for four so far: 1.1.1 alternatives, 4.1.2 names and roles, 4.1.2 hidden focusable content, and 3.1.2 language of parts.
+- Whether the other 230 Level A and AA obligations compose. Composition has been investigated for four so far: 1.1.1 alternatives, 4.1.2 names and roles, 4.1.2 hidden focusable content, and 3.1.2 language of parts.
 - Whether the "component" in 2.1.2 means each widget or a group of them.
 - Whether "no trap per component" can be strengthened into a checkable page-level property that composes.
 - How far semantic obligations can be established once per component or pattern and then carried forward.
 
 ## Measurement: how verifiable is WCAG 2.2?
 
-Each criterion is broken down into its **verification obligations** (`obligations/obligations.yaml`): requirements, plus the conditions that decide whether the criterion, a case, or an exception applies. Each criterion also has a **logic formula** (`obligations/logic.yaml`) saying how its obligations combine. Every obligation quotes the normative words it comes from. `extract/measure.py` checks quotations, formulas, polarity, exception and alternative keywords, ACT rule mappings and Lean names, and fails on any defect. `tests/adversarial.py` introduces 20 deliberate defects to show what the checks catch and what they miss.
+Each criterion is broken down into its **verification obligations** (`obligations/obligations.yaml`): requirements, plus the conditions that decide whether the criterion, a case, or an exception applies. Each criterion also has a **logic formula** (`obligations/logic.yaml`) saying how its obligations combine. Every obligation quotes the normative words it comes from. `extract/measure.py` checks quotations, formulas, polarity, exception and alternative keywords, ACT rule mappings and Lean names, and fails on any defect. `tests/adversarial.py` introduces 22 deliberate defects to show what the checks catch and what they miss.
 
 The full report is in [`reports/measurement.md`](reports/measurement.md). These are the Level A and AA figures (version 2.2, after the glossary sweep: 234 obligations across 55 criteria):
 
@@ -119,13 +125,31 @@ Pre-registered in [`experiments/EXPERIMENT-1.md`](experiments/EXPERIMENT-1.md) b
 - The failures fall into three classes: things the model can't represent (gradients, images, shadows, pseudo-elements, dark-mode schemes); **conditions hidden in glossary definitions** (WCAG's "text" must express something in human language, which the obligation breakdown had missed and now records); and an ambiguity about the reference itself (WCAG measures contrast between specified colours, not painted pixels).
 - What survives: the luminance table (correct to 80 digits), sound interval arithmetic in Lean given that table, exact agreement for flat colours with transparency, and full reproducibility.
 
+## Experiment 2: contrast from painted backgrounds (failed)
 
+Pre-registered in [`experiments/EXPERIMENT-2.md`](experiments/EXPERIMENT-2.md); results in [`experiments/contrast2/RESULTS.md`](experiments/contrast2/RESULTS.md); independent review in [`experiments/contrast2/REVIEW.md`](experiments/contrast2/REVIEW.md). A fresh agent built the model. The held-out pages were written beforehand by a different agent.
+
+- The second model measured backgrounds from what Chrome paints. It agreed with W3C's test cases in **39 of 47** (83%, against 90% required), and with the held-out set in 27 of 28. It gave **5 confident wrong verdicts** (at most 1 allowed). **The hypothesis failed as pre-registered.**
+- Four of those five came from the semantic condition (symbols aren't "text"), and one from a rounding defect that Experiment 1's review had flagged and the coordinator hadn't fixed. On rendering itself, it made no confident errors on either test set.
+- The reviewer then wrote 21 attack pages ([`experiments/contrast2/attack-pages/`](experiments/contrast2/attack-pages/)) and found **6 more confident errors**: a watermark behind text, a closed shadow root, three kinds of translucent veil, and an overlay between sample points.
+
+## What the two experiments suggest
+
+Each round of modelling fixed the failures it was aimed at, and an independent attacker then found new ones. That's how testing behaves, not proof. Judging contrast by inspecting an arbitrary finished page means modelling every way a browser can paint, and nothing guarantees the list is complete.
+
+The untested alternative is construction: build pages only from parts that can't express those failures (flat colours from a palette whose contrast is proved, no overlays), and check them against the formal rules directly. **That is a hypothesis, not a result.** Experiment 3 is planned to test it, and is designed so it can fail in two ways: the restricted parts might not be able to rebuild a real site, or an attacker might still express a failing page.
+
+Two experiments, on one criterion: enough to change direction, not to settle anything.
+
+## Layout
 
 - `extract/`: the pipeline. `extract.py` reads WCAG; `check_wiring.py` checks its links; `gen_lean.py` writes `Wcag/Data.lean`; `measure.py` writes the measurement and `Wcag/Obligations.lean`.
 - `obligations/`: the obligation decomposition, the logic formulas, and the pinned ACT Rules and axe-core commits.
 - `tests/`: adversarial regression tests for the pipeline.
 - `reports/`: generated figures, adversarial test results, and `history/` (earlier versions).
-- `Wcag/`: Lean. `Checks` (the text), `Kinds` (glossary terms by verification mode), `Criteria` (criteria by mode), `Model` (page model), `Compose` (composition), `Keyboard` (2.1.2), `Obligations` (measurement).
+- `Wcag/`: Lean. `Checks` (the text), `Kinds` (glossary terms by verification mode), `Criteria` (criteria by mode), `Model` (page model), `Compose` (composition), `Keyboard` (2.1.2), `Obligations` (measurement), `Contrast` and `ContrastCases` (the contrast formula and Experiment 1's verdicts).
+- `experiments/`: pre-registrations, and for each experiment its code, results and independent review.
+- `notes/`: one short note per finding about WCAG's text.
 
 ## Run it
 
@@ -144,9 +168,10 @@ lake build
 
 ## Next
 
-- Test the rendering and behaviour assumption: build a rendering model for one criterion (contrast or target size) and validate it against real browser output.
-
-- Test whether the remaining obligations compose, starting with the deterministic tree obligations. Look for counterexamples first.
-- Validate the page model against the W3C ACT test cases.
-- Formalise a rendering model, so contrast, target size and focus visibility can be proved too.
+- **Experiment 3: by construction.** Rebuild one real site from restricted parts that enforce the proved rules (unique ids, no hidden focusable content, declared language, a proved palette). It fails if the site can't be rebuilt, or if an attacker can express a failing page.
+- **Human readers.** One person who knows Lean and one who knows WCAG, to read the statements and the obligation readings.
+- **A fuller literature search**, including the paywalled databases, before any claim of novelty.
+- Test whether more obligations compose. Look for counterexamples first.
 - Invite challenges to the obligation readings. Each one is a single line in a YAML file.
+
+**Not planned:** more models that judge arbitrary finished pages. Two attempts failed, for reasons that look structural.
