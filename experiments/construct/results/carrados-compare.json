@@ -1,0 +1,2568 @@
+{
+ "original": "carrados-built",
+ "rebuilt": "carrados-rebuilt",
+ "chrome": "158.0.8127.107",
+ "pages": {
+  "404.html": {
+   "text": {
+    "equal": true,
+    "original_count": 88,
+    "rebuilt_count": 88
+   },
+   "headings": {
+    "equal": true,
+    "original_count": 1,
+    "rebuilt_count": 1
+   },
+   "links": {
+    "equal": false,
+    "original_count": 16,
+    "rebuilt_count": 16,
+    "diff": [
+     "@@ -2 +2 @@",
+     "-/  [Carrados, Insight Without Sight]",
+     "+/  [Carrados Insight Without Sight]"
+    ]
+   },
+   "images": {
+    "equal": true,
+    "original_count": 1,
+    "rebuilt_count": 1
+   },
+   "landmarks": {
+    "equal": true,
+    "original_count": 4,
+    "rebuilt_count": 4
+   },
+   "tables": {
+    "equal": true,
+    "original_count": 0,
+    "rebuilt_count": 0
+   },
+   "forms": {
+    "equal": true,
+    "original_count": 0,
+    "rebuilt_count": 0
+   },
+   "words_original": 88,
+   "words_rebuilt": 88,
+   "words_lost": 0,
+   "percent_words_lost": 0.0,
+   "fully_preserved": false,
+   "differs_in": [
+    "links"
+   ]
+  },
+  "about/index.html": {
+   "text": {
+    "equal": true,
+    "original_count": 439,
+    "rebuilt_count": 439
+   },
+   "headings": {
+    "equal": true,
+    "original_count": 5,
+    "rebuilt_count": 5
+   },
+   "links": {
+    "equal": false,
+    "original_count": 22,
+    "rebuilt_count": 22,
+    "diff": [
+     "@@ -2 +2 @@",
+     "-/  [Carrados, Insight Without Sight]",
+     "+/  [Carrados Insight Without Sight]"
+    ]
+   },
+   "images": {
+    "equal": true,
+    "original_count": 1,
+    "rebuilt_count": 1
+   },
+   "landmarks": {
+    "equal": true,
+    "original_count": 4,
+    "rebuilt_count": 4
+   },
+   "tables": {
+    "equal": true,
+    "original_count": 0,
+    "rebuilt_count": 0
+   },
+   "forms": {
+    "equal": true,
+    "original_count": 0,
+    "rebuilt_count": 0
+   },
+   "words_original": 439,
+   "words_rebuilt": 439,
+   "words_lost": 0,
+   "percent_words_lost": 0.0,
+   "fully_preserved": false,
+   "differs_in": [
+    "links"
+   ]
+  },
+  "accessibility/index.html": {
+   "text": {
+    "equal": true,
+    "original_count": 684,
+    "rebuilt_count": 684
+   },
+   "headings": {
+    "equal": true,
+    "original_count": 7,
+    "rebuilt_count": 7
+   },
+   "links": {
+    "equal": false,
+    "original_count": 17,
+    "rebuilt_count": 17,
+    "diff": [
+     "@@ -2 +2 @@",
+     "-/  [Carrados, Insight Without Sight]",
+     "+/  [Carrados Insight Without Sight]"
+    ]
+   },
+   "images": {
+    "equal": true,
+    "original_count": 1,
+    "rebuilt_count": 1
+   },
+   "landmarks": {
+    "equal": true,
+    "original_count": 4,
+    "rebuilt_count": 4
+   },
+   "tables": {
+    "equal": true,
+    "original_count": 0,
+    "rebuilt_count": 0
+   },
+   "forms": {
+    "equal": true,
+    "original_count": 0,
+    "rebuilt_count": 0
+   },
+   "words_original": 684,
+   "words_rebuilt": 684,
+   "words_lost": 0,
+   "percent_words_lost": 0.0,
+   "fully_preserved": false,
+   "differs_in": [
+    "links"
+   ]
+  },
+  "blind-ai/a-singularity-of-ones-own/index.html": {
+   "text": {
+    "equal": true,
+    "original_count": 1771,
+    "rebuilt_count": 1771
+   },
+   "headings": {
+    "equal": true,
+    "original_count": 3,
+    "rebuilt_count": 3
+   },
+   "links": {
+    "equal": false,
+    "original_count": 21,
+    "rebuilt_count": 21,
+    "diff": [
+     "@@ -2 +2 @@",
+     "-/  [Carrados, Insight Without Sight]",
+     "+/  [Carrados Insight Without Sight]"
+    ]
+   },
+   "images": {
+    "equal": true,
+    "original_count": 1,
+    "rebuilt_count": 1
+   },
+   "landmarks": {
+    "equal": true,
+    "original_count": 4,
+    "rebuilt_count": 4
+   },
+   "tables": {
+    "equal": true,
+    "original_count": 0,
+    "rebuilt_count": 0
+   },
+   "forms": {
+    "equal": true,
+    "original_count": 0,
+    "rebuilt_count": 0
+   },
+   "words_original": 1771,
+   "words_rebuilt": 1771,
+   "words_lost": 0,
+   "percent_words_lost": 0.0,
+   "fully_preserved": false,
+   "differs_in": [
+    "links"
+   ]
+  },
+  "blind-ai/a-tale-of-two-emails/index.html": {
+   "text": {
+    "equal": true,
+    "original_count": 675,
+    "rebuilt_count": 675
+   },
+   "headings": {
+    "equal": true,
+    "original_count": 2,
+    "rebuilt_count": 2
+   },
+   "links": {
+    "equal": false,
+    "original_count": 21,
+    "rebuilt_count": 21,
+    "diff": [
+     "@@ -2 +2 @@",
+     "-/  [Carrados, Insight Without Sight]",
+     "+/  [Carrados Insight Without Sight]"
+    ]
+   },
+   "images": {
+    "equal": true,
+    "original_count": 1,
+    "rebuilt_count": 1
+   },
+   "landmarks": {
+    "equal": true,
+    "original_count": 4,
+    "rebuilt_count": 4
+   },
+   "tables": {
+    "equal": true,
+    "original_count": 0,
+    "rebuilt_count": 0
+   },
+   "forms": {
+    "equal": true,
+    "original_count": 0,
+    "rebuilt_count": 0
+   },
+   "words_original": 675,
+   "words_rebuilt": 675,
+   "words_lost": 0,
+   "percent_words_lost": 0.0,
+   "fully_preserved": false,
+   "differs_in": [
+    "links"
+   ]
+  },
+  "blind-ai/agents-provocateurs/index.html": {
+   "text": {
+    "equal": true,
+    "original_count": 1065,
+    "rebuilt_count": 1065
+   },
+   "headings": {
+    "equal": true,
+    "original_count": 9,
+    "rebuilt_count": 9
+   },
+   "links": {
+    "equal": false,
+    "original_count": 19,
+    "rebuilt_count": 19,
+    "diff": [
+     "@@ -2 +2 @@",
+     "-/  [Carrados, Insight Without Sight]",
+     "+/  [Carrados Insight Without Sight]"
+    ]
+   },
+   "images": {
+    "equal": true,
+    "original_count": 1,
+    "rebuilt_count": 1
+   },
+   "landmarks": {
+    "equal": true,
+    "original_count": 4,
+    "rebuilt_count": 4
+   },
+   "tables": {
+    "equal": true,
+    "original_count": 0,
+    "rebuilt_count": 0
+   },
+   "forms": {
+    "equal": true,
+    "original_count": 0,
+    "rebuilt_count": 0
+   },
+   "words_original": 1065,
+   "words_rebuilt": 1065,
+   "words_lost": 0,
+   "percent_words_lost": 0.0,
+   "fully_preserved": false,
+   "differs_in": [
+    "links"
+   ]
+  },
+  "blind-ai/already-in-the-game/index.html": {
+   "text": {
+    "equal": true,
+    "original_count": 929,
+    "rebuilt_count": 929
+   },
+   "headings": {
+    "equal": true,
+    "original_count": 2,
+    "rebuilt_count": 2
+   },
+   "links": {
+    "equal": false,
+    "original_count": 21,
+    "rebuilt_count": 21,
+    "diff": [
+     "@@ -2 +2 @@",
+     "-/  [Carrados, Insight Without Sight]",
+     "+/  [Carrados Insight Without Sight]"
+    ]
+   },
+   "images": {
+    "equal": true,
+    "original_count": 1,
+    "rebuilt_count": 1
+   },
+   "landmarks": {
+    "equal": true,
+    "original_count": 4,
+    "rebuilt_count": 4
+   },
+   "tables": {
+    "equal": true,
+    "original_count": 0,
+    "rebuilt_count": 0
+   },
+   "forms": {
+    "equal": true,
+    "original_count": 0,
+    "rebuilt_count": 0
+   },
+   "words_original": 929,
+   "words_rebuilt": 929,
+   "words_lost": 0,
+   "percent_words_lost": 0.0,
+   "fully_preserved": false,
+   "differs_in": [
+    "links"
+   ]
+  },
+  "blind-ai/any-agent-any-screen/index.html": {
+   "text": {
+    "equal": true,
+    "original_count": 1491,
+    "rebuilt_count": 1491
+   },
+   "headings": {
+    "equal": true,
+    "original_count": 12,
+    "rebuilt_count": 12
+   },
+   "links": {
+    "equal": false,
+    "original_count": 28,
+    "rebuilt_count": 28,
+    "diff": [
+     "@@ -2 +2 @@",
+     "-/  [Carrados, Insight Without Sight]",
+     "+/  [Carrados Insight Without Sight]"
+    ]
+   },
+   "images": {
+    "equal": true,
+    "original_count": 1,
+    "rebuilt_count": 1
+   },
+   "landmarks": {
+    "equal": true,
+    "original_count": 4,
+    "rebuilt_count": 4
+   },
+   "tables": {
+    "equal": true,
+    "original_count": 15,
+    "rebuilt_count": 15
+   },
+   "forms": {
+    "equal": true,
+    "original_count": 0,
+    "rebuilt_count": 0
+   },
+   "words_original": 1491,
+   "words_rebuilt": 1491,
+   "words_lost": 0,
+   "percent_words_lost": 0.0,
+   "fully_preserved": false,
+   "differs_in": [
+    "links"
+   ]
+  },
+  "blind-ai/apparently-were-doing-this-now/index.html": {
+   "text": {
+    "equal": true,
+    "original_count": 314,
+    "rebuilt_count": 314
+   },
+   "headings": {
+    "equal": true,
+    "original_count": 2,
+    "rebuilt_count": 2
+   },
+   "links": {
+    "equal": false,
+    "original_count": 19,
+    "rebuilt_count": 19,
+    "diff": [
+     "@@ -2 +2 @@",
+     "-/  [Carrados, Insight Without Sight]",
+     "+/  [Carrados Insight Without Sight]"
+    ]
+   },
+   "images": {
+    "equal": true,
+    "original_count": 1,
+    "rebuilt_count": 1
+   },
+   "landmarks": {
+    "equal": true,
+    "original_count": 4,
+    "rebuilt_count": 4
+   },
+   "tables": {
+    "equal": true,
+    "original_count": 0,
+    "rebuilt_count": 0
+   },
+   "forms": {
+    "equal": true,
+    "original_count": 0,
+    "rebuilt_count": 0
+   },
+   "words_original": 314,
+   "words_rebuilt": 314,
+   "words_lost": 0,
+   "percent_words_lost": 0.0,
+   "fully_preserved": false,
+   "differs_in": [
+    "links"
+   ]
+  },
+  "blind-ai/cloud-dancer-flo-and-phix/index.html": {
+   "text": {
+    "equal": true,
+    "original_count": 698,
+    "rebuilt_count": 698
+   },
+   "headings": {
+    "equal": true,
+    "original_count": 8,
+    "rebuilt_count": 8
+   },
+   "links": {
+    "equal": false,
+    "original_count": 21,
+    "rebuilt_count": 21,
+    "diff": [
+     "@@ -2 +2 @@",
+     "-/  [Carrados, Insight Without Sight]",
+     "+/  [Carrados Insight Without Sight]"
+    ]
+   },
+   "images": {
+    "equal": true,
+    "original_count": 1,
+    "rebuilt_count": 1
+   },
+   "landmarks": {
+    "equal": true,
+    "original_count": 4,
+    "rebuilt_count": 4
+   },
+   "tables": {
+    "equal": true,
+    "original_count": 0,
+    "rebuilt_count": 0
+   },
+   "forms": {
+    "equal": true,
+    "original_count": 0,
+    "rebuilt_count": 0
+   },
+   "words_original": 698,
+   "words_rebuilt": 698,
+   "words_lost": 0,
+   "percent_words_lost": 0.0,
+   "fully_preserved": false,
+   "differs_in": [
+    "links"
+   ]
+  },
+  "blind-ai/drawing-the-tyrer-scale/index.html": {
+   "text": {
+    "equal": true,
+    "original_count": 1865,
+    "rebuilt_count": 1865
+   },
+   "headings": {
+    "equal": true,
+    "original_count": 11,
+    "rebuilt_count": 11
+   },
+   "links": {
+    "equal": false,
+    "original_count": 22,
+    "rebuilt_count": 22,
+    "diff": [
+     "@@ -2 +2 @@",
+     "-/  [Carrados, Insight Without Sight]",
+     "+/  [Carrados Insight Without Sight]"
+    ]
+   },
+   "images": {
+    "equal": true,
+    "original_count": 1,
+    "rebuilt_count": 1
+   },
+   "landmarks": {
+    "equal": true,
+    "original_count": 4,
+    "rebuilt_count": 4
+   },
+   "tables": {
+    "equal": true,
+    "original_count": 0,
+    "rebuilt_count": 0
+   },
+   "forms": {
+    "equal": true,
+    "original_count": 0,
+    "rebuilt_count": 0
+   },
+   "words_original": 1865,
+   "words_rebuilt": 1865,
+   "words_lost": 0,
+   "percent_words_lost": 0.0,
+   "fully_preserved": false,
+   "differs_in": [
+    "links"
+   ]
+  },
+  "blind-ai/englobing/index.html": {
+   "text": {
+    "equal": true,
+    "original_count": 3318,
+    "rebuilt_count": 3318
+   },
+   "headings": {
+    "equal": true,
+    "original_count": 3,
+    "rebuilt_count": 3
+   },
+   "links": {
+    "equal": false,
+    "original_count": 37,
+    "rebuilt_count": 37,
+    "diff": [
+     "@@ -2 +2 @@",
+     "-/  [Carrados, Insight Without Sight]",
+     "+/  [Carrados Insight Without Sight]"
+    ]
+   },
+   "images": {
+    "equal": true,
+    "original_count": 1,
+    "rebuilt_count": 1
+   },
+   "landmarks": {
+    "equal": true,
+    "original_count": 4,
+    "rebuilt_count": 4
+   },
+   "tables": {
+    "equal": true,
+    "original_count": 0,
+    "rebuilt_count": 0
+   },
+   "forms": {
+    "equal": true,
+    "original_count": 0,
+    "rebuilt_count": 0
+   },
+   "words_original": 3318,
+   "words_rebuilt": 3318,
+   "words_lost": 0,
+   "percent_words_lost": 0.0,
+   "fully_preserved": false,
+   "differs_in": [
+    "links"
+   ]
+  },
+  "blind-ai/except-why-id-want-one/index.html": {
+   "text": {
+    "equal": true,
+    "original_count": 1451,
+    "rebuilt_count": 1451
+   },
+   "headings": {
+    "equal": true,
+    "original_count": 11,
+    "rebuilt_count": 11
+   },
+   "links": {
+    "equal": false,
+    "original_count": 24,
+    "rebuilt_count": 24,
+    "diff": [
+     "@@ -2 +2 @@",
+     "-/  [Carrados, Insight Without Sight]",
+     "+/  [Carrados Insight Without Sight]"
+    ]
+   },
+   "images": {
+    "equal": true,
+    "original_count": 1,
+    "rebuilt_count": 1
+   },
+   "landmarks": {
+    "equal": true,
+    "original_count": 4,
+    "rebuilt_count": 4
+   },
+   "tables": {
+    "equal": true,
+    "original_count": 0,
+    "rebuilt_count": 0
+   },
+   "forms": {
+    "equal": true,
+    "original_count": 0,
+    "rebuilt_count": 0
+   },
+   "words_original": 1451,
+   "words_rebuilt": 1451,
+   "words_lost": 0,
+   "percent_words_lost": 0.0,
+   "fully_preserved": false,
+   "differs_in": [
+    "links"
+   ]
+  },
+  "blind-ai/flip-the-ai-toggle-and-feel-righteous/index.html": {
+   "text": {
+    "equal": true,
+    "original_count": 994,
+    "rebuilt_count": 994
+   },
+   "headings": {
+    "equal": true,
+    "original_count": 5,
+    "rebuilt_count": 5
+   },
+   "links": {
+    "equal": false,
+    "original_count": 23,
+    "rebuilt_count": 23,
+    "diff": [
+     "@@ -2 +2 @@",
+     "-/  [Carrados, Insight Without Sight]",
+     "+/  [Carrados Insight Without Sight]"
+    ]
+   },
+   "images": {
+    "equal": true,
+    "original_count": 1,
+    "rebuilt_count": 1
+   },
+   "landmarks": {
+    "equal": true,
+    "original_count": 4,
+    "rebuilt_count": 4
+   },
+   "tables": {
+    "equal": true,
+    "original_count": 0,
+    "rebuilt_count": 0
+   },
+   "forms": {
+    "equal": true,
+    "original_count": 0,
+    "rebuilt_count": 0
+   },
+   "words_original": 994,
+   "words_rebuilt": 994,
+   "words_lost": 0,
+   "percent_words_lost": 0.0,
+   "fully_preserved": false,
+   "differs_in": [
+    "links"
+   ]
+  },
+  "blind-ai/forty-one-years-blind/index.html": {
+   "text": {
+    "equal": true,
+    "original_count": 1217,
+    "rebuilt_count": 1217
+   },
+   "headings": {
+    "equal": true,
+    "original_count": 2,
+    "rebuilt_count": 2
+   },
+   "links": {
+    "equal": false,
+    "original_count": 20,
+    "rebuilt_count": 20,
+    "diff": [
+     "@@ -2 +2 @@",
+     "-/  [Carrados, Insight Without Sight]",
+     "+/  [Carrados Insight Without Sight]"
+    ]
+   },
+   "images": {
+    "equal": true,
+    "original_count": 1,
+    "rebuilt_count": 1
+   },
+   "landmarks": {
+    "equal": true,
+    "original_count": 4,
+    "rebuilt_count": 4
+   },
+   "tables": {
+    "equal": true,
+    "original_count": 0,
+    "rebuilt_count": 0
+   },
+   "forms": {
+    "equal": true,
+    "original_count": 0,
+    "rebuilt_count": 0
+   },
+   "words_original": 1217,
+   "words_rebuilt": 1217,
+   "words_lost": 0,
+   "percent_words_lost": 0.0,
+   "fully_preserved": false,
+   "differs_in": [
+    "links"
+   ]
+  },
+  "blind-ai/give-it-a-tuesday/index.html": {
+   "text": {
+    "equal": true,
+    "original_count": 609,
+    "rebuilt_count": 609
+   },
+   "headings": {
+    "equal": true,
+    "original_count": 9,
+    "rebuilt_count": 9
+   },
+   "links": {
+    "equal": false,
+    "original_count": 29,
+    "rebuilt_count": 29,
+    "diff": [
+     "@@ -2 +2 @@",
+     "-/  [Carrados, Insight Without Sight]",
+     "+/  [Carrados Insight Without Sight]"
+    ]
+   },
+   "images": {
+    "equal": true,
+    "original_count": 1,
+    "rebuilt_count": 1
+   },
+   "landmarks": {
+    "equal": true,
+    "original_count": 4,
+    "rebuilt_count": 4
+   },
+   "tables": {
+    "equal": true,
+    "original_count": 0,
+    "rebuilt_count": 0
+   },
+   "forms": {
+    "equal": true,
+    "original_count": 0,
+    "rebuilt_count": 0
+   },
+   "words_original": 609,
+   "words_rebuilt": 609,
+   "words_lost": 0,
+   "percent_words_lost": 0.0,
+   "fully_preserved": false,
+   "differs_in": [
+    "links"
+   ]
+  },
+  "blind-ai/glide-walks-liverpool/index.html": {
+   "text": {
+    "equal": true,
+    "original_count": 617,
+    "rebuilt_count": 617
+   },
+   "headings": {
+    "equal": true,
+    "original_count": 3,
+    "rebuilt_count": 3
+   },
+   "links": {
+    "equal": false,
+    "original_count": 24,
+    "rebuilt_count": 24,
+    "diff": [
+     "@@ -2 +2 @@",
+     "-/  [Carrados, Insight Without Sight]",
+     "+/  [Carrados Insight Without Sight]"
+    ]
+   },
+   "images": {
+    "equal": true,
+    "original_count": 1,
+    "rebuilt_count": 1
+   },
+   "landmarks": {
+    "equal": true,
+    "original_count": 4,
+    "rebuilt_count": 4
+   },
+   "tables": {
+    "equal": true,
+    "original_count": 0,
+    "rebuilt_count": 0
+   },
+   "forms": {
+    "equal": true,
+    "original_count": 0,
+    "rebuilt_count": 0
+   },
+   "words_original": 617,
+   "words_rebuilt": 617,
+   "words_lost": 0,
+   "percent_words_lost": 0.0,
+   "fully_preserved": false,
+   "differs_in": [
+    "links"
+   ]
+  },
+  "blind-ai/how-much-can-blind-ais-see/index.html": {
+   "text": {
+    "equal": true,
+    "original_count": 475,
+    "rebuilt_count": 475
+   },
+   "headings": {
+    "equal": true,
+    "original_count": 2,
+    "rebuilt_count": 2
+   },
+   "links": {
+    "equal": false,
+    "original_count": 17,
+    "rebuilt_count": 17,
+    "diff": [
+     "@@ -2 +2 @@",
+     "-/  [Carrados, Insight Without Sight]",
+     "+/  [Carrados Insight Without Sight]"
+    ]
+   },
+   "images": {
+    "equal": true,
+    "original_count": 1,
+    "rebuilt_count": 1
+   },
+   "landmarks": {
+    "equal": true,
+    "original_count": 4,
+    "rebuilt_count": 4
+   },
+   "tables": {
+    "equal": true,
+    "original_count": 0,
+    "rebuilt_count": 0
+   },
+   "forms": {
+    "equal": true,
+    "original_count": 0,
+    "rebuilt_count": 0
+   },
+   "words_original": 475,
+   "words_rebuilt": 475,
+   "words_lost": 0,
+   "percent_words_lost": 0.0,
+   "fully_preserved": false,
+   "differs_in": [
+    "links"
+   ]
+  },
+  "blind-ai/how-to-treat-accessibility-like-engineering/index.html": {
+   "text": {
+    "equal": true,
+    "original_count": 1193,
+    "rebuilt_count": 1193
+   },
+   "headings": {
+    "equal": true,
+    "original_count": 8,
+    "rebuilt_count": 8
+   },
+   "links": {
+    "equal": false,
+    "original_count": 27,
+    "rebuilt_count": 27,
+    "diff": [
+     "@@ -2 +2 @@",
+     "-/  [Carrados, Insight Without Sight]",
+     "+/  [Carrados Insight Without Sight]"
+    ]
+   },
+   "images": {
+    "equal": true,
+    "original_count": 1,
+    "rebuilt_count": 1
+   },
+   "landmarks": {
+    "equal": true,
+    "original_count": 4,
+    "rebuilt_count": 4
+   },
+   "tables": {
+    "equal": true,
+    "original_count": 0,
+    "rebuilt_count": 0
+   },
+   "forms": {
+    "equal": true,
+    "original_count": 0,
+    "rebuilt_count": 0
+   },
+   "words_original": 1193,
+   "words_rebuilt": 1193,
+   "words_lost": 0,
+   "percent_words_lost": 0.0,
+   "fully_preserved": false,
+   "differs_in": [
+    "links"
+   ]
+  },
+  "blind-ai/human-in-the-loop-human-at-the-laptop/index.html": {
+   "text": {
+    "equal": true,
+    "original_count": 517,
+    "rebuilt_count": 517
+   },
+   "headings": {
+    "equal": true,
+    "original_count": 2,
+    "rebuilt_count": 2
+   },
+   "links": {
+    "equal": false,
+    "original_count": 27,
+    "rebuilt_count": 27,
+    "diff": [
+     "@@ -2 +2 @@",
+     "-/  [Carrados, Insight Without Sight]",
+     "+/  [Carrados Insight Without Sight]"
+    ]
+   },
+   "images": {
+    "equal": true,
+    "original_count": 1,
+    "rebuilt_count": 1
+   },
+   "landmarks": {
+    "equal": true,
+    "original_count": 4,
+    "rebuilt_count": 4
+   },
+   "tables": {
+    "equal": true,
+    "original_count": 0,
+    "rebuilt_count": 0
+   },
+   "forms": {
+    "equal": true,
+    "original_count": 0,
+    "rebuilt_count": 0
+   },
+   "words_original": 517,
+   "words_rebuilt": 517,
+   "words_lost": 0,
+   "percent_words_lost": 0.0,
+   "fully_preserved": false,
+   "differs_in": [
+    "links"
+   ]
+  },
+  "blind-ai/human-in-the-loop-human-in-bed/index.html": {
+   "text": {
+    "equal": true,
+    "original_count": 287,
+    "rebuilt_count": 287
+   },
+   "headings": {
+    "equal": true,
+    "original_count": 2,
+    "rebuilt_count": 2
+   },
+   "links": {
+    "equal": false,
+    "original_count": 23,
+    "rebuilt_count": 23,
+    "diff": [
+     "@@ -2 +2 @@",
+     "-/  [Carrados, Insight Without Sight]",
+     "+/  [Carrados Insight Without Sight]"
+    ]
+   },
+   "images": {
+    "equal": true,
+    "original_count": 1,
+    "rebuilt_count": 1
+   },
+   "landmarks": {
+    "equal": true,
+    "original_count": 4,
+    "rebuilt_count": 4
+   },
+   "tables": {
+    "equal": true,
+    "original_count": 0,
+    "rebuilt_count": 0
+   },
+   "forms": {
+    "equal": true,
+    "original_count": 0,
+    "rebuilt_count": 0
+   },
+   "words_original": 287,
+   "words_rebuilt": 287,
+   "words_lost": 0,
+   "percent_words_lost": 0.0,
+   "fully_preserved": false,
+   "differs_in": [
+    "links"
+   ]
+  },
+  "blind-ai/human-in-the-loop-human-with-the-final-word/index.html": {
+   "text": {
+    "equal": true,
+    "original_count": 489,
+    "rebuilt_count": 489
+   },
+   "headings": {
+    "equal": true,
+    "original_count": 2,
+    "rebuilt_count": 2
+   },
+   "links": {
+    "equal": false,
+    "original_count": 24,
+    "rebuilt_count": 24,
+    "diff": [
+     "@@ -2 +2 @@",
+     "-/  [Carrados, Insight Without Sight]",
+     "+/  [Carrados Insight Without Sight]"
+    ]
+   },
+   "images": {
+    "equal": true,
+    "original_count": 1,
+    "rebuilt_count": 1
+   },
+   "landmarks": {
+    "equal": true,
+    "original_count": 4,
+    "rebuilt_count": 4
+   },
+   "tables": {
+    "equal": true,
+    "original_count": 0,
+    "rebuilt_count": 0
+   },
+   "forms": {
+    "equal": true,
+    "original_count": 0,
+    "rebuilt_count": 0
+   },
+   "words_original": 489,
+   "words_rebuilt": 489,
+   "words_lost": 0,
+   "percent_words_lost": 0.0,
+   "fully_preserved": false,
+   "differs_in": [
+    "links"
+   ]
+  },
+  "blind-ai/if-accessibility-was-engineering/index.html": {
+   "text": {
+    "equal": true,
+    "original_count": 946,
+    "rebuilt_count": 946
+   },
+   "headings": {
+    "equal": true,
+    "original_count": 4,
+    "rebuilt_count": 4
+   },
+   "links": {
+    "equal": false,
+    "original_count": 22,
+    "rebuilt_count": 22,
+    "diff": [
+     "@@ -2 +2 @@",
+     "-/  [Carrados, Insight Without Sight]",
+     "+/  [Carrados Insight Without Sight]"
+    ]
+   },
+   "images": {
+    "equal": true,
+    "original_count": 1,
+    "rebuilt_count": 1
+   },
+   "landmarks": {
+    "equal": true,
+    "original_count": 4,
+    "rebuilt_count": 4
+   },
+   "tables": {
+    "equal": true,
+    "original_count": 0,
+    "rebuilt_count": 0
+   },
+   "forms": {
+    "equal": true,
+    "original_count": 0,
+    "rebuilt_count": 0
+   },
+   "words_original": 946,
+   "words_rebuilt": 946,
+   "words_lost": 0,
+   "percent_words_lost": 0.0,
+   "fully_preserved": false,
+   "differs_in": [
+    "links"
+   ]
+  },
+  "blind-ai/index.html": {
+   "text": {
+    "equal": true,
+    "original_count": 1476,
+    "rebuilt_count": 1476
+   },
+   "headings": {
+    "equal": true,
+    "original_count": 3,
+    "rebuilt_count": 3
+   },
+   "links": {
+    "equal": false,
+    "original_count": 54,
+    "rebuilt_count": 54,
+    "diff": [
+     "@@ -2 +2 @@",
+     "-/  [Carrados, Insight Without Sight]",
+     "+/  [Carrados Insight Without Sight]"
+    ]
+   },
+   "images": {
+    "equal": true,
+    "original_count": 2,
+    "rebuilt_count": 2
+   },
+   "landmarks": {
+    "equal": true,
+    "original_count": 4,
+    "rebuilt_count": 4
+   },
+   "tables": {
+    "equal": true,
+    "original_count": 0,
+    "rebuilt_count": 0
+   },
+   "forms": {
+    "equal": true,
+    "original_count": 0,
+    "rebuilt_count": 0
+   },
+   "words_original": 1476,
+   "words_rebuilt": 1476,
+   "words_lost": 0,
+   "percent_words_lost": 0.0,
+   "fully_preserved": false,
+   "differs_in": [
+    "links"
+   ]
+  },
+  "blind-ai/inside-since-or-until/index.html": {
+   "text": {
+    "equal": true,
+    "original_count": 1653,
+    "rebuilt_count": 1653
+   },
+   "headings": {
+    "equal": true,
+    "original_count": 11,
+    "rebuilt_count": 11
+   },
+   "links": {
+    "equal": false,
+    "original_count": 29,
+    "rebuilt_count": 29,
+    "diff": [
+     "@@ -2 +2 @@",
+     "-/  [Carrados, Insight Without Sight]",
+     "+/  [Carrados Insight Without Sight]"
+    ]
+   },
+   "images": {
+    "equal": true,
+    "original_count": 1,
+    "rebuilt_count": 1
+   },
+   "landmarks": {
+    "equal": true,
+    "original_count": 4,
+    "rebuilt_count": 4
+   },
+   "tables": {
+    "equal": true,
+    "original_count": 0,
+    "rebuilt_count": 0
+   },
+   "forms": {
+    "equal": true,
+    "original_count": 0,
+    "rebuilt_count": 0
+   },
+   "words_original": 1653,
+   "words_rebuilt": 1653,
+   "words_lost": 0,
+   "percent_words_lost": 0.0,
+   "fully_preserved": false,
+   "differs_in": [
+    "links"
+   ]
+  },
+  "blind-ai/mcp-the-new-pdf/index.html": {
+   "text": {
+    "equal": true,
+    "original_count": 556,
+    "rebuilt_count": 556
+   },
+   "headings": {
+    "equal": true,
+    "original_count": 4,
+    "rebuilt_count": 4
+   },
+   "links": {
+    "equal": false,
+    "original_count": 20,
+    "rebuilt_count": 20,
+    "diff": [
+     "@@ -2 +2 @@",
+     "-/  [Carrados, Insight Without Sight]",
+     "+/  [Carrados Insight Without Sight]"
+    ]
+   },
+   "images": {
+    "equal": true,
+    "original_count": 1,
+    "rebuilt_count": 1
+   },
+   "landmarks": {
+    "equal": true,
+    "original_count": 4,
+    "rebuilt_count": 4
+   },
+   "tables": {
+    "equal": true,
+    "original_count": 0,
+    "rebuilt_count": 0
+   },
+   "forms": {
+    "equal": true,
+    "original_count": 0,
+    "rebuilt_count": 0
+   },
+   "words_original": 556,
+   "words_rebuilt": 556,
+   "words_lost": 0,
+   "percent_words_lost": 0.0,
+   "fully_preserved": false,
+   "differs_in": [
+    "links"
+   ]
+  },
+  "blind-ai/playing-the-game/index.html": {
+   "text": {
+    "equal": true,
+    "original_count": 1147,
+    "rebuilt_count": 1147
+   },
+   "headings": {
+    "equal": true,
+    "original_count": 2,
+    "rebuilt_count": 2
+   },
+   "links": {
+    "equal": false,
+    "original_count": 25,
+    "rebuilt_count": 25,
+    "diff": [
+     "@@ -2 +2 @@",
+     "-/  [Carrados, Insight Without Sight]",
+     "+/  [Carrados Insight Without Sight]"
+    ]
+   },
+   "images": {
+    "equal": true,
+    "original_count": 1,
+    "rebuilt_count": 1
+   },
+   "landmarks": {
+    "equal": true,
+    "original_count": 4,
+    "rebuilt_count": 4
+   },
+   "tables": {
+    "equal": true,
+    "original_count": 0,
+    "rebuilt_count": 0
+   },
+   "forms": {
+    "equal": true,
+    "original_count": 0,
+    "rebuilt_count": 0
+   },
+   "words_original": 1147,
+   "words_rebuilt": 1147,
+   "words_lost": 0,
+   "percent_words_lost": 0.0,
+   "fully_preserved": false,
+   "differs_in": [
+    "links"
+   ]
+  },
+  "blind-ai/please-state-the-nature-of-the-accessibility-emergency/index.html": {
+   "text": {
+    "equal": true,
+    "original_count": 479,
+    "rebuilt_count": 479
+   },
+   "headings": {
+    "equal": true,
+    "original_count": 2,
+    "rebuilt_count": 2
+   },
+   "links": {
+    "equal": false,
+    "original_count": 22,
+    "rebuilt_count": 22,
+    "diff": [
+     "@@ -2 +2 @@",
+     "-/  [Carrados, Insight Without Sight]",
+     "+/  [Carrados Insight Without Sight]"
+    ]
+   },
+   "images": {
+    "equal": true,
+    "original_count": 1,
+    "rebuilt_count": 1
+   },
+   "landmarks": {
+    "equal": true,
+    "original_count": 4,
+    "rebuilt_count": 4
+   },
+   "tables": {
+    "equal": true,
+    "original_count": 0,
+    "rebuilt_count": 0
+   },
+   "forms": {
+    "equal": true,
+    "original_count": 0,
+    "rebuilt_count": 0
+   },
+   "words_original": 479,
+   "words_rebuilt": 479,
+   "words_lost": 0,
+   "percent_words_lost": 0.0,
+   "fully_preserved": false,
+   "differs_in": [
+    "links"
+   ]
+  },
+  "blind-ai/price-both-columns-peak-cluster/index.html": {
+   "text": {
+    "equal": true,
+    "original_count": 2005,
+    "rebuilt_count": 2005
+   },
+   "headings": {
+    "equal": true,
+    "original_count": 11,
+    "rebuilt_count": 11
+   },
+   "links": {
+    "equal": false,
+    "original_count": 30,
+    "rebuilt_count": 30,
+    "diff": [
+     "@@ -2 +2 @@",
+     "-/  [Carrados, Insight Without Sight]",
+     "+/  [Carrados Insight Without Sight]"
+    ]
+   },
+   "images": {
+    "equal": true,
+    "original_count": 1,
+    "rebuilt_count": 1
+   },
+   "landmarks": {
+    "equal": true,
+    "original_count": 4,
+    "rebuilt_count": 4
+   },
+   "tables": {
+    "equal": true,
+    "original_count": 0,
+    "rebuilt_count": 0
+   },
+   "forms": {
+    "equal": true,
+    "original_count": 0,
+    "rebuilt_count": 0
+   },
+   "words_original": 2005,
+   "words_rebuilt": 2005,
+   "words_lost": 0,
+   "percent_words_lost": 0.0,
+   "fully_preserved": false,
+   "differs_in": [
+    "links"
+   ]
+  },
+  "blind-ai/sloppy-thinking/index.html": {
+   "text": {
+    "equal": true,
+    "original_count": 262,
+    "rebuilt_count": 262
+   },
+   "headings": {
+    "equal": true,
+    "original_count": 4,
+    "rebuilt_count": 4
+   },
+   "links": {
+    "equal": false,
+    "original_count": 20,
+    "rebuilt_count": 20,
+    "diff": [
+     "@@ -2 +2 @@",
+     "-/  [Carrados, Insight Without Sight]",
+     "+/  [Carrados Insight Without Sight]"
+    ]
+   },
+   "images": {
+    "equal": true,
+    "original_count": 3,
+    "rebuilt_count": 3
+   },
+   "landmarks": {
+    "equal": true,
+    "original_count": 4,
+    "rebuilt_count": 4
+   },
+   "tables": {
+    "equal": true,
+    "original_count": 0,
+    "rebuilt_count": 0
+   },
+   "forms": {
+    "equal": true,
+    "original_count": 0,
+    "rebuilt_count": 0
+   },
+   "words_original": 262,
+   "words_rebuilt": 262,
+   "words_lost": 0,
+   "percent_words_lost": 0.0,
+   "fully_preserved": false,
+   "differs_in": [
+    "links"
+   ]
+  },
+  "blind-ai/the-day-the-earth-fell-silent/index.html": {
+   "text": {
+    "equal": true,
+    "original_count": 825,
+    "rebuilt_count": 825
+   },
+   "headings": {
+    "equal": true,
+    "original_count": 8,
+    "rebuilt_count": 8
+   },
+   "links": {
+    "equal": false,
+    "original_count": 26,
+    "rebuilt_count": 26,
+    "diff": [
+     "@@ -2 +2 @@",
+     "-/  [Carrados, Insight Without Sight]",
+     "+/  [Carrados Insight Without Sight]"
+    ]
+   },
+   "images": {
+    "equal": true,
+    "original_count": 1,
+    "rebuilt_count": 1
+   },
+   "landmarks": {
+    "equal": true,
+    "original_count": 4,
+    "rebuilt_count": 4
+   },
+   "tables": {
+    "equal": true,
+    "original_count": 0,
+    "rebuilt_count": 0
+   },
+   "forms": {
+    "equal": true,
+    "original_count": 0,
+    "rebuilt_count": 0
+   },
+   "words_original": 825,
+   "words_rebuilt": 825,
+   "words_lost": 0,
+   "percent_words_lost": 0.0,
+   "fully_preserved": false,
+   "differs_in": [
+    "links"
+   ]
+  },
+  "blind-ai/the-making-of-gent/index.html": {
+   "text": {
+    "equal": true,
+    "original_count": 1655,
+    "rebuilt_count": 1655
+   },
+   "headings": {
+    "equal": true,
+    "original_count": 12,
+    "rebuilt_count": 12
+   },
+   "links": {
+    "equal": false,
+    "original_count": 42,
+    "rebuilt_count": 42,
+    "diff": [
+     "@@ -2 +2 @@",
+     "-/  [Carrados, Insight Without Sight]",
+     "+/  [Carrados Insight Without Sight]"
+    ]
+   },
+   "images": {
+    "equal": true,
+    "original_count": 1,
+    "rebuilt_count": 1
+   },
+   "landmarks": {
+    "equal": true,
+    "original_count": 4,
+    "rebuilt_count": 4
+   },
+   "tables": {
+    "equal": true,
+    "original_count": 0,
+    "rebuilt_count": 0
+   },
+   "forms": {
+    "equal": true,
+    "original_count": 0,
+    "rebuilt_count": 0
+   },
+   "words_original": 1655,
+   "words_rebuilt": 1655,
+   "words_lost": 0,
+   "percent_words_lost": 0.0,
+   "fully_preserved": false,
+   "differs_in": [
+    "links"
+   ]
+  },
+  "blind-ai/the-persistence-of-vision/index.html": {
+   "text": {
+    "equal": true,
+    "original_count": 761,
+    "rebuilt_count": 761
+   },
+   "headings": {
+    "equal": true,
+    "original_count": 3,
+    "rebuilt_count": 3
+   },
+   "links": {
+    "equal": false,
+    "original_count": 22,
+    "rebuilt_count": 22,
+    "diff": [
+     "@@ -2 +2 @@",
+     "-/  [Carrados, Insight Without Sight]",
+     "+/  [Carrados Insight Without Sight]"
+    ]
+   },
+   "images": {
+    "equal": true,
+    "original_count": 2,
+    "rebuilt_count": 2
+   },
+   "landmarks": {
+    "equal": true,
+    "original_count": 4,
+    "rebuilt_count": 4
+   },
+   "tables": {
+    "equal": true,
+    "original_count": 0,
+    "rebuilt_count": 0
+   },
+   "forms": {
+    "equal": true,
+    "original_count": 0,
+    "rebuilt_count": 0
+   },
+   "words_original": 761,
+   "words_rebuilt": 761,
+   "words_lost": 0,
+   "percent_words_lost": 0.0,
+   "fully_preserved": false,
+   "differs_in": [
+    "links"
+   ]
+  },
+  "blind-ai/the-stories-were-true/index.html": {
+   "text": {
+    "equal": true,
+    "original_count": 1130,
+    "rebuilt_count": 1130
+   },
+   "headings": {
+    "equal": true,
+    "original_count": 2,
+    "rebuilt_count": 2
+   },
+   "links": {
+    "equal": false,
+    "original_count": 24,
+    "rebuilt_count": 24,
+    "diff": [
+     "@@ -2 +2 @@",
+     "-/  [Carrados, Insight Without Sight]",
+     "+/  [Carrados Insight Without Sight]"
+    ]
+   },
+   "images": {
+    "equal": true,
+    "original_count": 1,
+    "rebuilt_count": 1
+   },
+   "landmarks": {
+    "equal": true,
+    "original_count": 4,
+    "rebuilt_count": 4
+   },
+   "tables": {
+    "equal": true,
+    "original_count": 0,
+    "rebuilt_count": 0
+   },
+   "forms": {
+    "equal": true,
+    "original_count": 0,
+    "rebuilt_count": 0
+   },
+   "words_original": 1130,
+   "words_rebuilt": 1130,
+   "words_lost": 0,
+   "percent_words_lost": 0.0,
+   "fully_preserved": false,
+   "differs_in": [
+    "links"
+   ]
+  },
+  "blind-ai/thirty-minutes-four-changes-no-laptop/index.html": {
+   "text": {
+    "equal": true,
+    "original_count": 1001,
+    "rebuilt_count": 1001
+   },
+   "headings": {
+    "equal": true,
+    "original_count": 8,
+    "rebuilt_count": 8
+   },
+   "links": {
+    "equal": false,
+    "original_count": 22,
+    "rebuilt_count": 22,
+    "diff": [
+     "@@ -2 +2 @@",
+     "-/  [Carrados, Insight Without Sight]",
+     "+/  [Carrados Insight Without Sight]"
+    ]
+   },
+   "images": {
+    "equal": true,
+    "original_count": 1,
+    "rebuilt_count": 1
+   },
+   "landmarks": {
+    "equal": true,
+    "original_count": 4,
+    "rebuilt_count": 4
+   },
+   "tables": {
+    "equal": true,
+    "original_count": 0,
+    "rebuilt_count": 0
+   },
+   "forms": {
+    "equal": true,
+    "original_count": 0,
+    "rebuilt_count": 0
+   },
+   "words_original": 1001,
+   "words_rebuilt": 1001,
+   "words_lost": 0,
+   "percent_words_lost": 0.0,
+   "fully_preserved": false,
+   "differs_in": [
+    "links"
+   ]
+  },
+  "blind-ai/three-stars-no-consent/index.html": {
+   "text": {
+    "equal": true,
+    "original_count": 1059,
+    "rebuilt_count": 1059
+   },
+   "headings": {
+    "equal": true,
+    "original_count": 9,
+    "rebuilt_count": 9
+   },
+   "links": {
+    "equal": false,
+    "original_count": 22,
+    "rebuilt_count": 22,
+    "diff": [
+     "@@ -2 +2 @@",
+     "-/  [Carrados, Insight Without Sight]",
+     "+/  [Carrados Insight Without Sight]"
+    ]
+   },
+   "images": {
+    "equal": true,
+    "original_count": 1,
+    "rebuilt_count": 1
+   },
+   "landmarks": {
+    "equal": true,
+    "original_count": 4,
+    "rebuilt_count": 4
+   },
+   "tables": {
+    "equal": true,
+    "original_count": 0,
+    "rebuilt_count": 0
+   },
+   "forms": {
+    "equal": true,
+    "original_count": 0,
+    "rebuilt_count": 0
+   },
+   "words_original": 1059,
+   "words_rebuilt": 1059,
+   "words_lost": 0,
+   "percent_words_lost": 0.0,
+   "fully_preserved": false,
+   "differs_in": [
+    "links"
+   ]
+  },
+  "blind-ai/try-gent/index.html": {
+   "text": {
+    "equal": true,
+    "original_count": 675,
+    "rebuilt_count": 675
+   },
+   "headings": {
+    "equal": true,
+    "original_count": 6,
+    "rebuilt_count": 6
+   },
+   "links": {
+    "equal": false,
+    "original_count": 24,
+    "rebuilt_count": 24,
+    "diff": [
+     "@@ -2 +2 @@",
+     "-/  [Carrados, Insight Without Sight]",
+     "+/  [Carrados Insight Without Sight]"
+    ]
+   },
+   "images": {
+    "equal": true,
+    "original_count": 1,
+    "rebuilt_count": 1
+   },
+   "landmarks": {
+    "equal": true,
+    "original_count": 4,
+    "rebuilt_count": 4
+   },
+   "tables": {
+    "equal": true,
+    "original_count": 0,
+    "rebuilt_count": 0
+   },
+   "forms": {
+    "equal": true,
+    "original_count": 0,
+    "rebuilt_count": 0
+   },
+   "words_original": 675,
+   "words_rebuilt": 675,
+   "words_lost": 0,
+   "percent_words_lost": 0.0,
+   "fully_preserved": false,
+   "differs_in": [
+    "links"
+   ]
+  },
+  "blind-ai/whats-a-girl-to-do/index.html": {
+   "text": {
+    "equal": true,
+    "original_count": 1080,
+    "rebuilt_count": 1080
+   },
+   "headings": {
+    "equal": true,
+    "original_count": 7,
+    "rebuilt_count": 7
+   },
+   "links": {
+    "equal": false,
+    "original_count": 25,
+    "rebuilt_count": 25,
+    "diff": [
+     "@@ -2 +2 @@",
+     "-/  [Carrados, Insight Without Sight]",
+     "+/  [Carrados Insight Without Sight]"
+    ]
+   },
+   "images": {
+    "equal": true,
+    "original_count": 1,
+    "rebuilt_count": 1
+   },
+   "landmarks": {
+    "equal": true,
+    "original_count": 4,
+    "rebuilt_count": 4
+   },
+   "tables": {
+    "equal": true,
+    "original_count": 0,
+    "rebuilt_count": 0
+   },
+   "forms": {
+    "equal": true,
+    "original_count": 0,
+    "rebuilt_count": 0
+   },
+   "words_original": 1080,
+   "words_rebuilt": 1080,
+   "words_lost": 0,
+   "percent_words_lost": 0.0,
+   "fully_preserved": false,
+   "differs_in": [
+    "links"
+   ]
+  },
+  "blind-ai/who-pays-for-the-first-mile/index.html": {
+   "text": {
+    "equal": true,
+    "original_count": 379,
+    "rebuilt_count": 379
+   },
+   "headings": {
+    "equal": true,
+    "original_count": 3,
+    "rebuilt_count": 3
+   },
+   "links": {
+    "equal": false,
+    "original_count": 19,
+    "rebuilt_count": 19,
+    "diff": [
+     "@@ -2 +2 @@",
+     "-/  [Carrados, Insight Without Sight]",
+     "+/  [Carrados Insight Without Sight]"
+    ]
+   },
+   "images": {
+    "equal": true,
+    "original_count": 1,
+    "rebuilt_count": 1
+   },
+   "landmarks": {
+    "equal": true,
+    "original_count": 4,
+    "rebuilt_count": 4
+   },
+   "tables": {
+    "equal": true,
+    "original_count": 0,
+    "rebuilt_count": 0
+   },
+   "forms": {
+    "equal": true,
+    "original_count": 0,
+    "rebuilt_count": 0
+   },
+   "words_original": 379,
+   "words_rebuilt": 379,
+   "words_lost": 0,
+   "percent_words_lost": 0.0,
+   "fully_preserved": false,
+   "differs_in": [
+    "links"
+   ]
+  },
+  "blind-ai/works-for-me/index.html": {
+   "text": {
+    "equal": true,
+    "original_count": 514,
+    "rebuilt_count": 514
+   },
+   "headings": {
+    "equal": true,
+    "original_count": 3,
+    "rebuilt_count": 3
+   },
+   "links": {
+    "equal": false,
+    "original_count": 25,
+    "rebuilt_count": 25,
+    "diff": [
+     "@@ -2 +2 @@",
+     "-/  [Carrados, Insight Without Sight]",
+     "+/  [Carrados Insight Without Sight]"
+    ]
+   },
+   "images": {
+    "equal": true,
+    "original_count": 1,
+    "rebuilt_count": 1
+   },
+   "landmarks": {
+    "equal": true,
+    "original_count": 4,
+    "rebuilt_count": 4
+   },
+   "tables": {
+    "equal": true,
+    "original_count": 0,
+    "rebuilt_count": 0
+   },
+   "forms": {
+    "equal": true,
+    "original_count": 0,
+    "rebuilt_count": 0
+   },
+   "words_original": 514,
+   "words_rebuilt": 514,
+   "words_lost": 0,
+   "percent_words_lost": 0.0,
+   "fully_preserved": false,
+   "differs_in": [
+    "links"
+   ]
+  },
+  "desks/banksy/index.html": {
+   "text": {
+    "equal": true,
+    "original_count": 182,
+    "rebuilt_count": 182
+   },
+   "headings": {
+    "equal": true,
+    "original_count": 2,
+    "rebuilt_count": 2
+   },
+   "links": {
+    "equal": false,
+    "original_count": 17,
+    "rebuilt_count": 17,
+    "diff": [
+     "@@ -2 +2 @@",
+     "-/  [Carrados, Insight Without Sight]",
+     "+/  [Carrados Insight Without Sight]"
+    ]
+   },
+   "images": {
+    "equal": true,
+    "original_count": 2,
+    "rebuilt_count": 2
+   },
+   "landmarks": {
+    "equal": true,
+    "original_count": 4,
+    "rebuilt_count": 4
+   },
+   "tables": {
+    "equal": true,
+    "original_count": 0,
+    "rebuilt_count": 0
+   },
+   "forms": {
+    "equal": true,
+    "original_count": 0,
+    "rebuilt_count": 0
+   },
+   "words_original": 182,
+   "words_rebuilt": 182,
+   "words_lost": 0,
+   "percent_words_lost": 0.0,
+   "fully_preserved": false,
+   "differs_in": [
+    "links"
+   ]
+  },
+  "desks/charli/index.html": {
+   "text": {
+    "equal": true,
+    "original_count": 729,
+    "rebuilt_count": 729
+   },
+   "headings": {
+    "equal": true,
+    "original_count": 2,
+    "rebuilt_count": 2
+   },
+   "links": {
+    "equal": false,
+    "original_count": 34,
+    "rebuilt_count": 34,
+    "diff": [
+     "@@ -2 +2 @@",
+     "-/  [Carrados, Insight Without Sight]",
+     "+/  [Carrados Insight Without Sight]"
+    ]
+   },
+   "images": {
+    "equal": true,
+    "original_count": 2,
+    "rebuilt_count": 2
+   },
+   "landmarks": {
+    "equal": true,
+    "original_count": 4,
+    "rebuilt_count": 4
+   },
+   "tables": {
+    "equal": true,
+    "original_count": 0,
+    "rebuilt_count": 0
+   },
+   "forms": {
+    "equal": true,
+    "original_count": 0,
+    "rebuilt_count": 0
+   },
+   "words_original": 729,
+   "words_rebuilt": 729,
+   "words_lost": 0,
+   "percent_words_lost": 0.0,
+   "fully_preserved": false,
+   "differs_in": [
+    "links"
+   ]
+  },
+  "desks/dice/index.html": {
+   "text": {
+    "equal": true,
+    "original_count": 563,
+    "rebuilt_count": 563
+   },
+   "headings": {
+    "equal": true,
+    "original_count": 3,
+    "rebuilt_count": 3
+   },
+   "links": {
+    "equal": false,
+    "original_count": 24,
+    "rebuilt_count": 24,
+    "diff": [
+     "@@ -2 +2 @@",
+     "-/  [Carrados, Insight Without Sight]",
+     "+/  [Carrados Insight Without Sight]"
+    ]
+   },
+   "images": {
+    "equal": true,
+    "original_count": 3,
+    "rebuilt_count": 3
+   },
+   "landmarks": {
+    "equal": true,
+    "original_count": 4,
+    "rebuilt_count": 4
+   },
+   "tables": {
+    "equal": true,
+    "original_count": 0,
+    "rebuilt_count": 0
+   },
+   "forms": {
+    "equal": true,
+    "original_count": 0,
+    "rebuilt_count": 0
+   },
+   "words_original": 563,
+   "words_rebuilt": 563,
+   "words_lost": 0,
+   "percent_words_lost": 0.0,
+   "fully_preserved": false,
+   "differs_in": [
+    "links"
+   ]
+  },
+  "desks/lucy/index.html": {
+   "text": {
+    "equal": true,
+    "original_count": 493,
+    "rebuilt_count": 493
+   },
+   "headings": {
+    "equal": true,
+    "original_count": 3,
+    "rebuilt_count": 3
+   },
+   "links": {
+    "equal": false,
+    "original_count": 23,
+    "rebuilt_count": 23,
+    "diff": [
+     "@@ -2 +2 @@",
+     "-/  [Carrados, Insight Without Sight]",
+     "+/  [Carrados Insight Without Sight]"
+    ]
+   },
+   "images": {
+    "equal": true,
+    "original_count": 2,
+    "rebuilt_count": 2
+   },
+   "landmarks": {
+    "equal": true,
+    "original_count": 4,
+    "rebuilt_count": 4
+   },
+   "tables": {
+    "equal": true,
+    "original_count": 0,
+    "rebuilt_count": 0
+   },
+   "forms": {
+    "equal": true,
+    "original_count": 0,
+    "rebuilt_count": 0
+   },
+   "words_original": 493,
+   "words_rebuilt": 493,
+   "words_lost": 0,
+   "percent_words_lost": 0.0,
+   "fully_preserved": false,
+   "differs_in": [
+    "links"
+   ]
+  },
+  "desks/madison/index.html": {
+   "text": {
+    "equal": true,
+    "original_count": 364,
+    "rebuilt_count": 364
+   },
+   "headings": {
+    "equal": true,
+    "original_count": 3,
+    "rebuilt_count": 3
+   },
+   "links": {
+    "equal": false,
+    "original_count": 19,
+    "rebuilt_count": 19,
+    "diff": [
+     "@@ -2 +2 @@",
+     "-/  [Carrados, Insight Without Sight]",
+     "+/  [Carrados Insight Without Sight]"
+    ]
+   },
+   "images": {
+    "equal": true,
+    "original_count": 2,
+    "rebuilt_count": 2
+   },
+   "landmarks": {
+    "equal": true,
+    "original_count": 4,
+    "rebuilt_count": 4
+   },
+   "tables": {
+    "equal": true,
+    "original_count": 0,
+    "rebuilt_count": 0
+   },
+   "forms": {
+    "equal": true,
+    "original_count": 0,
+    "rebuilt_count": 0
+   },
+   "words_original": 364,
+   "words_rebuilt": 364,
+   "words_lost": 0,
+   "percent_words_lost": 0.0,
+   "fully_preserved": false,
+   "differs_in": [
+    "links"
+   ]
+  },
+  "index.html": {
+   "text": {
+    "equal": true,
+    "original_count": 400,
+    "rebuilt_count": 400
+   },
+   "headings": {
+    "equal": true,
+    "original_count": 5,
+    "rebuilt_count": 5
+   },
+   "links": {
+    "equal": true,
+    "original_count": 23,
+    "rebuilt_count": 23
+   },
+   "images": {
+    "equal": true,
+    "original_count": 2,
+    "rebuilt_count": 2
+   },
+   "landmarks": {
+    "equal": true,
+    "original_count": 4,
+    "rebuilt_count": 4
+   },
+   "tables": {
+    "equal": true,
+    "original_count": 0,
+    "rebuilt_count": 0
+   },
+   "forms": {
+    "equal": true,
+    "original_count": 0,
+    "rebuilt_count": 0
+   },
+   "words_original": 400,
+   "words_rebuilt": 400,
+   "words_lost": 0,
+   "percent_words_lost": 0.0,
+   "fully_preserved": true,
+   "differs_in": []
+  },
+  "papers/classical-and-generative-accessibility/index.html": {
+   "text": {
+    "equal": true,
+    "original_count": 2799,
+    "rebuilt_count": 2799
+   },
+   "headings": {
+    "equal": true,
+    "original_count": 17,
+    "rebuilt_count": 17
+   },
+   "links": {
+    "equal": false,
+    "original_count": 22,
+    "rebuilt_count": 22,
+    "diff": [
+     "@@ -2 +2 @@",
+     "-/  [Carrados, Insight Without Sight]",
+     "+/  [Carrados Insight Without Sight]"
+    ]
+   },
+   "images": {
+    "equal": true,
+    "original_count": 1,
+    "rebuilt_count": 1
+   },
+   "landmarks": {
+    "equal": true,
+    "original_count": 4,
+    "rebuilt_count": 4
+   },
+   "tables": {
+    "equal": true,
+    "original_count": 0,
+    "rebuilt_count": 0
+   },
+   "forms": {
+    "equal": true,
+    "original_count": 0,
+    "rebuilt_count": 0
+   },
+   "words_original": 2799,
+   "words_rebuilt": 2799,
+   "words_lost": 0,
+   "percent_words_lost": 0.0,
+   "fully_preserved": false,
+   "differs_in": [
+    "links"
+   ]
+  },
+  "papers/index.html": {
+   "text": {
+    "equal": true,
+    "original_count": 321,
+    "rebuilt_count": 321
+   },
+   "headings": {
+    "equal": true,
+    "original_count": 1,
+    "rebuilt_count": 1
+   },
+   "links": {
+    "equal": false,
+    "original_count": 20,
+    "rebuilt_count": 20,
+    "diff": [
+     "@@ -2 +2 @@",
+     "-/  [Carrados, Insight Without Sight]",
+     "+/  [Carrados Insight Without Sight]"
+    ]
+   },
+   "images": {
+    "equal": true,
+    "original_count": 1,
+    "rebuilt_count": 1
+   },
+   "landmarks": {
+    "equal": true,
+    "original_count": 4,
+    "rebuilt_count": 4
+   },
+   "tables": {
+    "equal": true,
+    "original_count": 0,
+    "rebuilt_count": 0
+   },
+   "forms": {
+    "equal": true,
+    "original_count": 0,
+    "rebuilt_count": 0
+   },
+   "words_original": 321,
+   "words_rebuilt": 321,
+   "words_lost": 0,
+   "percent_words_lost": 0.0,
+   "fully_preserved": false,
+   "differs_in": [
+    "links"
+   ]
+  },
+  "papers/the-api-is-the-ui-now/index.html": {
+   "text": {
+    "equal": true,
+    "original_count": 1287,
+    "rebuilt_count": 1287
+   },
+   "headings": {
+    "equal": true,
+    "original_count": 3,
+    "rebuilt_count": 3
+   },
+   "links": {
+    "equal": false,
+    "original_count": 23,
+    "rebuilt_count": 23,
+    "diff": [
+     "@@ -2 +2 @@",
+     "-/  [Carrados, Insight Without Sight]",
+     "+/  [Carrados Insight Without Sight]"
+    ]
+   },
+   "images": {
+    "equal": true,
+    "original_count": 1,
+    "rebuilt_count": 1
+   },
+   "landmarks": {
+    "equal": true,
+    "original_count": 4,
+    "rebuilt_count": 4
+   },
+   "tables": {
+    "equal": true,
+    "original_count": 0,
+    "rebuilt_count": 0
+   },
+   "forms": {
+    "equal": true,
+    "original_count": 0,
+    "rebuilt_count": 0
+   },
+   "words_original": 1287,
+   "words_rebuilt": 1287,
+   "words_lost": 0,
+   "percent_words_lost": 0.0,
+   "fully_preserved": false,
+   "differs_in": [
+    "links"
+   ]
+  },
+  "papers/the-insurance-that-never-pays-out/index.html": {
+   "text": {
+    "equal": true,
+    "original_count": 2700,
+    "rebuilt_count": 2700
+   },
+   "headings": {
+    "equal": true,
+    "original_count": 13,
+    "rebuilt_count": 13
+   },
+   "links": {
+    "equal": false,
+    "original_count": 22,
+    "rebuilt_count": 22,
+    "diff": [
+     "@@ -2 +2 @@",
+     "-/  [Carrados, Insight Without Sight]",
+     "+/  [Carrados Insight Without Sight]"
+    ]
+   },
+   "images": {
+    "equal": true,
+    "original_count": 1,
+    "rebuilt_count": 1
+   },
+   "landmarks": {
+    "equal": true,
+    "original_count": 4,
+    "rebuilt_count": 4
+   },
+   "tables": {
+    "equal": true,
+    "original_count": 0,
+    "rebuilt_count": 0
+   },
+   "forms": {
+    "equal": true,
+    "original_count": 0,
+    "rebuilt_count": 0
+   },
+   "words_original": 2700,
+   "words_rebuilt": 2700,
+   "words_lost": 0,
+   "percent_words_lost": 0.0,
+   "fully_preserved": false,
+   "differs_in": [
+    "links"
+   ]
+  },
+  "papers/tyrer-framework/index.html": {
+   "text": {
+    "equal": true,
+    "original_count": 5391,
+    "rebuilt_count": 5391
+   },
+   "headings": {
+    "equal": true,
+    "original_count": 39,
+    "rebuilt_count": 39
+   },
+   "links": {
+    "equal": false,
+    "original_count": 55,
+    "rebuilt_count": 55,
+    "diff": [
+     "@@ -2 +2 @@",
+     "-/  [Carrados, Insight Without Sight]",
+     "+/  [Carrados Insight Without Sight]"
+    ]
+   },
+   "images": {
+    "equal": true,
+    "original_count": 2,
+    "rebuilt_count": 2
+   },
+   "landmarks": {
+    "equal": true,
+    "original_count": 4,
+    "rebuilt_count": 4
+   },
+   "tables": {
+    "equal": true,
+    "original_count": 0,
+    "rebuilt_count": 0
+   },
+   "forms": {
+    "equal": true,
+    "original_count": 0,
+    "rebuilt_count": 0
+   },
+   "words_original": 5391,
+   "words_rebuilt": 5391,
+   "words_lost": 0,
+   "percent_words_lost": 0.0,
+   "fully_preserved": false,
+   "differs_in": [
+    "links"
+   ]
+  }
+ },
+ "summary": {
+  "pages_original": 51,
+  "pages_fully_preserved": 1,
+  "percent_fully_preserved": 1.96,
+  "worst_percent_words_lost": 0.0,
+  "worst_page": "papers/tyrer-framework/index.html",
+  "pages_differing_by_category": {
+   "text": 0,
+   "headings": 0,
+   "links": 50,
+   "images": 0,
+   "landmarks": 0,
+   "tables": 0,
+   "forms": 0
+  },
+  "pages_missing_in_rebuild": [],
+  "pages_only_in_rebuild": []
+ }
+}
