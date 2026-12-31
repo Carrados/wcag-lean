@@ -1,0 +1,69 @@
+{
+ "name": "Probe",
+ "lang": "en",
+ "nav": [
+  {
+   "text": "Home",
+   "href": "/"
+  }
+ ],
+ "footer": [
+  {
+   "p": [
+    "Foot"
+   ]
+  }
+ ],
+ "pages": [
+  {
+   "path": "/",
+   "title": "Home",
+   "blocks": [
+    {
+     "p": [
+      "Hello"
+     ]
+    },
+    {
+     "list": [
+      [
+       {
+        "p": [
+         "a"
+        ]
+       }
+      ],
+      [
+       {
+        "quote": [
+         {
+          "quote": [
+           {
+            "quote": [
+             {
+              "quote": [
+               {
+                "quote": [
+                 {
+                  "p": [
+                   "leaf at 7"
+                  ]
+                 }
+                ]
+               }
+              ]
+             }
+            ]
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     ],
+     "ordered": false
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,49 @@
+{
+ "name": "Probe",
+ "lang": "en",
+ "nav": [
+  {
+   "text": "Home",
+   "href": "/"
+  }
+ ],
+ "footer": [
+  {
+   "form": {
+    "action": "/send",
+    "method": "post",
+    "fields": [
+     {
+      "kind": "radio",
+      "label": "L",
+      "name": "r",
+      "options": [
+       ""
+      ]
+     }
+    ],
+    "submit": "Send"
+   }
+  }
+ ],
+ "pages": [
+  {
+   "path": "/",
+   "title": "Home",
+   "blocks": [
+    {
+     "p": [
+      "Hello"
+     ]
+    }
+   ],
+   "footer": [
+    {
+     "p": [
+      "Own foot"
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,78 @@
+{
+ "name": "Probe",
+ "lang": "en",
+ "nav": [
+  {
+   "text": "Home",
+   "href": "/"
+  }
+ ],
+ "footer": [
+  {
+   "p": [
+    "Foot"
+   ]
+  }
+ ],
+ "pages": [
+  {
+   "path": "/",
+   "title": "Home",
+   "blocks": [
+    {
+     "p": [
+      "Hello"
+     ]
+    },
+    {
+     "form": {
+      "action": "/send",
+      "method": "post",
+      "fields": [
+       {
+        "kind": "text",
+        "label": "Text",
+        "name": "text"
+       },
+       {
+        "kind": "email",
+        "label": "Email",
+        "name": "email"
+       },
+       {
+        "kind": "tel",
+        "label": "Tel",
+        "name": "tel"
+       },
+       {
+        "kind": "url",
+        "label": "Url",
+        "name": "url"
+       },
+       {
+        "kind": "textarea",
+        "label": "Textarea",
+        "name": "textarea"
+       },
+       {
+        "kind": "checkbox",
+        "label": "Checkbox",
+        "name": "checkbox"
+       },
+       {
+        "kind": "radio",
+        "label": "Pick",
+        "name": "pick",
+        "options": [
+         "One",
+         "Two"
+        ]
+       }
+      ],
+      "submit": "Send"
+     }
+    }
+   ]
+  }
+ ]
+}

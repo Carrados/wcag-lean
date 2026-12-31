@@ -1,0 +1,17 @@
+{
+ "name": "Probe",
+ "lang": "en",
+ "nav": [
+  {
+   "text": "Home",
+   "href": "/"
+  }
+ ],
+ "footer": [
+  {
+   "h": 2,
+   "content": []
+  }
+ ],
+ "pages": []
+}

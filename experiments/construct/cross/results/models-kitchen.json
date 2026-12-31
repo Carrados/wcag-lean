@@ -1,0 +1,161 @@
+{
+ "site": "tests/valid/kitchen.json",
+ "pages": 4,
+ "lean_ok": true,
+ "totals": {
+  "interactive elements in the manifest": 60,
+  "interactive nodes in the Lean model": 60,
+  "interactive elements the same in both (role, name, position)": 54,
+  "tab stops in the manifest": 58,
+  "tab stops in the Lean keyboard model": 58,
+  "ids in the manifest": 17,
+  "images in the manifest": 10,
+  "text characters (not white space) in the manifest": 1357,
+  "text runs in the manifest": 144
+ },
+ "differences": [
+  {
+   "kind": "background role: Lean surface, compiler page (characters)",
+   "count": 10,
+   "pages": 1,
+   "example": null
+  },
+  {
+   "kind": "background role: Lean surface, compiler page (text runs)",
+   "count": 1,
+   "pages": 1,
+   "example": {
+    "page": "/",
+    "run": "in card cell"
+   }
+  },
+  {
+   "kind": "compiler id spelled differently (x-iii... in Lean, x-f<n> in the compiler)",
+   "count": 11,
+   "pages": 1,
+   "example": {
+    "lean": "x-iiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiii",
+    "manifest": "x-f1"
+   }
+  },
+  {
+   "kind": "current navigation item: a link in the Lean model, plain text in the compiled page",
+   "count": 3,
+   "pages": 3,
+   "example": {
+    "page": "/",
+    "lean": [
+     "link",
+     "Home"
+    ]
+   }
+  },
+  {
+   "kind": "language: Lean en-GB, compiler en (characters)",
+   "count": 51,
+   "pages": 3,
+   "example": null
+  },
+  {
+   "kind": "language: Lean en-GB, compiler en (text runs)",
+   "count": 3,
+   "pages": 3,
+   "example": {
+    "page": "/",
+    "run": "Skip to main content"
+   }
+  },
+  {
+   "kind": "language: Lean fr, compiler en (characters)",
+   "count": 17,
+   "pages": 1,
+   "example": null
+  },
+  {
+   "kind": "language: Lean fr, compiler en (text runs)",
+   "count": 1,
+   "pages": 1,
+   "example": {
+    "page": "/second/",
+    "run": "Skip to main content"
+   }
+  },
+  {
+   "kind": "language: Lean fr, compiler en-GB (characters)",
+   "count": 34,
+   "pages": 1,
+   "example": null
+  },
+  {
+   "kind": "language: Lean fr, compiler en-GB (text runs)",
+   "count": 4,
+   "pages": 1,
+   "example": {
+    "page": "/second/",
+    "run": "Kitchen <Sink> & \"Co\""
+   }
+  },
+  {
+   "kind": "name differs only in the order or spacing of its parts (image in a link, or a line break)",
+   "count": 3,
+   "pages": 1,
+   "example": {
+    "page": "/",
+    "lean": "linebreak",
+    "manifest": "line break"
+   }
+  },
+  {
+   "kind": "site-name home link: in the compiled page, not in the Lean model",
+   "count": 3,
+   "pages": 3,
+   "example": {
+    "page": "/second/",
+    "manifest": [
+     "link",
+     "Kitchen <Sink> & \"Co\""
+    ]
+   }
+  },
+  {
+   "kind": "tab stop count differs on the page",
+   "count": 2,
+   "pages": 2,
+   "example": {
+    "page": "/",
+    "lean": 43,
+    "manifest": 42
+   }
+  },
+  {
+   "kind": "text colour role: Lean link, compiler text (characters)",
+   "count": 22,
+   "pages": 3,
+   "example": null
+  },
+  {
+   "kind": "text colour role: Lean link, compiler text (text runs)",
+   "count": 3,
+   "pages": 3,
+   "example": {
+    "page": "/",
+    "run": "Home"
+   }
+  },
+  {
+   "kind": "text colour role: Lean text, compiler link (characters)",
+   "count": 54,
+   "pages": 3,
+   "example": null
+  },
+  {
+   "kind": "text colour role: Lean text, compiler link (text runs)",
+   "count": 3,
+   "pages": 3,
+   "example": {
+    "page": "/second/",
+    "run": "Kitchen <Sink> & \"Co\""
+   }
+  }
+ ]
+}

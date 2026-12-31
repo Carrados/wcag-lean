@@ -1,0 +1,64 @@
+{
+ "name": "Probe",
+ "lang": "en",
+ "nav": [
+  {
+   "text": "Home",
+   "href": "/"
+  }
+ ],
+ "footer": [
+  {
+   "p": [
+    "Foot"
+   ]
+  }
+ ],
+ "pages": [
+  {
+   "path": "/",
+   "title": "Home",
+   "blocks": [
+    {
+     "p": [
+      "Hello"
+     ]
+    },
+    {
+     "list": [
+      [
+       {
+        "card": [
+         {
+          "quote": [
+           {
+            "list": [
+             [
+              {
+               "card": [
+                {
+                 "form": {
+                  "action": "/send",
+                  "method": "post",
+                  "fields": [],
+                  "submit": "Send"
+                 }
+                }
+               ]
+              }
+             ]
+            ],
+            "ordered": false
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     ],
+     "ordered": false
+    }
+   ]
+  }
+ ]
+}

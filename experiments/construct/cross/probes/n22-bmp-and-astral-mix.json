@@ -1,0 +1,35 @@
+{
+ "name": "Probe",
+ "lang": "en",
+ "nav": [
+  {
+   "text": "Home",
+   "href": "/"
+  }
+ ],
+ "footer": [
+  {
+   "p": [
+    "Foot"
+   ]
+  }
+ ],
+ "pages": [
+  {
+   "path": "/",
+   "title": "Home",
+   "blocks": [
+    {
+     "p": [
+      "Hello"
+     ]
+    },
+    {
+     "p": [
+      "\u00e9\u4e2d\u05d0\u0627\ud840\udc00\udbff\udffd\ufffd\u2028"
+     ]
+    }
+   ]
+  }
+ ]
+}

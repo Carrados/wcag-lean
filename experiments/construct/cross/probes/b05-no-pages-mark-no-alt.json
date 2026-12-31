@@ -1,0 +1,23 @@
+{
+ "name": "Probe",
+ "lang": "en",
+ "nav": [
+  {
+   "text": "Home",
+   "href": "/"
+  }
+ ],
+ "footer": [
+  {
+   "p": [
+    "Foot"
+   ]
+  }
+ ],
+ "pages": [],
+ "mark": {
+  "src": "/m.png",
+  "width": 1,
+  "height": 1
+ }
+}

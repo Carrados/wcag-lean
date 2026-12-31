@@ -1,0 +1,89 @@
+{
+ "site": "tests/valid/hostile.json",
+ "pages": 2,
+ "lean_ok": true,
+ "totals": {
+  "interactive elements in the manifest": 66,
+  "interactive nodes in the Lean model": 65,
+  "interactive elements the same in both (role, name, position)": 45,
+  "tab stops in the manifest": 63,
+  "tab stops in the Lean keyboard model": 62,
+  "ids in the manifest": 32,
+  "images in the manifest": 23,
+  "text characters (not white space) in the manifest": 8307,
+  "text runs in the manifest": 275
+ },
+ "differences": [
+  {
+   "kind": "compiler id spelled differently (x-iii... in Lean, x-f<n> in the compiler)",
+   "count": 10,
+   "pages": 1,
+   "example": {
+    "lean": "x-iiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiii",
+    "manifest": "x-f1"
+   }
+  },
+  {
+   "kind": "language: Lean fr, compiler en (characters)",
+   "count": 207,
+   "pages": 1,
+   "example": null
+  },
+  {
+   "kind": "language: Lean fr, compiler en (text runs)",
+   "count": 8,
+   "pages": 1,
+   "example": {
+    "page": "/other/",
+    "run": "Skip to main content"
+   }
+  },
+  {
+   "kind": "name differs only in the order or spacing of its parts (image in a link, or a line break)",
+   "count": 20,
+   "pages": 1,
+   "example": {
+    "page": "/",
+    "lean": "</p><script>alert(1)</script></p><script>alert(1)</script>",
+    "manifest": "</p><script>alert(1)</script> </p><script>alert(1)</script>"
+   }
+  },
+  {
+   "kind": "site-name home link: in the compiled page, not in the Lean model",
+   "count": 1,
+   "pages": 1,
+   "example": {
+    "page": "/other/",
+    "manifest": [
+     "link",
+     "<img src=x onerror=alert(1)> </p><script>alert(1)</script>"
+    ]
+   }
+  },
+  {
+   "kind": "tab stop count differs on the page",
+   "count": 1,
+   "pages": 1,
+   "example": {
+    "page": "/other/",
+    "lean": 7,
+    "manifest": 8
+   }
+  },
+  {
+   "kind": "text colour role: Lean text, compiler link (characters)",
+   "count": 29,
+   "pages": 1,
+   "example": null
+  },
+  {
+   "kind": "text colour role: Lean text, compiler link (text runs)",
+   "count": 1,
+   "pages": 1,
+   "example": {
+    "page": "/other/",
+    "run": "</p><script>alert(1)</script>"
+   }
+  }
+ ]
+}
