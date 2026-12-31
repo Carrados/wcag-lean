@@ -1,0 +1,1544 @@
+{
+ "name": "</p><script>alert(1)</script>",
+ "lang": "en",
+ "mark": {
+  "src": "/img/red.png",
+  "alt": "<img src=x onerror=alert(1)>",
+  "width": 120,
+  "height": 80
+ },
+ "nav": [
+  {
+   "text": "</p><script>alert(1)</script>",
+   "href": "https://example.com/#0"
+  },
+  {
+   "text": "\" onclick=\"alert(1)",
+   "href": "https://example.com/#1"
+  },
+  {
+   "text": "' onfocus='alert(1)' x='",
+   "href": "https://example.com/#2"
+  },
+  {
+   "text": "<img src=x onerror=alert(1)>",
+   "href": "https://example.com/#3"
+  },
+  {
+   "text": "</title><script>alert(2)</script>",
+   "href": "https://example.com/#4"
+  },
+  {
+   "text": "</textarea></form><iframe src=//x>",
+   "href": "https://example.com/#5"
+  }
+ ],
+ "footer": [
+  {
+   "p": [
+    "</p><script>alert(1)</script>"
+   ]
+  },
+  {
+   "p": [
+    "\" onclick=\"alert(1)"
+   ]
+  },
+  {
+   "p": [
+    "' onfocus='alert(1)' x='"
+   ]
+  },
+  {
+   "p": [
+    "<img src=x onerror=alert(1)>"
+   ]
+  }
+ ],
+ "pages": [
+  {
+   "path": "/",
+   "title": "</title><script>alert(2)</script>",
+   "description": "\" onclick=\"alert(1)\"><base href=\"//evil.example/\">",
+   "blocks": [
+    {
+     "h": 2,
+     "content": [
+      "</p><script>alert(1)</script>"
+     ],
+     "anchor": "a0"
+    },
+    {
+     "p": [
+      "</p><script>alert(1)</script>",
+      {
+       "em": [
+        "</p><script>alert(1)</script>"
+       ]
+      },
+      {
+       "strong": [
+        "</p><script>alert(1)</script>"
+       ]
+      },
+      {
+       "code": "</p><script>alert(1)</script>"
+      },
+      {
+       "t": "</p><script>alert(1)</script>",
+       "lang": "fr"
+      },
+      {
+       "br": true
+      },
+      {
+       "link": [
+        "</p><script>alert(1)</script>"
+       ],
+       "href": "https://example.com/?q=</p><script>alert(1)</script>"
+      },
+      {
+       "link": [
+        "</p><script>alert(1)</script>"
+       ],
+       "href": "#a0",
+       "image": {
+        "src": "/img/red.png",
+        "alt": "</p><script>alert(1)</script>",
+        "width": 120,
+        "height": 80
+       }
+      }
+     ]
+    },
+    {
+     "h": 3,
+     "content": [
+      "\" onclick=\"alert(1)"
+     ],
+     "anchor": "a1"
+    },
+    {
+     "p": [
+      "\" onclick=\"alert(1)",
+      {
+       "em": [
+        "\" onclick=\"alert(1)"
+       ]
+      },
+      {
+       "strong": [
+        "\" onclick=\"alert(1)"
+       ]
+      },
+      {
+       "code": "\" onclick=\"alert(1)"
+      },
+      {
+       "t": "\" onclick=\"alert(1)",
+       "lang": "fr"
+      },
+      {
+       "br": true
+      },
+      {
+       "link": [
+        "\" onclick=\"alert(1)"
+       ],
+       "href": "https://example.com/?q=\"%20onclick=\"alert(1)"
+      },
+      {
+       "link": [
+        "\" onclick=\"alert(1)"
+       ],
+       "href": "#a1",
+       "image": {
+        "src": "/img/red.png",
+        "alt": "\" onclick=\"alert(1)",
+        "width": 120,
+        "height": 80
+       }
+      }
+     ]
+    },
+    {
+     "h": 4,
+     "content": [
+      "' onfocus='alert(1)' x='"
+     ],
+     "anchor": "a2"
+    },
+    {
+     "p": [
+      "' onfocus='alert(1)' x='",
+      {
+       "em": [
+        "' onfocus='alert(1)' x='"
+       ]
+      },
+      {
+       "strong": [
+        "' onfocus='alert(1)' x='"
+       ]
+      },
+      {
+       "code": "' onfocus='alert(1)' x='"
+      },
+      {
+       "t": "' onfocus='alert(1)' x='",
+       "lang": "fr"
+      },
+      {
+       "br": true
+      },
+      {
+       "link": [
+        "' onfocus='alert(1)' x='"
+       ],
+       "href": "https://example.com/?q='%20onfocus='alert(1)'%20x='"
+      },
+      {
+       "link": [
+        "' onfocus='alert(1)' x='"
+       ],
+       "href": "#a2",
+       "image": {
+        "src": "/img/red.png",
+        "alt": "' onfocus='alert(1)' x='",
+        "width": 120,
+        "height": 80
+       }
+      }
+     ]
+    },
+    {
+     "h": 2,
+     "content": [
+      "<img src=x onerror=alert(1)>"
+     ],
+     "anchor": "a3"
+    },
+    {
+     "p": [
+      "<img src=x onerror=alert(1)>",
+      {
+       "em": [
+        "<img src=x onerror=alert(1)>"
+       ]
+      },
+      {
+       "strong": [
+        "<img src=x onerror=alert(1)>"
+       ]
+      },
+      {
+       "code": "<img src=x onerror=alert(1)>"
+      },
+      {
+       "t": "<img src=x onerror=alert(1)>",
+       "lang": "fr"
+      },
+      {
+       "br": true
+      },
+      {
+       "link": [
+        "<img src=x onerror=alert(1)>"
+       ],
+       "href": "https://example.com/?q=<img%20src=x%20onerror=alert(1)>"
+      },
+      {
+       "link": [
+        "<img src=x onerror=alert(1)>"
+       ],
+       "href": "#a3",
+       "image": {
+        "src": "/img/red.png",
+        "alt": "<img src=x onerror=alert(1)>",
+        "width": 120,
+        "height": 80
+       }
+      }
+     ]
+    },
+    {
+     "h": 3,
+     "content": [
+      "</title><script>alert(2)</script>"
+     ],
+     "anchor": "a4"
+    },
+    {
+     "p": [
+      "</title><script>alert(2)</script>",
+      {
+       "em": [
+        "</title><script>alert(2)</script>"
+       ]
+      },
+      {
+       "strong": [
+        "</title><script>alert(2)</script>"
+       ]
+      },
+      {
+       "code": "</title><script>alert(2)</script>"
+      },
+      {
+       "t": "</title><script>alert(2)</script>",
+       "lang": "fr"
+      },
+      {
+       "br": true
+      },
+      {
+       "link": [
+        "</title><script>alert(2)</script>"
+       ],
+       "href": "https://example.com/?q=</title><script>alert(2)</script>"
+      },
+      {
+       "link": [
+        "</title><script>alert(2)</script>"
+       ],
+       "href": "#a4",
+       "image": {
+        "src": "/img/red.png",
+        "alt": "</title><script>alert(2)</script>",
+        "width": 120,
+        "height": 80
+       }
+      }
+     ]
+    },
+    {
+     "h": 4,
+     "content": [
+      "</textarea></form><iframe src=//x>"
+     ],
+     "anchor": "a5"
+    },
+    {
+     "p": [
+      "</textarea></form><iframe src=//x>",
+      {
+       "em": [
+        "</textarea></form><iframe src=//x>"
+       ]
+      },
+      {
+       "strong": [
+        "</textarea></form><iframe src=//x>"
+       ]
+      },
+      {
+       "code": "</textarea></form><iframe src=//x>"
+      },
+      {
+       "t": "</textarea></form><iframe src=//x>",
+       "lang": "fr"
+      },
+      {
+       "br": true
+      },
+      {
+       "link": [
+        "</textarea></form><iframe src=//x>"
+       ],
+       "href": "https://example.com/?q=</textarea></form><iframe%20src=//x>"
+      },
+      {
+       "link": [
+        "</textarea></form><iframe src=//x>"
+       ],
+       "href": "#a5",
+       "image": {
+        "src": "/img/red.png",
+        "alt": "</textarea></form><iframe src=//x>",
+        "width": 120,
+        "height": 80
+       }
+      }
+     ]
+    },
+    {
+     "h": 2,
+     "content": [
+      "--><script>alert(3)</script><!--"
+     ],
+     "anchor": "a6"
+    },
+    {
+     "p": [
+      "--><script>alert(3)</script><!--",
+      {
+       "em": [
+        "--><script>alert(3)</script><!--"
+       ]
+      },
+      {
+       "strong": [
+        "--><script>alert(3)</script><!--"
+       ]
+      },
+      {
+       "code": "--><script>alert(3)</script><!--"
+      },
+      {
+       "t": "--><script>alert(3)</script><!--",
+       "lang": "fr"
+      },
+      {
+       "br": true
+      },
+      {
+       "link": [
+        "--><script>alert(3)</script><!--"
+       ],
+       "href": "https://example.com/?q=--><script>alert(3)</script><!--"
+      },
+      {
+       "link": [
+        "--><script>alert(3)</script><!--"
+       ],
+       "href": "#a6",
+       "image": {
+        "src": "/img/red.png",
+        "alt": "--><script>alert(3)</script><!--",
+        "width": 120,
+        "height": 80
+       }
+      }
+     ]
+    },
+    {
+     "h": 3,
+     "content": [
+      "</style><style>*{color:red !important}</style>"
+     ],
+     "anchor": "a7"
+    },
+    {
+     "p": [
+      "</style><style>*{color:red !important}</style>",
+      {
+       "em": [
+        "</style><style>*{color:red !important}</style>"
+       ]
+      },
+      {
+       "strong": [
+        "</style><style>*{color:red !important}</style>"
+       ]
+      },
+      {
+       "code": "</style><style>*{color:red !important}</style>"
+      },
+      {
+       "t": "</style><style>*{color:red !important}</style>",
+       "lang": "fr"
+      },
+      {
+       "br": true
+      },
+      {
+       "link": [
+        "</style><style>*{color:red !important}</style>"
+       ],
+       "href": "https://example.com/?q=</style><style>*{color:red%20!important}</style>"
+      },
+      {
+       "link": [
+        "</style><style>*{color:red !important}</style>"
+       ],
+       "href": "#a7",
+       "image": {
+        "src": "/img/red.png",
+        "alt": "</style><style>*{color:red !important}</style>",
+        "width": 120,
+        "height": 80
+       }
+      }
+     ]
+    },
+    {
+     "h": 4,
+     "content": [
+      "&lt;script&gt; &#x3c;b&#x3e; &amp;amp;"
+     ],
+     "anchor": "a8"
+    },
+    {
+     "p": [
+      "&lt;script&gt; &#x3c;b&#x3e; &amp;amp;",
+      {
+       "em": [
+        "&lt;script&gt; &#x3c;b&#x3e; &amp;amp;"
+       ]
+      },
+      {
+       "strong": [
+        "&lt;script&gt; &#x3c;b&#x3e; &amp;amp;"
+       ]
+      },
+      {
+       "code": "&lt;script&gt; &#x3c;b&#x3e; &amp;amp;"
+      },
+      {
+       "t": "&lt;script&gt; &#x3c;b&#x3e; &amp;amp;",
+       "lang": "fr"
+      },
+      {
+       "br": true
+      },
+      {
+       "link": [
+        "&lt;script&gt; &#x3c;b&#x3e; &amp;amp;"
+       ],
+       "href": "https://example.com/?q=&lt;script&gt;%20&#x3c;b&#x3e;%20&amp;amp;"
+      },
+      {
+       "link": [
+        "&lt;script&gt; &#x3c;b&#x3e; &amp;amp;"
+       ],
+       "href": "#a8",
+       "image": {
+        "src": "/img/red.png",
+        "alt": "&lt;script&gt; &#x3c;b&#x3e; &amp;amp;",
+        "width": 120,
+        "height": 80
+       }
+      }
+     ]
+    },
+    {
+     "h": 2,
+     "content": [
+      "<a href=\"javascript:alert(4)\">x</a>"
+     ],
+     "anchor": "a9"
+    },
+    {
+     "p": [
+      "<a href=\"javascript:alert(4)\">x</a>",
+      {
+       "em": [
+        "<a href=\"javascript:alert(4)\">x</a>"
+       ]
+      },
+      {
+       "strong": [
+        "<a href=\"javascript:alert(4)\">x</a>"
+       ]
+      },
+      {
+       "code": "<a href=\"javascript:alert(4)\">x</a>"
+      },
+      {
+       "t": "<a href=\"javascript:alert(4)\">x</a>",
+       "lang": "fr"
+      },
+      {
+       "br": true
+      },
+      {
+       "link": [
+        "<a href=\"javascript:alert(4)\">x</a>"
+       ],
+       "href": "https://example.com/?q=<a%20href=\"javascript:alert(4)\">x</a>"
+      },
+      {
+       "link": [
+        "<a href=\"javascript:alert(4)\">x</a>"
+       ],
+       "href": "#a9",
+       "image": {
+        "src": "/img/red.png",
+        "alt": "<a href=\"javascript:alert(4)\">x</a>",
+        "width": 120,
+        "height": 80
+       }
+      }
+     ]
+    },
+    {
+     "h": 3,
+     "content": [
+      "javascript:alert(5)"
+     ],
+     "anchor": "a10"
+    },
+    {
+     "p": [
+      "javascript:alert(5)",
+      {
+       "em": [
+        "javascript:alert(5)"
+       ]
+      },
+      {
+       "strong": [
+        "javascript:alert(5)"
+       ]
+      },
+      {
+       "code": "javascript:alert(5)"
+      },
+      {
+       "t": "javascript:alert(5)",
+       "lang": "fr"
+      },
+      {
+       "br": true
+      },
+      {
+       "link": [
+        "javascript:alert(5)"
+       ],
+       "href": "https://example.com/?q=javascript:alert(5)"
+      },
+      {
+       "link": [
+        "javascript:alert(5)"
+       ],
+       "href": "#a10",
+       "image": {
+        "src": "/img/red.png",
+        "alt": "javascript:alert(5)",
+        "width": 120,
+        "height": 80
+       }
+      }
+     ]
+    },
+    {
+     "h": 4,
+     "content": [
+      "\u202e\u2066reversed\u2069"
+     ],
+     "anchor": "a11"
+    },
+    {
+     "p": [
+      "\u202e\u2066reversed\u2069",
+      {
+       "em": [
+        "\u202e\u2066reversed\u2069"
+       ]
+      },
+      {
+       "strong": [
+        "\u202e\u2066reversed\u2069"
+       ]
+      },
+      {
+       "code": "\u202e\u2066reversed\u2069"
+      },
+      {
+       "t": "\u202e\u2066reversed\u2069",
+       "lang": "fr"
+      },
+      {
+       "br": true
+      },
+      {
+       "link": [
+        "\u202e\u2066reversed\u2069"
+       ],
+       "href": "https://example.com/?q=reversed"
+      },
+      {
+       "link": [
+        "\u202e\u2066reversed\u2069"
+       ],
+       "href": "#a11",
+       "image": {
+        "src": "/img/red.png",
+        "alt": "\u202e\u2066reversed\u2069",
+        "width": 120,
+        "height": 80
+       }
+      }
+     ]
+    },
+    {
+     "h": 2,
+     "content": [
+      "\u200bzero\u200bwidth"
+     ],
+     "anchor": "a12"
+    },
+    {
+     "p": [
+      "\u200bzero\u200bwidth",
+      {
+       "em": [
+        "\u200bzero\u200bwidth"
+       ]
+      },
+      {
+       "strong": [
+        "\u200bzero\u200bwidth"
+       ]
+      },
+      {
+       "code": "\u200bzero\u200bwidth"
+      },
+      {
+       "t": "\u200bzero\u200bwidth",
+       "lang": "fr"
+      },
+      {
+       "br": true
+      },
+      {
+       "link": [
+        "\u200bzero\u200bwidth"
+       ],
+       "href": "https://example.com/?q=zerowidth"
+      },
+      {
+       "link": [
+        "\u200bzero\u200bwidth"
+       ],
+       "href": "#a12",
+       "image": {
+        "src": "/img/red.png",
+        "alt": "\u200bzero\u200bwidth",
+        "width": 120,
+        "height": 80
+       }
+      }
+     ]
+    },
+    {
+     "h": 3,
+     "content": [
+      "<svg/onload=alert(6)>"
+     ],
+     "anchor": "a13"
+    },
+    {
+     "p": [
+      "<svg/onload=alert(6)>",
+      {
+       "em": [
+        "<svg/onload=alert(6)>"
+       ]
+      },
+      {
+       "strong": [
+        "<svg/onload=alert(6)>"
+       ]
+      },
+      {
+       "code": "<svg/onload=alert(6)>"
+      },
+      {
+       "t": "<svg/onload=alert(6)>",
+       "lang": "fr"
+      },
+      {
+       "br": true
+      },
+      {
+       "link": [
+        "<svg/onload=alert(6)>"
+       ],
+       "href": "https://example.com/?q=<svg/onload=alert(6)>"
+      },
+      {
+       "link": [
+        "<svg/onload=alert(6)>"
+       ],
+       "href": "#a13",
+       "image": {
+        "src": "/img/red.png",
+        "alt": "<svg/onload=alert(6)>",
+        "width": 120,
+        "height": 80
+       }
+      }
+     ]
+    },
+    {
+     "h": 4,
+     "content": [
+      "{{constructor.constructor(\"alert(7)\")()}}"
+     ],
+     "anchor": "a14"
+    },
+    {
+     "p": [
+      "{{constructor.constructor(\"alert(7)\")()}}",
+      {
+       "em": [
+        "{{constructor.constructor(\"alert(7)\")()}}"
+       ]
+      },
+      {
+       "strong": [
+        "{{constructor.constructor(\"alert(7)\")()}}"
+       ]
+      },
+      {
+       "code": "{{constructor.constructor(\"alert(7)\")()}}"
+      },
+      {
+       "t": "{{constructor.constructor(\"alert(7)\")()}}",
+       "lang": "fr"
+      },
+      {
+       "br": true
+      },
+      {
+       "link": [
+        "{{constructor.constructor(\"alert(7)\")()}}"
+       ],
+       "href": "https://example.com/?q={{constructor.constructor(\"alert(7)\")()}}"
+      },
+      {
+       "link": [
+        "{{constructor.constructor(\"alert(7)\")()}}"
+       ],
+       "href": "#a14",
+       "image": {
+        "src": "/img/red.png",
+        "alt": "{{constructor.constructor(\"alert(7)\")()}}",
+        "width": 120,
+        "height": 80
+       }
+      }
+     ]
+    },
+    {
+     "h": 2,
+     "content": [
+      "\"><base href=\"//evil.example/\">"
+     ],
+     "anchor": "a15"
+    },
+    {
+     "p": [
+      "\"><base href=\"//evil.example/\">",
+      {
+       "em": [
+        "\"><base href=\"//evil.example/\">"
+       ]
+      },
+      {
+       "strong": [
+        "\"><base href=\"//evil.example/\">"
+       ]
+      },
+      {
+       "code": "\"><base href=\"//evil.example/\">"
+      },
+      {
+       "t": "\"><base href=\"//evil.example/\">",
+       "lang": "fr"
+      },
+      {
+       "br": true
+      },
+      {
+       "link": [
+        "\"><base href=\"//evil.example/\">"
+       ],
+       "href": "https://example.com/?q=\"><base%20href=\"//evil.example/\">"
+      },
+      {
+       "link": [
+        "\"><base href=\"//evil.example/\">"
+       ],
+       "href": "#a15",
+       "image": {
+        "src": "/img/red.png",
+        "alt": "\"><base href=\"//evil.example/\">",
+        "width": 120,
+        "height": 80
+       }
+      }
+     ]
+    },
+    {
+     "h": 3,
+     "content": [
+      "<meta http-equiv=\"refresh\" content=\"0;url=//evil.example\">"
+     ],
+     "anchor": "a16"
+    },
+    {
+     "p": [
+      "<meta http-equiv=\"refresh\" content=\"0;url=//evil.example\">",
+      {
+       "em": [
+        "<meta http-equiv=\"refresh\" content=\"0;url=//evil.example\">"
+       ]
+      },
+      {
+       "strong": [
+        "<meta http-equiv=\"refresh\" content=\"0;url=//evil.example\">"
+       ]
+      },
+      {
+       "code": "<meta http-equiv=\"refresh\" content=\"0;url=//evil.example\">"
+      },
+      {
+       "t": "<meta http-equiv=\"refresh\" content=\"0;url=//evil.example\">",
+       "lang": "fr"
+      },
+      {
+       "br": true
+      },
+      {
+       "link": [
+        "<meta http-equiv=\"refresh\" content=\"0;url=//evil.example\">"
+       ],
+       "href": "https://example.com/?q=<meta%20http-equiv=\"refresh\"%20content=\"0;url=//evil.example\">"
+      },
+      {
+       "link": [
+        "<meta http-equiv=\"refresh\" content=\"0;url=//evil.example\">"
+       ],
+       "href": "#a16",
+       "image": {
+        "src": "/img/red.png",
+        "alt": "<meta http-equiv=\"refresh\" content=\"0;url=//evil.example\">",
+        "width": 120,
+        "height": 80
+       }
+      }
+     ]
+    },
+    {
+     "h": 4,
+     "content": [
+      "</code></pre><h1 id=\"x-main\">dup</h1>"
+     ],
+     "anchor": "a17"
+    },
+    {
+     "p": [
+      "</code></pre><h1 id=\"x-main\">dup</h1>",
+      {
+       "em": [
+        "</code></pre><h1 id=\"x-main\">dup</h1>"
+       ]
+      },
+      {
+       "strong": [
+        "</code></pre><h1 id=\"x-main\">dup</h1>"
+       ]
+      },
+      {
+       "code": "</code></pre><h1 id=\"x-main\">dup</h1>"
+      },
+      {
+       "t": "</code></pre><h1 id=\"x-main\">dup</h1>",
+       "lang": "fr"
+      },
+      {
+       "br": true
+      },
+      {
+       "link": [
+        "</code></pre><h1 id=\"x-main\">dup</h1>"
+       ],
+       "href": "https://example.com/?q=</code></pre><h1%20id=\"x-main\">dup</h1>"
+      },
+      {
+       "link": [
+        "</code></pre><h1 id=\"x-main\">dup</h1>"
+       ],
+       "href": "#a17",
+       "image": {
+        "src": "/img/red.png",
+        "alt": "</code></pre><h1 id=\"x-main\">dup</h1>",
+        "width": 120,
+        "height": 80
+       }
+      }
+     ]
+    },
+    {
+     "h": 2,
+     "content": [
+      "x\" id=\"x-main\" tabindex=\"0\" aria-hidden=\"true\" style=\"display:none"
+     ],
+     "anchor": "a18"
+    },
+    {
+     "p": [
+      "x\" id=\"x-main\" tabindex=\"0\" aria-hidden=\"true\" style=\"display:none",
+      {
+       "em": [
+        "x\" id=\"x-main\" tabindex=\"0\" aria-hidden=\"true\" style=\"display:none"
+       ]
+      },
+      {
+       "strong": [
+        "x\" id=\"x-main\" tabindex=\"0\" aria-hidden=\"true\" style=\"display:none"
+       ]
+      },
+      {
+       "code": "x\" id=\"x-main\" tabindex=\"0\" aria-hidden=\"true\" style=\"display:none"
+      },
+      {
+       "t": "x\" id=\"x-main\" tabindex=\"0\" aria-hidden=\"true\" style=\"display:none",
+       "lang": "fr"
+      },
+      {
+       "br": true
+      },
+      {
+       "link": [
+        "x\" id=\"x-main\" tabindex=\"0\" aria-hidden=\"true\" style=\"display:none"
+       ],
+       "href": "https://example.com/?q=x\"%20id=\"x-main\"%20tabindex=\"0\"%20aria-hidden=\"true\"%20style=\"display:none"
+      },
+      {
+       "link": [
+        "x\" id=\"x-main\" tabindex=\"0\" aria-hidden=\"true\" style=\"display:none"
+       ],
+       "href": "#a18",
+       "image": {
+        "src": "/img/red.png",
+        "alt": "x\" id=\"x-main\" tabindex=\"0\" aria-hidden=\"true\" style=\"display:none",
+        "width": 120,
+        "height": 80
+       }
+      }
+     ]
+    },
+    {
+     "h": 3,
+     "content": [
+      "<!-- <b> ]]> <![CDATA["
+     ],
+     "anchor": "a19"
+    },
+    {
+     "p": [
+      "<!-- <b> ]]> <![CDATA[",
+      {
+       "em": [
+        "<!-- <b> ]]> <![CDATA["
+       ]
+      },
+      {
+       "strong": [
+        "<!-- <b> ]]> <![CDATA["
+       ]
+      },
+      {
+       "code": "<!-- <b> ]]> <![CDATA["
+      },
+      {
+       "t": "<!-- <b> ]]> <![CDATA[",
+       "lang": "fr"
+      },
+      {
+       "br": true
+      },
+      {
+       "link": [
+        "<!-- <b> ]]> <![CDATA["
+       ],
+       "href": "https://example.com/?q=<!--%20<b>%20]]>%20<![CDATA["
+      },
+      {
+       "link": [
+        "<!-- <b> ]]> <![CDATA["
+       ],
+       "href": "#a19",
+       "image": {
+        "src": "/img/red.png",
+        "alt": "<!-- <b> ]]> <![CDATA[",
+        "width": 120,
+        "height": 80
+       }
+      }
+     ]
+    },
+    {
+     "list": [
+      [
+       {
+        "p": [
+         "</p><script>alert(1)</script>"
+        ]
+       },
+       {
+        "code": "</p><script>alert(1)</script>"
+       }
+      ],
+      [
+       {
+        "p": [
+         "\" onclick=\"alert(1)"
+        ]
+       },
+       {
+        "code": "\" onclick=\"alert(1)"
+       }
+      ],
+      [
+       {
+        "p": [
+         "' onfocus='alert(1)' x='"
+        ]
+       },
+       {
+        "code": "' onfocus='alert(1)' x='"
+       }
+      ],
+      [
+       {
+        "p": [
+         "<img src=x onerror=alert(1)>"
+        ]
+       },
+       {
+        "code": "<img src=x onerror=alert(1)>"
+       }
+      ],
+      [
+       {
+        "p": [
+         "</title><script>alert(2)</script>"
+        ]
+       },
+       {
+        "code": "</title><script>alert(2)</script>"
+       }
+      ],
+      [
+       {
+        "p": [
+         "</textarea></form><iframe src=//x>"
+        ]
+       },
+       {
+        "code": "</textarea></form><iframe src=//x>"
+       }
+      ],
+      [
+       {
+        "p": [
+         "--><script>alert(3)</script><!--"
+        ]
+       },
+       {
+        "code": "--><script>alert(3)</script><!--"
+       }
+      ],
+      [
+       {
+        "p": [
+         "</style><style>*{color:red !important}</style>"
+        ]
+       },
+       {
+        "code": "</style><style>*{color:red !important}</style>"
+       }
+      ],
+      [
+       {
+        "p": [
+         "&lt;script&gt; &#x3c;b&#x3e; &amp;amp;"
+        ]
+       },
+       {
+        "code": "&lt;script&gt; &#x3c;b&#x3e; &amp;amp;"
+       }
+      ],
+      [
+       {
+        "p": [
+         "<a href=\"javascript:alert(4)\">x</a>"
+        ]
+       },
+       {
+        "code": "<a href=\"javascript:alert(4)\">x</a>"
+       }
+      ],
+      [
+       {
+        "p": [
+         "javascript:alert(5)"
+        ]
+       },
+       {
+        "code": "javascript:alert(5)"
+       }
+      ],
+      [
+       {
+        "p": [
+         "\u202e\u2066reversed\u2069"
+        ]
+       },
+       {
+        "code": "\u202e\u2066reversed\u2069"
+       }
+      ],
+      [
+       {
+        "p": [
+         "\u200bzero\u200bwidth"
+        ]
+       },
+       {
+        "code": "\u200bzero\u200bwidth"
+       }
+      ],
+      [
+       {
+        "p": [
+         "<svg/onload=alert(6)>"
+        ]
+       },
+       {
+        "code": "<svg/onload=alert(6)>"
+       }
+      ],
+      [
+       {
+        "p": [
+         "{{constructor.constructor(\"alert(7)\")()}}"
+        ]
+       },
+       {
+        "code": "{{constructor.constructor(\"alert(7)\")()}}"
+       }
+      ],
+      [
+       {
+        "p": [
+         "\"><base href=\"//evil.example/\">"
+        ]
+       },
+       {
+        "code": "\"><base href=\"//evil.example/\">"
+       }
+      ],
+      [
+       {
+        "p": [
+         "<meta http-equiv=\"refresh\" content=\"0;url=//evil.example\">"
+        ]
+       },
+       {
+        "code": "<meta http-equiv=\"refresh\" content=\"0;url=//evil.example\">"
+       }
+      ],
+      [
+       {
+        "p": [
+         "</code></pre><h1 id=\"x-main\">dup</h1>"
+        ]
+       },
+       {
+        "code": "</code></pre><h1 id=\"x-main\">dup</h1>"
+       }
+      ],
+      [
+       {
+        "p": [
+         "x\" id=\"x-main\" tabindex=\"0\" aria-hidden=\"true\" style=\"display:none"
+        ]
+       },
+       {
+        "code": "x\" id=\"x-main\" tabindex=\"0\" aria-hidden=\"true\" style=\"display:none"
+       }
+      ],
+      [
+       {
+        "p": [
+         "<!-- <b> ]]> <![CDATA["
+        ]
+       },
+       {
+        "code": "<!-- <b> ]]> <![CDATA["
+       }
+      ]
+     ],
+     "ordered": true
+    },
+    {
+     "quote": [
+      {
+       "p": [
+        "</p><script>alert(1)</script>"
+       ]
+      },
+      {
+       "p": [
+        "\" onclick=\"alert(1)"
+       ]
+      },
+      {
+       "p": [
+        "' onfocus='alert(1)' x='"
+       ]
+      },
+      {
+       "p": [
+        "<img src=x onerror=alert(1)>"
+       ]
+      },
+      {
+       "p": [
+        "</title><script>alert(2)</script>"
+       ]
+      },
+      {
+       "p": [
+        "</textarea></form><iframe src=//x>"
+       ]
+      },
+      {
+       "p": [
+        "--><script>alert(3)</script><!--"
+       ]
+      },
+      {
+       "p": [
+        "</style><style>*{color:red !important}</style>"
+       ]
+      },
+      {
+       "p": [
+        "&lt;script&gt; &#x3c;b&#x3e; &amp;amp;"
+       ]
+      },
+      {
+       "p": [
+        "<a href=\"javascript:alert(4)\">x</a>"
+       ]
+      },
+      {
+       "p": [
+        "javascript:alert(5)"
+       ]
+      },
+      {
+       "p": [
+        "\u202e\u2066reversed\u2069"
+       ]
+      },
+      {
+       "p": [
+        "\u200bzero\u200bwidth"
+       ]
+      },
+      {
+       "p": [
+        "<svg/onload=alert(6)>"
+       ]
+      },
+      {
+       "p": [
+        "{{constructor.constructor(\"alert(7)\")()}}"
+       ]
+      },
+      {
+       "p": [
+        "\"><base href=\"//evil.example/\">"
+       ]
+      },
+      {
+       "p": [
+        "<meta http-equiv=\"refresh\" content=\"0;url=//evil.example\">"
+       ]
+      },
+      {
+       "p": [
+        "</code></pre><h1 id=\"x-main\">dup</h1>"
+       ]
+      },
+      {
+       "p": [
+        "x\" id=\"x-main\" tabindex=\"0\" aria-hidden=\"true\" style=\"display:none"
+       ]
+      },
+      {
+       "p": [
+        "<!-- <b> ]]> <![CDATA["
+       ]
+      }
+     ]
+    },
+    {
+     "figure": {
+      "src": "/img/red.png",
+      "alt": "</p><script>alert(1)</script>",
+      "width": 120,
+      "height": 80
+     },
+     "caption": [
+      "</p><script>alert(1)</script>",
+      "\" onclick=\"alert(1)",
+      "' onfocus='alert(1)' x='"
+     ]
+    },
+    {
+     "table": {
+      "caption": [
+       "</p><script>alert(1)</script>"
+      ],
+      "head": [
+       [
+        "</p><script>alert(1)</script>"
+       ],
+       [
+        "\" onclick=\"alert(1)"
+       ],
+       [
+        "' onfocus='alert(1)' x='"
+       ],
+       [
+        "<img src=x onerror=alert(1)>"
+       ]
+      ],
+      "rows": [
+       [
+        [
+         "</title><script>alert(2)</script>"
+        ],
+        [
+         "</textarea></form><iframe src=//x>"
+        ],
+        [
+         "--><script>alert(3)</script><!--"
+        ],
+        [
+         "</style><style>*{color:red !important}</style>"
+        ]
+       ],
+       [
+        [
+         "&lt;script&gt; &#x3c;b&#x3e; &amp;amp;"
+        ],
+        [
+         "<a href=\"javascript:alert(4)\">x</a>"
+        ],
+        [
+         "javascript:alert(5)"
+        ],
+        [
+         "\u202e\u2066reversed\u2069"
+        ]
+       ]
+      ]
+     }
+    },
+    {
+     "card": [
+      {
+       "p": [
+        "</p><script>alert(1)</script>"
+       ]
+      },
+      {
+       "p": [
+        "\" onclick=\"alert(1)"
+       ]
+      },
+      {
+       "p": [
+        "' onfocus='alert(1)' x='"
+       ]
+      },
+      {
+       "p": [
+        "<img src=x onerror=alert(1)>"
+       ]
+      },
+      {
+       "p": [
+        "</title><script>alert(2)</script>"
+       ]
+      }
+     ]
+    },
+    {
+     "form": {
+      "action": "https://example.com/?q=\"><script>alert(8)</script>",
+      "method": "post",
+      "fields": [
+       {
+        "kind": "text",
+        "label": "</p><script>alert(1)</script>",
+        "name": "f0",
+        "required": true
+       },
+       {
+        "kind": "email",
+        "label": "\" onclick=\"alert(1)",
+        "name": "f1",
+        "required": true
+       },
+       {
+        "kind": "tel",
+        "label": "' onfocus='alert(1)' x='",
+        "name": "f2",
+        "required": true
+       },
+       {
+        "kind": "url",
+        "label": "<img src=x onerror=alert(1)>",
+        "name": "f3",
+        "required": true
+       },
+       {
+        "kind": "textarea",
+        "label": "</title><script>alert(2)</script>",
+        "name": "f4",
+        "required": true
+       },
+       {
+        "kind": "checkbox",
+        "label": "</textarea></form><iframe src=//x>",
+        "name": "f5",
+        "required": true
+       },
+       {
+        "kind": "radio",
+        "label": "--><script>alert(3)</script><!--",
+        "name": "r",
+        "options": [
+         "</style><style>*{color:red !important}</style>",
+         "&lt;script&gt; &#x3c;b&#x3e; &amp;amp;",
+         "<a href=\"javascript:alert(4)\">x</a>",
+         "javascript:alert(5)"
+        ]
+       }
+      ],
+      "submit": "\u202e\u2066reversed\u2069"
+     }
+    }
+   ]
+  },
+  {
+   "path": "/other/",
+   "title": "</p><script>alert(1)</script>",
+   "lang": "fr",
+   "blocks": [
+    {
+     "p": [
+      "x\" id=\"x-main\" tabindex=\"0\" aria-hidden=\"true\" style=\"display:none"
+     ]
+    }
+   ],
+   "footer": [
+    {
+     "p": [
+      "\" onclick=\"alert(1)"
+     ]
+    }
+   ]
+  }
+ ]
+}

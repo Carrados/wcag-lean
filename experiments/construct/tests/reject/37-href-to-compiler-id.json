@@ -1,0 +1,74 @@
+{
+ "name": "Test",
+ "lang": "en",
+ "nav": [
+  {
+   "text": "Home",
+   "href": "/"
+  }
+ ],
+ "footer": [
+  {
+   "p": [
+    "Footer"
+   ]
+  }
+ ],
+ "pages": [
+  {
+   "path": "/",
+   "title": "Home",
+   "blocks": [
+    {
+     "h": 2,
+     "content": [
+      "A heading"
+     ],
+     "anchor": "top"
+    },
+    {
+     "p": [
+      "Text ",
+      {
+       "link": [
+        "a link"
+       ],
+       "href": "#x-main"
+      }
+     ]
+    },
+    {
+     "image": {
+      "src": "/img/red.png",
+      "alt": "A red box",
+      "width": 120,
+      "height": 80
+     }
+    },
+    {
+     "form": {
+      "action": "/send/",
+      "method": "post",
+      "fields": [
+       {
+        "kind": "text",
+        "label": "Name",
+        "name": "name"
+       },
+       {
+        "kind": "radio",
+        "label": "Pick",
+        "name": "pick",
+        "options": [
+         "One",
+         "Two"
+        ]
+       }
+      ],
+      "submit": "Send"
+     }
+    }
+   ]
+  }
+ ]
+}

@@ -57,6 +57,25 @@ def is_blank(s):
     return not any(is_visible_char(c) for c in s)
 
 
+# Gap G12. Characters this Chrome paints with a colour (emoji) font, so that
+# their pixels are neither the text colour nor the background. The BMP list is
+# Unicode's Emoji_Presentation characters plus those a scan of U+00A0-U+2BFF,
+# U+3000-U+303F and U+3200-U+32FF found painted in colour (see NOTES.md).
+COLOUR_GLYPH_RANGES = [
+    (0x20E3, 0x20E3), (0xFE0F, 0xFE0F), (0x231A, 0x231B), (0x23E9, 0x23EC), (0x23F0, 0x23F0), (0x23F3, 0x23F3),
+    (0x25FD, 0x25FE), (0x2614, 0x2615), (0x261D, 0x261D), (0x2648, 0x2653), (0x267F, 0x267F), (0x2693, 0x2693),
+    (0x26A1, 0x26A1), (0x26AA, 0x26AB), (0x26BD, 0x26BE), (0x26C4, 0x26C5), (0x26CE, 0x26CE), (0x26D4, 0x26D4),
+    (0x26EA, 0x26EA), (0x26F2, 0x26F3), (0x26F5, 0x26F5), (0x26F9, 0x26FA), (0x26FD, 0x26FD), (0x2705, 0x2705),
+    (0x270A, 0x270D), (0x2728, 0x2728), (0x274C, 0x274C), (0x274E, 0x274E), (0x2753, 0x2755), (0x2757, 0x2757),
+    (0x2795, 0x2797), (0x27B0, 0x27B0), (0x27BF, 0x27BF), (0x2B1B, 0x2B1C), (0x2B50, 0x2B50), (0x2B55, 0x2B55),
+    (0x1F000, 0x1FBFF), (0xE0020, 0xE007F),
+]
+
+
+def colour_glyphs(s):
+    return ['U+%04X' % ord(ch) for ch in s if any(a <= ord(ch) <= b for a, b in COLOUR_GLYPH_RANGES)]
+
+
 def is_tidy(s):
     return s == ' '.join(x for x in re.split('[ \\t\\n\\x0c\\r]+', s) if x)
 
@@ -107,7 +126,7 @@ class Checker:
                 ok = False
         return ok
 
-    def text(self, v, where):
+    def text(self, v, where, painted=True):
         if not isinstance(v, str):
             self.bad('R1', where, 'text must be a plain string, got %s' % type(v).__name__)
             return False
@@ -115,6 +134,11 @@ class Checker:
         if bad:
             self.bad('G1', where, 'text contains control or non-characters: %s' % ', '.join(bad[:5]))
             return False
+        if painted:
+            col = colour_glyphs(v)
+            if col:
+                self.bad('G12', where, 'text contains characters painted with a colour font (emoji): %s' % ', '.join(col[:5]))
+                return False
         return True
 
     def nonblank(self, v, where, what, name=True):
@@ -219,7 +243,7 @@ class Checker:
             self.bad('R3', where, 'image has neither alt nor decorative')
         self.keys(im, where, ('src', 'width', 'height'), ('alt', 'decorative'))
         if has_alt:
-            if self.text(im['alt'], where + '.alt'):
+            if self.text(im['alt'], where + '.alt', painted=False):
                 if is_blank(im['alt']):
                     self.bad('R3', where + '.alt', 'alt is blank')
                 else:
@@ -470,7 +494,7 @@ class Checker:
             if 'lang' in p:
                 self.lang(p['lang'], w + '.lang')
             if 'description' in p:
-                self.text(p['description'], w + '.description')
+                self.text(p['description'], w + '.description', painted=False)
             own_footer = 'footer' in p
             footer = p['footer'] if own_footer else s['footer']
             anchors = collect_anchors(p['blocks']) | collect_anchors(footer)
