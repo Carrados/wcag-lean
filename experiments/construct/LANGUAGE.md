@@ -7,9 +7,9 @@ A **site** is one JSON file. Authors write only data. They never write HTML, CSS
 ## Shape
 
 ```
-site   = { "name": text, "lang": lang, "nav": [navitem], "footer": [block], "pages": [page] }
+site   = { "name": text, "lang": lang, "mark": image?, "nav": [navitem], "footer": [block], "pages": [page] }
 navitem= { "text": text, "href": href }
-page   = { "path": path, "title": text, "lang": lang?, "description": text?, "blocks": [block] }
+page   = { "path": path, "title": text, "lang": lang?, "description": text?, "blocks": [block], "footer": [block]? }
 
 block  = { "h": 2|3|4, "content": [inline], "anchor": anchor? }
        | { "p": [inline] }
@@ -37,7 +37,9 @@ field  = { "kind": "text"|"email"|"tel"|"url"|"textarea"|"checkbox", "label": te
        | { "kind": "radio", "label": text, "name": name, "options": [text] }
 ```
 
-The compiler adds the page chrome itself: a skip link to the main content, a header with the site name, the navigation, one `h1` from the page title, the main region, and the footer.
+The compiler adds the page chrome itself: a skip link to the main content, a header with the site name, the navigation, one `h1` from the page title, the main region, and the footer. If the site has a `mark`, it goes in the header beside the site name. A page's own `footer`, if it has one, replaces the site footer on that page. The compiler marks the navigation item for the current page.
+
+**Amended once, at 17:58 on 31 December 2026, before any builder started:** `mark` and the per-page `footer` were added. The coordinator already knew carrados.com has a header logo and a footer link that differs on each page, and had left them out by oversight.
 
 ## Rules a site must pass (the checker)
 
