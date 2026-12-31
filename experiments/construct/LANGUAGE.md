@@ -39,7 +39,7 @@ field  = { "kind": "text"|"email"|"tel"|"url"|"textarea"|"checkbox", "label": te
 
 The compiler adds the page chrome itself: a skip link to the main content, a header with the site name, the navigation, one `h1` from the page title, the main region, and the footer. If the site has a `mark`, it goes in the header beside the site name. A page's own `footer`, if it has one, replaces the site footer on that page. The compiler marks the navigation item for the current page.
 
-**Amended once, at 17:58 on 31 December 2026, before any builder started:** `mark` and the per-page `footer` were added. The coordinator already knew carrados.com has a header logo and a footer link that differs on each page, and had left them out by oversight.
+**Amended once, at 17:46 on 31 December 2026, before any builder started:** `mark` and the per-page `footer` were added. The coordinator already knew carrados.com has a header logo and a footer link that differs on each page, and had left them out by oversight.
 
 ## Rules a site must pass (the checker)
 
