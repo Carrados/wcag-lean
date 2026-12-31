@@ -93,8 +93,8 @@ The full report is in [`reports/measurement.md`](reports/measurement.md). These 
 | | Obligations | Criteria |
 |---|---|---|
 | **1. Automated testing** | | |
-| ACT-evidenced: some failures detected | 25 of 234 (10.7%) | at least one obligation: 19 of 55 |
-| ACT-evidenced: being met established | 3 of 234 (1.3%) | |
+| ACT-evidenced: some failures detected (17 with approved rules only) | 25 of 234 (10.7%) | at least one obligation: 19 of 55 |
+| ACT-evidenced: being met established (1 with approved rules only) | 3 of 234 (1.3%) | |
 | axe-core claims a rule (claims, not evidence) | | 22 of 55 |
 | **2. Formal verification** | | |
 | Classified deterministic, given a sufficient model (**unsupported**: see Experiment 1) | 137 of 234 (58.5%) | every obligation: 5 of 55 |
@@ -115,7 +115,7 @@ How to read this:
 - **ACT-evidenced isn't the same as tool capability.** Tools have rules with no ACT counterpart, and consistency on test cases isn't accuracy on real pages. What tools actually catch on real pages isn't measured here.
 - **The deterministic share rests on one assumption above all.** Disputed readings of individual obligations move it about 2 points (56.4% to 59.4% across all contested combinations). Splitting the text more coarsely moves it about 17 points. But if faithful models of rendering and behaviour can't be built, it falls to 20.1%. **Experiment 1 tested that assumption on contrast, the easiest rendering criterion, and the model failed** (below). Until a rendering model passes such a test, the deterministic figure is unsupported.
 - **Under this reading, one Level A or AA obligation calls for empirical evidence, and none for experiential.** Version 2 said none called for empirical evidence. The glossary sweep found the exception: 2.5.4's exception relies on "accessibility supported", which WCAG defines by testing with users' assistive technology. The claim is about WCAG's text, not about accessibility in general.
-- **Requirements hide in definitions.** The glossary sweep examined 88 terms and found 33 conditions that the criteria's own wording doesn't show. 26 of the 234 Level A and AA obligations now come from definitions ([`obligations/GLOSSARY-SWEEP.md`](obligations/GLOSSARY-SWEEP.md)).
+- **Requirements hide in definitions.** The glossary sweep examined 88 terms and found 33 conditions that the criteria's own wording doesn't show (35 in all, with the two found by Experiment 1). 26 of the 234 Level A and AA obligations now come from definitions ([`obligations/GLOSSARY-SWEEP.md`](obligations/GLOSSARY-SWEEP.md)).
 
 ## Experiment 1: is a rendering model faithful? (failed)
 

@@ -24,6 +24,6 @@ Each note carries one of these labels:
 
 ## What these notes are not
 
-- They are not a claim that WCAG is badly written. A 100-term glossary with one circular pair and no broken links is carefully made.
+- They are not a claim that WCAG is badly written. A 101-term glossary with one circular pair and no broken links is carefully made.
 - They are not proposals for changing WCAG.
 - They do not say anything is new to the people who write and maintain WCAG. Some of this will be well known to them. What's added is that each point is pinned to the text, and reproducible.

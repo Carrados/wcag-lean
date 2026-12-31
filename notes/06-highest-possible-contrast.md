@@ -30,4 +30,4 @@ Open the page in a browser. Then work the rule through by hand: the background c
 
 ## Why it matters
 
-It's a precise instance of a general point: for most rules, "the automated check passed" means "no failure was found", not "the requirement is met". Across W3C's ACT data, automated rules can show a failure for 25 of 234 Level A and AA obligations, and can establish that the obligation is met for 3. See the measurement in the repository README.
+It's a precise instance of a general point: for most rules, "the automated check passed" means "no failure was found", not "the requirement is met". Across W3C's ACT data, automated rules can show a failure for 25 of 234 Level A and AA obligations, and can establish that the obligation is met for 3. Those figures count ACT's proposed rules as well as its approved ones. With approved rules only, they are 17 and 1. See the measurement in the repository README.
