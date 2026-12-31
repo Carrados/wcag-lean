@@ -1,0 +1,40 @@
+{
+ "name": "Probe",
+ "lang": "en",
+ "nav": [
+  {
+   "text": "Home",
+   "href": "/"
+  }
+ ],
+ "footer": [
+  {
+   "p": [
+    "Foot"
+   ]
+  },
+  {
+   "p": [
+    {
+     "link": [
+      "x"
+     ],
+     "href": "#gone"
+    }
+   ]
+  }
+ ],
+ "pages": [
+  {
+   "path": "/",
+   "title": "Home",
+   "blocks": [
+    {
+     "p": [
+      "Hello"
+     ]
+    }
+   ]
+  }
+ ]
+}

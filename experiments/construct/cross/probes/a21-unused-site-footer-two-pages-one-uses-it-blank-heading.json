@@ -1,0 +1,43 @@
+{
+ "name": "Probe",
+ "lang": "en",
+ "nav": [
+  {
+   "text": "Home",
+   "href": "/"
+  }
+ ],
+ "footer": [
+  {
+   "h": 2,
+   "content": [
+    ""
+   ]
+  }
+ ],
+ "pages": [
+  {
+   "path": "/",
+   "title": "Home",
+   "blocks": [
+    {
+     "p": [
+      "Hello"
+     ]
+    }
+   ]
+  },
+  {
+   "path": "/two/",
+   "title": "Two",
+   "blocks": [],
+   "footer": [
+    {
+     "p": [
+      "own"
+     ]
+    }
+   ]
+  }
+ ]
+}

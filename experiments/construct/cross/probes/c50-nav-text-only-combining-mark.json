@@ -1,0 +1,30 @@
+{
+ "name": "Probe",
+ "lang": "en",
+ "nav": [
+  {
+   "text": "\u0301",
+   "href": "/"
+  }
+ ],
+ "footer": [
+  {
+   "p": [
+    "Foot"
+   ]
+  }
+ ],
+ "pages": [
+  {
+   "path": "/",
+   "title": "Home",
+   "blocks": [
+    {
+     "p": [
+      "Hello"
+     ]
+    }
+   ]
+  }
+ ]
+}

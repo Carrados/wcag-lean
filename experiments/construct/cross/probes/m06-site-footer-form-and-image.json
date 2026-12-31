@@ -1,0 +1,52 @@
+{
+ "name": "Probe",
+ "lang": "en",
+ "nav": [
+  {
+   "text": "Home",
+   "href": "/"
+  }
+ ],
+ "footer": [
+  {
+   "p": [
+    "Foot"
+   ]
+  },
+  {
+   "form": {
+    "action": "/send",
+    "method": "post",
+    "fields": [
+     {
+      "kind": "text",
+      "label": "L",
+      "name": "t"
+     }
+    ],
+    "submit": "Send"
+   }
+  },
+  {
+   "image": {
+    "src": "/img/a.png",
+    "decorative": true,
+    "width": 10,
+    "height": 10
+   }
+  }
+ ],
+ "pages": [
+  {
+   "path": "/",
+   "title": "Home",
+   "blocks": [
+    {
+     "p": [
+      "Hello"
+     ]
+    }
+   ]
+  }
+ ]
+}

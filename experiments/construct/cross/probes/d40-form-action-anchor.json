@@ -1,0 +1,45 @@
+{
+ "name": "Probe",
+ "lang": "en",
+ "nav": [
+  {
+   "text": "Home",
+   "href": "/"
+  }
+ ],
+ "footer": [
+  {
+   "p": [
+    "Foot"
+   ]
+  }
+ ],
+ "pages": [
+  {
+   "path": "/",
+   "title": "Home",
+   "blocks": [
+    {
+     "p": [
+      "Hello"
+     ]
+    },
+    {
+     "h": 2,
+     "content": [
+      "H"
+     ],
+     "anchor": "a"
+    },
+    {
+     "form": {
+      "action": "#a",
+      "method": "post",
+      "fields": [],
+      "submit": "Send"
+     }
+    }
+   ]
+  }
+ ]
+}

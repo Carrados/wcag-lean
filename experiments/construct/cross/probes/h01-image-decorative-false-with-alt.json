@@ -1,0 +1,39 @@
+{
+ "name": "Probe",
+ "lang": "en",
+ "nav": [
+  {
+   "text": "Home",
+   "href": "/"
+  }
+ ],
+ "footer": [
+  {
+   "p": [
+    "Foot"
+   ]
+  }
+ ],
+ "pages": [
+  {
+   "path": "/",
+   "title": "Home",
+   "blocks": [
+    {
+     "p": [
+      "Hello"
+     ]
+    },
+    {
+     "image": {
+      "src": "/img/a.png",
+      "alt": "A picture",
+      "width": 10,
+      "height": 10,
+      "decorative": false
+     }
+    }
+   ]
+  }
+ ]
+}

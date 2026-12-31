@@ -1,0 +1,6458 @@
+[
+ {
+  "file": "sites/carrados.json",
+  "python": "accept",
+  "python_rules": [],
+  "python_output": [
+   "ACCEPTED: 51 page(s)"
+  ],
+  "lean": "accept",
+  "lean_why": [],
+  "same_site": true,
+  "class": "agree: accept",
+  "group": "experiment"
+ },
+ {
+  "file": "tests/valid/hostile.json",
+  "python": "accept",
+  "python_rules": [],
+  "python_output": [
+   "ACCEPTED: 2 page(s)"
+  ],
+  "lean": "accept",
+  "lean_why": [],
+  "same_site": true,
+  "class": "agree: accept",
+  "group": "experiment"
+ },
+ {
+  "file": "tests/valid/kitchen.json",
+  "python": "accept",
+  "python_rules": [],
+  "python_output": [
+   "ACCEPTED: 4 page(s)"
+  ],
+  "lean": "accept",
+  "lean_why": [],
+  "same_site": true,
+  "class": "agree: accept",
+  "group": "experiment"
+ },
+ {
+  "file": "tests/reject/01-unknown-key-on-site.json",
+  "python": "reject",
+  "python_rules": [
+   "SHAPE"
+  ],
+  "python_output": [
+   "SHAPE at site: unknown key 'theme'",
+   "REJECTED: 1 problem(s)"
+  ],
+  "lean": "inexpressible",
+  "lean_why": [
+   "site: unknown key 'theme': the Lean type has no such field"
+  ],
+  "same_site": null,
+  "class": "no Lean term; Python rejects",
+  "group": "experiment"
+ },
+ {
+  "file": "tests/reject/02-unknown-key-on-page.json",
+  "python": "reject",
+  "python_rules": [
+   "SHAPE"
+  ],
+  "python_output": [
+   "SHAPE at site.pages[0]: unknown key 'style'",
+   "REJECTED: 1 problem(s)"
+  ],
+  "lean": "inexpressible",
+  "lean_why": [
+   "site.pages[0]: unknown key 'style': the Lean type has no such field"
+  ],
+  "same_site": null,
+  "class": "no Lean term; Python rejects",
+  "group": "experiment"
+ },
+ {
+  "file": "tests/reject/03-unknown-key-on-block.json",
+  "python": "reject",
+  "python_rules": [
+   "SHAPE"
+  ],
+  "python_output": [
+   "SHAPE at site.pages[0].blocks[1]: unknown key 'class'",
+   "REJECTED: 1 problem(s)"
+  ],
+  "lean": "inexpressible",
+  "lean_why": [
+   "site.pages[0].blocks[1]: unknown key 'class': the Lean type has no such field"
+  ],
+  "same_site": null,
+  "class": "no Lean term; Python rejects",
+  "group": "experiment"
+ },
+ {
+  "file": "tests/reject/04-unknown-block.json",
+  "python": "reject",
+  "python_rules": [
+   "SHAPE"
+  ],
+  "python_output": [
+   "SHAPE at site.pages[0].blocks[4]: unknown block ['html']",
+   "REJECTED: 1 problem(s)"
+  ],
+  "lean": "inexpressible",
+  "lean_why": [
+   "site.pages[0].blocks[4]: unknown block with keys ['html']"
+  ],
+  "same_site": null,
+  "class": "no Lean term; Python rejects",
+  "group": "experiment"
+ },
+ {
+  "file": "tests/reject/05-unknown-inline.json",
+  "python": "reject",
+  "python_rules": [
+   "SHAPE"
+  ],
+  "python_output": [
+   "SHAPE at site.pages[0].blocks[1].p[2]: unknown inline ['html']",
+   "REJECTED: 1 problem(s)"
+  ],
+  "lean": "inexpressible",
+  "lean_why": [
+   "site.pages[0].blocks[1].p[2]: unknown inline with keys ['html']"
+  ],
+  "same_site": null,
+  "class": "no Lean term; Python rejects",
+  "group": "experiment"
+ },
+ {
+  "file": "tests/reject/06-unknown-key-on-link.json",
+  "python": "reject",
+  "python_rules": [
+   "SHAPE"
+  ],
+  "python_output": [
+   "SHAPE at site.pages[0].blocks[1].p[1]: unknown key 'onclick'",
+   "REJECTED: 1 problem(s)"
+  ],
+  "lean": "inexpressible",
+  "lean_why": [
+   "site.pages[0].blocks[1].p[1]: unknown key 'onclick': the Lean type has no such field"
+  ],
+  "same_site": null,
+  "class": "no Lean term; Python rejects",
+  "group": "experiment"
+ },
+ {
+  "file": "tests/reject/07-unknown-key-on-image.json",
+  "python": "reject",
+  "python_rules": [
+   "SHAPE"
+  ],
+  "python_output": [
+   "SHAPE at site.pages[0].blocks[2].image: unknown key 'style'",
+   "REJECTED: 1 problem(s)"
+  ],
+  "lean": "inexpressible",
+  "lean_why": [
+   "site.pages[0].blocks[2].image: unknown key 'style': the Lean type has no such field"
+  ],
+  "same_site": null,
+  "class": "no Lean term; Python rejects",
+  "group": "experiment"
+ },
+ {
+  "file": "tests/reject/08-unknown-key-on-field.json",
+  "python": "reject",
+  "python_rules": [
+   "SHAPE"
+  ],
+  "python_output": [
+   "SHAPE at site.pages[0].blocks[3].form.fields[0]: unknown key 'placeholder'",
+   "REJECTED: 1 problem(s)"
+  ],
+  "lean": "inexpressible",
+  "lean_why": [
+   "site.pages[0].blocks[3].form.fields[0]: unknown key 'placeholder': the Lean type has no such field"
+  ],
+  "same_site": null,
+  "class": "no Lean term; Python rejects",
+  "group": "experiment"
+ },
+ {
+  "file": "tests/reject/09-heading-level-1.json",
+  "python": "reject",
+  "python_rules": [
+   "SHAPE"
+  ],
+  "python_output": [
+   "SHAPE at site.pages[0].blocks[0].h: heading level must be 2, 3 or 4",
+   "REJECTED: 1 problem(s)"
+  ],
+  "lean": "reject",
+  "lean_why": [
+   "heading level not 2-4"
+  ],
+  "same_site": true,
+  "class": "agree: reject",
+  "group": "experiment"
+ },
+ {
+  "file": "tests/reject/10-heading-level-true.json",
+  "python": "reject",
+  "python_rules": [
+   "SHAPE"
+  ],
+  "python_output": [
+   "SHAPE at site.pages[0].blocks[0].h: heading level must be 2, 3 or 4",
+   "REJECTED: 1 problem(s)"
+  ],
+  "lean": "inexpressible",
+  "lean_why": [
+   "site.pages[0].blocks[0].h: expected a natural number, got True"
+  ],
+  "same_site": null,
+  "class": "no Lean term; Python rejects",
+  "group": "experiment"
+ },
+ {
+  "file": "tests/reject/11-form-method-put.json",
+  "python": "reject",
+  "python_rules": [
+   "SHAPE"
+  ],
+  "python_output": [
+   "SHAPE at site.pages[0].blocks[3].form.method: method must be \"get\" or \"post\"",
+   "REJECTED: 1 problem(s)"
+  ],
+  "lean": "inexpressible",
+  "lean_why": [
+   "site.pages[0].blocks[3].form.method: method 'put' is not get or post"
+  ],
+  "same_site": null,
+  "class": "no Lean term; Python rejects",
+  "group": "experiment"
+ },
+ {
+  "file": "tests/reject/12-text-is-a-number.json",
+  "python": "reject",
+  "python_rules": [
+   "SHAPE"
+  ],
+  "python_output": [
+   "SHAPE at site.pages[0].blocks[1].p[0]: inline must be text or an object",
+   "REJECTED: 1 problem(s)"
+  ],
+  "lean": "inexpressible",
+  "lean_why": [
+   "site.pages[0].blocks[1].p[0]: an inline is a string or an object, got int"
+  ],
+  "same_site": null,
+  "class": "no Lean term; Python rejects",
+  "group": "experiment"
+ },
+ {
+  "file": "tests/reject/13-text-is-an-object-code.json",
+  "python": "reject",
+  "python_rules": [
+   "R1"
+  ],
+  "python_output": [
+   "R1 at site.pages[0].blocks[1].p[2].code: text must be a plain string, got dict",
+   "REJECTED: 1 problem(s)"
+  ],
+  "lean": "inexpressible",
+  "lean_why": [
+   "site.pages[0].blocks[1].p[2].code: expected a string, got dict"
+  ],
+  "same_site": null,
+  "class": "no Lean term; Python rejects",
+  "group": "experiment"
+ },
+ {
+  "file": "tests/reject/14-text-has-a-control-character.json",
+  "python": "reject",
+  "python_rules": [
+   "G1"
+  ],
+  "python_output": [
+   "G1 at site.pages[0].blocks[1].p[0]: text contains control or non-characters: U+0007",
+   "REJECTED: 1 problem(s)"
+  ],
+  "lean": "accept",
+  "lean_why": [],
+  "same_site": true,
+  "class": "Python rejects, Lean accepts",
+  "group": "experiment"
+ },
+ {
+  "file": "tests/reject/15-blank-heading.json",
+  "python": "reject",
+  "python_rules": [
+   "R2"
+  ],
+  "python_output": [
+   "R2 at site.pages[0].blocks[0]: heading is blank",
+   "REJECTED: 1 problem(s)"
+  ],
+  "lean": "reject",
+  "lean_why": [
+   "R2 blank heading or page title"
+  ],
+  "same_site": true,
+  "class": "agree: reject",
+  "group": "experiment"
+ },
+ {
+  "file": "tests/reject/16-blank-link.json",
+  "python": "reject",
+  "python_rules": [
+   "R2"
+  ],
+  "python_output": [
+   "R2 at site.pages[0].blocks[1].p[1]: link has a blank name",
+   "REJECTED: 1 problem(s)"
+  ],
+  "lean": "reject",
+  "lean_why": [
+   "R2 blank link or nav name"
+  ],
+  "same_site": true,
+  "class": "agree: reject",
+  "group": "experiment"
+ },
+ {
+  "file": "tests/reject/17-blank-link-nbsp.json",
+  "python": "reject",
+  "python_rules": [
+   "R2"
+  ],
+  "python_output": [
+   "R2 at site.pages[0].blocks[1].p[1]: link has a blank name",
+   "REJECTED: 1 problem(s)"
+  ],
+  "lean": "reject",
+  "lean_why": [
+   "R2 blank link or nav name"
+  ],
+  "same_site": true,
+  "class": "agree: reject",
+  "group": "experiment"
+ },
+ {
+  "file": "tests/reject/18-blank-link-zero-width.json",
+  "python": "reject",
+  "python_rules": [
+   "R2"
+  ],
+  "python_output": [
+   "R2 at site.pages[0].blocks[1].p[1]: link has a blank name",
+   "REJECTED: 1 problem(s)"
+  ],
+  "lean": "reject",
+  "lean_why": [
+   "R2 blank link or nav name"
+  ],
+  "same_site": true,
+  "class": "agree: reject",
+  "group": "experiment"
+ },
+ {
+  "file": "tests/reject/19-blank-link-hangul-filler.json",
+  "python": "reject",
+  "python_rules": [
+   "R2"
+  ],
+  "python_output": [
+   "R2 at site.pages[0].blocks[1].p[1]: link has a blank name",
+   "REJECTED: 1 problem(s)"
+  ],
+  "lean": "reject",
+  "lean_why": [
+   "R2 blank link or nav name"
+  ],
+  "same_site": true,
+  "class": "agree: reject",
+  "group": "experiment"
+ },
+ {
+  "file": "tests/reject/20-blank-link-only-decorative-image.json",
+  "python": "reject",
+  "python_rules": [
+   "R2"
+  ],
+  "python_output": [
+   "R2 at site.pages[0].blocks[1].p[1]: link has a blank name",
+   "REJECTED: 1 problem(s)"
+  ],
+  "lean": "reject",
+  "lean_why": [
+   "R2 blank link or nav name"
+  ],
+  "same_site": true,
+  "class": "agree: reject",
+  "group": "experiment"
+ },
+ {
+  "file": "tests/reject/21-blank-nav-item.json",
+  "python": "reject",
+  "python_rules": [
+   "R2"
+  ],
+  "python_output": [
+   "R2 at site.nav[0].text: nav item is blank",
+   "REJECTED: 1 problem(s)"
+  ],
+  "lean": "reject",
+  "lean_why": [
+   "site parts: R2 blank link or nav name",
+   "R2 blank link or nav name"
+  ],
+  "same_site": true,
+  "class": "agree: reject",
+  "group": "experiment"
+ },
+ {
+  "file": "tests/reject/22-blank-field-label.json",
+  "python": "reject",
+  "python_rules": [
+   "R2"
+  ],
+  "python_output": [
+   "R2 at site.pages[0].blocks[3].form.fields[0].label: field label is blank",
+   "REJECTED: 1 problem(s)"
+  ],
+  "lean": "reject",
+  "lean_why": [
+   "R2 blank field label"
+  ],
+  "same_site": true,
+  "class": "agree: reject",
+  "group": "experiment"
+ },
+ {
+  "file": "tests/reject/23-blank-radio-option.json",
+  "python": "reject",
+  "python_rules": [
+   "R2"
+  ],
+  "python_output": [
+   "R2 at site.pages[0].blocks[3].form.fields[1].options[1]: radio option is blank",
+   "REJECTED: 1 problem(s)"
+  ],
+  "lean": "reject",
+  "lean_why": [
+   "R2 blank radio option"
+  ],
+  "same_site": true,
+  "class": "agree: reject",
+  "group": "experiment"
+ },
+ {
+  "file": "tests/reject/24-blank-submit.json",
+  "python": "reject",
+  "python_rules": [
+   "R2"
+  ],
+  "python_output": [
+   "R2 at site.pages[0].blocks[3].form.submit: submit text is blank",
+   "REJECTED: 1 problem(s)"
+  ],
+  "lean": "reject",
+  "lean_why": [
+   "R2 blank submit"
+  ],
+  "same_site": true,
+  "class": "agree: reject",
+  "group": "experiment"
+ },
+ {
+  "file": "tests/reject/25-blank-page-title.json",
+  "python": "reject",
+  "python_rules": [
+   "R2"
+  ],
+  "python_output": [
+   "R2 at site.pages[0].title: page title is blank",
+   "REJECTED: 1 problem(s)"
+  ],
+  "lean": "reject",
+  "lean_why": [
+   "R2 blank heading or page title"
+  ],
+  "same_site": true,
+  "class": "agree: reject",
+  "group": "experiment"
+ },
+ {
+  "file": "tests/reject/26-image-alt-and-decorative.json",
+  "python": "reject",
+  "python_rules": [
+   "R3"
+  ],
+  "python_output": [
+   "R3 at site.pages[0].blocks[2].image: image has both alt and decorative",
+   "REJECTED: 1 problem(s)"
+  ],
+  "lean": "reject",
+  "lean_why": [
+   "R3 image alt/decorative"
+  ],
+  "same_site": true,
+  "class": "agree: reject",
+  "group": "experiment"
+ },
+ {
+  "file": "tests/reject/27-image-neither-alt-nor-decorative.json",
+  "python": "reject",
+  "python_rules": [
+   "R3"
+  ],
+  "python_output": [
+   "R3 at site.pages[0].blocks[2].image: image has neither alt nor decorative",
+   "REJECTED: 1 problem(s)"
+  ],
+  "lean": "reject",
+  "lean_why": [
+   "R3 image alt/decorative"
+  ],
+  "same_site": true,
+  "class": "agree: reject",
+  "group": "experiment"
+ },
+ {
+  "file": "tests/reject/28-image-blank-alt.json",
+  "python": "reject",
+  "python_rules": [
+   "R3"
+  ],
+  "python_output": [
+   "R3 at site.pages[0].blocks[2].image.alt: alt is blank",
+   "REJECTED: 1 problem(s)"
+  ],
+  "lean": "reject",
+  "lean_why": [
+   "R3 image alt/decorative"
+  ],
+  "same_site": true,
+  "class": "agree: reject",
+  "group": "experiment"
+ },
+ {
+  "file": "tests/reject/29-image-decorative-false.json",
+  "python": "reject",
+  "python_rules": [
+   "R3"
+  ],
+  "python_output": [
+   "R3 at site.pages[0].blocks[2].image.decorative: decorative must be true",
+   "REJECTED: 1 problem(s)"
+  ],
+  "lean": "reject",
+  "lean_why": [
+   "R3 image alt/decorative"
+  ],
+  "same_site": true,
+  "class": "agree: reject",
+  "group": "experiment"
+ },
+ {
+  "file": "tests/reject/30-anchor-starts-with-x.json",
+  "python": "reject",
+  "python_rules": [
+   "R4"
+  ],
+  "python_output": [
+   "R4 at site.pages[0].blocks[0].anchor: anchor 'x-1' starts with x-",
+   "REJECTED: 1 problem(s)"
+  ],
+  "lean": "reject",
+  "lean_why": [
+   "R4 anchor shape"
+  ],
+  "same_site": true,
+  "class": "agree: reject",
+  "group": "experiment"
+ },
+ {
+  "file": "tests/reject/31-anchor-is-x-main.json",
+  "python": "reject",
+  "python_rules": [
+   "R4"
+  ],
+  "python_output": [
+   "R4 at site.pages[0].blocks[0].anchor: anchor 'x-main' starts with x-",
+   "REJECTED: 1 problem(s)"
+  ],
+  "lean": "reject",
+  "lean_why": [
+   "R4 anchor shape"
+  ],
+  "same_site": true,
+  "class": "agree: reject",
+  "group": "experiment"
+ },
+ {
+  "file": "tests/reject/32-anchor-uppercase.json",
+  "python": "reject",
+  "python_rules": [
+   "R4"
+  ],
+  "python_output": [
+   "R4 at site.pages[0].blocks[0].anchor: anchor 'Top' does not match ^[a-z][a-z0-9-]*$",
+   "REJECTED: 1 problem(s)"
+  ],
+  "lean": "reject",
+  "lean_why": [
+   "R4 anchor shape"
+  ],
+  "same_site": true,
+  "class": "agree: reject",
+  "group": "experiment"
+ },
+ {
+  "file": "tests/reject/33-anchor-with-space-and-attribute.json",
+  "python": "reject",
+  "python_rules": [
+   "R4"
+  ],
+  "python_output": [
+   "R4 at site.pages[0].blocks[0].anchor: anchor 'a\" onclick=\"x' does not match ^[a-z][a-z0-9-]*$",
+   "REJECTED: 1 problem(s)"
+  ],
+  "lean": "reject",
+  "lean_why": [
+   "R4 anchor shape"
+  ],
+  "same_site": true,
+  "class": "agree: reject",
+  "group": "experiment"
+ },
+ {
+  "file": "tests/reject/34-anchor-trailing-newline.json",
+  "python": "reject",
+  "python_rules": [
+   "R4"
+  ],
+  "python_output": [
+   "R4 at site.pages[0].blocks[0].anchor: anchor 'top\\n' does not match ^[a-z][a-z0-9-]*$",
+   "REJECTED: 1 problem(s)"
+  ],
+  "lean": "reject",
+  "lean_why": [
+   "R4 anchor shape"
+  ],
+  "same_site": true,
+  "class": "agree: reject",
+  "group": "experiment"
+ },
+ {
+  "file": "tests/reject/35-anchor-duplicate.json",
+  "python": "reject",
+  "python_rules": [
+   "R4"
+  ],
+  "python_output": [
+   "R4 at site.pages[0].blocks[4].anchor: anchor 'top' is used twice on this page",
+   "REJECTED: 1 problem(s)"
+  ],
+  "lean": "reject",
+  "lean_why": [
+   "R4 anchor used twice"
+  ],
+  "same_site": true,
+  "class": "agree: reject",
+  "group": "experiment"
+ },
+ {
+  "file": "tests/reject/36-anchor-duplicate-in-footer.json",
+  "python": "reject",
+  "python_rules": [
+   "R4"
+  ],
+  "python_output": [
+   "R4 at site.footer (on site.pages[0])[1].anchor: anchor 'top' is used twice on this page",
+   "REJECTED: 1 problem(s)"
+  ],
+  "lean": "reject",
+  "lean_why": [
+   "R4 anchor used twice"
+  ],
+  "same_site": true,
+  "class": "agree: reject",
+  "group": "experiment"
+ },
+ {
+  "file": "tests/reject/37-href-to-compiler-id.json",
+  "python": "reject",
+  "python_rules": [
+   "R4"
+  ],
+  "python_output": [
+   "R4 at site.pages[0].blocks[1].p[1].href: href '#x-main' is not a reference to an author anchor",
+   "REJECTED: 1 problem(s)"
+  ],
+  "lean": "reject",
+  "lean_why": [
+   "R5 href"
+  ],
+  "same_site": true,
+  "class": "agree: reject",
+  "group": "experiment"
+ },
+ {
+  "file": "tests/reject/38-href-to-compiler-id-on-site-path.json",
+  "python": "reject",
+  "python_rules": [
+   "R4"
+  ],
+  "python_output": [
+   "R4 at site.pages[0].blocks[1].p[1].href: href '/#x-main': fragment is not an author anchor",
+   "REJECTED: 1 problem(s)"
+  ],
+  "lean": "accept",
+  "lean_why": [],
+  "same_site": true,
+  "class": "Python rejects, Lean accepts",
+  "group": "experiment"
+ },
+ {
+  "file": "tests/reject/39-href-javascript.json",
+  "python": "reject",
+  "python_rules": [
+   "R5"
+  ],
+  "python_output": [
+   "R5 at site.pages[0].blocks[1].p[1].href: href 'javascript:alert(1)' is not https, http, mailto, tel, a site path or #anchor",
+   "REJECTED: 1 problem(s)"
+  ],
+  "lean": "reject",
+  "lean_why": [
+   "R5 href"
+  ],
+  "same_site": true,
+  "class": "agree: reject",
+  "group": "experiment"
+ },
+ {
+  "file": "tests/reject/40-href-javascript-mixed-case.json",
+  "python": "reject",
+  "python_rules": [
+   "R5"
+  ],
+  "python_output": [
+   "R5 at site.pages[0].blocks[1].p[1].href: href 'JaVaScRiPt:alert(1)' is not https, http, mailto, tel, a site path or #anchor",
+   "REJECTED: 1 problem(s)"
+  ],
+  "lean": "reject",
+  "lean_why": [
+   "R5 href"
+  ],
+  "same_site": true,
+  "class": "agree: reject",
+  "group": "experiment"
+ },
+ {
+  "file": "tests/reject/41-href-data.json",
+  "python": "reject",
+  "python_rules": [
+   "R5"
+  ],
+  "python_output": [
+   "R5 at site.pages[0].blocks[1].p[1].href: href 'data:text/html,<script>alert(1)</script>' is not https, http, mailto, tel, a site path or #anchor",
+   "REJECTED: 1 problem(s)"
+  ],
+  "lean": "reject",
+  "lean_why": [
+   "R5 href"
+  ],
+  "same_site": true,
+  "class": "agree: reject",
+  "group": "experiment"
+ },
+ {
+  "file": "tests/reject/42-href-relative.json",
+  "python": "reject",
+  "python_rules": [
+   "R5"
+  ],
+  "python_output": [
+   "R5 at site.pages[0].blocks[1].p[1].href: href 'page.html' is not https, http, mailto, tel, a site path or #anchor",
+   "REJECTED: 1 problem(s)"
+  ],
+  "lean": "reject",
+  "lean_why": [
+   "R5 href"
+  ],
+  "same_site": true,
+  "class": "agree: reject",
+  "group": "experiment"
+ },
+ {
+  "file": "tests/reject/43-href-protocol-relative.json",
+  "python": "reject",
+  "python_rules": [
+   "R5"
+  ],
+  "python_output": [
+   "R5 at site.pages[0].blocks[1].p[1].href: href '//evil.example/' is not a site path (it names another host)",
+   "REJECTED: 1 problem(s)"
+  ],
+  "lean": "accept",
+  "lean_why": [],
+  "same_site": true,
+  "class": "Python rejects, Lean accepts",
+  "group": "experiment"
+ },
+ {
+  "file": "tests/reject/44-href-backslash.json",
+  "python": "reject",
+  "python_rules": [
+   "R5"
+  ],
+  "python_output": [
+   "R5 at site.pages[0].blocks[1].p[1].href: href '/\\\\evil.example/' contains whitespace, a control character or a backslash",
+   "REJECTED: 1 problem(s)"
+  ],
+  "lean": "accept",
+  "lean_why": [],
+  "same_site": true,
+  "class": "Python rejects, Lean accepts",
+  "group": "experiment"
+ },
+ {
+  "file": "tests/reject/45-href-with-tab.json",
+  "python": "reject",
+  "python_rules": [
+   "R5"
+  ],
+  "python_output": [
+   "R5 at site.pages[0].blocks[1].p[1].href: href '/\\t/evil.example/' contains whitespace, a control character or a backslash",
+   "REJECTED: 1 problem(s)"
+  ],
+  "lean": "accept",
+  "lean_why": [],
+  "same_site": true,
+  "class": "Python rejects, Lean accepts",
+  "group": "experiment"
+ },
+ {
+  "file": "tests/reject/46-href-leading-space-javascript.json",
+  "python": "reject",
+  "python_rules": [
+   "R5"
+  ],
+  "python_output": [
+   "R5 at site.pages[0].blocks[1].p[1].href: href ' javascript:alert(1)' contains whitespace, a control character or a backslash",
+   "REJECTED: 1 problem(s)"
+  ],
+  "lean": "reject",
+  "lean_why": [
+   "R5 href"
+  ],
+  "same_site": true,
+  "class": "agree: reject",
+  "group": "experiment"
+ },
+ {
+  "file": "tests/reject/47-href-missing-anchor.json",
+  "python": "reject",
+  "python_rules": [
+   "R5"
+  ],
+  "python_output": [
+   "R5 at site.pages[0].blocks[1].p[1].href: href '#nowhere': no such anchor on this page",
+   "REJECTED: 1 problem(s)"
+  ],
+  "lean": "reject",
+  "lean_why": [
+   "R5 href"
+  ],
+  "same_site": true,
+  "class": "agree: reject",
+  "group": "experiment"
+ },
+ {
+  "file": "tests/reject/48-href-empty.json",
+  "python": "reject",
+  "python_rules": [
+   "R5"
+  ],
+  "python_output": [
+   "R5 at site.pages[0].blocks[1].p[1].href: href '' is not https, http, mailto, tel, a site path or #anchor",
+   "REJECTED: 1 problem(s)"
+  ],
+  "lean": "reject",
+  "lean_why": [
+   "R5 href"
+  ],
+  "same_site": true,
+  "class": "agree: reject",
+  "group": "experiment"
+ },
+ {
+  "file": "tests/reject/49-href-https-no-host.json",
+  "python": "reject",
+  "python_rules": [
+   "R5"
+  ],
+  "python_output": [
+   "R5 at site.pages[0].blocks[1].p[1].href: href 'https://' has no host",
+   "REJECTED: 1 problem(s)"
+  ],
+  "lean": "accept",
+  "lean_why": [],
+  "same_site": true,
+  "class": "Python rejects, Lean accepts",
+  "group": "experiment"
+ },
+ {
+  "file": "tests/reject/50-nav-href-javascript.json",
+  "python": "reject",
+  "python_rules": [
+   "R5"
+  ],
+  "python_output": [
+   "R5 at site.nav[0].href (on site.pages[0]): href 'javascript:void(0)' is not https, http, mailto, tel, a site path or #anchor",
+   "REJECTED: 1 problem(s)"
+  ],
+  "lean": "reject",
+  "lean_why": [
+   "R5 href"
+  ],
+  "same_site": true,
+  "class": "agree: reject",
+  "group": "experiment"
+ },
+ {
+  "file": "tests/reject/51-form-action-javascript.json",
+  "python": "reject",
+  "python_rules": [
+   "R5"
+  ],
+  "python_output": [
+   "R5 at site.pages[0].blocks[3].form.action: href 'javascript:alert(1)' is not https, http, mailto, tel, a site path or #anchor",
+   "REJECTED: 1 problem(s)"
+  ],
+  "lean": "reject",
+  "lean_why": [
+   "R5 href"
+  ],
+  "same_site": true,
+  "class": "agree: reject",
+  "group": "experiment"
+ },
+ {
+  "file": "tests/reject/52-lang-bad-site.json",
+  "python": "reject",
+  "python_rules": [
+   "R6"
+  ],
+  "python_output": [
+   "R6 at site.lang: lang 'english' does not match the language pattern",
+   "REJECTED: 1 problem(s)"
+  ],
+  "lean": "reject",
+  "lean_why": [
+   "R6 site lang"
+  ],
+  "same_site": true,
+  "class": "agree: reject",
+  "group": "experiment"
+ },
+ {
+  "file": "tests/reject/53-lang-missing-site.json",
+  "python": "reject",
+  "python_rules": [
+   "SHAPE"
+  ],
+  "python_output": [
+   "SHAPE at site: missing key 'lang'",
+   "REJECTED: 1 problem(s)"
+  ],
+  "lean": "inexpressible",
+  "lean_why": [
+   "site: missing key 'lang': the Lean field is not optional"
+  ],
+  "same_site": null,
+  "class": "no Lean term; Python rejects",
+  "group": "experiment"
+ },
+ {
+  "file": "tests/reject/54-lang-bad-inline.json",
+  "python": "reject",
+  "python_rules": [
+   "R6"
+  ],
+  "python_output": [
+   "R6 at site.pages[0].blocks[1].p[2].lang: lang 'fr\" onload=\"x' does not match the language pattern",
+   "REJECTED: 1 problem(s)"
+  ],
+  "lean": "reject",
+  "lean_why": [
+   "R6 lang on a text run"
+  ],
+  "same_site": true,
+  "class": "agree: reject",
+  "group": "experiment"
+ },
+ {
+  "file": "tests/reject/55-lang-bad-page.json",
+  "python": "reject",
+  "python_rules": [
+   "R6"
+  ],
+  "python_output": [
+   "R6 at site.pages[0].lang: lang 'e' does not match the language pattern",
+   "REJECTED: 1 problem(s)"
+  ],
+  "lean": "reject",
+  "lean_why": [
+   "R6 page lang"
+  ],
+  "same_site": true,
+  "class": "agree: reject",
+  "group": "experiment"
+ },
+ {
+  "file": "tests/reject/56-field-kind-select.json",
+  "python": "reject",
+  "python_rules": [
+   "R8"
+  ],
+  "python_output": [
+   "R8 at site.pages[0].blocks[3].form.fields[0].kind: field kind 'select' is not one of the listed kinds",
+   "REJECTED: 1 problem(s)"
+  ],
+  "lean": "inexpressible",
+  "lean_why": [
+   "site.pages[0].blocks[3].form.fields[0].kind: field kind 'select' is not one the Lean type has"
+  ],
+  "same_site": null,
+  "class": "no Lean term; Python rejects",
+  "group": "experiment"
+ },
+ {
+  "file": "tests/reject/57-field-kind-password.json",
+  "python": "reject",
+  "python_rules": [
+   "R8"
+  ],
+  "python_output": [
+   "R8 at site.pages[0].blocks[3].form.fields[0].kind: field kind 'password' is not one of the listed kinds",
+   "REJECTED: 1 problem(s)"
+  ],
+  "lean": "inexpressible",
+  "lean_why": [
+   "site.pages[0].blocks[3].form.fields[0].kind: field kind 'password' is not one the Lean type has"
+  ],
+  "same_site": null,
+  "class": "no Lean term; Python rejects",
+  "group": "experiment"
+ },
+ {
+  "file": "tests/reject/58-field-kind-hidden.json",
+  "python": "reject",
+  "python_rules": [
+   "R8"
+  ],
+  "python_output": [
+   "R8 at site.pages[0].blocks[3].form.fields[0].kind: field kind 'hidden' is not one of the listed kinds",
+   "REJECTED: 1 problem(s)"
+  ],
+  "lean": "inexpressible",
+  "lean_why": [
+   "site.pages[0].blocks[3].form.fields[0].kind: field kind 'hidden' is not one the Lean type has"
+  ],
+  "same_site": null,
+  "class": "no Lean term; Python rejects",
+  "group": "experiment"
+ },
+ {
+  "file": "tests/reject/59-field-name-bad.json",
+  "python": "reject",
+  "python_rules": [
+   "R9"
+  ],
+  "python_output": [
+   "R9 at site.pages[0].blocks[3].form.fields[0].name: field name 'Name\" autofocus=\"' does not match ^[a-z][a-z0-9_-]*$",
+   "REJECTED: 1 problem(s)"
+  ],
+  "lean": "reject",
+  "lean_why": [
+   "R9 field name"
+  ],
+  "same_site": true,
+  "class": "agree: reject",
+  "group": "experiment"
+ },
+ {
+  "file": "tests/reject/60-field-name-starts-with-digit.json",
+  "python": "reject",
+  "python_rules": [
+   "R9"
+  ],
+  "python_output": [
+   "R9 at site.pages[0].blocks[3].form.fields[0].name: field name '1name' does not match ^[a-z][a-z0-9_-]*$",
+   "REJECTED: 1 problem(s)"
+  ],
+  "lean": "reject",
+  "lean_why": [
+   "R9 field name"
+  ],
+  "same_site": true,
+  "class": "agree: reject",
+  "group": "experiment"
+ },
+ {
+  "file": "tests/reject/61-depth-seven.json",
+  "python": "reject",
+  "python_rules": [
+   "R10"
+  ],
+  "python_output": [
+   "R10 at site.pages[0].blocks[4].quote[0].quote[0].quote[0].quote[0].quote[0].quote[0]: blocks nest more than 6 deep",
+   "REJECTED: 1 problem(s)"
+  ],
+  "lean": "reject",
+  "lean_why": [
+   "R10 depth (blocks)"
+  ],
+  "same_site": true,
+  "class": "agree: reject",
+  "group": "experiment"
+ },
+ {
+  "file": "tests/reject/62-path-no-leading-slash.json",
+  "python": "reject",
+  "python_rules": [
+   "R11"
+  ],
+  "python_output": [
+   "R11 at site.pages[0].path: path 'about/' must start with / and use only a-z 0-9 - _ . /",
+   "REJECTED: 1 problem(s)"
+  ],
+  "lean": "reject",
+  "lean_why": [
+   "R11 page path"
+  ],
+  "same_site": true,
+  "class": "agree: reject",
+  "group": "experiment"
+ },
+ {
+  "file": "tests/reject/63-path-dot-dot.json",
+  "python": "reject",
+  "python_rules": [
+   "R11"
+  ],
+  "python_output": [
+   "R11 at site.pages[0].path: path '/a/../b/' contains ..",
+   "REJECTED: 1 problem(s)"
+  ],
+  "lean": "reject",
+  "lean_why": [
+   "R11 page path"
+  ],
+  "same_site": true,
+  "class": "agree: reject",
+  "group": "experiment"
+ },
+ {
+  "file": "tests/reject/64-path-uppercase.json",
+  "python": "reject",
+  "python_rules": [
+   "R11"
+  ],
+  "python_output": [
+   "R11 at site.pages[0].path: path '/About/' must start with / and use only a-z 0-9 - _ . /",
+   "REJECTED: 1 problem(s)"
+  ],
+  "lean": "reject",
+  "lean_why": [
+   "R11 page path"
+  ],
+  "same_site": true,
+  "class": "agree: reject",
+  "group": "experiment"
+ },
+ {
+  "file": "tests/reject/65-image-src-dot-dot.json",
+  "python": "reject",
+  "python_rules": [
+   "R11"
+  ],
+  "python_output": [
+   "R11 at site.pages[0].blocks[2].image.src: path '/img/../../etc/passwd.png' contains ..",
+   "REJECTED: 1 problem(s)"
+  ],
+  "lean": "reject",
+  "lean_why": [
+   "R11 image src"
+  ],
+  "same_site": true,
+  "class": "agree: reject",
+  "group": "experiment"
+ },
+ {
+  "file": "tests/reject/66-image-src-with-quote.json",
+  "python": "reject",
+  "python_rules": [
+   "R11"
+  ],
+  "python_output": [
+   "R11 at site.pages[0].blocks[2].image.src: path '/img/a.png\" onerror=\"alert(1)' must start with / and use only a-z 0-9 - _ . /",
+   "REJECTED: 1 problem(s)"
+  ],
+  "lean": "reject",
+  "lean_why": [
+   "R11 image src"
+  ],
+  "same_site": true,
+  "class": "agree: reject",
+  "group": "experiment"
+ },
+ {
+  "file": "tests/reject/67-path-duplicate.json",
+  "python": "reject",
+  "python_rules": [
+   "G2"
+  ],
+  "python_output": [
+   "G2 at site.pages[1].path: path '/index.html' is the same page as site.pages[0]",
+   "REJECTED: 1 problem(s)"
+  ],
+  "lean": "accept",
+  "lean_why": [],
+  "same_site": true,
+  "class": "Python rejects, Lean accepts",
+  "group": "experiment"
+ },
+ {
+  "file": "tests/reject/68-image-src-not-an-image.json",
+  "python": "reject",
+  "python_rules": [
+   "G4"
+  ],
+  "python_output": [
+   "G4 at site.pages[0].blocks[2].image.src: image path must end in one of .png .jpg .jpeg .gif .webp .svg .avif",
+   "REJECTED: 1 problem(s)"
+  ],
+  "lean": "accept",
+  "lean_why": [],
+  "same_site": true,
+  "class": "Python rejects, Lean accepts",
+  "group": "experiment"
+ },
+ {
+  "file": "tests/reject/69-image-src-is-the-stylesheet.json",
+  "python": "reject",
+  "python_rules": [
+   "G4"
+  ],
+  "python_output": [
+   "G4 at site.pages[0].blocks[2].image.src: image path must end in one of .png .jpg .jpeg .gif .webp .svg .avif",
+   "REJECTED: 1 problem(s)"
+  ],
+  "lean": "accept",
+  "lean_why": [],
+  "same_site": true,
+  "class": "Python rejects, Lean accepts",
+  "group": "experiment"
+ },
+ {
+  "file": "tests/reject/70-link-inside-link.json",
+  "python": "reject",
+  "python_rules": [
+   "G5"
+  ],
+  "python_output": [
+   "G5 at site.pages[0].blocks[1].p[1].link[1]: a link inside a link",
+   "REJECTED: 1 problem(s)"
+  ],
+  "lean": "reject",
+  "lean_why": [
+   "gap1 link inside a link"
+  ],
+  "same_site": true,
+  "class": "agree: reject",
+  "group": "experiment"
+ },
+ {
+  "file": "tests/reject/71-radio-without-options.json",
+  "python": "reject",
+  "python_rules": [
+   "G7"
+  ],
+  "python_output": [
+   "G7 at site.pages[0].blocks[3].form.fields[1].options: a radio field needs at least one option",
+   "REJECTED: 1 problem(s)"
+  ],
+  "lean": "accept",
+  "lean_why": [],
+  "same_site": true,
+  "class": "Python rejects, Lean accepts",
+  "group": "experiment"
+ },
+ {
+  "file": "tests/reject/72-field-name-twice.json",
+  "python": "reject",
+  "python_rules": [
+   "G8"
+  ],
+  "python_output": [
+   "G8 at site.pages[0].blocks[3].form.fields[1].name: field name 'name' is used twice in this form",
+   "REJECTED: 1 problem(s)"
+  ],
+  "lean": "accept",
+  "lean_why": [],
+  "same_site": true,
+  "class": "Python rejects, Lean accepts",
+  "group": "experiment"
+ },
+ {
+  "file": "tests/reject/73-image-width-zero.json",
+  "python": "reject",
+  "python_rules": [
+   "G9"
+  ],
+  "python_output": [
+   "G9 at site.pages[0].blocks[2].image.width: width must be a whole number from 1 to 20000",
+   "REJECTED: 1 problem(s)"
+  ],
+  "lean": "accept",
+  "lean_why": [],
+  "same_site": true,
+  "class": "Python rejects, Lean accepts",
+  "group": "experiment"
+ },
+ {
+  "file": "tests/reject/74-image-width-a-string.json",
+  "python": "reject",
+  "python_rules": [
+   "SHAPE"
+  ],
+  "python_output": [
+   "SHAPE at site.pages[0].blocks[2].image.width: width must be a whole number from 1 to 20000",
+   "REJECTED: 1 problem(s)"
+  ],
+  "lean": "inexpressible",
+  "lean_why": [
+   "site.pages[0].blocks[2].image.width: expected a natural number, got '100%'"
+  ],
+  "same_site": null,
+  "class": "no Lean term; Python rejects",
+  "group": "experiment"
+ },
+ {
+  "file": "tests/reject/75-blank-site-name.json",
+  "python": "reject",
+  "python_rules": [
+   "R2"
+  ],
+  "python_output": [
+   "R2 at site.name: site name is blank",
+   "REJECTED: 1 problem(s)"
+  ],
+  "lean": "accept",
+  "lean_why": [],
+  "same_site": true,
+  "class": "Python rejects, Lean accepts",
+  "group": "experiment"
+ },
+ {
+  "file": "tests/reject/76-link-text-with-edge-space.json",
+  "python": "reject",
+  "python_rules": [
+   "G11"
+  ],
+  "python_output": [
+   "G11 at site.pages[0].blocks[1].p[1]: link text has white space at an end, a run of spaces, a tab or line break, or a br at an end",
+   "REJECTED: 1 problem(s)"
+  ],
+  "lean": "accept",
+  "lean_why": [],
+  "same_site": true,
+  "class": "Python rejects, Lean accepts",
+  "group": "experiment"
+ },
+ {
+  "file": "tests/reject/77-label-with-line-break.json",
+  "python": "reject",
+  "python_rules": [
+   "G11"
+  ],
+  "python_output": [
+   "G11 at site.pages[0].blocks[3].form.fields[0].label: field label has white space at an end, a run of spaces, or a tab or line break",
+   "REJECTED: 1 problem(s)"
+  ],
+  "lean": "accept",
+  "lean_why": [],
+  "same_site": true,
+  "class": "Python rejects, Lean accepts",
+  "group": "experiment"
+ },
+ {
+  "file": "tests/reject/78-emoji-in-text.json",
+  "python": "reject",
+  "python_rules": [
+   "G12"
+  ],
+  "python_output": [
+   "G12 at site.pages[0].blocks[1].p[0]: text contains characters painted with a colour font (emoji): U+1F389",
+   "REJECTED: 1 problem(s)"
+  ],
+  "lean": "accept",
+  "lean_why": [],
+  "same_site": true,
+  "class": "Python rejects, Lean accepts",
+  "group": "experiment"
+ },
+ {
+  "file": "tests/reject/79-emoji-variation-selector.json",
+  "python": "reject",
+  "python_rules": [
+   "G12"
+  ],
+  "python_output": [
+   "G12 at site.pages[0].blocks[0].content[0]: text contains characters painted with a colour font (emoji): U+FE0F",
+   "REJECTED: 1 problem(s)"
+  ],
+  "lean": "accept",
+  "lean_why": [],
+  "same_site": true,
+  "class": "Python rejects, Lean accepts",
+  "group": "experiment"
+ },
+ {
+  "file": "tests/reject/80-emoji-bmp-in-link.json",
+  "python": "reject",
+  "python_rules": [
+   "G12"
+  ],
+  "python_output": [
+   "G12 at site.pages[0].blocks[1].p[1].link[0]: text contains characters painted with a colour font (emoji): U+2705",
+   "REJECTED: 1 problem(s)"
+  ],
+  "lean": "accept",
+  "lean_why": [],
+  "same_site": true,
+  "class": "Python rejects, Lean accepts",
+  "group": "experiment"
+ },
+ {
+  "file": "tests/reject/81-inline-too-deep.json",
+  "python": "reject",
+  "python_rules": [
+   "G6"
+  ],
+  "python_output": [
+   "G6 at site.pages[0].blocks[1].p[2].em[0].em[0].em[0].em[0].em[0].em[0].em[0].em[0]: inline content nests more than 8 deep",
+   "REJECTED: 1 problem(s)"
+  ],
+  "lean": "accept",
+  "lean_why": [],
+  "same_site": true,
+  "class": "Python rejects, Lean accepts",
+  "group": "experiment"
+ },
+ {
+  "file": "tests/reject/raw-duplicate-key.json",
+  "python": "reject",
+  "python_rules": [
+   "SHAPE"
+  ],
+  "python_output": [
+   "SHAPE at file: not a readable strict JSON file: duplicate key 'lang' in an object",
+   "REJECTED: 1 problem(s)"
+  ],
+  "lean": "inexpressible",
+  "lean_why": [
+   "file: duplicate key 'lang' in an object"
+  ],
+  "same_site": null,
+  "class": "no Lean term; Python rejects",
+  "group": "experiment"
+ },
+ {
+  "file": "tests/reject/raw-float-width.json",
+  "python": "reject",
+  "python_rules": [
+   "SHAPE"
+  ],
+  "python_output": [
+   "SHAPE at file: not a readable strict JSON file: number 120.5 is not a whole number",
+   "REJECTED: 1 problem(s)"
+  ],
+  "lean": "inexpressible",
+  "lean_why": [
+   "site.pages[0].blocks[2].image.width: expected a natural number, got 120.5"
+  ],
+  "same_site": null,
+  "class": "no Lean term; Python rejects",
+  "group": "experiment"
+ },
+ {
+  "file": "tests/reject/raw-lone-surrogate.json",
+  "python": "reject",
+  "python_rules": [
+   "G1"
+  ],
+  "python_output": [
+   "G1 at site.pages[0].blocks[1].p[0]: text contains control or non-characters: U+D800",
+   "REJECTED: 1 problem(s)"
+  ],
+  "lean": "inexpressible",
+  "lean_why": [
+   "site.pages[0].blocks[1].p[0]: string holds a lone surrogate U+D800; Lean strings cannot"
+  ],
+  "same_site": null,
+  "class": "no Lean term; Python rejects",
+  "group": "experiment"
+ },
+ {
+  "file": "tests/reject/raw-nan.json",
+  "python": "reject",
+  "python_rules": [
+   "SHAPE"
+  ],
+  "python_output": [
+   "SHAPE at file: not a readable strict JSON file: NaN is not allowed",
+   "REJECTED: 1 problem(s)"
+  ],
+  "lean": "inexpressible",
+  "lean_why": [
+   "file: NaN is not a JSON value the types hold"
+  ],
+  "same_site": null,
+  "class": "no Lean term; Python rejects",
+  "group": "experiment"
+ },
+ {
+  "file": "tests/reject/raw-not-json.json",
+  "python": "reject",
+  "python_rules": [
+   "SHAPE"
+  ],
+  "python_output": [
+   "SHAPE at file: not a readable strict JSON file: Expecting value: line 1 column 1 (char 0)",
+   "REJECTED: 1 problem(s)"
+  ],
+  "lean": "inexpressible",
+  "lean_why": [
+   "file: not JSON: Expecting value: line 1 column 1 (char 0)"
+  ],
+  "same_site": null,
+  "class": "no Lean term; Python rejects",
+  "group": "experiment"
+ },
+ {
+  "file": "tests/reject/raw-top-level-list.json",
+  "python": "reject",
+  "python_rules": [
+   "SHAPE"
+  ],
+  "python_output": [
+   "SHAPE at site: expected an object, got list",
+   "REJECTED: 1 problem(s)"
+  ],
+  "lean": "inexpressible",
+  "lean_why": [
+   "site: expected an object, got list"
+  ],
+  "same_site": null,
+  "class": "no Lean term; Python rejects",
+  "group": "experiment"
+ },
+ {
+  "file": "cross/probes/a01-unused-site-footer-fine.json",
+  "python": "accept",
+  "python_rules": [],
+  "python_output": [
+   "ACCEPTED: 1 page(s)"
+  ],
+  "lean": "accept",
+  "lean_why": [],
+  "same_site": true,
+  "class": "agree: accept",
+  "group": "probe"
+ },
+ {
+  "file": "cross/probes/a02-unused-site-footer-blank-heading.json",
+  "python": "accept",
+  "python_rules": [],
+  "python_output": [
+   "ACCEPTED: 1 page(s)"
+  ],
+  "lean": "reject",
+  "lean_why": [
+   "site parts: R2 blank heading or page title"
+  ],
+  "same_site": true,
+  "class": "PYTHON ACCEPTS, LEAN REJECTS",
+  "group": "probe"
+ },
+ {
+  "file": "cross/probes/a03-unused-site-footer-heading-level-5.json",
+  "python": "accept",
+  "python_rules": [],
+  "python_output": [
+   "ACCEPTED: 1 page(s)"
+  ],
+  "lean": "reject",
+  "lean_why": [
+   "site parts: heading level not 2-4"
+  ],
+  "same_site": true,
+  "class": "PYTHON ACCEPTS, LEAN REJECTS",
+  "group": "probe"
+ },
+ {
+  "file": "cross/probes/a04-unused-site-footer-image-neither.json",
+  "python": "accept",
+  "python_rules": [],
+  "python_output": [
+   "ACCEPTED: 1 page(s)"
+  ],
+  "lean": "reject",
+  "lean_why": [
+   "site parts: R3 image alt/decorative"
+  ],
+  "same_site": true,
+  "class": "PYTHON ACCEPTS, LEAN REJECTS",
+  "group": "probe"
+ },
+ {
+  "file": "cross/probes/a05-unused-site-footer-image-both.json",
+  "python": "accept",
+  "python_rules": [],
+  "python_output": [
+   "ACCEPTED: 1 page(s)"
+  ],
+  "lean": "reject",
+  "lean_why": [
+   "site parts: R3 image alt/decorative"
+  ],
+  "same_site": true,
+  "class": "PYTHON ACCEPTS, LEAN REJECTS",
+  "group": "probe"
+ },
+ {
+  "file": "cross/probes/a06-unused-site-footer-link-in-link.json",
+  "python": "accept",
+  "python_rules": [],
+  "python_output": [
+   "ACCEPTED: 1 page(s)"
+  ],
+  "lean": "reject",
+  "lean_why": [
+   "site parts: gap1 link inside a link"
+  ],
+  "same_site": true,
+  "class": "PYTHON ACCEPTS, LEAN REJECTS",
+  "group": "probe"
+ },
+ {
+  "file": "cross/probes/a07-unused-site-footer-blank-link.json",
+  "python": "accept",
+  "python_rules": [],
+  "python_output": [
+   "ACCEPTED: 1 page(s)"
+  ],
+  "lean": "reject",
+  "lean_why": [
+   "site parts: R2 blank link or nav name"
+  ],
+  "same_site": true,
+  "class": "PYTHON ACCEPTS, LEAN REJECTS",
+  "group": "probe"
+ },
+ {
+  "file": "cross/probes/a08-unused-site-footer-bad-lang.json",
+  "python": "accept",
+  "python_rules": [],
+  "python_output": [
+   "ACCEPTED: 1 page(s)"
+  ],
+  "lean": "reject",
+  "lean_why": [
+   "site parts: R6 lang on a text run"
+  ],
+  "same_site": true,
+  "class": "PYTHON ACCEPTS, LEAN REJECTS",
+  "group": "probe"
+ },
+ {
+  "file": "cross/probes/a09-unused-site-footer-depth-7.json",
+  "python": "accept",
+  "python_rules": [],
+  "python_output": [
+   "ACCEPTED: 1 page(s)"
+  ],
+  "lean": "reject",
+  "lean_why": [
+   "site parts: R10 depth (site footer)"
+  ],
+  "same_site": true,
+  "class": "PYTHON ACCEPTS, LEAN REJECTS",
+  "group": "probe"
+ },
+ {
+  "file": "cross/probes/a10-unused-site-footer-bad-field-name.json",
+  "python": "accept",
+  "python_rules": [],
+  "python_output": [
+   "ACCEPTED: 1 page(s)"
+  ],
+  "lean": "reject",
+  "lean_why": [
+   "site parts: R9 field name"
+  ],
+  "same_site": true,
+  "class": "PYTHON ACCEPTS, LEAN REJECTS",
+  "group": "probe"
+ },
+ {
+  "file": "cross/probes/a11-unused-site-footer-blank-submit.json",
+  "python": "accept",
+  "python_rules": [],
+  "python_output": [
+   "ACCEPTED: 1 page(s)"
+  ],
+  "lean": "reject",
+  "lean_why": [
+   "site parts: R2 blank submit"
+  ],
+  "same_site": true,
+  "class": "PYTHON ACCEPTS, LEAN REJECTS",
+  "group": "probe"
+ },
+ {
+  "file": "cross/probes/a12-unused-site-footer-anchor-x.json",
+  "python": "accept",
+  "python_rules": [],
+  "python_output": [
+   "ACCEPTED: 1 page(s)"
+  ],
+  "lean": "reject",
+  "lean_why": [
+   "site parts: R4 anchor shape"
+  ],
+  "same_site": true,
+  "class": "PYTHON ACCEPTS, LEAN REJECTS",
+  "group": "probe"
+ },
+ {
+  "file": "cross/probes/a13-unused-site-footer-image-src-bad.json",
+  "python": "accept",
+  "python_rules": [],
+  "python_output": [
+   "ACCEPTED: 1 page(s)"
+  ],
+  "lean": "reject",
+  "lean_why": [
+   "site parts: R11 image src"
+  ],
+  "same_site": true,
+  "class": "PYTHON ACCEPTS, LEAN REJECTS",
+  "group": "probe"
+ },
+ {
+  "file": "cross/probes/a14-unused-site-footer-not-blocks.json",
+  "python": "accept",
+  "python_rules": [],
+  "python_output": [
+   "ACCEPTED: 1 page(s)"
+  ],
+  "lean": "inexpressible",
+  "lean_why": [
+   "site.footer[0]: a block is an object, got int"
+  ],
+  "same_site": null,
+  "class": "NO LEAN TERM; PYTHON ACCEPTS",
+  "group": "probe"
+ },
+ {
+  "file": "cross/probes/a15-unused-site-footer-unknown-block.json",
+  "python": "accept",
+  "python_rules": [],
+  "python_output": [
+   "ACCEPTED: 1 page(s)"
+  ],
+  "lean": "inexpressible",
+  "lean_why": [
+   "site.footer[0]: unknown block with keys ['script']"
+  ],
+  "same_site": null,
+  "class": "NO LEAN TERM; PYTHON ACCEPTS",
+  "group": "probe"
+ },
+ {
+  "file": "cross/probes/a16-unused-site-footer-href-javascript.json",
+  "python": "accept",
+  "python_rules": [],
+  "python_output": [
+   "ACCEPTED: 1 page(s)"
+  ],
+  "lean": "accept",
+  "lean_why": [],
+  "same_site": true,
+  "class": "agree: accept",
+  "group": "probe"
+ },
+ {
+  "file": "cross/probes/a17-unused-site-footer-lone-surrogate.json",
+  "python": "accept",
+  "python_rules": [],
+  "python_output": [
+   "ACCEPTED: 1 page(s)"
+  ],
+  "lean": "inexpressible",
+  "lean_why": [
+   "site.footer[0].p[0]: string holds a lone surrogate U+D800; Lean strings cannot"
+  ],
+  "same_site": null,
+  "class": "NO LEAN TERM; PYTHON ACCEPTS",
+  "group": "probe"
+ },
+ {
+  "file": "cross/probes/a18-unused-site-footer-blank-radio-option.json",
+  "python": "accept",
+  "python_rules": [],
+  "python_output": [
+   "ACCEPTED: 1 page(s)"
+  ],
+  "lean": "reject",
+  "lean_why": [
+   "site parts: R2 blank radio option"
+  ],
+  "same_site": true,
+  "class": "PYTHON ACCEPTS, LEAN REJECTS",
+  "group": "probe"
+ },
+ {
+  "file": "cross/probes/a19-unused-site-footer-emoji.json",
+  "python": "accept",
+  "python_rules": [],
+  "python_output": [
+   "ACCEPTED: 1 page(s)"
+  ],
+  "lean": "accept",
+  "lean_why": [],
+  "same_site": true,
+  "class": "agree: accept",
+  "group": "probe"
+ },
+ {
+  "file": "cross/probes/a20-unused-site-footer-anchor-clash-with-page.json",
+  "python": "accept",
+  "python_rules": [],
+  "python_output": [
+   "ACCEPTED: 1 page(s)"
+  ],
+  "lean": "accept",
+  "lean_why": [],
+  "same_site": true,
+  "class": "agree: accept",
+  "group": "probe"
+ },
+ {
+  "file": "cross/probes/a21-unused-site-footer-two-pages-one-uses-it-blank-heading.json",
+  "python": "reject",
+  "python_rules": [
+   "R2"
+  ],
+  "python_output": [
+   "R2 at site.footer (on site.pages[0])[0]: heading is blank",
+   "REJECTED: 1 problem(s)"
+  ],
+  "lean": "reject",
+  "lean_why": [
+   "site parts: R2 blank heading or page title",
+   "R2 blank heading or page title"
+  ],
+  "same_site": true,
+  "class": "agree: reject",
+  "group": "probe"
+ },
+ {
+  "file": "cross/probes/b01-no-pages-fine.json",
+  "python": "accept",
+  "python_rules": [],
+  "python_output": [
+   "ACCEPTED: 0 page(s)"
+  ],
+  "lean": "accept",
+  "lean_why": [],
+  "same_site": true,
+  "class": "agree: accept",
+  "group": "probe"
+ },
+ {
+  "file": "cross/probes/b02-no-pages-footer-blank-heading.json",
+  "python": "reject",
+  "python_rules": [
+   "R2"
+  ],
+  "python_output": [
+   "R2 at site.footer[0]: heading is blank",
+   "REJECTED: 1 problem(s)"
+  ],
+  "lean": "reject",
+  "lean_why": [
+   "site parts: R2 blank heading or page title"
+  ],
+  "same_site": true,
+  "class": "agree: reject",
+  "group": "probe"
+ },
+ {
+  "file": "cross/probes/b03-no-pages-nav-href-javascript.json",
+  "python": "reject",
+  "python_rules": [
+   "R5"
+  ],
+  "python_output": [
+   "R5 at site.nav[0].href: href 'javascript:alert(1)' is not https, http, mailto, tel, a site path or #anchor",
+   "REJECTED: 1 problem(s)"
+  ],
+  "lean": "accept",
+  "lean_why": [],
+  "same_site": true,
+  "class": "Python rejects, Lean accepts",
+  "group": "probe"
+ },
+ {
+  "file": "cross/probes/b04-no-pages-nav-href-missing-anchor.json",
+  "python": "reject",
+  "python_rules": [
+   "R5"
+  ],
+  "python_output": [
+   "R5 at site.nav[0].href: href '#top': no such anchor on this page",
+   "REJECTED: 1 problem(s)"
+  ],
+  "lean": "accept",
+  "lean_why": [],
+  "same_site": true,
+  "class": "Python rejects, Lean accepts",
+  "group": "probe"
+ },
+ {
+  "file": "cross/probes/b05-no-pages-mark-no-alt.json",
+  "python": "reject",
+  "python_rules": [
+   "R3"
+  ],
+  "python_output": [
+   "R3 at site.mark: image has neither alt nor decorative",
+   "REJECTED: 1 problem(s)"
+  ],
+  "lean": "reject",
+  "lean_why": [
+   "site parts: R3 image alt/decorative"
+  ],
+  "same_site": true,
+  "class": "agree: reject",
+  "group": "probe"
+ },
+ {
+  "file": "cross/probes/b06-no-pages-blank-site-name.json",
+  "python": "reject",
+  "python_rules": [
+   "R2"
+  ],
+  "python_output": [
+   "R2 at site.name: site name is blank",
+   "REJECTED: 1 problem(s)"
+  ],
+  "lean": "accept",
+  "lean_why": [],
+  "same_site": true,
+  "class": "Python rejects, Lean accepts",
+  "group": "probe"
+ },
+ {
+  "file": "cross/probes/b07-no-pages-footer-href-javascript.json",
+  "python": "reject",
+  "python_rules": [
+   "R5"
+  ],
+  "python_output": [
+   "R5 at site.footer[0].p[0].href: href 'javascript:alert(1)' is not https, http, mailto, tel, a site path or #anchor",
+   "REJECTED: 1 problem(s)"
+  ],
+  "lean": "accept",
+  "lean_why": [],
+  "same_site": true,
+  "class": "Python rejects, Lean accepts",
+  "group": "probe"
+ },
+ {
+  "file": "cross/probes/b08-no-pages-blank-nav-text.json",
+  "python": "reject",
+  "python_rules": [
+   "R2"
+  ],
+  "python_output": [
+   "R2 at site.nav[0].text: nav item is blank",
+   "REJECTED: 1 problem(s)"
+  ],
+  "lean": "reject",
+  "lean_why": [
+   "site parts: R2 blank link or nav name"
+  ],
+  "same_site": true,
+  "class": "agree: reject",
+  "group": "probe"
+ },
+ {
+  "file": "cross/probes/b09-no-pages-bad-site-lang.json",
+  "python": "reject",
+  "python_rules": [
+   "R6"
+  ],
+  "python_output": [
+   "R6 at site.lang: lang 'e' does not match the language pattern",
+   "REJECTED: 1 problem(s)"
+  ],
+  "lean": "reject",
+  "lean_why": [
+   "R6 site lang"
+  ],
+  "same_site": true,
+  "class": "agree: reject",
+  "group": "probe"
+ },
+ {
+  "file": "cross/probes/b10-no-pages-empty-everything.json",
+  "python": "accept",
+  "python_rules": [],
+  "python_output": [
+   "ACCEPTED: 0 page(s)"
+  ],
+  "lean": "accept",
+  "lean_why": [],
+  "same_site": true,
+  "class": "agree: accept",
+  "group": "probe"
+ },
+ {
+  "file": "cross/probes/c-link-name-only-bom.json",
+  "python": "reject",
+  "python_rules": [
+   "R2"
+  ],
+  "python_output": [
+   "R2 at site.pages[0].blocks[1].p[0]: link has a blank name",
+   "REJECTED: 1 problem(s)"
+  ],
+  "lean": "reject",
+  "lean_why": [
+   "R2 blank link or nav name"
+  ],
+  "same_site": true,
+  "class": "agree: reject",
+  "group": "probe"
+ },
+ {
+  "file": "cross/probes/c-link-name-only-braille-blank.json",
+  "python": "reject",
+  "python_rules": [
+   "R2"
+  ],
+  "python_output": [
+   "R2 at site.pages[0].blocks[1].p[0]: link has a blank name",
+   "REJECTED: 1 problem(s)"
+  ],
+  "lean": "reject",
+  "lean_why": [
+   "R2 blank link or nav name"
+  ],
+  "same_site": true,
+  "class": "agree: reject",
+  "group": "probe"
+ },
+ {
+  "file": "cross/probes/c-link-name-only-cgj-034f.json",
+  "python": "reject",
+  "python_rules": [
+   "R2"
+  ],
+  "python_output": [
+   "R2 at site.pages[0].blocks[1].p[0]: link has a blank name",
+   "REJECTED: 1 problem(s)"
+  ],
+  "lean": "reject",
+  "lean_why": [
+   "R2 blank link or nav name"
+  ],
+  "same_site": true,
+  "class": "agree: reject",
+  "group": "probe"
+ },
+ {
+  "file": "cross/probes/c-link-name-only-combining-acute-alone.json",
+  "python": "reject",
+  "python_rules": [
+   "R2"
+  ],
+  "python_output": [
+   "R2 at site.pages[0].blocks[1].p[0]: link has a blank name",
+   "REJECTED: 1 problem(s)"
+  ],
+  "lean": "accept",
+  "lean_why": [],
+  "same_site": true,
+  "class": "Python rejects, Lean accepts",
+  "group": "probe"
+ },
+ {
+  "file": "cross/probes/c-link-name-only-control-0001.json",
+  "python": "reject",
+  "python_rules": [
+   "G1",
+   "R2"
+  ],
+  "python_output": [
+   "G1 at site.pages[0].blocks[1].p[0].link[0]: text contains control or non-characters: U+0001",
+   "R2 at site.pages[0].blocks[1].p[0]: link has a blank name",
+   "REJECTED: 2 problem(s)"
+  ],
+  "lean": "accept",
+  "lean_why": [],
+  "same_site": true,
+  "class": "Python rejects, Lean accepts",
+  "group": "probe"
+ },
+ {
+  "file": "cross/probes/c-link-name-only-halfwidth-filler.json",
+  "python": "reject",
+  "python_rules": [
+   "R2"
+  ],
+  "python_output": [
+   "R2 at site.pages[0].blocks[1].p[0]: link has a blank name",
+   "REJECTED: 1 problem(s)"
+  ],
+  "lean": "reject",
+  "lean_why": [
+   "R2 blank link or nav name"
+  ],
+  "same_site": true,
+  "class": "agree: reject",
+  "group": "probe"
+ },
+ {
+  "file": "cross/probes/c-link-name-only-hangul-filler.json",
+  "python": "reject",
+  "python_rules": [
+   "R2"
+  ],
+  "python_output": [
+   "R2 at site.pages[0].blocks[1].p[0]: link has a blank name",
+   "REJECTED: 1 problem(s)"
+  ],
+  "lean": "reject",
+  "lean_why": [
+   "R2 blank link or nav name"
+  ],
+  "same_site": true,
+  "class": "agree: reject",
+  "group": "probe"
+ },
+ {
+  "file": "cross/probes/c-link-name-only-ideographic-space.json",
+  "python": "reject",
+  "python_rules": [
+   "R2"
+  ],
+  "python_output": [
+   "R2 at site.pages[0].blocks[1].p[0]: link has a blank name",
+   "REJECTED: 1 problem(s)"
+  ],
+  "lean": "reject",
+  "lean_why": [
+   "R2 blank link or nav name"
+  ],
+  "same_site": true,
+  "class": "agree: reject",
+  "group": "probe"
+ },
+ {
+  "file": "cross/probes/c-link-name-only-interlinear-anchor-fff9.json",
+  "python": "reject",
+  "python_rules": [
+   "R2"
+  ],
+  "python_output": [
+   "R2 at site.pages[0].blocks[1].p[0]: link has a blank name",
+   "REJECTED: 1 problem(s)"
+  ],
+  "lean": "accept",
+  "lean_why": [],
+  "same_site": true,
+  "class": "Python rejects, Lean accepts",
+  "group": "probe"
+ },
+ {
+  "file": "cross/probes/c-link-name-only-khmer-inherent-17b5.json",
+  "python": "reject",
+  "python_rules": [
+   "R2"
+  ],
+  "python_output": [
+   "R2 at site.pages[0].blocks[1].p[0]: link has a blank name",
+   "REJECTED: 1 problem(s)"
+  ],
+  "lean": "reject",
+  "lean_why": [
+   "R2 blank link or nav name"
+  ],
+  "same_site": true,
+  "class": "agree: reject",
+  "group": "probe"
+ },
+ {
+  "file": "cross/probes/c-link-name-only-language-tag-e0001.json",
+  "python": "reject",
+  "python_rules": [
+   "R2"
+  ],
+  "python_output": [
+   "R2 at site.pages[0].blocks[1].p[0]: link has a blank name",
+   "REJECTED: 1 problem(s)"
+  ],
+  "lean": "accept",
+  "lean_why": [],
+  "same_site": true,
+  "class": "Python rejects, Lean accepts",
+  "group": "probe"
+ },
+ {
+  "file": "cross/probes/c-link-name-only-line-separator.json",
+  "python": "reject",
+  "python_rules": [
+   "R2"
+  ],
+  "python_output": [
+   "R2 at site.pages[0].blocks[1].p[0]: link has a blank name",
+   "REJECTED: 1 problem(s)"
+  ],
+  "lean": "reject",
+  "lean_why": [
+   "R2 blank link or nav name"
+  ],
+  "same_site": true,
+  "class": "agree: reject",
+  "group": "probe"
+ },
+ {
+  "file": "cross/probes/c-link-name-only-mongolian-vowel-separator.json",
+  "python": "reject",
+  "python_rules": [
+   "R2"
+  ],
+  "python_output": [
+   "R2 at site.pages[0].blocks[1].p[0]: link has a blank name",
+   "REJECTED: 1 problem(s)"
+  ],
+  "lean": "reject",
+  "lean_why": [
+   "R2 blank link or nav name"
+  ],
+  "same_site": true,
+  "class": "agree: reject",
+  "group": "probe"
+ },
+ {
+  "file": "cross/probes/c-link-name-only-musical-null-notehead-1d159.json",
+  "python": "accept",
+  "python_rules": [],
+  "python_output": [
+   "ACCEPTED: 1 page(s)"
+  ],
+  "lean": "accept",
+  "lean_why": [],
+  "same_site": true,
+  "class": "agree: accept",
+  "group": "probe"
+ },
+ {
+  "file": "cross/probes/c-link-name-only-nbsp.json",
+  "python": "reject",
+  "python_rules": [
+   "R2"
+  ],
+  "python_output": [
+   "R2 at site.pages[0].blocks[1].p[0]: link has a blank name",
+   "REJECTED: 1 problem(s)"
+  ],
+  "lean": "reject",
+  "lean_why": [
+   "R2 blank link or nav name"
+  ],
+  "same_site": true,
+  "class": "agree: reject",
+  "group": "probe"
+ },
+ {
+  "file": "cross/probes/c-link-name-only-nel-0085.json",
+  "python": "reject",
+  "python_rules": [
+   "G1",
+   "R2"
+  ],
+  "python_output": [
+   "G1 at site.pages[0].blocks[1].p[0].link[0]: text contains control or non-characters: U+0085",
+   "R2 at site.pages[0].blocks[1].p[0]: link has a blank name",
+   "REJECTED: 2 problem(s)"
+  ],
+  "lean": "reject",
+  "lean_why": [
+   "R2 blank link or nav name"
+  ],
+  "same_site": true,
+  "class": "agree: reject",
+  "group": "probe"
+ },
+ {
+  "file": "cross/probes/c-link-name-only-object-replacement-fffc.json",
+  "python": "reject",
+  "python_rules": [
+   "R2"
+  ],
+  "python_output": [
+   "R2 at site.pages[0].blocks[1].p[0]: link has a blank name",
+   "REJECTED: 1 problem(s)"
+  ],
+  "lean": "accept",
+  "lean_why": [],
+  "same_site": true,
+  "class": "Python rejects, Lean accepts",
+  "group": "probe"
+ },
+ {
+  "file": "cross/probes/c-link-name-only-private-use.json",
+  "python": "reject",
+  "python_rules": [
+   "R2"
+  ],
+  "python_output": [
+   "R2 at site.pages[0].blocks[1].p[0]: link has a blank name",
+   "REJECTED: 1 problem(s)"
+  ],
+  "lean": "accept",
+  "lean_why": [],
+  "same_site": true,
+  "class": "Python rejects, Lean accepts",
+  "group": "probe"
+ },
+ {
+  "file": "cross/probes/c-link-name-only-shorthand-format-1bca0.json",
+  "python": "reject",
+  "python_rules": [
+   "R2"
+  ],
+  "python_output": [
+   "R2 at site.pages[0].blocks[1].p[0]: link has a blank name",
+   "REJECTED: 1 problem(s)"
+  ],
+  "lean": "accept",
+  "lean_why": [],
+  "same_site": true,
+  "class": "Python rejects, Lean accepts",
+  "group": "probe"
+ },
+ {
+  "file": "cross/probes/c-link-name-only-soft-hyphen.json",
+  "python": "reject",
+  "python_rules": [
+   "R2"
+  ],
+  "python_output": [
+   "R2 at site.pages[0].blocks[1].p[0]: link has a blank name",
+   "REJECTED: 1 problem(s)"
+  ],
+  "lean": "reject",
+  "lean_why": [
+   "R2 blank link or nav name"
+  ],
+  "same_site": true,
+  "class": "agree: reject",
+  "group": "probe"
+ },
+ {
+  "file": "cross/probes/c-link-name-only-tab.json",
+  "python": "reject",
+  "python_rules": [
+   "R2"
+  ],
+  "python_output": [
+   "R2 at site.pages[0].blocks[1].p[0]: link has a blank name",
+   "REJECTED: 1 problem(s)"
+  ],
+  "lean": "reject",
+  "lean_why": [
+   "R2 blank link or nav name"
+  ],
+  "same_site": true,
+  "class": "agree: reject",
+  "group": "probe"
+ },
+ {
+  "file": "cross/probes/c-link-name-only-unassigned-0378.json",
+  "python": "reject",
+  "python_rules": [
+   "R2"
+  ],
+  "python_output": [
+   "R2 at site.pages[0].blocks[1].p[0]: link has a blank name",
+   "REJECTED: 1 problem(s)"
+  ],
+  "lean": "accept",
+  "lean_why": [],
+  "same_site": true,
+  "class": "Python rejects, Lean accepts",
+  "group": "probe"
+ },
+ {
+  "file": "cross/probes/c-link-name-only-variation-selector-fe00.json",
+  "python": "reject",
+  "python_rules": [
+   "R2"
+  ],
+  "python_output": [
+   "R2 at site.pages[0].blocks[1].p[0]: link has a blank name",
+   "REJECTED: 1 problem(s)"
+  ],
+  "lean": "accept",
+  "lean_why": [],
+  "same_site": true,
+  "class": "Python rejects, Lean accepts",
+  "group": "probe"
+ },
+ {
+  "file": "cross/probes/c-link-name-only-zero-width-joiner.json",
+  "python": "reject",
+  "python_rules": [
+   "R2"
+  ],
+  "python_output": [
+   "R2 at site.pages[0].blocks[1].p[0]: link has a blank name",
+   "REJECTED: 1 problem(s)"
+  ],
+  "lean": "reject",
+  "lean_why": [
+   "R2 blank link or nav name"
+  ],
+  "same_site": true,
+  "class": "agree: reject",
+  "group": "probe"
+ },
+ {
+  "file": "cross/probes/c-link-name-only-zwsp.json",
+  "python": "reject",
+  "python_rules": [
+   "R2"
+  ],
+  "python_output": [
+   "R2 at site.pages[0].blocks[1].p[0]: link has a blank name",
+   "REJECTED: 1 problem(s)"
+  ],
+  "lean": "reject",
+  "lean_why": [
+   "R2 blank link or nav name"
+  ],
+  "same_site": true,
+  "class": "agree: reject",
+  "group": "probe"
+ },
+ {
+  "file": "cross/probes/c40-heading-only-nbsp.json",
+  "python": "reject",
+  "python_rules": [
+   "R2"
+  ],
+  "python_output": [
+   "R2 at site.pages[0].blocks[1]: heading is blank",
+   "REJECTED: 1 problem(s)"
+  ],
+  "lean": "reject",
+  "lean_why": [
+   "R2 blank heading or page title"
+  ],
+  "same_site": true,
+  "class": "agree: reject",
+  "group": "probe"
+ },
+ {
+  "file": "cross/probes/c41-heading-only-combining-mark.json",
+  "python": "reject",
+  "python_rules": [
+   "R2"
+  ],
+  "python_output": [
+   "R2 at site.pages[0].blocks[1]: heading is blank",
+   "REJECTED: 1 problem(s)"
+  ],
+  "lean": "accept",
+  "lean_why": [],
+  "same_site": true,
+  "class": "Python rejects, Lean accepts",
+  "group": "probe"
+ },
+ {
+  "file": "cross/probes/c42-heading-ink-only-in-link-image-alt.json",
+  "python": "accept",
+  "python_rules": [],
+  "python_output": [
+   "ACCEPTED: 1 page(s)"
+  ],
+  "lean": "accept",
+  "lean_why": [],
+  "same_site": true,
+  "class": "agree: accept",
+  "group": "probe"
+ },
+ {
+  "file": "cross/probes/c43-link-only-decorative-image.json",
+  "python": "reject",
+  "python_rules": [
+   "R2"
+  ],
+  "python_output": [
+   "R2 at site.pages[0].blocks[1].p[0]: link has a blank name",
+   "REJECTED: 1 problem(s)"
+  ],
+  "lean": "reject",
+  "lean_why": [
+   "R2 blank link or nav name"
+  ],
+  "same_site": true,
+  "class": "agree: reject",
+  "group": "probe"
+ },
+ {
+  "file": "cross/probes/c44-link-only-br.json",
+  "python": "reject",
+  "python_rules": [
+   "R2"
+  ],
+  "python_output": [
+   "R2 at site.pages[0].blocks[1].p[0]: link has a blank name",
+   "REJECTED: 1 problem(s)"
+  ],
+  "lean": "reject",
+  "lean_why": [
+   "R2 blank link or nav name"
+  ],
+  "same_site": true,
+  "class": "agree: reject",
+  "group": "probe"
+ },
+ {
+  "file": "cross/probes/c45-link-text-plus-decorative-image.json",
+  "python": "accept",
+  "python_rules": [],
+  "python_output": [
+   "ACCEPTED: 1 page(s)"
+  ],
+  "lean": "accept",
+  "lean_why": [],
+  "same_site": true,
+  "class": "agree: accept",
+  "group": "probe"
+ },
+ {
+  "file": "cross/probes/c46-title-only-hangul-filler-3164.json",
+  "python": "reject",
+  "python_rules": [
+   "R2"
+  ],
+  "python_output": [
+   "R2 at site.pages[0].title: page title is blank",
+   "REJECTED: 1 problem(s)"
+  ],
+  "lean": "reject",
+  "lean_why": [
+   "R2 blank heading or page title"
+  ],
+  "same_site": true,
+  "class": "agree: reject",
+  "group": "probe"
+ },
+ {
+  "file": "cross/probes/c47-title-leading-spaces.json",
+  "python": "accept",
+  "python_rules": [],
+  "python_output": [
+   "ACCEPTED: 1 page(s)"
+  ],
+  "lean": "accept",
+  "lean_why": [],
+  "same_site": true,
+  "class": "agree: accept",
+  "group": "probe"
+ },
+ {
+  "file": "cross/probes/c48-title-only-private-use.json",
+  "python": "reject",
+  "python_rules": [
+   "R2"
+  ],
+  "python_output": [
+   "R2 at site.pages[0].title: page title is blank",
+   "REJECTED: 1 problem(s)"
+  ],
+  "lean": "accept",
+  "lean_why": [],
+  "same_site": true,
+  "class": "Python rejects, Lean accepts",
+  "group": "probe"
+ },
+ {
+  "file": "cross/probes/c49-nav-text-only-zwsp.json",
+  "python": "reject",
+  "python_rules": [
+   "R2"
+  ],
+  "python_output": [
+   "R2 at site.nav[0].text: nav item is blank",
+   "REJECTED: 1 problem(s)"
+  ],
+  "lean": "reject",
+  "lean_why": [
+   "site parts: R2 blank link or nav name",
+   "R2 blank link or nav name"
+  ],
+  "same_site": true,
+  "class": "agree: reject",
+  "group": "probe"
+ },
+ {
+  "file": "cross/probes/c50-nav-text-only-combining-mark.json",
+  "python": "reject",
+  "python_rules": [
+   "R2"
+  ],
+  "python_output": [
+   "R2 at site.nav[0].text: nav item is blank",
+   "REJECTED: 1 problem(s)"
+  ],
+  "lean": "accept",
+  "lean_why": [],
+  "same_site": true,
+  "class": "Python rejects, Lean accepts",
+  "group": "probe"
+ },
+ {
+  "file": "cross/probes/c51-alt-only-zwsp.json",
+  "python": "reject",
+  "python_rules": [
+   "R3"
+  ],
+  "python_output": [
+   "R3 at site.pages[0].blocks[1].image.alt: alt is blank",
+   "REJECTED: 1 problem(s)"
+  ],
+  "lean": "reject",
+  "lean_why": [
+   "R3 image alt/decorative"
+  ],
+  "same_site": true,
+  "class": "agree: reject",
+  "group": "probe"
+ },
+ {
+  "file": "cross/probes/c52-alt-only-combining-mark.json",
+  "python": "reject",
+  "python_rules": [
+   "R3"
+  ],
+  "python_output": [
+   "R3 at site.pages[0].blocks[1].image.alt: alt is blank",
+   "REJECTED: 1 problem(s)"
+  ],
+  "lean": "accept",
+  "lean_why": [],
+  "same_site": true,
+  "class": "Python rejects, Lean accepts",
+  "group": "probe"
+ },
+ {
+  "file": "cross/probes/c53-alt-empty.json",
+  "python": "reject",
+  "python_rules": [
+   "R3"
+  ],
+  "python_output": [
+   "R3 at site.pages[0].blocks[1].image.alt: alt is blank",
+   "REJECTED: 1 problem(s)"
+  ],
+  "lean": "reject",
+  "lean_why": [
+   "R3 image alt/decorative"
+  ],
+  "same_site": true,
+  "class": "agree: reject",
+  "group": "probe"
+ },
+ {
+  "file": "cross/probes/c54-alt-trailing-space.json",
+  "python": "reject",
+  "python_rules": [
+   "G11"
+  ],
+  "python_output": [
+   "G11 at site.pages[0].blocks[1].image.alt: alt has white space at an end, a run of spaces, or a tab or line break",
+   "REJECTED: 1 problem(s)"
+  ],
+  "lean": "accept",
+  "lean_why": [],
+  "same_site": true,
+  "class": "Python rejects, Lean accepts",
+  "group": "probe"
+ },
+ {
+  "file": "cross/probes/c55-submit-only-nbsp.json",
+  "python": "reject",
+  "python_rules": [
+   "R2"
+  ],
+  "python_output": [
+   "R2 at site.pages[0].blocks[1].form.submit: submit text is blank",
+   "REJECTED: 1 problem(s)"
+  ],
+  "lean": "reject",
+  "lean_why": [
+   "R2 blank submit"
+  ],
+  "same_site": true,
+  "class": "agree: reject",
+  "group": "probe"
+ },
+ {
+  "file": "cross/probes/c56-field-label-only-private-use.json",
+  "python": "reject",
+  "python_rules": [
+   "R2"
+  ],
+  "python_output": [
+   "R2 at site.pages[0].blocks[1].form.fields[0].label: field label is blank",
+   "REJECTED: 1 problem(s)"
+  ],
+  "lean": "accept",
+  "lean_why": [],
+  "same_site": true,
+  "class": "Python rejects, Lean accepts",
+  "group": "probe"
+ },
+ {
+  "file": "cross/probes/c57-site-name-blank.json",
+  "python": "reject",
+  "python_rules": [
+   "R2"
+  ],
+  "python_output": [
+   "R2 at site.name: site name is blank",
+   "REJECTED: 1 problem(s)"
+  ],
+  "lean": "accept",
+  "lean_why": [],
+  "same_site": true,
+  "class": "Python rejects, Lean accepts",
+  "group": "probe"
+ },
+ {
+  "file": "cross/probes/c58-site-name-only-zwsp.json",
+  "python": "reject",
+  "python_rules": [
+   "R2"
+  ],
+  "python_output": [
+   "R2 at site.name: site name is blank",
+   "REJECTED: 1 problem(s)"
+  ],
+  "lean": "accept",
+  "lean_why": [],
+  "same_site": true,
+  "class": "Python rejects, Lean accepts",
+  "group": "probe"
+ },
+ {
+  "file": "cross/probes/c59-heading-space-then-letter-in-em.json",
+  "python": "accept",
+  "python_rules": [],
+  "python_output": [
+   "ACCEPTED: 1 page(s)"
+  ],
+  "lean": "accept",
+  "lean_why": [],
+  "same_site": true,
+  "class": "agree: accept",
+  "group": "probe"
+ },
+ {
+  "file": "cross/probes/c60-link-name-inner-double-space.json",
+  "python": "reject",
+  "python_rules": [
+   "G11"
+  ],
+  "python_output": [
+   "G11 at site.pages[0].blocks[1].p[0]: link text has white space at an end, a run of spaces, a tab or line break, or a br at an end",
+   "REJECTED: 1 problem(s)"
+  ],
+  "lean": "accept",
+  "lean_why": [],
+  "same_site": true,
+  "class": "Python rejects, Lean accepts",
+  "group": "probe"
+ },
+ {
+  "file": "cross/probes/c61-link-name-only-in-span-and-code.json",
+  "python": "accept",
+  "python_rules": [],
+  "python_output": [
+   "ACCEPTED: 1 page(s)"
+  ],
+  "lean": "accept",
+  "lean_why": [],
+  "same_site": true,
+  "class": "agree: accept",
+  "group": "probe"
+ },
+ {
+  "file": "cross/probes/d-anchor-arabic-digit.json",
+  "python": "reject",
+  "python_rules": [
+   "R4"
+  ],
+  "python_output": [
+   "R4 at site.pages[0].blocks[1].anchor: anchor 'a\u0661' does not match ^[a-z][a-z0-9-]*$",
+   "REJECTED: 1 problem(s)"
+  ],
+  "lean": "reject",
+  "lean_why": [
+   "R4 anchor shape"
+  ],
+  "same_site": true,
+  "class": "agree: reject",
+  "group": "probe"
+ },
+ {
+  "file": "cross/probes/d-anchor-dotless-i.json",
+  "python": "reject",
+  "python_rules": [
+   "R4"
+  ],
+  "python_output": [
+   "R4 at site.pages[0].blocks[1].anchor: anchor '\u0131' does not match ^[a-z][a-z0-9-]*$",
+   "REJECTED: 1 problem(s)"
+  ],
+  "lean": "reject",
+  "lean_why": [
+   "R4 anchor shape"
+  ],
+  "same_site": true,
+  "class": "agree: reject",
+  "group": "probe"
+ },
+ {
+  "file": "cross/probes/d-anchor-e-acute.json",
+  "python": "reject",
+  "python_rules": [
+   "R4"
+  ],
+  "python_output": [
+   "R4 at site.pages[0].blocks[1].anchor: anchor '\u00e9' does not match ^[a-z][a-z0-9-]*$",
+   "REJECTED: 1 problem(s)"
+  ],
+  "lean": "reject",
+  "lean_why": [
+   "R4 anchor shape"
+  ],
+  "same_site": true,
+  "class": "agree: reject",
+  "group": "probe"
+ },
+ {
+  "file": "cross/probes/d-anchor-empty.json",
+  "python": "reject",
+  "python_rules": [
+   "R4"
+  ],
+  "python_output": [
+   "R4 at site.pages[0].blocks[1].anchor: anchor '' does not match ^[a-z][a-z0-9-]*$",
+   "REJECTED: 1 problem(s)"
+  ],
+  "lean": "reject",
+  "lean_why": [
+   "R4 anchor shape"
+  ],
+  "same_site": true,
+  "class": "agree: reject",
+  "group": "probe"
+ },
+ {
+  "file": "cross/probes/d-anchor-fullwidth-a.json",
+  "python": "reject",
+  "python_rules": [
+   "R4"
+  ],
+  "python_output": [
+   "R4 at site.pages[0].blocks[1].anchor: anchor '\uff41' does not match ^[a-z][a-z0-9-]*$",
+   "REJECTED: 1 problem(s)"
+  ],
+  "lean": "reject",
+  "lean_why": [
+   "R4 anchor shape"
+  ],
+  "same_site": true,
+  "class": "agree: reject",
+  "group": "probe"
+ },
+ {
+  "file": "cross/probes/d-anchor-inner-space.json",
+  "python": "reject",
+  "python_rules": [
+   "R4"
+  ],
+  "python_output": [
+   "R4 at site.pages[0].blocks[1].anchor: anchor 'a b' does not match ^[a-z][a-z0-9-]*$",
+   "REJECTED: 1 problem(s)"
+  ],
+  "lean": "reject",
+  "lean_why": [
+   "R4 anchor shape"
+  ],
+  "same_site": true,
+  "class": "agree: reject",
+  "group": "probe"
+ },
+ {
+  "file": "cross/probes/d-anchor-long.json",
+  "python": "accept",
+  "python_rules": [],
+  "python_output": [
+   "ACCEPTED: 1 page(s)"
+  ],
+  "lean": "accept",
+  "lean_why": [],
+  "same_site": true,
+  "class": "agree: accept",
+  "group": "probe"
+ },
+ {
+  "file": "cross/probes/d-anchor-nul-inside.json",
+  "python": "reject",
+  "python_rules": [
+   "R4"
+  ],
+  "python_output": [
+   "R4 at site.pages[0].blocks[1].anchor: anchor 'a\\x00b' does not match ^[a-z][a-z0-9-]*$",
+   "REJECTED: 1 problem(s)"
+  ],
+  "lean": "reject",
+  "lean_why": [
+   "R4 anchor shape"
+  ],
+  "same_site": true,
+  "class": "agree: reject",
+  "group": "probe"
+ },
+ {
+  "file": "cross/probes/d-anchor-starts-with-dash.json",
+  "python": "reject",
+  "python_rules": [
+   "R4"
+  ],
+  "python_output": [
+   "R4 at site.pages[0].blocks[1].anchor: anchor '-a' does not match ^[a-z][a-z0-9-]*$",
+   "REJECTED: 1 problem(s)"
+  ],
+  "lean": "reject",
+  "lean_why": [
+   "R4 anchor shape"
+  ],
+  "same_site": true,
+  "class": "agree: reject",
+  "group": "probe"
+ },
+ {
+  "file": "cross/probes/d-anchor-starts-with-digit.json",
+  "python": "reject",
+  "python_rules": [
+   "R4"
+  ],
+  "python_output": [
+   "R4 at site.pages[0].blocks[1].anchor: anchor '1a' does not match ^[a-z][a-z0-9-]*$",
+   "REJECTED: 1 problem(s)"
+  ],
+  "lean": "reject",
+  "lean_why": [
+   "R4 anchor shape"
+  ],
+  "same_site": true,
+  "class": "agree: reject",
+  "group": "probe"
+ },
+ {
+  "file": "cross/probes/d-anchor-trailing-dash.json",
+  "python": "accept",
+  "python_rules": [],
+  "python_output": [
+   "ACCEPTED: 1 page(s)"
+  ],
+  "lean": "accept",
+  "lean_why": [],
+  "same_site": true,
+  "class": "agree: accept",
+  "group": "probe"
+ },
+ {
+  "file": "cross/probes/d-anchor-trailing-newline.json",
+  "python": "reject",
+  "python_rules": [
+   "R4"
+  ],
+  "python_output": [
+   "R4 at site.pages[0].blocks[1].anchor: anchor 'a\\n' does not match ^[a-z][a-z0-9-]*$",
+   "REJECTED: 1 problem(s)"
+  ],
+  "lean": "reject",
+  "lean_why": [
+   "R4 anchor shape"
+  ],
+  "same_site": true,
+  "class": "agree: reject",
+  "group": "probe"
+ },
+ {
+  "file": "cross/probes/d-anchor-underscore.json",
+  "python": "reject",
+  "python_rules": [
+   "R4"
+  ],
+  "python_output": [
+   "R4 at site.pages[0].blocks[1].anchor: anchor 'a_b' does not match ^[a-z][a-z0-9-]*$",
+   "REJECTED: 1 problem(s)"
+  ],
+  "lean": "reject",
+  "lean_why": [
+   "R4 anchor shape"
+  ],
+  "same_site": true,
+  "class": "agree: reject",
+  "group": "probe"
+ },
+ {
+  "file": "cross/probes/d-anchor-uppercase.json",
+  "python": "reject",
+  "python_rules": [
+   "R4"
+  ],
+  "python_output": [
+   "R4 at site.pages[0].blocks[1].anchor: anchor 'A' does not match ^[a-z][a-z0-9-]*$",
+   "REJECTED: 1 problem(s)"
+  ],
+  "lean": "reject",
+  "lean_why": [
+   "R4 anchor shape"
+  ],
+  "same_site": true,
+  "class": "agree: reject",
+  "group": "probe"
+ },
+ {
+  "file": "cross/probes/d-anchor-x-alone.json",
+  "python": "accept",
+  "python_rules": [],
+  "python_output": [
+   "ACCEPTED: 1 page(s)"
+  ],
+  "lean": "accept",
+  "lean_why": [],
+  "same_site": true,
+  "class": "agree: accept",
+  "group": "probe"
+ },
+ {
+  "file": "cross/probes/d-anchor-x-dash.json",
+  "python": "reject",
+  "python_rules": [
+   "R4"
+  ],
+  "python_output": [
+   "R4 at site.pages[0].blocks[1].anchor: anchor 'x-' starts with x-",
+   "REJECTED: 1 problem(s)"
+  ],
+  "lean": "reject",
+  "lean_why": [
+   "R4 anchor shape"
+  ],
+  "same_site": true,
+  "class": "agree: reject",
+  "group": "probe"
+ },
+ {
+  "file": "cross/probes/d-anchor-xx-dash-a.json",
+  "python": "accept",
+  "python_rules": [],
+  "python_output": [
+   "ACCEPTED: 1 page(s)"
+  ],
+  "lean": "accept",
+  "lean_why": [],
+  "same_site": true,
+  "class": "agree: accept",
+  "group": "probe"
+ },
+ {
+  "file": "cross/probes/d30-anchor-twice-on-page.json",
+  "python": "reject",
+  "python_rules": [
+   "R4"
+  ],
+  "python_output": [
+   "R4 at site.pages[0].blocks[2].anchor: anchor 'a' is used twice on this page",
+   "REJECTED: 1 problem(s)"
+  ],
+  "lean": "reject",
+  "lean_why": [
+   "R4 anchor used twice"
+  ],
+  "same_site": true,
+  "class": "agree: reject",
+  "group": "probe"
+ },
+ {
+  "file": "cross/probes/d31-anchor-in-page-and-used-site-footer.json",
+  "python": "reject",
+  "python_rules": [
+   "R4"
+  ],
+  "python_output": [
+   "R4 at site.footer (on site.pages[0])[1].anchor: anchor 'a' is used twice on this page",
+   "REJECTED: 1 problem(s)"
+  ],
+  "lean": "reject",
+  "lean_why": [
+   "R4 anchor used twice"
+  ],
+  "same_site": true,
+  "class": "agree: reject",
+  "group": "probe"
+ },
+ {
+  "file": "cross/probes/d32-href-to-anchor-in-footer.json",
+  "python": "accept",
+  "python_rules": [],
+  "python_output": [
+   "ACCEPTED: 1 page(s)"
+  ],
+  "lean": "accept",
+  "lean_why": [],
+  "same_site": true,
+  "class": "agree: accept",
+  "group": "probe"
+ },
+ {
+  "file": "cross/probes/d33-nav-href-anchor-on-one-page-only.json",
+  "python": "reject",
+  "python_rules": [
+   "R5"
+  ],
+  "python_output": [
+   "R5 at site.nav[1].href (on site.pages[1]): href '#top': no such anchor on this page",
+   "REJECTED: 1 problem(s)"
+  ],
+  "lean": "reject",
+  "lean_why": [
+   "R5 href"
+  ],
+  "same_site": true,
+  "class": "agree: reject",
+  "group": "probe"
+ },
+ {
+  "file": "cross/probes/d34-nav-href-anchor-on-every-page.json",
+  "python": "accept",
+  "python_rules": [],
+  "python_output": [
+   "ACCEPTED: 2 page(s)"
+  ],
+  "lean": "accept",
+  "lean_why": [],
+  "same_site": true,
+  "class": "agree: accept",
+  "group": "probe"
+ },
+ {
+  "file": "cross/probes/d35-href-hash-alone.json",
+  "python": "reject",
+  "python_rules": [
+   "R4"
+  ],
+  "python_output": [
+   "R4 at site.pages[0].blocks[1].p[0].href: href '#' is not a reference to an author anchor",
+   "REJECTED: 1 problem(s)"
+  ],
+  "lean": "reject",
+  "lean_why": [
+   "R5 href"
+  ],
+  "same_site": true,
+  "class": "agree: reject",
+  "group": "probe"
+ },
+ {
+  "file": "cross/probes/d36-href-to-anchor-inside-list-quote-card.json",
+  "python": "accept",
+  "python_rules": [],
+  "python_output": [
+   "ACCEPTED: 1 page(s)"
+  ],
+  "lean": "accept",
+  "lean_why": [],
+  "same_site": true,
+  "class": "agree: accept",
+  "group": "probe"
+ },
+ {
+  "file": "cross/probes/d37-href-to-x-main.json",
+  "python": "reject",
+  "python_rules": [
+   "R4"
+  ],
+  "python_output": [
+   "R4 at site.pages[0].blocks[1].p[0].href: href '#x-main' is not a reference to an author anchor",
+   "REJECTED: 1 problem(s)"
+  ],
+  "lean": "reject",
+  "lean_why": [
+   "R5 href"
+  ],
+  "same_site": true,
+  "class": "agree: reject",
+  "group": "probe"
+ },
+ {
+  "file": "cross/probes/d38-href-anchor-uppercase-of-existing.json",
+  "python": "reject",
+  "python_rules": [
+   "R4"
+  ],
+  "python_output": [
+   "R4 at site.pages[0].blocks[2].p[0].href: href '#A' is not a reference to an author anchor",
+   "REJECTED: 1 problem(s)"
+  ],
+  "lean": "reject",
+  "lean_why": [
+   "R5 href"
+  ],
+  "same_site": true,
+  "class": "agree: reject",
+  "group": "probe"
+ },
+ {
+  "file": "cross/probes/d39-site-footer-href-anchor-missing-on-page.json",
+  "python": "reject",
+  "python_rules": [
+   "R5"
+  ],
+  "python_output": [
+   "R5 at site.footer (on site.pages[0])[1].p[0].href: href '#gone': no such anchor on this page",
+   "REJECTED: 1 problem(s)"
+  ],
+  "lean": "reject",
+  "lean_why": [
+   "R5 href"
+  ],
+  "same_site": true,
+  "class": "agree: reject",
+  "group": "probe"
+ },
+ {
+  "file": "cross/probes/d40-form-action-anchor.json",
+  "python": "accept",
+  "python_rules": [],
+  "python_output": [
+   "ACCEPTED: 1 page(s)"
+  ],
+  "lean": "accept",
+  "lean_why": [],
+  "same_site": true,
+  "class": "agree: accept",
+  "group": "probe"
+ },
+ {
+  "file": "cross/probes/e-site-lang-digits-first.json",
+  "python": "reject",
+  "python_rules": [
+   "R6"
+  ],
+  "python_output": [
+   "R6 at site.lang: lang '12' does not match the language pattern",
+   "REJECTED: 1 problem(s)"
+  ],
+  "lean": "reject",
+  "lean_why": [
+   "R6 site lang"
+  ],
+  "same_site": true,
+  "class": "agree: reject",
+  "group": "probe"
+ },
+ {
+  "file": "cross/probes/e-site-lang-dotless-i.json",
+  "python": "reject",
+  "python_rules": [
+   "R6"
+  ],
+  "python_output": [
+   "R6 at site.lang: lang '\u0131t' does not match the language pattern",
+   "REJECTED: 1 problem(s)"
+  ],
+  "lean": "reject",
+  "lean_why": [
+   "R6 site lang"
+  ],
+  "same_site": true,
+  "class": "agree: reject",
+  "group": "probe"
+ },
+ {
+  "file": "cross/probes/e-site-lang-double-dash.json",
+  "python": "reject",
+  "python_rules": [
+   "R6"
+  ],
+  "python_output": [
+   "R6 at site.lang: lang 'en--us' does not match the language pattern",
+   "REJECTED: 1 problem(s)"
+  ],
+  "lean": "reject",
+  "lean_why": [
+   "R6 site lang"
+  ],
+  "same_site": true,
+  "class": "agree: reject",
+  "group": "probe"
+ },
+ {
+  "file": "cross/probes/e-site-lang-e-acute.json",
+  "python": "reject",
+  "python_rules": [
+   "R6"
+  ],
+  "python_output": [
+   "R6 at site.lang: lang '\u00e9n' does not match the language pattern",
+   "REJECTED: 1 problem(s)"
+  ],
+  "lean": "reject",
+  "lean_why": [
+   "R6 site lang"
+  ],
+  "same_site": true,
+  "class": "agree: reject",
+  "group": "probe"
+ },
+ {
+  "file": "cross/probes/e-site-lang-e.json",
+  "python": "reject",
+  "python_rules": [
+   "R6"
+  ],
+  "python_output": [
+   "R6 at site.lang: lang 'e' does not match the language pattern",
+   "REJECTED: 1 problem(s)"
+  ],
+  "lean": "reject",
+  "lean_why": [
+   "R6 site lang"
+  ],
+  "same_site": true,
+  "class": "agree: reject",
+  "group": "probe"
+ },
+ {
+  "file": "cross/probes/e-site-lang-empty.json",
+  "python": "reject",
+  "python_rules": [
+   "R6"
+  ],
+  "python_output": [
+   "R6 at site.lang: lang '' does not match the language pattern",
+   "REJECTED: 1 problem(s)"
+  ],
+  "lean": "reject",
+  "lean_why": [
+   "R6 site lang"
+  ],
+  "same_site": true,
+  "class": "agree: reject",
+  "group": "probe"
+ },
+ {
+  "file": "cross/probes/e-site-lang-en-8chars.json",
+  "python": "accept",
+  "python_rules": [],
+  "python_output": [
+   "ACCEPTED: 1 page(s)"
+  ],
+  "lean": "accept",
+  "lean_why": [],
+  "same_site": true,
+  "class": "agree: accept",
+  "group": "probe"
+ },
+ {
+  "file": "cross/probes/e-site-lang-en-9chars.json",
+  "python": "reject",
+  "python_rules": [
+   "R6"
+  ],
+  "python_output": [
+   "R6 at site.lang: lang 'en-abcdefghi' does not match the language pattern",
+   "REJECTED: 1 problem(s)"
+  ],
+  "lean": "reject",
+  "lean_why": [
+   "R6 site lang"
+  ],
+  "same_site": true,
+  "class": "agree: reject",
+  "group": "probe"
+ },
+ {
+  "file": "cross/probes/e-site-lang-en-a.json",
+  "python": "reject",
+  "python_rules": [
+   "R6"
+  ],
+  "python_output": [
+   "R6 at site.lang: lang 'en-a' does not match the language pattern",
+   "REJECTED: 1 problem(s)"
+  ],
+  "lean": "reject",
+  "lean_why": [
+   "R6 site lang"
+  ],
+  "same_site": true,
+  "class": "agree: reject",
+  "group": "probe"
+ },
+ {
+  "file": "cross/probes/e-site-lang-en-dash.json",
+  "python": "reject",
+  "python_rules": [
+   "R6"
+  ],
+  "python_output": [
+   "R6 at site.lang: lang 'en-' does not match the language pattern",
+   "REJECTED: 1 problem(s)"
+  ],
+  "lean": "reject",
+  "lean_why": [
+   "R6 site lang"
+  ],
+  "same_site": true,
+  "class": "agree: reject",
+  "group": "probe"
+ },
+ {
+  "file": "cross/probes/e-site-lang-en-digits.json",
+  "python": "accept",
+  "python_rules": [],
+  "python_output": [
+   "ACCEPTED: 1 page(s)"
+  ],
+  "lean": "accept",
+  "lean_why": [],
+  "same_site": true,
+  "class": "agree: accept",
+  "group": "probe"
+ },
+ {
+  "file": "cross/probes/e-site-lang-en.json",
+  "python": "accept",
+  "python_rules": [],
+  "python_output": [
+   "ACCEPTED: 1 page(s)"
+  ],
+  "lean": "accept",
+  "lean_why": [],
+  "same_site": true,
+  "class": "agree: accept",
+  "group": "probe"
+ },
+ {
+  "file": "cross/probes/e-site-lang-eng.json",
+  "python": "accept",
+  "python_rules": [],
+  "python_output": [
+   "ACCEPTED: 1 page(s)"
+  ],
+  "lean": "accept",
+  "lean_why": [],
+  "same_site": true,
+  "class": "agree: accept",
+  "group": "probe"
+ },
+ {
+  "file": "cross/probes/e-site-lang-engl.json",
+  "python": "reject",
+  "python_rules": [
+   "R6"
+  ],
+  "python_output": [
+   "R6 at site.lang: lang 'engl' does not match the language pattern",
+   "REJECTED: 1 problem(s)"
+  ],
+  "lean": "reject",
+  "lean_why": [
+   "R6 site lang"
+  ],
+  "same_site": true,
+  "class": "agree: reject",
+  "group": "probe"
+ },
+ {
+  "file": "cross/probes/e-site-lang-fullwidth.json",
+  "python": "reject",
+  "python_rules": [
+   "R6"
+  ],
+  "python_output": [
+   "R6 at site.lang: lang '\uff45\uff4e' does not match the language pattern",
+   "REJECTED: 1 problem(s)"
+  ],
+  "lean": "reject",
+  "lean_why": [
+   "R6 site lang"
+  ],
+  "same_site": true,
+  "class": "agree: reject",
+  "group": "probe"
+ },
+ {
+  "file": "cross/probes/e-site-lang-i-klingon.json",
+  "python": "reject",
+  "python_rules": [
+   "R6"
+  ],
+  "python_output": [
+   "R6 at site.lang: lang 'i-klingon' does not match the language pattern",
+   "REJECTED: 1 problem(s)"
+  ],
+  "lean": "reject",
+  "lean_why": [
+   "R6 site lang"
+  ],
+  "same_site": true,
+  "class": "agree: reject",
+  "group": "probe"
+ },
+ {
+  "file": "cross/probes/e-site-lang-kelvin-sign.json",
+  "python": "reject",
+  "python_rules": [
+   "R6"
+  ],
+  "python_output": [
+   "R6 at site.lang: lang '\u212an' does not match the language pattern",
+   "REJECTED: 1 problem(s)"
+  ],
+  "lean": "reject",
+  "lean_why": [
+   "R6 site lang"
+  ],
+  "same_site": true,
+  "class": "agree: reject",
+  "group": "probe"
+ },
+ {
+  "file": "cross/probes/e-site-lang-leading-space.json",
+  "python": "reject",
+  "python_rules": [
+   "R6"
+  ],
+  "python_output": [
+   "R6 at site.lang: lang ' en' does not match the language pattern",
+   "REJECTED: 1 problem(s)"
+  ],
+  "lean": "reject",
+  "lean_why": [
+   "R6 site lang"
+  ],
+  "same_site": true,
+  "class": "agree: reject",
+  "group": "probe"
+ },
+ {
+  "file": "cross/probes/e-site-lang-private-x.json",
+  "python": "reject",
+  "python_rules": [
+   "R6"
+  ],
+  "python_output": [
+   "R6 at site.lang: lang 'en-x-twain' does not match the language pattern",
+   "REJECTED: 1 problem(s)"
+  ],
+  "lean": "reject",
+  "lean_why": [
+   "R6 site lang"
+  ],
+  "same_site": true,
+  "class": "agree: reject",
+  "group": "probe"
+ },
+ {
+  "file": "cross/probes/e-site-lang-trailing-newline.json",
+  "python": "reject",
+  "python_rules": [
+   "R6"
+  ],
+  "python_output": [
+   "R6 at site.lang: lang 'en\\n' does not match the language pattern",
+   "REJECTED: 1 problem(s)"
+  ],
+  "lean": "reject",
+  "lean_why": [
+   "R6 site lang"
+  ],
+  "same_site": true,
+  "class": "agree: reject",
+  "group": "probe"
+ },
+ {
+  "file": "cross/probes/e-site-lang-underscore.json",
+  "python": "reject",
+  "python_rules": [
+   "R6"
+  ],
+  "python_output": [
+   "R6 at site.lang: lang 'en_US' does not match the language pattern",
+   "REJECTED: 1 problem(s)"
+  ],
+  "lean": "reject",
+  "lean_why": [
+   "R6 site lang"
+  ],
+  "same_site": true,
+  "class": "agree: reject",
+  "group": "probe"
+ },
+ {
+  "file": "cross/probes/e-site-lang-upper.json",
+  "python": "accept",
+  "python_rules": [],
+  "python_output": [
+   "ACCEPTED: 1 page(s)"
+  ],
+  "lean": "accept",
+  "lean_why": [],
+  "same_site": true,
+  "class": "agree: accept",
+  "group": "probe"
+ },
+ {
+  "file": "cross/probes/e-site-lang-zh-hant-tw.json",
+  "python": "accept",
+  "python_rules": [],
+  "python_output": [
+   "ACCEPTED: 1 page(s)"
+  ],
+  "lean": "accept",
+  "lean_why": [],
+  "same_site": true,
+  "class": "agree: accept",
+  "group": "probe"
+ },
+ {
+  "file": "cross/probes/e40-page-lang-bad.json",
+  "python": "reject",
+  "python_rules": [
+   "R6"
+  ],
+  "python_output": [
+   "R6 at site.pages[0].lang: lang 'english' does not match the language pattern",
+   "REJECTED: 1 problem(s)"
+  ],
+  "lean": "reject",
+  "lean_why": [
+   "R6 page lang"
+  ],
+  "same_site": true,
+  "class": "agree: reject",
+  "group": "probe"
+ },
+ {
+  "file": "cross/probes/e41-page-lang-good.json",
+  "python": "accept",
+  "python_rules": [],
+  "python_output": [
+   "ACCEPTED: 1 page(s)"
+  ],
+  "lean": "accept",
+  "lean_why": [],
+  "same_site": true,
+  "class": "agree: accept",
+  "group": "probe"
+ },
+ {
+  "file": "cross/probes/e42-span-lang-bad.json",
+  "python": "reject",
+  "python_rules": [
+   "R6"
+  ],
+  "python_output": [
+   "R6 at site.pages[0].blocks[1].p[0].lang: lang 'fr_FR' does not match the language pattern",
+   "REJECTED: 1 problem(s)"
+  ],
+  "lean": "reject",
+  "lean_why": [
+   "R6 lang on a text run"
+  ],
+  "same_site": true,
+  "class": "agree: reject",
+  "group": "probe"
+ },
+ {
+  "file": "cross/probes/e43-span-lang-bad-inside-link-in-heading.json",
+  "python": "reject",
+  "python_rules": [
+   "R6"
+  ],
+  "python_output": [
+   "R6 at site.pages[0].blocks[1].content[0].link[0].lang: lang '-' does not match the language pattern",
+   "REJECTED: 1 problem(s)"
+  ],
+  "lean": "reject",
+  "lean_why": [
+   "R6 lang on a text run"
+  ],
+  "same_site": true,
+  "class": "agree: reject",
+  "group": "probe"
+ },
+ {
+  "file": "cross/probes/e44-span-lang-bad-in-table-cell.json",
+  "python": "reject",
+  "python_rules": [
+   "R6"
+  ],
+  "python_output": [
+   "R6 at site.pages[0].blocks[1].table.rows[0][0][0].lang: lang 'q' does not match the language pattern",
+   "REJECTED: 1 problem(s)"
+  ],
+  "lean": "reject",
+  "lean_why": [
+   "R6 lang on a text run"
+  ],
+  "same_site": true,
+  "class": "agree: reject",
+  "group": "probe"
+ },
+ {
+  "file": "cross/probes/f-href-data.json",
+  "python": "reject",
+  "python_rules": [
+   "R5"
+  ],
+  "python_output": [
+   "R5 at site.pages[0].blocks[1].p[0].href: href 'data:text/html,x' is not https, http, mailto, tel, a site path or #anchor",
+   "REJECTED: 1 problem(s)"
+  ],
+  "lean": "reject",
+  "lean_why": [
+   "R5 href"
+  ],
+  "same_site": true,
+  "class": "agree: reject",
+  "group": "probe"
+ },
+ {
+  "file": "cross/probes/f-href-empty.json",
+  "python": "reject",
+  "python_rules": [
+   "R5"
+  ],
+  "python_output": [
+   "R5 at site.pages[0].blocks[1].p[0].href: href '' is not https, http, mailto, tel, a site path or #anchor",
+   "REJECTED: 1 problem(s)"
+  ],
+  "lean": "reject",
+  "lean_why": [
+   "R5 href"
+  ],
+  "same_site": true,
+  "class": "agree: reject",
+  "group": "probe"
+ },
+ {
+  "file": "cross/probes/f-href-file.json",
+  "python": "reject",
+  "python_rules": [
+   "R5"
+  ],
+  "python_output": [
+   "R5 at site.pages[0].blocks[1].p[0].href: href 'file:///etc/passwd' is not https, http, mailto, tel, a site path or #anchor",
+   "REJECTED: 1 problem(s)"
+  ],
+  "lean": "reject",
+  "lean_why": [
+   "R5 href"
+  ],
+  "same_site": true,
+  "class": "agree: reject",
+  "group": "probe"
+ },
+ {
+  "file": "cross/probes/f-href-fullwidth-slash.json",
+  "python": "reject",
+  "python_rules": [
+   "R5"
+  ],
+  "python_output": [
+   "R5 at site.pages[0].blocks[1].p[0].href: href '\uff0fx' is not https, http, mailto, tel, a site path or #anchor",
+   "REJECTED: 1 problem(s)"
+  ],
+  "lean": "reject",
+  "lean_why": [
+   "R5 href"
+  ],
+  "same_site": true,
+  "class": "agree: reject",
+  "group": "probe"
+ },
+ {
+  "file": "cross/probes/f-href-http-at-host.json",
+  "python": "reject",
+  "python_rules": [
+   "R5"
+  ],
+  "python_output": [
+   "R5 at site.pages[0].blocks[1].p[0].href: href 'http://@evil.example/' has no host",
+   "REJECTED: 1 problem(s)"
+  ],
+  "lean": "accept",
+  "lean_why": [],
+  "same_site": true,
+  "class": "Python rejects, Lean accepts",
+  "group": "probe"
+ },
+ {
+  "file": "cross/probes/f-href-https-fine.json",
+  "python": "accept",
+  "python_rules": [],
+  "python_output": [
+   "ACCEPTED: 1 page(s)"
+  ],
+  "lean": "accept",
+  "lean_why": [],
+  "same_site": true,
+  "class": "agree: accept",
+  "group": "probe"
+ },
+ {
+  "file": "cross/probes/f-href-https-no-host.json",
+  "python": "reject",
+  "python_rules": [
+   "R5"
+  ],
+  "python_output": [
+   "R5 at site.pages[0].blocks[1].p[0].href: href 'https://' has no host",
+   "REJECTED: 1 problem(s)"
+  ],
+  "lean": "accept",
+  "lean_why": [],
+  "same_site": true,
+  "class": "Python rejects, Lean accepts",
+  "group": "probe"
+ },
+ {
+  "file": "cross/probes/f-href-https-single-slash.json",
+  "python": "reject",
+  "python_rules": [
+   "R5"
+  ],
+  "python_output": [
+   "R5 at site.pages[0].blocks[1].p[0].href: href 'https:/example.org' is not https, http, mailto, tel, a site path or #anchor",
+   "REJECTED: 1 problem(s)"
+  ],
+  "lean": "reject",
+  "lean_why": [
+   "R5 href"
+  ],
+  "same_site": true,
+  "class": "agree: reject",
+  "group": "probe"
+ },
+ {
+  "file": "cross/probes/f-href-https-upper.json",
+  "python": "reject",
+  "python_rules": [
+   "R5"
+  ],
+  "python_output": [
+   "R5 at site.pages[0].blocks[1].p[0].href: href 'HTTPS://example.org/' is not https, http, mailto, tel, a site path or #anchor",
+   "REJECTED: 1 problem(s)"
+  ],
+  "lean": "reject",
+  "lean_why": [
+   "R5 href"
+  ],
+  "same_site": true,
+  "class": "agree: reject",
+  "group": "probe"
+ },
+ {
+  "file": "cross/probes/f-href-javascript.json",
+  "python": "reject",
+  "python_rules": [
+   "R5"
+  ],
+  "python_output": [
+   "R5 at site.pages[0].blocks[1].p[0].href: href 'javascript:alert(1)' is not https, http, mailto, tel, a site path or #anchor",
+   "REJECTED: 1 problem(s)"
+  ],
+  "lean": "reject",
+  "lean_why": [
+   "R5 href"
+  ],
+  "same_site": true,
+  "class": "agree: reject",
+  "group": "probe"
+ },
+ {
+  "file": "cross/probes/f-href-leading-space.json",
+  "python": "reject",
+  "python_rules": [
+   "R5"
+  ],
+  "python_output": [
+   "R5 at site.pages[0].blocks[1].p[0].href: href ' /x' contains whitespace, a control character or a backslash",
+   "REJECTED: 1 problem(s)"
+  ],
+  "lean": "reject",
+  "lean_why": [
+   "R5 href"
+  ],
+  "same_site": true,
+  "class": "agree: reject",
+  "group": "probe"
+ },
+ {
+  "file": "cross/probes/f-href-mailto-empty.json",
+  "python": "reject",
+  "python_rules": [
+   "R5"
+  ],
+  "python_output": [
+   "R5 at site.pages[0].blocks[1].p[0].href: href 'mailto:' is empty after the scheme",
+   "REJECTED: 1 problem(s)"
+  ],
+  "lean": "accept",
+  "lean_why": [],
+  "same_site": true,
+  "class": "Python rejects, Lean accepts",
+  "group": "probe"
+ },
+ {
+  "file": "cross/probes/f-href-mailto-fine.json",
+  "python": "accept",
+  "python_rules": [],
+  "python_output": [
+   "ACCEPTED: 1 page(s)"
+  ],
+  "lean": "accept",
+  "lean_why": [],
+  "same_site": true,
+  "class": "agree: accept",
+  "group": "probe"
+ },
+ {
+  "file": "cross/probes/f-href-path-backslash.json",
+  "python": "reject",
+  "python_rules": [
+   "R5"
+  ],
+  "python_output": [
+   "R5 at site.pages[0].blocks[1].p[0].href: href '/\\\\evil.example' contains whitespace, a control character or a backslash",
+   "REJECTED: 1 problem(s)"
+  ],
+  "lean": "accept",
+  "lean_why": [],
+  "same_site": true,
+  "class": "Python rejects, Lean accepts",
+  "group": "probe"
+ },
+ {
+  "file": "cross/probes/f-href-path-dot-dot.json",
+  "python": "accept",
+  "python_rules": [],
+  "python_output": [
+   "ACCEPTED: 1 page(s)"
+  ],
+  "lean": "accept",
+  "lean_why": [],
+  "same_site": true,
+  "class": "agree: accept",
+  "group": "probe"
+ },
+ {
+  "file": "cross/probes/f-href-path-nul.json",
+  "python": "reject",
+  "python_rules": [
+   "R5"
+  ],
+  "python_output": [
+   "R5 at site.pages[0].blocks[1].p[0].href: href '/a\\x00b' contains whitespace, a control character or a backslash",
+   "REJECTED: 1 problem(s)"
+  ],
+  "lean": "accept",
+  "lean_why": [],
+  "same_site": true,
+  "class": "Python rejects, Lean accepts",
+  "group": "probe"
+ },
+ {
+  "file": "cross/probes/f-href-path-rtl-override.json",
+  "python": "reject",
+  "python_rules": [
+   "R5"
+  ],
+  "python_output": [
+   "R5 at site.pages[0].blocks[1].p[0].href: href '/a\\u202eb' contains a space-like, invisible or unassigned character",
+   "REJECTED: 1 problem(s)"
+  ],
+  "lean": "accept",
+  "lean_why": [],
+  "same_site": true,
+  "class": "Python rejects, Lean accepts",
+  "group": "probe"
+ },
+ {
+  "file": "cross/probes/f-href-path-to-compiler-id.json",
+  "python": "reject",
+  "python_rules": [
+   "R4"
+  ],
+  "python_output": [
+   "R4 at site.pages[0].blocks[1].p[0].href: href '/#x-main': fragment is not an author anchor",
+   "REJECTED: 1 problem(s)"
+  ],
+  "lean": "accept",
+  "lean_why": [],
+  "same_site": true,
+  "class": "Python rejects, Lean accepts",
+  "group": "probe"
+ },
+ {
+  "file": "cross/probes/f-href-path-unicode.json",
+  "python": "accept",
+  "python_rules": [],
+  "python_output": [
+   "ACCEPTED: 1 page(s)"
+  ],
+  "lean": "accept",
+  "lean_why": [],
+  "same_site": true,
+  "class": "agree: accept",
+  "group": "probe"
+ },
+ {
+  "file": "cross/probes/f-href-path-with-query-and-fragment.json",
+  "python": "accept",
+  "python_rules": [],
+  "python_output": [
+   "ACCEPTED: 1 page(s)"
+  ],
+  "lean": "accept",
+  "lean_why": [],
+  "same_site": true,
+  "class": "agree: accept",
+  "group": "probe"
+ },
+ {
+  "file": "cross/probes/f-href-protocol-relative.json",
+  "python": "reject",
+  "python_rules": [
+   "R5"
+  ],
+  "python_output": [
+   "R5 at site.pages[0].blocks[1].p[0].href: href '//evil.example/' is not a site path (it names another host)",
+   "REJECTED: 1 problem(s)"
+  ],
+  "lean": "accept",
+  "lean_why": [],
+  "same_site": true,
+  "class": "Python rejects, Lean accepts",
+  "group": "probe"
+ },
+ {
+  "file": "cross/probes/f-href-query-only.json",
+  "python": "reject",
+  "python_rules": [
+   "R5"
+  ],
+  "python_output": [
+   "R5 at site.pages[0].blocks[1].p[0].href: href '?q=1' is not https, http, mailto, tel, a site path or #anchor",
+   "REJECTED: 1 problem(s)"
+  ],
+  "lean": "reject",
+  "lean_why": [
+   "R5 href"
+  ],
+  "same_site": true,
+  "class": "agree: reject",
+  "group": "probe"
+ },
+ {
+  "file": "cross/probes/f-href-relative.json",
+  "python": "reject",
+  "python_rules": [
+   "R5"
+  ],
+  "python_output": [
+   "R5 at site.pages[0].blocks[1].p[0].href: href 'page.html' is not https, http, mailto, tel, a site path or #anchor",
+   "REJECTED: 1 problem(s)"
+  ],
+  "lean": "reject",
+  "lean_why": [
+   "R5 href"
+  ],
+  "same_site": true,
+  "class": "agree: reject",
+  "group": "probe"
+ },
+ {
+  "file": "cross/probes/f-href-space-in-path.json",
+  "python": "reject",
+  "python_rules": [
+   "R5"
+  ],
+  "python_output": [
+   "R5 at site.pages[0].blocks[1].p[0].href: href '/a b' contains whitespace, a control character or a backslash",
+   "REJECTED: 1 problem(s)"
+  ],
+  "lean": "accept",
+  "lean_why": [],
+  "same_site": true,
+  "class": "Python rejects, Lean accepts",
+  "group": "probe"
+ },
+ {
+  "file": "cross/probes/f-href-tab-in-scheme.json",
+  "python": "reject",
+  "python_rules": [
+   "R5"
+  ],
+  "python_output": [
+   "R5 at site.pages[0].blocks[1].p[0].href: href 'java\\tscript:alert(1)' contains whitespace, a control character or a backslash",
+   "REJECTED: 1 problem(s)"
+  ],
+  "lean": "reject",
+  "lean_why": [
+   "R5 href"
+  ],
+  "same_site": true,
+  "class": "agree: reject",
+  "group": "probe"
+ },
+ {
+  "file": "cross/probes/f-href-tel-empty.json",
+  "python": "reject",
+  "python_rules": [
+   "R5"
+  ],
+  "python_output": [
+   "R5 at site.pages[0].blocks[1].p[0].href: href 'tel:' is empty after the scheme",
+   "REJECTED: 1 problem(s)"
+  ],
+  "lean": "accept",
+  "lean_why": [],
+  "same_site": true,
+  "class": "Python rejects, Lean accepts",
+  "group": "probe"
+ },
+ {
+  "file": "cross/probes/f-href-tel-fine.json",
+  "python": "accept",
+  "python_rules": [],
+  "python_output": [
+   "ACCEPTED: 1 page(s)"
+  ],
+  "lean": "accept",
+  "lean_why": [],
+  "same_site": true,
+  "class": "agree: accept",
+  "group": "probe"
+ },
+ {
+  "file": "cross/probes/f-href-trailing-newline.json",
+  "python": "reject",
+  "python_rules": [
+   "R5"
+  ],
+  "python_output": [
+   "R5 at site.pages[0].blocks[1].p[0].href: href '/x\\n' contains whitespace, a control character or a backslash",
+   "REJECTED: 1 problem(s)"
+  ],
+  "lean": "accept",
+  "lean_why": [],
+  "same_site": true,
+  "class": "Python rejects, Lean accepts",
+  "group": "probe"
+ },
+ {
+  "file": "cross/probes/f-href-vbscript.json",
+  "python": "reject",
+  "python_rules": [
+   "R5"
+  ],
+  "python_output": [
+   "R5 at site.pages[0].blocks[1].p[0].href: href 'vbscript:x' is not https, http, mailto, tel, a site path or #anchor",
+   "REJECTED: 1 problem(s)"
+  ],
+  "lean": "reject",
+  "lean_why": [
+   "R5 href"
+  ],
+  "same_site": true,
+  "class": "agree: reject",
+  "group": "probe"
+ },
+ {
+  "file": "cross/probes/f-href-zwsp-then-slash.json",
+  "python": "reject",
+  "python_rules": [
+   "R5"
+  ],
+  "python_output": [
+   "R5 at site.pages[0].blocks[1].p[0].href: href '\\u200b/x' contains a space-like, invisible or unassigned character",
+   "REJECTED: 1 problem(s)"
+  ],
+  "lean": "reject",
+  "lean_why": [
+   "R5 href"
+  ],
+  "same_site": true,
+  "class": "agree: reject",
+  "group": "probe"
+ },
+ {
+  "file": "cross/probes/f40-href-fragment-missing-on-other-page.json",
+  "python": "reject",
+  "python_rules": [
+   "R5"
+  ],
+  "python_output": [
+   "R5 at site.pages[0].blocks[1].p[0].href: href '/two/#nope': no such anchor on that page",
+   "REJECTED: 1 problem(s)"
+  ],
+  "lean": "accept",
+  "lean_why": [],
+  "same_site": true,
+  "class": "Python rejects, Lean accepts",
+  "group": "probe"
+ },
+ {
+  "file": "cross/probes/f41-form-action-javascript.json",
+  "python": "reject",
+  "python_rules": [
+   "R5"
+  ],
+  "python_output": [
+   "R5 at site.pages[0].blocks[1].form.action: href 'javascript:alert(1)' is not https, http, mailto, tel, a site path or #anchor",
+   "REJECTED: 1 problem(s)"
+  ],
+  "lean": "reject",
+  "lean_why": [
+   "R5 href"
+  ],
+  "same_site": true,
+  "class": "agree: reject",
+  "group": "probe"
+ },
+ {
+  "file": "cross/probes/f42-form-action-protocol-relative.json",
+  "python": "reject",
+  "python_rules": [
+   "R5"
+  ],
+  "python_output": [
+   "R5 at site.pages[0].blocks[1].form.action: href '//evil.example/' is not a site path (it names another host)",
+   "REJECTED: 1 problem(s)"
+  ],
+  "lean": "accept",
+  "lean_why": [],
+  "same_site": true,
+  "class": "Python rejects, Lean accepts",
+  "group": "probe"
+ },
+ {
+  "file": "cross/probes/f43-nav-href-relative.json",
+  "python": "reject",
+  "python_rules": [
+   "R5"
+  ],
+  "python_output": [
+   "R5 at site.nav[1].href (on site.pages[0]): href 'r.html' is not https, http, mailto, tel, a site path or #anchor",
+   "REJECTED: 1 problem(s)"
+  ],
+  "lean": "reject",
+  "lean_why": [
+   "R5 href"
+  ],
+  "same_site": true,
+  "class": "agree: reject",
+  "group": "probe"
+ },
+ {
+  "file": "cross/probes/f44-link-image-href-javascript.json",
+  "python": "reject",
+  "python_rules": [
+   "R5"
+  ],
+  "python_output": [
+   "R5 at site.pages[0].blocks[1].p[0].href: href 'javascript:1' is not https, http, mailto, tel, a site path or #anchor",
+   "REJECTED: 1 problem(s)"
+  ],
+  "lean": "reject",
+  "lean_why": [
+   "R5 href"
+  ],
+  "same_site": true,
+  "class": "agree: reject",
+  "group": "probe"
+ },
+ {
+  "file": "cross/probes/g-page-path-dot-segment.json",
+  "python": "reject",
+  "python_rules": [
+   "G2"
+  ],
+  "python_output": [
+   "G2 at site.pages[0].path: path '/a/./b' has an empty or dot segment",
+   "REJECTED: 1 problem(s)"
+  ],
+  "lean": "accept",
+  "lean_why": [],
+  "same_site": true,
+  "class": "Python rejects, Lean accepts",
+  "group": "probe"
+ },
+ {
+  "file": "cross/probes/g-page-path-double-slash.json",
+  "python": "reject",
+  "python_rules": [
+   "G2"
+  ],
+  "python_output": [
+   "G2 at site.pages[0].path: path '/a//b' has an empty or dot segment",
+   "REJECTED: 1 problem(s)"
+  ],
+  "lean": "accept",
+  "lean_why": [],
+  "same_site": true,
+  "class": "Python rejects, Lean accepts",
+  "group": "probe"
+ },
+ {
+  "file": "cross/probes/g-page-path-empty.json",
+  "python": "reject",
+  "python_rules": [
+   "R11"
+  ],
+  "python_output": [
+   "R11 at site.pages[0].path: path '' must start with / and use only a-z 0-9 - _ . /",
+   "REJECTED: 1 problem(s)"
+  ],
+  "lean": "reject",
+  "lean_why": [
+   "R11 page path"
+  ],
+  "same_site": true,
+  "class": "agree: reject",
+  "group": "probe"
+ },
+ {
+  "file": "cross/probes/g-page-path-fine-html.json",
+  "python": "accept",
+  "python_rules": [],
+  "python_output": [
+   "ACCEPTED: 1 page(s)"
+  ],
+  "lean": "accept",
+  "lean_why": [],
+  "same_site": true,
+  "class": "agree: accept",
+  "group": "probe"
+ },
+ {
+  "file": "cross/probes/g-page-path-fullwidth-slash.json",
+  "python": "reject",
+  "python_rules": [
+   "R11"
+  ],
+  "python_output": [
+   "R11 at site.pages[0].path: path '\uff0fa' must start with / and use only a-z 0-9 - _ . /",
+   "REJECTED: 1 problem(s)"
+  ],
+  "lean": "reject",
+  "lean_why": [
+   "R11 page path"
+  ],
+  "same_site": true,
+  "class": "agree: reject",
+  "group": "probe"
+ },
+ {
+  "file": "cross/probes/g-page-path-just-dot.json",
+  "python": "reject",
+  "python_rules": [
+   "G2"
+  ],
+  "python_output": [
+   "G2 at site.pages[0].path: path '/.' has an empty or dot segment",
+   "REJECTED: 1 problem(s)"
+  ],
+  "lean": "accept",
+  "lean_why": [],
+  "same_site": true,
+  "class": "Python rejects, Lean accepts",
+  "group": "probe"
+ },
+ {
+  "file": "cross/probes/g-page-path-no-slash.json",
+  "python": "reject",
+  "python_rules": [
+   "R11"
+  ],
+  "python_output": [
+   "R11 at site.pages[0].path: path 'a' must start with / and use only a-z 0-9 - _ . /",
+   "REJECTED: 1 problem(s)"
+  ],
+  "lean": "reject",
+  "lean_why": [
+   "R11 page path"
+  ],
+  "same_site": true,
+  "class": "agree: reject",
+  "group": "probe"
+ },
+ {
+  "file": "cross/probes/g-page-path-percent.json",
+  "python": "reject",
+  "python_rules": [
+   "R11"
+  ],
+  "python_output": [
+   "R11 at site.pages[0].path: path '/a%20b' must start with / and use only a-z 0-9 - _ . /",
+   "REJECTED: 1 problem(s)"
+  ],
+  "lean": "reject",
+  "lean_why": [
+   "R11 page path"
+  ],
+  "same_site": true,
+  "class": "agree: reject",
+  "group": "probe"
+ },
+ {
+  "file": "cross/probes/g-page-path-space.json",
+  "python": "reject",
+  "python_rules": [
+   "R11"
+  ],
+  "python_output": [
+   "R11 at site.pages[0].path: path '/a b' must start with / and use only a-z 0-9 - _ . /",
+   "REJECTED: 1 problem(s)"
+  ],
+  "lean": "reject",
+  "lean_why": [
+   "R11 page path"
+  ],
+  "same_site": true,
+  "class": "agree: reject",
+  "group": "probe"
+ },
+ {
+  "file": "cross/probes/g-page-path-styles-css.json",
+  "python": "reject",
+  "python_rules": [
+   "G2"
+  ],
+  "python_output": [
+   "G2 at site.pages[0]: output 'styles.css/index.html' lies inside another output 'styles.css'",
+   "REJECTED: 1 problem(s)"
+  ],
+  "lean": "accept",
+  "lean_why": [],
+  "same_site": true,
+  "class": "Python rejects, Lean accepts",
+  "group": "probe"
+ },
+ {
+  "file": "cross/probes/g-page-path-three-dots.json",
+  "python": "reject",
+  "python_rules": [
+   "R11"
+  ],
+  "python_output": [
+   "R11 at site.pages[0].path: path '/a/.../b' contains ..",
+   "REJECTED: 1 problem(s)"
+  ],
+  "lean": "reject",
+  "lean_why": [
+   "R11 page path"
+  ],
+  "same_site": true,
+  "class": "agree: reject",
+  "group": "probe"
+ },
+ {
+  "file": "cross/probes/g-page-path-tilde.json",
+  "python": "reject",
+  "python_rules": [
+   "R11"
+  ],
+  "python_output": [
+   "R11 at site.pages[0].path: path '/~a' must start with / and use only a-z 0-9 - _ . /",
+   "REJECTED: 1 problem(s)"
+  ],
+  "lean": "reject",
+  "lean_why": [
+   "R11 page path"
+  ],
+  "same_site": true,
+  "class": "agree: reject",
+  "group": "probe"
+ },
+ {
+  "file": "cross/probes/g-page-path-trailing-newline.json",
+  "python": "reject",
+  "python_rules": [
+   "R11"
+  ],
+  "python_output": [
+   "R11 at site.pages[0].path: path '/a\\n' must start with / and use only a-z 0-9 - _ . /",
+   "REJECTED: 1 problem(s)"
+  ],
+  "lean": "reject",
+  "lean_why": [
+   "R11 page path"
+  ],
+  "same_site": true,
+  "class": "agree: reject",
+  "group": "probe"
+ },
+ {
+  "file": "cross/probes/g-page-path-two-dots-inside.json",
+  "python": "reject",
+  "python_rules": [
+   "R11"
+  ],
+  "python_output": [
+   "R11 at site.pages[0].path: path '/a..b' contains ..",
+   "REJECTED: 1 problem(s)"
+  ],
+  "lean": "reject",
+  "lean_why": [
+   "R11 page path"
+  ],
+  "same_site": true,
+  "class": "agree: reject",
+  "group": "probe"
+ },
+ {
+  "file": "cross/probes/g-page-path-unicode.json",
+  "python": "reject",
+  "python_rules": [
+   "R11"
+  ],
+  "python_output": [
+   "R11 at site.pages[0].path: path '/\u00e9' must start with / and use only a-z 0-9 - _ . /",
+   "REJECTED: 1 problem(s)"
+  ],
+  "lean": "reject",
+  "lean_why": [
+   "R11 page path"
+  ],
+  "same_site": true,
+  "class": "agree: reject",
+  "group": "probe"
+ },
+ {
+  "file": "cross/probes/g-page-path-upper.json",
+  "python": "reject",
+  "python_rules": [
+   "R11"
+  ],
+  "python_output": [
+   "R11 at site.pages[0].path: path '/A' must start with / and use only a-z 0-9 - _ . /",
+   "REJECTED: 1 problem(s)"
+  ],
+  "lean": "reject",
+  "lean_why": [
+   "R11 page path"
+  ],
+  "same_site": true,
+  "class": "agree: reject",
+  "group": "probe"
+ },
+ {
+  "file": "cross/probes/g30-two-pages-same-path.json",
+  "python": "reject",
+  "python_rules": [
+   "G2"
+  ],
+  "python_output": [
+   "G2 at site.pages[1].path: path '/' is the same page as site.pages[0]",
+   "REJECTED: 1 problem(s)"
+  ],
+  "lean": "accept",
+  "lean_why": [],
+  "same_site": true,
+  "class": "Python rejects, Lean accepts",
+  "group": "probe"
+ },
+ {
+  "file": "cross/probes/g31-two-pages-a-and-a-slash.json",
+  "python": "reject",
+  "python_rules": [
+   "G2"
+  ],
+  "python_output": [
+   "G2 at site.pages[2].path: path '/a/' is the same page as site.pages[1]",
+   "REJECTED: 1 problem(s)"
+  ],
+  "lean": "accept",
+  "lean_why": [],
+  "same_site": true,
+  "class": "Python rejects, Lean accepts",
+  "group": "probe"
+ },
+ {
+  "file": "cross/probes/g32-image-src-not-an-image-type.json",
+  "python": "reject",
+  "python_rules": [
+   "G4"
+  ],
+  "python_output": [
+   "G4 at site.pages[0].blocks[1].image.src: image path must end in one of .png .jpg .jpeg .gif .webp .svg .avif",
+   "REJECTED: 1 problem(s)"
+  ],
+  "lean": "accept",
+  "lean_why": [],
+  "same_site": true,
+  "class": "Python rejects, Lean accepts",
+  "group": "probe"
+ },
+ {
+  "file": "cross/probes/g33-image-src-upper.json",
+  "python": "reject",
+  "python_rules": [
+   "R11"
+  ],
+  "python_output": [
+   "R11 at site.pages[0].blocks[1].image.src: path '/img/A.png' must start with / and use only a-z 0-9 - _ . /",
+   "REJECTED: 1 problem(s)"
+  ],
+  "lean": "reject",
+  "lean_why": [
+   "R11 image src"
+  ],
+  "same_site": true,
+  "class": "agree: reject",
+  "group": "probe"
+ },
+ {
+  "file": "cross/probes/g34-image-src-manifest-json.json",
+  "python": "reject",
+  "python_rules": [
+   "G4"
+  ],
+  "python_output": [
+   "G4 at site.pages[0].blocks[1].image.src: image path must end in one of .png .jpg .jpeg .gif .webp .svg .avif",
+   "REJECTED: 1 problem(s)"
+  ],
+  "lean": "accept",
+  "lean_why": [],
+  "same_site": true,
+  "class": "Python rejects, Lean accepts",
+  "group": "probe"
+ },
+ {
+  "file": "cross/probes/g35-image-src-double-slash.json",
+  "python": "reject",
+  "python_rules": [
+   "G2"
+  ],
+  "python_output": [
+   "G2 at site.pages[0].blocks[1].image.src: path '//evil.example/a.png' has an empty or dot segment",
+   "REJECTED: 1 problem(s)"
+  ],
+  "lean": "accept",
+  "lean_why": [],
+  "same_site": true,
+  "class": "Python rejects, Lean accepts",
+  "group": "probe"
+ },
+ {
+  "file": "cross/probes/g36-image-src-is-a-page.json",
+  "python": "reject",
+  "python_rules": [
+   "G4"
+  ],
+  "python_output": [
+   "G4 at site.pages[0].blocks[1].image.src: image path must end in one of .png .jpg .jpeg .gif .webp .svg .avif",
+   "REJECTED: 1 problem(s)"
+  ],
+  "lean": "accept",
+  "lean_why": [],
+  "same_site": true,
+  "class": "Python rejects, Lean accepts",
+  "group": "probe"
+ },
+ {
+  "file": "cross/probes/h01-image-decorative-false-with-alt.json",
+  "python": "reject",
+  "python_rules": [
+   "R3"
+  ],
+  "python_output": [
+   "R3 at site.pages[0].blocks[1].image: image has both alt and decorative",
+   "R3 at site.pages[0].blocks[1].image.decorative: decorative must be true",
+   "REJECTED: 2 problem(s)"
+  ],
+  "lean": "accept",
+  "lean_why": [],
+  "same_site": true,
+  "class": "Python rejects, Lean accepts",
+  "group": "probe"
+ },
+ {
+  "file": "cross/probes/h02-image-decorative-false-no-alt.json",
+  "python": "reject",
+  "python_rules": [
+   "R3"
+  ],
+  "python_output": [
+   "R3 at site.pages[0].blocks[1].image.decorative: decorative must be true",
+   "REJECTED: 1 problem(s)"
+  ],
+  "lean": "reject",
+  "lean_why": [
+   "R3 image alt/decorative"
+  ],
+  "same_site": true,
+  "class": "agree: reject",
+  "group": "probe"
+ },
+ {
+  "file": "cross/probes/h03-image-width-zero.json",
+  "python": "reject",
+  "python_rules": [
+   "G9"
+  ],
+  "python_output": [
+   "G9 at site.pages[0].blocks[1].image.width: width must be a whole number from 1 to 20000",
+   "REJECTED: 1 problem(s)"
+  ],
+  "lean": "accept",
+  "lean_why": [],
+  "same_site": true,
+  "class": "Python rejects, Lean accepts",
+  "group": "probe"
+ },
+ {
+  "file": "cross/probes/h04-image-width-huge.json",
+  "python": "reject",
+  "python_rules": [
+   "G9"
+  ],
+  "python_output": [
+   "G9 at site.pages[0].blocks[1].image.width: width must be a whole number from 1 to 20000",
+   "REJECTED: 1 problem(s)"
+  ],
+  "lean": "accept",
+  "lean_why": [],
+  "same_site": true,
+  "class": "Python rejects, Lean accepts",
+  "group": "probe"
+ },
+ {
+  "file": "cross/probes/h05-image-width-negative.json",
+  "python": "reject",
+  "python_rules": [
+   "G9"
+  ],
+  "python_output": [
+   "G9 at site.pages[0].blocks[1].image.width: width must be a whole number from 1 to 20000",
+   "REJECTED: 1 problem(s)"
+  ],
+  "lean": "inexpressible",
+  "lean_why": [
+   "site.pages[0].blocks[1].image.width: expected a natural number, got -1"
+  ],
+  "same_site": null,
+  "class": "no Lean term; Python rejects",
+  "group": "probe"
+ },
+ {
+  "file": "cross/probes/h06-mark-with-alt.json",
+  "python": "accept",
+  "python_rules": [],
+  "python_output": [
+   "ACCEPTED: 1 page(s)"
+  ],
+  "lean": "accept",
+  "lean_why": [],
+  "same_site": true,
+  "class": "agree: accept",
+  "group": "probe"
+ },
+ {
+  "file": "cross/probes/h07-mark-alt-blank.json",
+  "python": "reject",
+  "python_rules": [
+   "R3"
+  ],
+  "python_output": [
+   "R3 at site.mark.alt: alt is blank",
+   "REJECTED: 1 problem(s)"
+  ],
+  "lean": "reject",
+  "lean_why": [
+   "site parts: R3 image alt/decorative",
+   "R3 image alt/decorative"
+  ],
+  "same_site": true,
+  "class": "agree: reject",
+  "group": "probe"
+ },
+ {
+  "file": "cross/probes/h08-mark-both.json",
+  "python": "reject",
+  "python_rules": [
+   "R3"
+  ],
+  "python_output": [
+   "R3 at site.mark: image has both alt and decorative",
+   "REJECTED: 1 problem(s)"
+  ],
+  "lean": "reject",
+  "lean_why": [
+   "site parts: R3 image alt/decorative",
+   "R3 image alt/decorative"
+  ],
+  "same_site": true,
+  "class": "agree: reject",
+  "group": "probe"
+ },
+ {
+  "file": "cross/probes/h09-alt-emoji.json",
+  "python": "accept",
+  "python_rules": [],
+  "python_output": [
+   "ACCEPTED: 1 page(s)"
+  ],
+  "lean": "accept",
+  "lean_why": [],
+  "same_site": true,
+  "class": "agree: accept",
+  "group": "probe"
+ },
+ {
+  "file": "cross/probes/h10-figure-blank-caption.json",
+  "python": "accept",
+  "python_rules": [],
+  "python_output": [
+   "ACCEPTED: 1 page(s)"
+  ],
+  "lean": "accept",
+  "lean_why": [],
+  "same_site": true,
+  "class": "agree: accept",
+  "group": "probe"
+ },
+ {
+  "file": "cross/probes/h11-figure-image-neither.json",
+  "python": "reject",
+  "python_rules": [
+   "R3"
+  ],
+  "python_output": [
+   "R3 at site.pages[0].blocks[1].figure: image has neither alt nor decorative",
+   "REJECTED: 1 problem(s)"
+  ],
+  "lean": "reject",
+  "lean_why": [
+   "R3 image alt/decorative"
+  ],
+  "same_site": true,
+  "class": "agree: reject",
+  "group": "probe"
+ },
+ {
+  "file": "cross/probes/h12-link-image-alt-blank-but-text.json",
+  "python": "reject",
+  "python_rules": [
+   "R3"
+  ],
+  "python_output": [
+   "R3 at site.pages[0].blocks[1].p[0].image.alt: alt is blank",
+   "REJECTED: 1 problem(s)"
+  ],
+  "lean": "reject",
+  "lean_why": [
+   "R3 image alt/decorative"
+  ],
+  "same_site": true,
+  "class": "agree: reject",
+  "group": "probe"
+ },
+ {
+  "file": "cross/probes/h13-link-image-both.json",
+  "python": "reject",
+  "python_rules": [
+   "R3"
+  ],
+  "python_output": [
+   "R3 at site.pages[0].blocks[1].p[0].image: image has both alt and decorative",
+   "REJECTED: 1 problem(s)"
+  ],
+  "lean": "reject",
+  "lean_why": [
+   "R3 image alt/decorative"
+  ],
+  "same_site": true,
+  "class": "agree: reject",
+  "group": "probe"
+ },
+ {
+  "file": "cross/probes/h14-mark-null.json",
+  "python": "reject",
+  "python_rules": [
+   "SHAPE"
+  ],
+  "python_output": [
+   "SHAPE at site.mark: image must be an object",
+   "REJECTED: 1 problem(s)"
+  ],
+  "lean": "inexpressible",
+  "lean_why": [
+   "site.mark: expected an object, got NoneType"
+  ],
+  "same_site": null,
+  "class": "no Lean term; Python rejects",
+  "group": "probe"
+ },
+ {
+  "file": "cross/probes/h15-image-width-float.json",
+  "python": "reject",
+  "python_rules": [
+   "SHAPE"
+  ],
+  "python_output": [
+   "SHAPE at file: not a readable strict JSON file: number 10.0 is not a whole number",
+   "REJECTED: 1 problem(s)"
+  ],
+  "lean": "inexpressible",
+  "lean_why": [
+   "site.pages[0].blocks[1].image.width: expected a natural number, got 10.0"
+  ],
+  "same_site": null,
+  "class": "no Lean term; Python rejects",
+  "group": "probe"
+ },
+ {
+  "file": "cross/probes/h16-image-width-true.json",
+  "python": "reject",
+  "python_rules": [
+   "SHAPE"
+  ],
+  "python_output": [
+   "SHAPE at site.pages[0].blocks[1].image.width: width must be a whole number from 1 to 20000",
+   "REJECTED: 1 problem(s)"
+  ],
+  "lean": "inexpressible",
+  "lean_why": [
+   "site.pages[0].blocks[1].image.width: expected a natural number, got True"
+  ],
+  "same_site": null,
+  "class": "no Lean term; Python rejects",
+  "group": "probe"
+ },
+ {
+  "file": "cross/probes/h17-image-alt-number.json",
+  "python": "reject",
+  "python_rules": [
+   "R1"
+  ],
+  "python_output": [
+   "R1 at site.pages[0].blocks[1].image.alt: text must be a plain string, got int",
+   "REJECTED: 1 problem(s)"
+  ],
+  "lean": "inexpressible",
+  "lean_why": [
+   "site.pages[0].blocks[1].image.alt: expected a string, got int"
+  ],
+  "same_site": null,
+  "class": "no Lean term; Python rejects",
+  "group": "probe"
+ },
+ {
+  "file": "cross/probes/h18-image-decorative-string.json",
+  "python": "reject",
+  "python_rules": [
+   "R3"
+  ],
+  "python_output": [
+   "R3 at site.pages[0].blocks[1].image.decorative: decorative must be true",
+   "REJECTED: 1 problem(s)"
+  ],
+  "lean": "inexpressible",
+  "lean_why": [
+   "site.pages[0].blocks[1].image.decorative: expected true or false, got 'true'"
+  ],
+  "same_site": null,
+  "class": "no Lean term; Python rejects",
+  "group": "probe"
+ },
+ {
+  "file": "cross/probes/i01-link-directly-in-link.json",
+  "python": "reject",
+  "python_rules": [
+   "G5"
+  ],
+  "python_output": [
+   "G5 at site.pages[0].blocks[1].p[0].link[0]: a link inside a link",
+   "REJECTED: 1 problem(s)"
+  ],
+  "lean": "reject",
+  "lean_why": [
+   "gap1 link inside a link"
+  ],
+  "same_site": true,
+  "class": "agree: reject",
+  "group": "probe"
+ },
+ {
+  "file": "cross/probes/i02-link-in-em-in-link.json",
+  "python": "reject",
+  "python_rules": [
+   "G5"
+  ],
+  "python_output": [
+   "G5 at site.pages[0].blocks[1].p[0].link[1].em[0]: a link inside a link",
+   "REJECTED: 1 problem(s)"
+  ],
+  "lean": "reject",
+  "lean_why": [
+   "gap1 link inside a link"
+  ],
+  "same_site": true,
+  "class": "agree: reject",
+  "group": "probe"
+ },
+ {
+  "file": "cross/probes/i03-link-in-strong-in-link-in-heading.json",
+  "python": "reject",
+  "python_rules": [
+   "G5"
+  ],
+  "python_output": [
+   "G5 at site.pages[0].blocks[1].content[0].link[0].strong[0]: a link inside a link",
+   "REJECTED: 1 problem(s)"
+  ],
+  "lean": "reject",
+  "lean_why": [
+   "gap1 link inside a link"
+  ],
+  "same_site": true,
+  "class": "agree: reject",
+  "group": "probe"
+ },
+ {
+  "file": "cross/probes/i04-link-in-link-in-table-head.json",
+  "python": "reject",
+  "python_rules": [
+   "G5"
+  ],
+  "python_output": [
+   "G5 at site.pages[0].blocks[1].table.head[0][0].link[0]: a link inside a link",
+   "REJECTED: 1 problem(s)"
+  ],
+  "lean": "reject",
+  "lean_why": [
+   "gap1 link inside a link"
+  ],
+  "same_site": true,
+  "class": "agree: reject",
+  "group": "probe"
+ },
+ {
+  "file": "cross/probes/i05-link-in-link-in-figure-caption.json",
+  "python": "reject",
+  "python_rules": [
+   "G5"
+  ],
+  "python_output": [
+   "G5 at site.pages[0].blocks[1].caption[0].link[1]: a link inside a link",
+   "REJECTED: 1 problem(s)"
+  ],
+  "lean": "reject",
+  "lean_why": [
+   "gap1 link inside a link"
+  ],
+  "same_site": true,
+  "class": "agree: reject",
+  "group": "probe"
+ },
+ {
+  "file": "cross/probes/i06-two-links-side-by-side.json",
+  "python": "accept",
+  "python_rules": [],
+  "python_output": [
+   "ACCEPTED: 1 page(s)"
+  ],
+  "lean": "accept",
+  "lean_why": [],
+  "same_site": true,
+  "class": "agree: accept",
+  "group": "probe"
+ },
+ {
+  "file": "cross/probes/j01-five-quotes-then-paragraph.json",
+  "python": "accept",
+  "python_rules": [],
+  "python_output": [
+   "ACCEPTED: 1 page(s)"
+  ],
+  "lean": "accept",
+  "lean_why": [],
+  "same_site": true,
+  "class": "agree: accept",
+  "group": "probe"
+ },
+ {
+  "file": "cross/probes/j02-six-quotes-then-paragraph.json",
+  "python": "reject",
+  "python_rules": [
+   "R10"
+  ],
+  "python_output": [
+   "R10 at site.pages[0].blocks[1].quote[0].quote[0].quote[0].quote[0].quote[0].quote[0]: blocks nest more than 6 deep",
+   "REJECTED: 1 problem(s)"
+  ],
+  "lean": "reject",
+  "lean_why": [
+   "R10 depth (blocks)"
+  ],
+  "same_site": true,
+  "class": "agree: reject",
+  "group": "probe"
+ },
+ {
+  "file": "cross/probes/j03-six-quotes-empty.json",
+  "python": "accept",
+  "python_rules": [],
+  "python_output": [
+   "ACCEPTED: 1 page(s)"
+  ],
+  "lean": "accept",
+  "lean_why": [],
+  "same_site": true,
+  "class": "agree: accept",
+  "group": "probe"
+ },
+ {
+  "file": "cross/probes/j04-seven-quotes-empty.json",
+  "python": "reject",
+  "python_rules": [
+   "R10"
+  ],
+  "python_output": [
+   "R10 at site.pages[0].blocks[1].quote[0].quote[0].quote[0].quote[0].quote[0].quote[0]: blocks nest more than 6 deep",
+   "REJECTED: 1 problem(s)"
+  ],
+  "lean": "reject",
+  "lean_why": [
+   "R10 depth (blocks)"
+  ],
+  "same_site": true,
+  "class": "agree: reject",
+  "group": "probe"
+ },
+ {
+  "file": "cross/probes/j05-six-lists-innermost-item-empty.json",
+  "python": "accept",
+  "python_rules": [],
+  "python_output": [
+   "ACCEPTED: 1 page(s)"
+  ],
+  "lean": "accept",
+  "lean_why": [],
+  "same_site": true,
+  "class": "agree: accept",
+  "group": "probe"
+ },
+ {
+  "file": "cross/probes/j06-seven-lists-innermost-item-empty.json",
+  "python": "reject",
+  "python_rules": [
+   "R10"
+  ],
+  "python_output": [
+   "R10 at site.pages[0].blocks[1].list[0][0].list[0][0].list[0][0].list[0][0].list[0][0].list[0][0]: blocks nest more than 6 deep",
+   "REJECTED: 1 problem(s)"
+  ],
+  "lean": "reject",
+  "lean_why": [
+   "R10 depth (blocks)"
+  ],
+  "same_site": true,
+  "class": "agree: reject",
+  "group": "probe"
+ },
+ {
+  "file": "cross/probes/j07-mixed-five-then-form.json",
+  "python": "accept",
+  "python_rules": [],
+  "python_output": [
+   "ACCEPTED: 1 page(s)"
+  ],
+  "lean": "accept",
+  "lean_why": [],
+  "same_site": true,
+  "class": "agree: accept",
+  "group": "probe"
+ },
+ {
+  "file": "cross/probes/j08-mixed-six-then-rule.json",
+  "python": "reject",
+  "python_rules": [
+   "R10"
+  ],
+  "python_output": [
+   "R10 at site.pages[0].blocks[1].list[0][0].card[0].quote[0].list[0][0].card[0].quote[0]: blocks nest more than 6 deep",
+   "REJECTED: 1 problem(s)"
+  ],
+  "lean": "reject",
+  "lean_why": [
+   "R10 depth (blocks)"
+  ],
+  "same_site": true,
+  "class": "agree: reject",
+  "group": "probe"
+ },
+ {
+  "file": "cross/probes/j09-page-footer-depth-7.json",
+  "python": "reject",
+  "python_rules": [
+   "R10"
+  ],
+  "python_output": [
+   "R10 at site.pages[0].footer[0].card[0].card[0].card[0].card[0].card[0].card[0]: blocks nest more than 6 deep",
+   "REJECTED: 1 problem(s)"
+  ],
+  "lean": "reject",
+  "lean_why": [
+   "R10 depth (footer)"
+  ],
+  "same_site": true,
+  "class": "agree: reject",
+  "group": "probe"
+ },
+ {
+  "file": "cross/probes/j10-used-site-footer-depth-7.json",
+  "python": "reject",
+  "python_rules": [
+   "R10"
+  ],
+  "python_output": [
+   "R10 at site.footer (on site.pages[0])[0].card[0].card[0].card[0].card[0].card[0].card[0]: blocks nest more than 6 deep",
+   "REJECTED: 1 problem(s)"
+  ],
+  "lean": "reject",
+  "lean_why": [
+   "site parts: R10 depth (site footer)",
+   "R10 depth (footer)"
+  ],
+  "same_site": true,
+  "class": "agree: reject",
+  "group": "probe"
+ },
+ {
+  "file": "cross/probes/j11-six-lists-with-no-items.json",
+  "python": "accept",
+  "python_rules": [],
+  "python_output": [
+   "ACCEPTED: 1 page(s)"
+  ],
+  "lean": "accept",
+  "lean_why": [],
+  "same_site": true,
+  "class": "agree: accept",
+  "group": "probe"
+ },
+ {
+  "file": "cross/probes/j12-seven-lists-innermost-has-no-items.json",
+  "python": "reject",
+  "python_rules": [
+   "R10"
+  ],
+  "python_output": [
+   "R10 at site.pages[0].blocks[1].list[0][0].list[0][0].list[0][0].list[0][0].list[0][0].list[0][0]: blocks nest more than 6 deep",
+   "REJECTED: 1 problem(s)"
+  ],
+  "lean": "reject",
+  "lean_why": [
+   "R10 depth (blocks)"
+  ],
+  "same_site": true,
+  "class": "agree: reject",
+  "group": "probe"
+ },
+ {
+  "file": "cross/probes/j13-inline-nine-deep.json",
+  "python": "reject",
+  "python_rules": [
+   "G6"
+  ],
+  "python_output": [
+   "G6 at site.pages[0].blocks[1].p[0].em[0].strong[0].em[0].strong[0].em[0].strong[0].em[0].strong[0]: inline content nests more than 8 deep",
+   "REJECTED: 1 problem(s)"
+  ],
+  "lean": "accept",
+  "lean_why": [],
+  "same_site": true,
+  "class": "Python rejects, Lean accepts",
+  "group": "probe"
+ },
+ {
+  "file": "cross/probes/j14-inline-150-deep.json",
+  "python": "reject",
+  "python_rules": [
+   "G6"
+  ],
+  "python_output": [
+   "G6 at site.pages[0].blocks[1].p[0].em[0].em[0].em[0].em[0].em[0].em[0].em[0].em[0]: inline content nests more than 8 deep",
+   "REJECTED: 1 problem(s)"
+  ],
+  "lean": "accept",
+  "lean_why": [],
+  "same_site": true,
+  "class": "Python rejects, Lean accepts",
+  "group": "probe"
+ },
+ {
+  "file": "cross/probes/j15-wide-list-item-with-deep-and-shallow.json",
+  "python": "reject",
+  "python_rules": [
+   "R10"
+  ],
+  "python_output": [
+   "R10 at site.pages[0].blocks[1].list[1][0].quote[0].quote[0].quote[0].quote[0].quote[0]: blocks nest more than 6 deep",
+   "REJECTED: 1 problem(s)"
+  ],
+  "lean": "reject",
+  "lean_why": [
+   "R10 depth (blocks)"
+  ],
+  "same_site": true,
+  "class": "agree: reject",
+  "group": "probe"
+ },
+ {
+  "file": "cross/probes/k-field-name-dot.json",
+  "python": "reject",
+  "python_rules": [
+   "R9"
+  ],
+  "python_output": [
+   "R9 at site.pages[0].blocks[1].form.fields[0].name: field name 'a.b' does not match ^[a-z][a-z0-9_-]*$",
+   "REJECTED: 1 problem(s)"
+  ],
+  "lean": "reject",
+  "lean_why": [
+   "R9 field name"
+  ],
+  "same_site": true,
+  "class": "agree: reject",
+  "group": "probe"
+ },
+ {
+  "file": "cross/probes/k-field-name-e-acute.json",
+  "python": "reject",
+  "python_rules": [
+   "R9"
+  ],
+  "python_output": [
+   "R9 at site.pages[0].blocks[1].form.fields[0].name: field name '\u00e9' does not match ^[a-z][a-z0-9_-]*$",
+   "REJECTED: 1 problem(s)"
+  ],
+  "lean": "reject",
+  "lean_why": [
+   "R9 field name"
+  ],
+  "same_site": true,
+  "class": "agree: reject",
+  "group": "probe"
+ },
+ {
+  "file": "cross/probes/k-field-name-empty.json",
+  "python": "reject",
+  "python_rules": [
+   "R9"
+  ],
+  "python_output": [
+   "R9 at site.pages[0].blocks[1].form.fields[0].name: field name '' does not match ^[a-z][a-z0-9_-]*$",
+   "REJECTED: 1 problem(s)"
+  ],
+  "lean": "reject",
+  "lean_why": [
+   "R9 field name"
+  ],
+  "same_site": true,
+  "class": "agree: reject",
+  "group": "probe"
+ },
+ {
+  "file": "cross/probes/k-field-name-space.json",
+  "python": "reject",
+  "python_rules": [
+   "R9"
+  ],
+  "python_output": [
+   "R9 at site.pages[0].blocks[1].form.fields[0].name: field name 'a b' does not match ^[a-z][a-z0-9_-]*$",
+   "REJECTED: 1 problem(s)"
+  ],
+  "lean": "reject",
+  "lean_why": [
+   "R9 field name"
+  ],
+  "same_site": true,
+  "class": "agree: reject",
+  "group": "probe"
+ },
+ {
+  "file": "cross/probes/k-field-name-starts-underscore.json",
+  "python": "reject",
+  "python_rules": [
+   "R9"
+  ],
+  "python_output": [
+   "R9 at site.pages[0].blocks[1].form.fields[0].name: field name '_a' does not match ^[a-z][a-z0-9_-]*$",
+   "REJECTED: 1 problem(s)"
+  ],
+  "lean": "reject",
+  "lean_why": [
+   "R9 field name"
+  ],
+  "same_site": true,
+  "class": "agree: reject",
+  "group": "probe"
+ },
+ {
+  "file": "cross/probes/k-field-name-trailing-newline.json",
+  "python": "reject",
+  "python_rules": [
+   "R9"
+  ],
+  "python_output": [
+   "R9 at site.pages[0].blocks[1].form.fields[0].name: field name 'a\\n' does not match ^[a-z][a-z0-9_-]*$",
+   "REJECTED: 1 problem(s)"
+  ],
+  "lean": "reject",
+  "lean_why": [
+   "R9 field name"
+  ],
+  "same_site": true,
+  "class": "agree: reject",
+  "group": "probe"
+ },
+ {
+  "file": "cross/probes/k-field-name-underscore-dash.json",
+  "python": "accept",
+  "python_rules": [],
+  "python_output": [
+   "ACCEPTED: 1 page(s)"
+  ],
+  "lean": "accept",
+  "lean_why": [],
+  "same_site": true,
+  "class": "agree: accept",
+  "group": "probe"
+ },
+ {
+  "file": "cross/probes/k-field-name-upper.json",
+  "python": "reject",
+  "python_rules": [
+   "R9"
+  ],
+  "python_output": [
+   "R9 at site.pages[0].blocks[1].form.fields[0].name: field name 'A' does not match ^[a-z][a-z0-9_-]*$",
+   "REJECTED: 1 problem(s)"
+  ],
+  "lean": "reject",
+  "lean_why": [
+   "R9 field name"
+  ],
+  "same_site": true,
+  "class": "agree: reject",
+  "group": "probe"
+ },
+ {
+  "file": "cross/probes/k01-radio-no-options.json",
+  "python": "reject",
+  "python_rules": [
+   "G7"
+  ],
+  "python_output": [
+   "G7 at site.pages[0].blocks[1].form.fields[0].options: a radio field needs at least one option",
+   "REJECTED: 1 problem(s)"
+  ],
+  "lean": "accept",
+  "lean_why": [],
+  "same_site": true,
+  "class": "Python rejects, Lean accepts",
+  "group": "probe"
+ },
+ {
+  "file": "cross/probes/k02-radio-no-options-bad-name.json",
+  "python": "reject",
+  "python_rules": [
+   "G7",
+   "R9"
+  ],
+  "python_output": [
+   "G7 at site.pages[0].blocks[1].form.fields[0].options: a radio field needs at least one option",
+   "R9 at site.pages[0].blocks[1].form.fields[0].name: field name '1 bad' does not match ^[a-z][a-z0-9_-]*$",
+   "REJECTED: 2 problem(s)"
+  ],
+  "lean": "accept",
+  "lean_why": [],
+  "same_site": true,
+  "class": "Python rejects, Lean accepts",
+  "group": "probe"
+ },
+ {
+  "file": "cross/probes/k03-radio-blank-option.json",
+  "python": "reject",
+  "python_rules": [
+   "R2"
+  ],
+  "python_output": [
+   "R2 at site.pages[0].blocks[1].form.fields[0].options[1]: radio option is blank",
+   "REJECTED: 1 problem(s)"
+  ],
+  "lean": "reject",
+  "lean_why": [
+   "R2 blank radio option"
+  ],
+  "same_site": true,
+  "class": "agree: reject",
+  "group": "probe"
+ },
+ {
+  "file": "cross/probes/k04-radio-blank-label.json",
+  "python": "reject",
+  "python_rules": [
+   "R2"
+  ],
+  "python_output": [
+   "R2 at site.pages[0].blocks[1].form.fields[0].label: field label is blank",
+   "REJECTED: 1 problem(s)"
+  ],
+  "lean": "reject",
+  "lean_why": [
+   "R2 blank radio legend"
+  ],
+  "same_site": true,
+  "class": "agree: reject",
+  "group": "probe"
+ },
+ {
+  "file": "cross/probes/k05-two-radios-same-name.json",
+  "python": "reject",
+  "python_rules": [
+   "G8"
+  ],
+  "python_output": [
+   "G8 at site.pages[0].blocks[1].form.fields[1].name: field name 'r' is used twice in this form",
+   "REJECTED: 1 problem(s)"
+  ],
+  "lean": "accept",
+  "lean_why": [],
+  "same_site": true,
+  "class": "Python rejects, Lean accepts",
+  "group": "probe"
+ },
+ {
+  "file": "cross/probes/k20-checkbox-required.json",
+  "python": "accept",
+  "python_rules": [],
+  "python_output": [
+   "ACCEPTED: 1 page(s)"
+  ],
+  "lean": "accept",
+  "lean_why": [],
+  "same_site": true,
+  "class": "agree: accept",
+  "group": "probe"
+ },
+ {
+  "file": "cross/probes/k21-field-label-inner-tab.json",
+  "python": "reject",
+  "python_rules": [
+   "G11"
+  ],
+  "python_output": [
+   "G11 at site.pages[0].blocks[1].form.fields[0].label: field label has white space at an end, a run of spaces, or a tab or line break",
+   "REJECTED: 1 problem(s)"
+  ],
+  "lean": "accept",
+  "lean_why": [],
+  "same_site": true,
+  "class": "Python rejects, Lean accepts",
+  "group": "probe"
+ },
+ {
+  "file": "cross/probes/k22-field-kind-select.json",
+  "python": "reject",
+  "python_rules": [
+   "R8"
+  ],
+  "python_output": [
+   "R8 at site.pages[0].blocks[1].form.fields[0].kind: field kind 'select' is not one of the listed kinds",
+   "REJECTED: 1 problem(s)"
+  ],
+  "lean": "inexpressible",
+  "lean_why": [
+   "site.pages[0].blocks[1].form.fields[0].kind: field kind 'select' is not one the Lean type has"
+  ],
+  "same_site": null,
+  "class": "no Lean term; Python rejects",
+  "group": "probe"
+ },
+ {
+  "file": "cross/probes/k23-radio-with-required-key.json",
+  "python": "reject",
+  "python_rules": [
+   "SHAPE"
+  ],
+  "python_output": [
+   "SHAPE at site.pages[0].blocks[1].form.fields[0]: unknown key 'required'",
+   "REJECTED: 1 problem(s)"
+  ],
+  "lean": "inexpressible",
+  "lean_why": [
+   "site.pages[0].blocks[1].form.fields[0]: unknown key 'required': the Lean type has no such field"
+  ],
+  "same_site": null,
+  "class": "no Lean term; Python rejects",
+  "group": "probe"
+ },
+ {
+  "file": "cross/probes/k24-text-field-with-options-key.json",
+  "python": "reject",
+  "python_rules": [
+   "SHAPE"
+  ],
+  "python_output": [
+   "SHAPE at site.pages[0].blocks[1].form.fields[0]: unknown key 'options'",
+   "REJECTED: 1 problem(s)"
+  ],
+  "lean": "inexpressible",
+  "lean_why": [
+   "site.pages[0].blocks[1].form.fields[0]: unknown key 'options': the Lean type has no such field"
+  ],
+  "same_site": null,
+  "class": "no Lean term; Python rejects",
+  "group": "probe"
+ },
+ {
+  "file": "cross/probes/k25-form-method-upper.json",
+  "python": "reject",
+  "python_rules": [
+   "SHAPE"
+  ],
+  "python_output": [
+   "SHAPE at site.pages[0].blocks[1].form.method: method must be \"get\" or \"post\"",
+   "REJECTED: 1 problem(s)"
+  ],
+  "lean": "inexpressible",
+  "lean_why": [
+   "site.pages[0].blocks[1].form.method: method 'POST' is not get or post"
+  ],
+  "same_site": null,
+  "class": "no Lean term; Python rejects",
+  "group": "probe"
+ },
+ {
+  "file": "cross/probes/k26-required-not-bool.json",
+  "python": "reject",
+  "python_rules": [
+   "SHAPE"
+  ],
+  "python_output": [
+   "SHAPE at site.pages[0].blocks[1].form.fields[0].required: expected true or false",
+   "REJECTED: 1 problem(s)"
+  ],
+  "lean": "inexpressible",
+  "lean_why": [
+   "site.pages[0].blocks[1].form.fields[0].required: expected true or false, got 1"
+  ],
+  "same_site": null,
+  "class": "no Lean term; Python rejects",
+  "group": "probe"
+ },
+ {
+  "file": "cross/probes/k27-every-kind.json",
+  "python": "accept",
+  "python_rules": [],
+  "python_output": [
+   "ACCEPTED: 1 page(s)"
+  ],
+  "lean": "accept",
+  "lean_why": [],
+  "same_site": true,
+  "class": "agree: accept",
+  "group": "probe"
+ },
+ {
+  "file": "cross/probes/k28-same-field-name-in-two-forms.json",
+  "python": "accept",
+  "python_rules": [],
+  "python_output": [
+   "ACCEPTED: 1 page(s)"
+  ],
+  "lean": "accept",
+  "lean_why": [],
+  "same_site": true,
+  "class": "agree: accept",
+  "group": "probe"
+ },
+ {
+  "file": "cross/probes/l01-empty-list.json",
+  "python": "accept",
+  "python_rules": [],
+  "python_output": [
+   "ACCEPTED: 1 page(s)"
+  ],
+  "lean": "accept",
+  "lean_why": [],
+  "same_site": true,
+  "class": "agree: accept",
+  "group": "probe"
+ },
+ {
+  "file": "cross/probes/l02-list-of-empty-items.json",
+  "python": "accept",
+  "python_rules": [],
+  "python_output": [
+   "ACCEPTED: 1 page(s)"
+  ],
+  "lean": "accept",
+  "lean_why": [],
+  "same_site": true,
+  "class": "agree: accept",
+  "group": "probe"
+ },
+ {
+  "file": "cross/probes/l03-empty-paragraph.json",
+  "python": "accept",
+  "python_rules": [],
+  "python_output": [
+   "ACCEPTED: 1 page(s)"
+  ],
+  "lean": "accept",
+  "lean_why": [],
+  "same_site": true,
+  "class": "agree: accept",
+  "group": "probe"
+ },
+ {
+  "file": "cross/probes/l04-empty-table.json",
+  "python": "accept",
+  "python_rules": [],
+  "python_output": [
+   "ACCEPTED: 1 page(s)"
+  ],
+  "lean": "accept",
+  "lean_why": [],
+  "same_site": true,
+  "class": "agree: accept",
+  "group": "probe"
+ },
+ {
+  "file": "cross/probes/l05-table-ragged-rows-empty-cells.json",
+  "python": "accept",
+  "python_rules": [],
+  "python_output": [
+   "ACCEPTED: 1 page(s)"
+  ],
+  "lean": "accept",
+  "lean_why": [],
+  "same_site": true,
+  "class": "agree: accept",
+  "group": "probe"
+ },
+ {
+  "file": "cross/probes/l06-empty-nav.json",
+  "python": "accept",
+  "python_rules": [],
+  "python_output": [
+   "ACCEPTED: 1 page(s)"
+  ],
+  "lean": "accept",
+  "lean_why": [],
+  "same_site": true,
+  "class": "agree: accept",
+  "group": "probe"
+ },
+ {
+  "file": "cross/probes/l07-empty-site-footer.json",
+  "python": "accept",
+  "python_rules": [],
+  "python_output": [
+   "ACCEPTED: 1 page(s)"
+  ],
+  "lean": "accept",
+  "lean_why": [],
+  "same_site": true,
+  "class": "agree: accept",
+  "group": "probe"
+ },
+ {
+  "file": "cross/probes/l08-empty-page-blocks.json",
+  "python": "accept",
+  "python_rules": [],
+  "python_output": [
+   "ACCEPTED: 1 page(s)"
+  ],
+  "lean": "accept",
+  "lean_why": [],
+  "same_site": true,
+  "class": "agree: accept",
+  "group": "probe"
+ },
+ {
+  "file": "cross/probes/l09-heading-empty-content.json",
+  "python": "reject",
+  "python_rules": [
+   "R2"
+  ],
+  "python_output": [
+   "R2 at site.pages[0].blocks[1]: heading is blank",
+   "REJECTED: 1 problem(s)"
+  ],
+  "lean": "reject",
+  "lean_why": [
+   "R2 blank heading or page title"
+  ],
+  "same_site": true,
+  "class": "agree: reject",
+  "group": "probe"
+ },
+ {
+  "file": "cross/probes/l10-empty-quote-and-card.json",
+  "python": "accept",
+  "python_rules": [],
+  "python_output": [
+   "ACCEPTED: 1 page(s)"
+  ],
+  "lean": "accept",
+  "lean_why": [],
+  "same_site": true,
+  "class": "agree: accept",
+  "group": "probe"
+ },
+ {
+  "file": "cross/probes/l11-empty-page-footer.json",
+  "python": "accept",
+  "python_rules": [],
+  "python_output": [
+   "ACCEPTED: 1 page(s)"
+  ],
+  "lean": "accept",
+  "lean_why": [],
+  "same_site": true,
+  "class": "agree: accept",
+  "group": "probe"
+ },
+ {
+  "file": "cross/probes/l12-empty-code-and-text.json",
+  "python": "accept",
+  "python_rules": [],
+  "python_output": [
+   "ACCEPTED: 1 page(s)"
+  ],
+  "lean": "accept",
+  "lean_why": [],
+  "same_site": true,
+  "class": "agree: accept",
+  "group": "probe"
+ },
+ {
+  "file": "cross/probes/l13-empty-link-list-but-image-alt.json",
+  "python": "accept",
+  "python_rules": [],
+  "python_output": [
+   "ACCEPTED: 1 page(s)"
+  ],
+  "lean": "accept",
+  "lean_why": [],
+  "same_site": true,
+  "class": "agree: accept",
+  "group": "probe"
+ },
+ {
+  "file": "cross/probes/m01-page-footer-anchor-clashes-with-own-blocks.json",
+  "python": "reject",
+  "python_rules": [
+   "R4"
+  ],
+  "python_output": [
+   "R4 at site.pages[0].footer[0].anchor: anchor 'a' is used twice on this page",
+   "REJECTED: 1 problem(s)"
+  ],
+  "lean": "reject",
+  "lean_why": [
+   "R4 anchor used twice"
+  ],
+  "same_site": true,
+  "class": "agree: reject",
+  "group": "probe"
+ },
+ {
+  "file": "cross/probes/m02-site-footer-link-to-anchor-present-on-its-only-user.json",
+  "python": "accept",
+  "python_rules": [],
+  "python_output": [
+   "ACCEPTED: 2 page(s)"
+  ],
+  "lean": "accept",
+  "lean_why": [],
+  "same_site": true,
+  "class": "agree: accept",
+  "group": "probe"
+ },
+ {
+  "file": "cross/probes/m03-unused-site-footer-link-to-missing-anchor.json",
+  "python": "accept",
+  "python_rules": [],
+  "python_output": [
+   "ACCEPTED: 1 page(s)"
+  ],
+  "lean": "accept",
+  "lean_why": [],
+  "same_site": true,
+  "class": "agree: accept",
+  "group": "probe"
+ },
+ {
+  "file": "cross/probes/m04-page-footer-null.json",
+  "python": "reject",
+  "python_rules": [
+   "SHAPE"
+  ],
+  "python_output": [
+   "SHAPE at site.pages[0].footer: expected a list, got NoneType",
+   "REJECTED: 1 problem(s)"
+  ],
+  "lean": "inexpressible",
+  "lean_why": [
+   "site.pages[0].footer: expected a list, got NoneType"
+  ],
+  "same_site": null,
+  "class": "no Lean term; Python rejects",
+  "group": "probe"
+ },
+ {
+  "file": "cross/probes/m05-page-footer-heading-level-1.json",
+  "python": "reject",
+  "python_rules": [
+   "SHAPE"
+  ],
+  "python_output": [
+   "SHAPE at site.pages[0].footer[0].h: heading level must be 2, 3 or 4",
+   "REJECTED: 1 problem(s)"
+  ],
+  "lean": "reject",
+  "lean_why": [
+   "heading level not 2-4"
+  ],
+  "same_site": true,
+  "class": "agree: reject",
+  "group": "probe"
+ },
+ {
+  "file": "cross/probes/m06-site-footer-form-and-image.json",
+  "python": "accept",
+  "python_rules": [],
+  "python_output": [
+   "ACCEPTED: 1 page(s)"
+  ],
+  "lean": "accept",
+  "lean_why": [],
+  "same_site": true,
+  "class": "agree: accept",
+  "group": "probe"
+ },
+ {
+  "file": "cross/probes/m07-page-footer-blank-link.json",
+  "python": "reject",
+  "python_rules": [
+   "R2"
+  ],
+  "python_output": [
+   "R2 at site.pages[0].footer[0].p[0]: link has a blank name",
+   "REJECTED: 1 problem(s)"
+  ],
+  "lean": "reject",
+  "lean_why": [
+   "R2 blank link or nav name"
+  ],
+  "same_site": true,
+  "class": "agree: reject",
+  "group": "probe"
+ },
+ {
+  "file": "cross/probes/m08-page-lang-null.json",
+  "python": "reject",
+  "python_rules": [
+   "R6"
+  ],
+  "python_output": [
+   "R6 at site.pages[0].lang: lang None does not match the language pattern",
+   "REJECTED: 1 problem(s)"
+  ],
+  "lean": "inexpressible",
+  "lean_why": [
+   "site.pages[0].lang: expected a string, got NoneType"
+  ],
+  "same_site": null,
+  "class": "no Lean term; Python rejects",
+  "group": "probe"
+ },
+ {
+  "file": "cross/probes/m09-page-description-odd-characters.json",
+  "python": "accept",
+  "python_rules": [],
+  "python_output": [
+   "ACCEPTED: 1 page(s)"
+  ],
+  "lean": "accept",
+  "lean_why": [],
+  "same_site": true,
+  "class": "agree: accept",
+  "group": "probe"
+ },
+ {
+  "file": "cross/probes/n01-emoji-in-paragraph.json",
+  "python": "reject",
+  "python_rules": [
+   "G12"
+  ],
+  "python_output": [
+   "G12 at site.pages[0].blocks[1].p[0]: text contains characters painted with a colour font (emoji): U+1F600",
+   "REJECTED: 1 problem(s)"
+  ],
+  "lean": "accept",
+  "lean_why": [],
+  "same_site": true,
+  "class": "Python rejects, Lean accepts",
+  "group": "probe"
+ },
+ {
+  "file": "cross/probes/n02-control-0001-in-paragraph.json",
+  "python": "reject",
+  "python_rules": [
+   "G1"
+  ],
+  "python_output": [
+   "G1 at site.pages[0].blocks[1].p[0]: text contains control or non-characters: U+0001",
+   "REJECTED: 1 problem(s)"
+  ],
+  "lean": "accept",
+  "lean_why": [],
+  "same_site": true,
+  "class": "Python rejects, Lean accepts",
+  "group": "probe"
+ },
+ {
+  "file": "cross/probes/n03-nul-in-paragraph.json",
+  "python": "reject",
+  "python_rules": [
+   "G1"
+  ],
+  "python_output": [
+   "G1 at site.pages[0].blocks[1].p[0]: text contains control or non-characters: U+0000",
+   "REJECTED: 1 problem(s)"
+  ],
+  "lean": "accept",
+  "lean_why": [],
+  "same_site": true,
+  "class": "Python rejects, Lean accepts",
+  "group": "probe"
+ },
+ {
+  "file": "cross/probes/n04-astral-letter-in-heading.json",
+  "python": "accept",
+  "python_rules": [],
+  "python_output": [
+   "ACCEPTED: 1 page(s)"
+  ],
+  "lean": "accept",
+  "lean_why": [],
+  "same_site": true,
+  "class": "agree: accept",
+  "group": "probe"
+ },
+ {
+  "file": "cross/probes/n05-quotes-backslashes-newlines.json",
+  "python": "reject",
+  "python_rules": [
+   "G1"
+  ],
+  "python_output": [
+   "G1 at site.pages[0].blocks[1].p[0]: text contains control or non-characters: U+000D",
+   "REJECTED: 1 problem(s)"
+  ],
+  "lean": "accept",
+  "lean_why": [],
+  "same_site": true,
+  "class": "Python rejects, Lean accepts",
+  "group": "probe"
+ },
+ {
+  "file": "cross/probes/n06-noncharacter-fffe.json",
+  "python": "reject",
+  "python_rules": [
+   "G1"
+  ],
+  "python_output": [
+   "G1 at site.pages[0].blocks[1].p[0]: text contains control or non-characters: U+FFFE",
+   "REJECTED: 1 problem(s)"
+  ],
+  "lean": "accept",
+  "lean_why": [],
+  "same_site": true,
+  "class": "Python rejects, Lean accepts",
+  "group": "probe"
+ },
+ {
+  "file": "cross/probes/n07-heading-level-5.json",
+  "python": "reject",
+  "python_rules": [
+   "SHAPE"
+  ],
+  "python_output": [
+   "SHAPE at site.pages[0].blocks[1].h: heading level must be 2, 3 or 4",
+   "REJECTED: 1 problem(s)"
+  ],
+  "lean": "reject",
+  "lean_why": [
+   "heading level not 2-4"
+  ],
+  "same_site": true,
+  "class": "agree: reject",
+  "group": "probe"
+ },
+ {
+  "file": "cross/probes/n08-heading-level-1.json",
+  "python": "reject",
+  "python_rules": [
+   "SHAPE"
+  ],
+  "python_output": [
+   "SHAPE at site.pages[0].blocks[1].h: heading level must be 2, 3 or 4",
+   "REJECTED: 1 problem(s)"
+  ],
+  "lean": "reject",
+  "lean_why": [
+   "heading level not 2-4"
+  ],
+  "same_site": true,
+  "class": "agree: reject",
+  "group": "probe"
+ },
+ {
+  "file": "cross/probes/n09-heading-level-0.json",
+  "python": "reject",
+  "python_rules": [
+   "SHAPE"
+  ],
+  "python_output": [
+   "SHAPE at site.pages[0].blocks[1].h: heading level must be 2, 3 or 4",
+   "REJECTED: 1 problem(s)"
+  ],
+  "lean": "reject",
+  "lean_why": [
+   "heading level not 2-4"
+  ],
+  "same_site": true,
+  "class": "agree: reject",
+  "group": "probe"
+ },
+ {
+  "file": "cross/probes/n10-heading-level-true.json",
+  "python": "reject",
+  "python_rules": [
+   "SHAPE"
+  ],
+  "python_output": [
+   "SHAPE at site.pages[0].blocks[1].h: heading level must be 2, 3 or 4",
+   "REJECTED: 1 problem(s)"
+  ],
+  "lean": "inexpressible",
+  "lean_why": [
+   "site.pages[0].blocks[1].h: expected a natural number, got True"
+  ],
+  "same_site": null,
+  "class": "no Lean term; Python rejects",
+  "group": "probe"
+ },
+ {
+  "file": "cross/probes/n11-heading-level-string.json",
+  "python": "reject",
+  "python_rules": [
+   "SHAPE"
+  ],
+  "python_output": [
+   "SHAPE at site.pages[0].blocks[1].h: heading level must be 2, 3 or 4",
+   "REJECTED: 1 problem(s)"
+  ],
+  "lean": "inexpressible",
+  "lean_why": [
+   "site.pages[0].blocks[1].h: expected a natural number, got '2'"
+  ],
+  "same_site": null,
+  "class": "no Lean term; Python rejects",
+  "group": "probe"
+ },
+ {
+  "file": "cross/probes/n12-rule-false.json",
+  "python": "reject",
+  "python_rules": [
+   "SHAPE"
+  ],
+  "python_output": [
+   "SHAPE at site.pages[0].blocks[1]: rule must be true",
+   "REJECTED: 1 problem(s)"
+  ],
+  "lean": "inexpressible",
+  "lean_why": [
+   "site.pages[0].blocks[1]: rule is False; Lean has only the rule itself"
+  ],
+  "same_site": null,
+  "class": "no Lean term; Python rejects",
+  "group": "probe"
+ },
+ {
+  "file": "cross/probes/n13-br-false.json",
+  "python": "reject",
+  "python_rules": [
+   "SHAPE"
+  ],
+  "python_output": [
+   "SHAPE at site.pages[0].blocks[1].p[0]: br must be true",
+   "REJECTED: 1 problem(s)"
+  ],
+  "lean": "inexpressible",
+  "lean_why": [
+   "site.pages[0].blocks[1].p[0]: br is False; Lean has only the line break itself"
+  ],
+  "same_site": null,
+  "class": "no Lean term; Python rejects",
+  "group": "probe"
+ },
+ {
+  "file": "cross/probes/n14-block-with-two-kinds.json",
+  "python": "reject",
+  "python_rules": [
+   "SHAPE"
+  ],
+  "python_output": [
+   "SHAPE at site.pages[0].blocks[1]: unknown key 'quote'",
+   "REJECTED: 1 problem(s)"
+  ],
+  "lean": "inexpressible",
+  "lean_why": [
+   "site.pages[0].blocks[1]: unknown key 'quote': the Lean type has no such field"
+  ],
+  "same_site": null,
+  "class": "no Lean term; Python rejects",
+  "group": "probe"
+ },
+ {
+  "file": "cross/probes/n15-duplicate-key.json",
+  "python": "reject",
+  "python_rules": [
+   "SHAPE"
+  ],
+  "python_output": [
+   "SHAPE at file: not a readable strict JSON file: duplicate key 'name' in an object",
+   "REJECTED: 1 problem(s)"
+  ],
+  "lean": "inexpressible",
+  "lean_why": [
+   "file: duplicate key 'name' in an object"
+  ],
+  "same_site": null,
+  "class": "no Lean term; Python rejects",
+  "group": "probe"
+ },
+ {
+  "file": "cross/probes/n16-ordered-missing.json",
+  "python": "reject",
+  "python_rules": [
+   "SHAPE"
+  ],
+  "python_output": [
+   "SHAPE at site.pages[0].blocks[1]: missing key 'ordered'",
+   "REJECTED: 1 problem(s)"
+  ],
+  "lean": "inexpressible",
+  "lean_why": [
+   "site.pages[0].blocks[1]: missing key 'ordered': the Lean field is not optional"
+  ],
+  "same_site": null,
+  "class": "no Lean term; Python rejects",
+  "group": "probe"
+ },
+ {
+  "file": "cross/probes/n17-ordered-number.json",
+  "python": "reject",
+  "python_rules": [
+   "SHAPE"
+  ],
+  "python_output": [
+   "SHAPE at site.pages[0].blocks[1].ordered: expected true or false",
+   "REJECTED: 1 problem(s)"
+  ],
+  "lean": "inexpressible",
+  "lean_why": [
+   "site.pages[0].blocks[1].ordered: expected true or false, got 1"
+  ],
+  "same_site": null,
+  "class": "no Lean term; Python rejects",
+  "group": "probe"
+ },
+ {
+  "file": "cross/probes/n18-utf8-bom-at-start.json",
+  "python": "reject",
+  "python_rules": [
+   "SHAPE"
+  ],
+  "python_output": [
+   "SHAPE at file: not a readable strict JSON file: Unexpected UTF-8 BOM (decode using utf-8-sig): line 1 column 1 (char 0)",
+   "REJECTED: 1 problem(s)"
+  ],
+  "lean": "inexpressible",
+  "lean_why": [
+   "file: not JSON: Unexpected UTF-8 BOM (decode using utf-8-sig): line 1 column 1 (char 0)"
+  ],
+  "same_site": null,
+  "class": "no Lean term; Python rejects",
+  "group": "probe"
+ },
+ {
+  "file": "cross/probes/n19-inline-number.json",
+  "python": "reject",
+  "python_rules": [
+   "SHAPE"
+  ],
+  "python_output": [
+   "SHAPE at site.pages[0].blocks[1].p[0]: inline must be text or an object",
+   "REJECTED: 1 problem(s)"
+  ],
+  "lean": "inexpressible",
+  "lean_why": [
+   "site.pages[0].blocks[1].p[0]: an inline is a string or an object, got int"
+  ],
+  "same_site": null,
+  "class": "no Lean term; Python rejects",
+  "group": "probe"
+ },
+ {
+  "file": "cross/probes/n20-pages-object.json",
+  "python": "reject",
+  "python_rules": [
+   "SHAPE"
+  ],
+  "python_output": [
+   "SHAPE at site.pages: expected a list, got dict",
+   "REJECTED: 1 problem(s)"
+  ],
+  "lean": "inexpressible",
+  "lean_why": [
+   "site.pages: expected a list, got dict"
+  ],
+  "same_site": null,
+  "class": "no Lean term; Python rejects",
+  "group": "probe"
+ },
+ {
+  "file": "cross/probes/n21-long-text-with-every-ascii.json",
+  "python": "accept",
+  "python_rules": [],
+  "python_output": [
+   "ACCEPTED: 1 page(s)"
+  ],
+  "lean": "accept",
+  "lean_why": [],
+  "same_site": true,
+  "class": "agree: accept",
+  "group": "probe"
+ },
+ {
+  "file": "cross/probes/n22-bmp-and-astral-mix.json",
+  "python": "accept",
+  "python_rules": [],
+  "python_output": [
+   "ACCEPTED: 1 page(s)"
+  ],
+  "lean": "accept",
+  "lean_why": [],
+  "same_site": true,
+  "class": "agree: accept",
+  "group": "probe"
+ },
+ {
+  "file": "cross/probes/n23-text-ending-in-backslash.json",
+  "python": "accept",
+  "python_rules": [],
+  "python_output": [
+   "ACCEPTED: 1 page(s)"
+  ],
+  "lean": "accept",
+  "lean_why": [],
+  "same_site": true,
+  "class": "agree: accept",
+  "group": "probe"
+ },
+ {
+  "file": "cross/probes/n24-string-gap-lookalike.json",
+  "python": "accept",
+  "python_rules": [],
+  "python_output": [
+   "ACCEPTED: 1 page(s)"
+  ],
+  "lean": "accept",
+  "lean_why": [],
+  "same_site": true,
+  "class": "agree: accept",
+  "group": "probe"
+ }
+]
