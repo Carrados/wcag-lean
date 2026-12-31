@@ -1,0 +1,852 @@
+{
+ "original": "site",
+ "rebuilt": "unremarkable",
+ "chrome": "158.0.8127.107",
+ "pages": {
+  "404.html": {
+   "text": {
+    "equal": true,
+    "original_count": 104,
+    "rebuilt_count": 104
+   },
+   "headings": {
+    "equal": true,
+    "original_count": 1,
+    "rebuilt_count": 1
+   },
+   "links": {
+    "equal": true,
+    "original_count": 15,
+    "rebuilt_count": 15
+   },
+   "images": {
+    "equal": true,
+    "original_count": 1,
+    "rebuilt_count": 1
+   },
+   "landmarks": {
+    "equal": true,
+    "original_count": 4,
+    "rebuilt_count": 4
+   },
+   "tables": {
+    "equal": true,
+    "original_count": 0,
+    "rebuilt_count": 0
+   },
+   "forms": {
+    "equal": true,
+    "original_count": 0,
+    "rebuilt_count": 0
+   },
+   "words_original": 104,
+   "words_rebuilt": 104,
+   "words_lost": 0,
+   "percent_words_lost": 0.0,
+   "fully_preserved": true,
+   "differs_in": []
+  },
+  "about/index.html": {
+   "text": {
+    "equal": false,
+    "original_count": 380,
+    "rebuilt_count": 782,
+    "diff": [
+     {
+      "after": "said, line by line",
+      "original": "",
+      "rebuilt": "same page link Skip to main content banner landmark visited link Unremarkable Main navigation landmark list with 6 items link Accessibility statement visited link Home visited link How it works visited link Prices current page About visited link Start out of list main landmark heading level 1 Who's "
+     }
+    ]
+   },
+   "headings": {
+    "equal": true,
+    "original_count": 5,
+    "rebuilt_count": 5
+   },
+   "links": {
+    "equal": true,
+    "original_count": 17,
+    "rebuilt_count": 17
+   },
+   "images": {
+    "equal": true,
+    "original_count": 2,
+    "rebuilt_count": 2
+   },
+   "landmarks": {
+    "equal": true,
+    "original_count": 4,
+    "rebuilt_count": 4
+   },
+   "tables": {
+    "equal": true,
+    "original_count": 0,
+    "rebuilt_count": 0
+   },
+   "forms": {
+    "equal": true,
+    "original_count": 0,
+    "rebuilt_count": 0
+   },
+   "words_original": 380,
+   "words_rebuilt": 782,
+   "words_lost": 0,
+   "percent_words_lost": 0.0,
+   "fully_preserved": false,
+   "differs_in": [
+    "text"
+   ]
+  },
+  "accessibility/index.html": {
+   "text": {
+    "equal": true,
+    "original_count": 1143,
+    "rebuilt_count": 1143
+   },
+   "headings": {
+    "equal": true,
+    "original_count": 6,
+    "rebuilt_count": 6
+   },
+   "links": {
+    "equal": true,
+    "original_count": 19,
+    "rebuilt_count": 19
+   },
+   "images": {
+    "equal": true,
+    "original_count": 1,
+    "rebuilt_count": 1
+   },
+   "landmarks": {
+    "equal": true,
+    "original_count": 4,
+    "rebuilt_count": 4
+   },
+   "tables": {
+    "equal": true,
+    "original_count": 0,
+    "rebuilt_count": 0
+   },
+   "forms": {
+    "equal": true,
+    "original_count": 0,
+    "rebuilt_count": 0
+   },
+   "words_original": 1143,
+   "words_rebuilt": 1143,
+   "words_lost": 0,
+   "percent_words_lost": 0.0,
+   "fully_preserved": true,
+   "differs_in": []
+  },
+  "as-if/index.html": {
+   "text": {
+    "equal": true,
+    "original_count": 566,
+    "rebuilt_count": 566
+   },
+   "headings": {
+    "equal": true,
+    "original_count": 6,
+    "rebuilt_count": 6
+   },
+   "links": {
+    "equal": true,
+    "original_count": 18,
+    "rebuilt_count": 18
+   },
+   "images": {
+    "equal": true,
+    "original_count": 1,
+    "rebuilt_count": 1
+   },
+   "landmarks": {
+    "equal": true,
+    "original_count": 4,
+    "rebuilt_count": 4
+   },
+   "tables": {
+    "equal": true,
+    "original_count": 0,
+    "rebuilt_count": 0
+   },
+   "forms": {
+    "equal": true,
+    "original_count": 0,
+    "rebuilt_count": 0
+   },
+   "words_original": 566,
+   "words_rebuilt": 566,
+   "words_lost": 0,
+   "percent_words_lost": 0.0,
+   "fully_preserved": true,
+   "differs_in": []
+  },
+  "fix/index.html": {
+   "text": {
+    "equal": false,
+    "original_count": 218,
+    "rebuilt_count": 218,
+    "diff": [
+     {
+      "after": "for how long. {{PAGE_FIELD}}",
+      "original": "",
+      "rebuilt": "How were you reading the page? (optional, choose any that apply) Your report goes to the site's owner, who fixes the problem and tests the fix. When you send it, you get a link to your report's own page, so you can see when it's fixed and tell us whether it works for you."
+     },
+     {
+      "after": "did you expect? (optional)",
+      "original": "How were you reading the page? (optional, choose any that apply)",
+      "rebuilt": ""
+     },
+     {
+      "after": "you needn't type those.",
+      "original": "Your report goes to the site's owner, who fixes the problem and tests the fix. When you send it, you get a link to your report's own page, so you can see when it's fixed and tell us whether it works for you.",
+      "rebuilt": ""
+     }
+    ]
+   },
+   "headings": {
+    "equal": true,
+    "original_count": 1,
+    "rebuilt_count": 1
+   },
+   "links": {
+    "equal": true,
+    "original_count": 14,
+    "rebuilt_count": 14
+   },
+   "images": {
+    "equal": true,
+    "original_count": 1,
+    "rebuilt_count": 1
+   },
+   "landmarks": {
+    "equal": true,
+    "original_count": 5,
+    "rebuilt_count": 5
+   },
+   "tables": {
+    "equal": true,
+    "original_count": 0,
+    "rebuilt_count": 0
+   },
+   "forms": {
+    "equal": false,
+    "original_count": 14,
+    "rebuilt_count": 13,
+    "diff": [
+     "@@ -1 +1 @@",
+     "-textarea label=\"What happened?\" name=what",
+     "+textarea label=\"What happened? What you were doing, and what went wrong. Required.\" name=what",
+     "@@ -3,11 +3,10 @@",
+     "-checkbox label=\"Reading the screen\" name=reading",
+     "-checkbox label=\"A screen reader\" name=reading",
+     "-checkbox label=\"Magnification or zoom\" name=reading",
+     "-checkbox label=\"Voice control\" name=reading",
+     "-checkbox label=\"Keyboard only\" name=reading",
+     "-checkbox label=\"Switch access\" name=reading",
+     "-checkbox label=\"A braille display\" name=reading",
+     "-checkbox label=\"An AI agent\" name=reading",
+     "-checkbox label=\"Something else\" name=reading",
+     "-text label=\"Anything more about your setup? (optional)\" name=setup",
+     "-text label=null name=website",
+     "+checkbox label=\"Reading the screen\" name=reading-by-eye",
+     "+checkbox label=\"A screen reader\" name=reading-screen-reader",
+     "+checkbox label=\"Magnification or zoom\" name=reading-magnifier",
+     "+checkbox label=\"Voice control\" name=reading-voice",
+     "+checkbox label=\"Keyboard only\" name=reading-keyboard",
+     "+checkbox label=\"Switch access\" name=reading-switch",
+     "+checkbox label=\"A braille display\" name=reading-braille",
+     "+checkbox label=\"An AI agent\" name=reading-agent",
+     "+checkbox label=\"Something else\" name=reading-other",
+     "+text label=\"Anything more about your setup? (optional) For example, \\\"VoiceOver on iPhone\\\" or \\\"NVDA with Firefox\\\". We read your browser and device from the request, so you needn't type those.\" name=setup"
+    ]
+   },
+   "words_original": 218,
+   "words_rebuilt": 218,
+   "words_lost": 54,
+   "percent_words_lost": 24.771,
+   "fully_preserved": false,
+   "differs_in": [
+    "text",
+    "forms"
+   ]
+  },
+  "fix/owner/index.html": {
+   "text": {
+    "equal": true,
+    "original_count": 57,
+    "rebuilt_count": 57
+   },
+   "headings": {
+    "equal": true,
+    "original_count": 1,
+    "rebuilt_count": 1
+   },
+   "links": {
+    "equal": true,
+    "original_count": 13,
+    "rebuilt_count": 13
+   },
+   "images": {
+    "equal": true,
+    "original_count": 1,
+    "rebuilt_count": 1
+   },
+   "landmarks": {
+    "equal": true,
+    "original_count": 4,
+    "rebuilt_count": 4
+   },
+   "tables": {
+    "equal": true,
+    "original_count": 0,
+    "rebuilt_count": 0
+   },
+   "forms": {
+    "equal": true,
+    "original_count": 0,
+    "rebuilt_count": 0
+   },
+   "words_original": 57,
+   "words_rebuilt": 57,
+   "words_lost": 0,
+   "percent_words_lost": 0.0,
+   "fully_preserved": true,
+   "differs_in": []
+  },
+  "fix/r/index.html": {
+   "text": {
+    "equal": true,
+    "original_count": 56,
+    "rebuilt_count": 56
+   },
+   "headings": {
+    "equal": true,
+    "original_count": 1,
+    "rebuilt_count": 1
+   },
+   "links": {
+    "equal": true,
+    "original_count": 13,
+    "rebuilt_count": 13
+   },
+   "images": {
+    "equal": true,
+    "original_count": 1,
+    "rebuilt_count": 1
+   },
+   "landmarks": {
+    "equal": true,
+    "original_count": 4,
+    "rebuilt_count": 4
+   },
+   "tables": {
+    "equal": true,
+    "original_count": 0,
+    "rebuilt_count": 0
+   },
+   "forms": {
+    "equal": true,
+    "original_count": 0,
+    "rebuilt_count": 0
+   },
+   "words_original": 56,
+   "words_rebuilt": 56,
+   "words_lost": 0,
+   "percent_words_lost": 0.0,
+   "fully_preserved": true,
+   "differs_in": []
+  },
+  "fix/sent/index.html": {
+   "text": {
+    "equal": true,
+    "original_count": 79,
+    "rebuilt_count": 79
+   },
+   "headings": {
+    "equal": true,
+    "original_count": 1,
+    "rebuilt_count": 1
+   },
+   "links": {
+    "equal": true,
+    "original_count": 13,
+    "rebuilt_count": 13
+   },
+   "images": {
+    "equal": true,
+    "original_count": 1,
+    "rebuilt_count": 1
+   },
+   "landmarks": {
+    "equal": true,
+    "original_count": 4,
+    "rebuilt_count": 4
+   },
+   "tables": {
+    "equal": true,
+    "original_count": 0,
+    "rebuilt_count": 0
+   },
+   "forms": {
+    "equal": true,
+    "original_count": 0,
+    "rebuilt_count": 0
+   },
+   "words_original": 79,
+   "words_rebuilt": 79,
+   "words_lost": 0,
+   "percent_words_lost": 0.0,
+   "fully_preserved": true,
+   "differs_in": []
+  },
+  "how-it-works/index.html": {
+   "text": {
+    "equal": true,
+    "original_count": 1092,
+    "rebuilt_count": 1092
+   },
+   "headings": {
+    "equal": true,
+    "original_count": 7,
+    "rebuilt_count": 7
+   },
+   "links": {
+    "equal": true,
+    "original_count": 16,
+    "rebuilt_count": 16
+   },
+   "images": {
+    "equal": true,
+    "original_count": 1,
+    "rebuilt_count": 1
+   },
+   "landmarks": {
+    "equal": true,
+    "original_count": 4,
+    "rebuilt_count": 4
+   },
+   "tables": {
+    "equal": true,
+    "original_count": 0,
+    "rebuilt_count": 0
+   },
+   "forms": {
+    "equal": true,
+    "original_count": 0,
+    "rebuilt_count": 0
+   },
+   "words_original": 1092,
+   "words_rebuilt": 1092,
+   "words_lost": 0,
+   "percent_words_lost": 0.0,
+   "fully_preserved": true,
+   "differs_in": []
+  },
+  "index.html": {
+   "text": {
+    "equal": false,
+    "original_count": 847,
+    "rebuilt_count": 848,
+    "diff": [
+     {
+      "after": "Skip to main content",
+      "original": "",
+      "rebuilt": "Unremarkable"
+     }
+    ]
+   },
+   "headings": {
+    "equal": true,
+    "original_count": 7,
+    "rebuilt_count": 7
+   },
+   "links": {
+    "equal": false,
+    "original_count": 23,
+    "rebuilt_count": 23,
+    "diff": [
+     "@@ -1 +1 @@",
+     "-/index.html #-> UnremarkableUnremarkableDesignfictionUnremarkableiswrittenas  [Skip to main content]",
+     "+/index.html #-> UnremarkableDesignfictionUnremarkableiswrittenasifitwereabus  [Skip to main content]"
+    ]
+   },
+   "images": {
+    "equal": true,
+    "original_count": 8,
+    "rebuilt_count": 8
+   },
+   "landmarks": {
+    "equal": false,
+    "original_count": 7,
+    "rebuilt_count": 4,
+    "diff": [
+     "@@ -4,3 +3,0 @@",
+     "-region \"The rule\"",
+     "-region \"Intention-based publishing\"",
+     "-region \"Start here\""
+    ]
+   },
+   "tables": {
+    "equal": true,
+    "original_count": 0,
+    "rebuilt_count": 0
+   },
+   "forms": {
+    "equal": true,
+    "original_count": 0,
+    "rebuilt_count": 0
+   },
+   "words_original": 847,
+   "words_rebuilt": 848,
+   "words_lost": 0,
+   "percent_words_lost": 0.0,
+   "fully_preserved": false,
+   "differs_in": [
+    "text",
+    "links",
+    "landmarks"
+   ]
+  },
+  "prices/index.html": {
+   "text": {
+    "equal": true,
+    "original_count": 671,
+    "rebuilt_count": 671
+   },
+   "headings": {
+    "equal": true,
+    "original_count": 9,
+    "rebuilt_count": 9
+   },
+   "links": {
+    "equal": true,
+    "original_count": 15,
+    "rebuilt_count": 15
+   },
+   "images": {
+    "equal": true,
+    "original_count": 1,
+    "rebuilt_count": 1
+   },
+   "landmarks": {
+    "equal": true,
+    "original_count": 4,
+    "rebuilt_count": 4
+   },
+   "tables": {
+    "equal": true,
+    "original_count": 0,
+    "rebuilt_count": 0
+   },
+   "forms": {
+    "equal": true,
+    "original_count": 0,
+    "rebuilt_count": 0
+   },
+   "words_original": 671,
+   "words_rebuilt": 671,
+   "words_lost": 0,
+   "percent_words_lost": 0.0,
+   "fully_preserved": true,
+   "differs_in": []
+  },
+  "privacy/index.html": {
+   "text": {
+    "equal": true,
+    "original_count": 322,
+    "rebuilt_count": 322
+   },
+   "headings": {
+    "equal": true,
+    "original_count": 6,
+    "rebuilt_count": 6
+   },
+   "links": {
+    "equal": true,
+    "original_count": 17,
+    "rebuilt_count": 17
+   },
+   "images": {
+    "equal": true,
+    "original_count": 1,
+    "rebuilt_count": 1
+   },
+   "landmarks": {
+    "equal": true,
+    "original_count": 4,
+    "rebuilt_count": 4
+   },
+   "tables": {
+    "equal": true,
+    "original_count": 0,
+    "rebuilt_count": 0
+   },
+   "forms": {
+    "equal": true,
+    "original_count": 0,
+    "rebuilt_count": 0
+   },
+   "words_original": 322,
+   "words_rebuilt": 322,
+   "words_lost": 0,
+   "percent_words_lost": 0.0,
+   "fully_preserved": true,
+   "differs_in": []
+  },
+  "questions/index.html": {
+   "text": {
+    "equal": true,
+    "original_count": 941,
+    "rebuilt_count": 941
+   },
+   "headings": {
+    "equal": true,
+    "original_count": 19,
+    "rebuilt_count": 19
+   },
+   "links": {
+    "equal": true,
+    "original_count": 21,
+    "rebuilt_count": 21
+   },
+   "images": {
+    "equal": true,
+    "original_count": 1,
+    "rebuilt_count": 1
+   },
+   "landmarks": {
+    "equal": true,
+    "original_count": 4,
+    "rebuilt_count": 4
+   },
+   "tables": {
+    "equal": true,
+    "original_count": 0,
+    "rebuilt_count": 0
+   },
+   "forms": {
+    "equal": true,
+    "original_count": 0,
+    "rebuilt_count": 0
+   },
+   "words_original": 941,
+   "words_rebuilt": 941,
+   "words_lost": 0,
+   "percent_words_lost": 0.0,
+   "fully_preserved": true,
+   "differs_in": []
+  },
+  "start/index.html": {
+   "text": {
+    "equal": true,
+    "original_count": 177,
+    "rebuilt_count": 177
+   },
+   "headings": {
+    "equal": true,
+    "original_count": 2,
+    "rebuilt_count": 2
+   },
+   "links": {
+    "equal": true,
+    "original_count": 13,
+    "rebuilt_count": 13
+   },
+   "images": {
+    "equal": true,
+    "original_count": 1,
+    "rebuilt_count": 1
+   },
+   "landmarks": {
+    "equal": true,
+    "original_count": 5,
+    "rebuilt_count": 5
+   },
+   "tables": {
+    "equal": true,
+    "original_count": 0,
+    "rebuilt_count": 0
+   },
+   "forms": {
+    "equal": false,
+    "original_count": 7,
+    "rebuilt_count": 6,
+    "diff": [
+     "@@ -3,4 +3,3 @@",
+     "-email label=\"Your email address\" name=email",
+     "-textarea label=\"What do people come to you to do?\" name=what",
+     "-textarea label=\"Anything else we should know? (optional)\" name=more",
+     "-text label=null name=website",
+     "+email label=\"Your email address Only so we could reply. Here, it isn't kept.\" name=email",
+     "+textarea label=\"What do people come to you to do? For example, \\\"book a place on a course\\\", \\\"find out if we can help\\\", \\\"choose a holiday cottage\\\".\" name=what",
+     "+textarea label=\"Anything else we should know? (optional) Your current website, if you have one, or a date you need to be live by.\" name=more"
+    ]
+   },
+   "words_original": 177,
+   "words_rebuilt": 177,
+   "words_lost": 0,
+   "percent_words_lost": 0.0,
+   "fully_preserved": false,
+   "differs_in": [
+    "forms"
+   ]
+  },
+  "start/sent/index.html": {
+   "text": {
+    "equal": true,
+    "original_count": 165,
+    "rebuilt_count": 165
+   },
+   "headings": {
+    "equal": true,
+    "original_count": 1,
+    "rebuilt_count": 1
+   },
+   "links": {
+    "equal": false,
+    "original_count": 16,
+    "rebuilt_count": 15,
+    "diff": [
+     "@@ -8 +7,0 @@",
+     "-/start/  [Start]"
+    ]
+   },
+   "images": {
+    "equal": true,
+    "original_count": 1,
+    "rebuilt_count": 1
+   },
+   "landmarks": {
+    "equal": true,
+    "original_count": 4,
+    "rebuilt_count": 4
+   },
+   "tables": {
+    "equal": true,
+    "original_count": 0,
+    "rebuilt_count": 0
+   },
+   "forms": {
+    "equal": true,
+    "original_count": 0,
+    "rebuilt_count": 0
+   },
+   "words_original": 165,
+   "words_rebuilt": 165,
+   "words_lost": 0,
+   "percent_words_lost": 0.0,
+   "fully_preserved": false,
+   "differs_in": [
+    "links"
+   ]
+  },
+  "what-is-accessibility/index.html": {
+   "text": {
+    "equal": true,
+    "original_count": 755,
+    "rebuilt_count": 755
+   },
+   "headings": {
+    "equal": true,
+    "original_count": 6,
+    "rebuilt_count": 6
+   },
+   "links": {
+    "equal": true,
+    "original_count": 21,
+    "rebuilt_count": 21
+   },
+   "images": {
+    "equal": true,
+    "original_count": 1,
+    "rebuilt_count": 1
+   },
+   "landmarks": {
+    "equal": true,
+    "original_count": 4,
+    "rebuilt_count": 4
+   },
+   "tables": {
+    "equal": true,
+    "original_count": 0,
+    "rebuilt_count": 0
+   },
+   "forms": {
+    "equal": true,
+    "original_count": 0,
+    "rebuilt_count": 0
+   },
+   "words_original": 755,
+   "words_rebuilt": 755,
+   "words_lost": 0,
+   "percent_words_lost": 0.0,
+   "fully_preserved": true,
+   "differs_in": []
+  },
+  "worked-example/index.html": {
+   "text": {
+    "equal": true,
+    "original_count": 545,
+    "rebuilt_count": 545
+   },
+   "headings": {
+    "equal": true,
+    "original_count": 6,
+    "rebuilt_count": 6
+   },
+   "links": {
+    "equal": true,
+    "original_count": 16,
+    "rebuilt_count": 16
+   },
+   "images": {
+    "equal": true,
+    "original_count": 1,
+    "rebuilt_count": 1
+   },
+   "landmarks": {
+    "equal": true,
+    "original_count": 4,
+    "rebuilt_count": 4
+   },
+   "tables": {
+    "equal": true,
+    "original_count": 0,
+    "rebuilt_count": 0
+   },
+   "forms": {
+    "equal": true,
+    "original_count": 0,
+    "rebuilt_count": 0
+   },
+   "words_original": 545,
+   "words_rebuilt": 545,
+   "words_lost": 0,
+   "percent_words_lost": 0.0,
+   "fully_preserved": true,
+   "differs_in": []
+  }
+ },
+ "summary": {
+  "pages_original": 17,
+  "pages_fully_preserved": 12,
+  "percent_fully_preserved": 70.59,
+  "worst_percent_words_lost": 24.771,
+  "worst_page": "fix/index.html",
+  "pages_differing_by_category": {
+   "text": 3,
+   "headings": 0,
+   "links": 2,
+   "images": 0,
+   "landmarks": 1,
+   "tables": 0,
+   "forms": 2
+  },
+  "pages_missing_in_rebuild": [],
+  "pages_only_in_rebuild": []
+ }
+}

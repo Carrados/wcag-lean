@@ -1,0 +1,1254 @@
+[
+ {
+  "loss": "skip link: hidden until it takes focus in the original; always visible in the rebuild (the stylesheet may not move or hide anything)",
+  "pages": 17,
+  "where": [
+   "/",
+   "/404.html",
+   "/about/",
+   "/accessibility/",
+   "/as-if/",
+   "/fix/",
+   "/fix/owner/",
+   "/fix/r/",
+   "/fix/sent/",
+   "/how-it-works/",
+   "/prices/",
+   "/privacy/",
+   "/questions/",
+   "/start/",
+   "/start/sent/",
+   "/what-is-accessibility/",
+   "/worked-example/"
+  ]
+ },
+ {
+  "loss": "the original header has no site name on this page (it was taken out on purpose, so the name is not said twice before the heading); the compiler always writes one, so the rebuild has an extra line \"Unremarkable\" in its header",
+  "pages": 1,
+  "where": [
+   "/"
+  ]
+ },
+ {
+  "loss": "head metadata dropped: meta og:title",
+  "pages": 17,
+  "where": [
+   "/",
+   "/404.html",
+   "/about/",
+   "/accessibility/",
+   "/as-if/",
+   "/fix/",
+   "/fix/owner/",
+   "/fix/r/",
+   "/fix/sent/",
+   "/how-it-works/",
+   "/prices/",
+   "/privacy/",
+   "/questions/",
+   "/start/",
+   "/start/sent/",
+   "/what-is-accessibility/",
+   "/worked-example/"
+  ]
+ },
+ {
+  "loss": "head metadata dropped: meta og:description",
+  "pages": 17,
+  "where": [
+   "/",
+   "/404.html",
+   "/about/",
+   "/accessibility/",
+   "/as-if/",
+   "/fix/",
+   "/fix/owner/",
+   "/fix/r/",
+   "/fix/sent/",
+   "/how-it-works/",
+   "/prices/",
+   "/privacy/",
+   "/questions/",
+   "/start/",
+   "/start/sent/",
+   "/what-is-accessibility/",
+   "/worked-example/"
+  ]
+ },
+ {
+  "loss": "head metadata dropped: meta og:url",
+  "pages": 17,
+  "where": [
+   "/",
+   "/404.html",
+   "/about/",
+   "/accessibility/",
+   "/as-if/",
+   "/fix/",
+   "/fix/owner/",
+   "/fix/r/",
+   "/fix/sent/",
+   "/how-it-works/",
+   "/prices/",
+   "/privacy/",
+   "/questions/",
+   "/start/",
+   "/start/sent/",
+   "/what-is-accessibility/",
+   "/worked-example/"
+  ]
+ },
+ {
+  "loss": "head metadata dropped: meta og:type",
+  "pages": 17,
+  "where": [
+   "/",
+   "/404.html",
+   "/about/",
+   "/accessibility/",
+   "/as-if/",
+   "/fix/",
+   "/fix/owner/",
+   "/fix/r/",
+   "/fix/sent/",
+   "/how-it-works/",
+   "/prices/",
+   "/privacy/",
+   "/questions/",
+   "/start/",
+   "/start/sent/",
+   "/what-is-accessibility/",
+   "/worked-example/"
+  ]
+ },
+ {
+  "loss": "head metadata dropped: meta og:site_name",
+  "pages": 17,
+  "where": [
+   "/",
+   "/404.html",
+   "/about/",
+   "/accessibility/",
+   "/as-if/",
+   "/fix/",
+   "/fix/owner/",
+   "/fix/r/",
+   "/fix/sent/",
+   "/how-it-works/",
+   "/prices/",
+   "/privacy/",
+   "/questions/",
+   "/start/",
+   "/start/sent/",
+   "/what-is-accessibility/",
+   "/worked-example/"
+  ]
+ },
+ {
+  "loss": "head link dropped: rel=canonical",
+  "pages": 11,
+  "where": [
+   "/",
+   "/about/",
+   "/accessibility/",
+   "/as-if/",
+   "/how-it-works/",
+   "/prices/",
+   "/privacy/",
+   "/questions/",
+   "/start/",
+   "/what-is-accessibility/",
+   "/worked-example/"
+  ]
+ },
+ {
+  "loss": "head link dropped: rel=icon (the favicon)",
+  "pages": 17,
+  "where": [
+   "/",
+   "/404.html",
+   "/about/",
+   "/accessibility/",
+   "/as-if/",
+   "/fix/",
+   "/fix/owner/",
+   "/fix/r/",
+   "/fix/sent/",
+   "/how-it-works/",
+   "/prices/",
+   "/privacy/",
+   "/questions/",
+   "/start/",
+   "/start/sent/",
+   "/what-is-accessibility/",
+   "/worked-example/"
+  ]
+ },
+ {
+  "loss": "head link dropped: rel=preload (the display font)",
+  "pages": 17,
+  "where": [
+   "/",
+   "/404.html",
+   "/about/",
+   "/accessibility/",
+   "/as-if/",
+   "/fix/",
+   "/fix/owner/",
+   "/fix/r/",
+   "/fix/sent/",
+   "/how-it-works/",
+   "/prices/",
+   "/privacy/",
+   "/questions/",
+   "/start/",
+   "/start/sent/",
+   "/what-is-accessibility/",
+   "/worked-example/"
+  ]
+ },
+ {
+  "loss": "head link dropped: rel=alternate (the page's Markdown version, for agents)",
+  "pages": 11,
+  "where": [
+   "/",
+   "/about/",
+   "/accessibility/",
+   "/as-if/",
+   "/how-it-works/",
+   "/prices/",
+   "/privacy/",
+   "/questions/",
+   "/start/",
+   "/what-is-accessibility/",
+   "/worked-example/"
+  ]
+ },
+ {
+  "loss": "head script dropped: type=application/ld+json (structured data for search engines and agents; it is data, and runs nothing)",
+  "pages": 17,
+  "where": [
+   "/",
+   "/404.html",
+   "/about/",
+   "/accessibility/",
+   "/as-if/",
+   "/fix/",
+   "/fix/owner/",
+   "/fix/r/",
+   "/fix/sent/",
+   "/how-it-works/",
+   "/prices/",
+   "/privacy/",
+   "/questions/",
+   "/start/",
+   "/start/sent/",
+   "/what-is-accessibility/",
+   "/worked-example/"
+  ]
+ },
+ {
+  "loss": "main tabindex=\"-1\" dropped (it let the skip link move keyboard focus to the main region in every browser)",
+  "pages": 17,
+  "where": [
+   "/",
+   "/404.html",
+   "/about/",
+   "/accessibility/",
+   "/as-if/",
+   "/fix/",
+   "/fix/owner/",
+   "/fix/r/",
+   "/fix/sent/",
+   "/how-it-works/",
+   "/prices/",
+   "/privacy/",
+   "/questions/",
+   "/start/",
+   "/start/sent/",
+   "/what-is-accessibility/",
+   "/worked-example/"
+  ]
+ },
+ {
+  "loss": "the h1 was a drawn wordmark: the name written once for the ear (visually hidden) and once for the eye (very large, \"Un\" in italic accent colour and struck through by hand, so the eye reads \"remarkable\"); now one plain text heading",
+  "pages": 1,
+  "where": [
+   "/"
+  ]
+ },
+ {
+  "loss": "boxed note (div class \"as-if\": panel colour with a thick accent rule on the left): now a card",
+  "pages": 17,
+  "where": [
+   "/",
+   "/404.html",
+   "/about/",
+   "/accessibility/",
+   "/as-if/",
+   "/fix/",
+   "/fix/owner/",
+   "/fix/r/",
+   "/fix/sent/",
+   "/how-it-works/",
+   "/prices/",
+   "/privacy/",
+   "/questions/",
+   "/start/",
+   "/start/sent/",
+   "/what-is-accessibility/",
+   "/worked-example/"
+  ]
+ },
+ {
+  "loss": "paragraph class \"lede\": its styling (size, typeface, colour, width)",
+  "pages": 13,
+  "where": [
+   "/",
+   "/404.html",
+   "/about/",
+   "/as-if/",
+   "/fix/",
+   "/fix/sent/",
+   "/how-it-works/",
+   "/prices/",
+   "/privacy/",
+   "/questions/",
+   "/start/",
+   "/start/sent/",
+   "/worked-example/"
+  ]
+ },
+ {
+  "loss": "paragraph class \"intro\": its styling (size, typeface, colour, width)",
+  "pages": 1,
+  "where": [
+   "/"
+  ]
+ },
+ {
+  "loss": "paragraph class \"cta\": its styling (size, typeface, colour, width)",
+  "pages": 1,
+  "where": [
+   "/"
+  ]
+ },
+ {
+  "loss": "link class \"button\": its styling (a button-like or display-type link is now a plain underlined link)",
+  "pages": 1,
+  "where": [
+   "/"
+  ]
+ },
+ {
+  "loss": "list class \"numbers\": its layout (columns, grid, drawn numbers, rules, spacing)",
+  "pages": 1,
+  "where": [
+   "/"
+  ]
+ },
+ {
+  "loss": "list class \"work cards\": its layout (columns, grid, drawn numbers, rules, spacing)",
+  "pages": 1,
+  "where": [
+   "/"
+  ]
+ },
+ {
+  "loss": "link class \"work-name\": its styling (a button-like or display-type link is now a plain underlined link)",
+  "pages": 1,
+  "where": [
+   "/"
+  ]
+ },
+ {
+  "loss": "image class \"shot\": its size, placement or animation",
+  "pages": 1,
+  "where": [
+   "/"
+  ]
+ },
+ {
+  "loss": "an image inside a paragraph or list item is now an image block of its own, in the same place",
+  "pages": 17,
+  "where": [
+   "/",
+   "/404.html",
+   "/about/",
+   "/accessibility/",
+   "/as-if/",
+   "/fix/",
+   "/fix/owner/",
+   "/fix/r/",
+   "/fix/sent/",
+   "/how-it-works/",
+   "/prices/",
+   "/privacy/",
+   "/questions/",
+   "/start/",
+   "/start/sent/",
+   "/what-is-accessibility/",
+   "/worked-example/"
+  ]
+ },
+ {
+  "loss": "span class \"work-line\": its styling",
+  "pages": 1,
+  "where": [
+   "/"
+  ]
+ },
+ {
+  "loss": "named region landmark 'The rule' (section with aria-labelledby): the language has no regions; now a card",
+  "pages": 1,
+  "where": [
+   "/"
+  ]
+ },
+ {
+  "loss": "section class \"rule band\": a full-width coloured band (inverted or accent colours): now a card",
+  "pages": 1,
+  "where": [
+   "/"
+  ]
+ },
+ {
+  "loss": "paragraph class \"rule-statement\": its styling (size, typeface, colour, width)",
+  "pages": 2,
+  "where": [
+   "/",
+   "/how-it-works/"
+  ]
+ },
+ {
+  "loss": "list class \"pillars\": its layout (columns, grid, drawn numbers, rules, spacing)",
+  "pages": 1,
+  "where": [
+   "/"
+  ]
+ },
+ {
+  "loss": "named region landmark 'Intention-based publishing' (section with aria-labelledby): the language has no regions; now a card",
+  "pages": 1,
+  "where": [
+   "/"
+  ]
+ },
+ {
+  "loss": "section class \"band band-panel\": a full-width coloured band (inverted or accent colours): now a card",
+  "pages": 1,
+  "where": [
+   "/"
+  ]
+ },
+ {
+  "loss": "list class \"agents\": its layout (columns, grid, drawn numbers, rules, spacing)",
+  "pages": 1,
+  "where": [
+   "/"
+  ]
+ },
+ {
+  "loss": "image class \"agent-picture dancing\": its size, placement or animation",
+  "pages": 1,
+  "where": [
+   "/"
+  ]
+ },
+ {
+  "loss": "image class \"agent-picture\": its size, placement or animation",
+  "pages": 1,
+  "where": [
+   "/"
+  ]
+ },
+ {
+  "loss": "named region landmark 'Start here' (section with aria-labelledby): the language has no regions; now a card",
+  "pages": 1,
+  "where": [
+   "/"
+  ]
+ },
+ {
+  "loss": "section class \"rule start-panel band band-berry\": a full-width coloured band (inverted or accent colours): now a card",
+  "pages": 1,
+  "where": [
+   "/"
+  ]
+ },
+ {
+  "loss": "paragraph class \"belief\": its styling (size, typeface, colour, width)",
+  "pages": 1,
+  "where": [
+   "/"
+  ]
+ },
+ {
+  "loss": "paragraph class \"credit\": its styling (size, typeface, colour, width)",
+  "pages": 17,
+  "where": [
+   "/",
+   "/404.html",
+   "/about/",
+   "/accessibility/",
+   "/as-if/",
+   "/fix/",
+   "/fix/owner/",
+   "/fix/r/",
+   "/fix/sent/",
+   "/how-it-works/",
+   "/prices/",
+   "/privacy/",
+   "/questions/",
+   "/start/",
+   "/start/sent/",
+   "/what-is-accessibility/",
+   "/worked-example/"
+  ]
+ },
+ {
+  "loss": "image class \"trainer\": its size, placement or animation",
+  "pages": 17,
+  "where": [
+   "/",
+   "/404.html",
+   "/about/",
+   "/accessibility/",
+   "/as-if/",
+   "/fix/",
+   "/fix/owner/",
+   "/fix/r/",
+   "/fix/sent/",
+   "/how-it-works/",
+   "/prices/",
+   "/privacy/",
+   "/questions/",
+   "/start/",
+   "/start/sent/",
+   "/what-is-accessibility/",
+   "/worked-example/"
+  ]
+ },
+ {
+  "loss": "header wordmark: the name was written twice, once for the ear (visually hidden) and once for the eye (hidden from assistive technology, in the Fraunces display face with \"Un\" in accent italic); now one plain text name",
+  "pages": 16,
+  "where": [
+   "/404.html",
+   "/about/",
+   "/accessibility/",
+   "/as-if/",
+   "/fix/",
+   "/fix/owner/",
+   "/fix/r/",
+   "/fix/sent/",
+   "/how-it-works/",
+   "/prices/",
+   "/privacy/",
+   "/questions/",
+   "/start/",
+   "/start/sent/",
+   "/what-is-accessibility/",
+   "/worked-example/"
+  ]
+ },
+ {
+  "loss": "head metadata dropped: meta robots (content \"noindex\": the page asked search engines not to index it)",
+  "pages": 6,
+  "where": [
+   "/404.html",
+   "/fix/",
+   "/fix/owner/",
+   "/fix/r/",
+   "/fix/sent/",
+   "/start/sent/"
+  ]
+ },
+ {
+  "loss": "figure class \"portrait\": its placement (floated beside the text on wide screens) and size",
+  "pages": 1,
+  "where": [
+   "/about/"
+  ]
+ },
+ {
+  "loss": "paragraph class \"signoff\": its styling (size, typeface, colour, width)",
+  "pages": 1,
+  "where": [
+   "/about/"
+  ]
+ },
+ {
+  "loss": "heading class \"after-portrait\": its styling or layout",
+  "pages": 1,
+  "where": [
+   "/about/"
+  ]
+ },
+ {
+  "loss": "disclosure widget (details/summary, 'What NVDA said, line by line'): the language has none; now a card that is always open, its summary a plain paragraph, so its content is always shown and there is no button",
+  "pages": 1,
+  "where": [
+   "/about/"
+  ]
+ },
+ {
+  "loss": "server template slot {{ERROR}}: kept as the plain text it is in the built page (the site's Worker replaces it with markup at request time, which no checker has seen)",
+  "pages": 2,
+  "where": [
+   "/fix/",
+   "/start/"
+  ]
+ },
+ {
+  "loss": "form class \"fix-form\": its styling",
+  "pages": 2,
+  "where": [
+   "/fix/",
+   "/start/"
+  ]
+ },
+ {
+  "loss": "server template slot {{PAGE_FIELD}}: kept as the plain text it is in the built page (the site's Worker replaces it with markup at request time, which no checker has seen)",
+  "pages": 1,
+  "where": [
+   "/fix/"
+  ]
+ },
+ {
+  "loss": "text inside the form moved to just before the form (a form in the language holds only fields): '{{PAGE_FIELD}}'",
+  "pages": 1,
+  "where": [
+   "/fix/"
+  ]
+ },
+ {
+  "loss": "hint for the field 'what' was a description (aria-describedby) in a paragraph of its own: now the end of the field's label, so the field's accessible name is longer",
+  "pages": 2,
+  "where": [
+   "/fix/",
+   "/start/"
+  ]
+ },
+ {
+  "loss": "server template slot in a field (textarea content {{WHAT}}): the field can no longer be given back filled in after an error",
+  "pages": 2,
+  "where": [
+   "/fix/",
+   "/start/"
+  ]
+ },
+ {
+  "loss": "field attribute aria-describedby dropped (name=what)",
+  "pages": 2,
+  "where": [
+   "/fix/",
+   "/start/"
+  ]
+ },
+ {
+  "loss": "field attribute maxlength=\"5000\" dropped (name=what)",
+  "pages": 2,
+  "where": [
+   "/fix/",
+   "/start/"
+  ]
+ },
+ {
+  "loss": "field attribute rows=\"6\" dropped (name=what)",
+  "pages": 2,
+  "where": [
+   "/fix/",
+   "/start/"
+  ]
+ },
+ {
+  "loss": "label span \"optional\": its lighter styling (the words are kept in the label)",
+  "pages": 2,
+  "where": [
+   "/fix/",
+   "/start/"
+  ]
+ },
+ {
+  "loss": "server template slot in a field (textarea content {{EXPECTED}}): the field can no longer be given back filled in after an error",
+  "pages": 1,
+  "where": [
+   "/fix/"
+  ]
+ },
+ {
+  "loss": "field attribute maxlength=\"2000\" dropped (name=expected)",
+  "pages": 1,
+  "where": [
+   "/fix/"
+  ]
+ },
+ {
+  "loss": "field attribute rows=\"3\" dropped (name=expected)",
+  "pages": 1,
+  "where": [
+   "/fix/"
+  ]
+ },
+ {
+  "loss": "checkbox group (fieldset with a legend): the language groups only radio buttons, so the group is gone and its question is no longer tied to its choices",
+  "pages": 1,
+  "where": [
+   "/fix/"
+  ]
+ },
+ {
+  "loss": "group question (legend) inside the form moved to just before the form (a form in the language holds only fields): 'How were you reading the page? (optional, choose any that apply)'",
+  "pages": 1,
+  "where": [
+   "/fix/"
+  ]
+ },
+ {
+  "loss": "checkboxes sharing the name 'reading', each with its own value: the checker allows a name once in a form and the language has no values, so each is now named <name>-<value> and sends \"on\"",
+  "pages": 1,
+  "where": [
+   "/fix/"
+  ]
+ },
+ {
+  "loss": "list class \"choices\": the choices were a list of 9 items; now bare checkboxes",
+  "pages": 1,
+  "where": [
+   "/fix/"
+  ]
+ },
+ {
+  "loss": "hint for the field 'setup' was a description (aria-describedby) in a paragraph of its own: now the end of the field's label, so the field's accessible name is longer",
+  "pages": 1,
+  "where": [
+   "/fix/"
+  ]
+ },
+ {
+  "loss": "field attribute aria-describedby dropped (name=setup)",
+  "pages": 1,
+  "where": [
+   "/fix/"
+  ]
+ },
+ {
+  "loss": "field attribute autocomplete=\"off\" dropped (name=setup)",
+  "pages": 1,
+  "where": [
+   "/fix/"
+  ]
+ },
+ {
+  "loss": "field attribute maxlength=\"300\" dropped (name=setup)",
+  "pages": 1,
+  "where": [
+   "/fix/"
+  ]
+ },
+ {
+  "loss": "server template slot in a field (value=\"{{SETUP}}\"): the field can no longer be given back filled in or ticked after an error",
+  "pages": 1,
+  "where": [
+   "/fix/"
+  ]
+ },
+ {
+  "loss": "paragraph inside the form moved to just before the form (a form in the language holds only fields): \"Your report goes to the site's owner, who fixes the problem and tests the fix. When you...\"",
+  "pages": 1,
+  "where": [
+   "/fix/"
+  ]
+ },
+ {
+  "loss": "hidden spam-trap field dropped (label 'Leave this empty', name=website, hidden from everybody: off screen, aria-hidden, tabindex -1). The language cannot hide anything. Its label text goes with it",
+  "pages": 2,
+  "where": [
+   "/fix/",
+   "/start/"
+  ]
+ },
+ {
+  "loss": "server template slot {{OWNER}}: kept as the plain text it is in the built page (the site's Worker replaces it with markup at request time, which no checker has seen)",
+  "pages": 1,
+  "where": [
+   "/fix/owner/"
+  ]
+ },
+ {
+  "loss": "server template slot {{REPORT}}: kept as the plain text it is in the built page (the site's Worker replaces it with markup at request time, which no checker has seen)",
+  "pages": 1,
+  "where": [
+   "/fix/r/"
+  ]
+ },
+ {
+  "loss": "server template slot {{LINK}} {{BACK}}: kept as the plain text it is in the built page (the site's Worker replaces it with markup at request time, which no checker has seen)",
+  "pages": 1,
+  "where": [
+   "/fix/sent/"
+  ]
+ },
+ {
+  "loss": "list class \"steps\": its layout (columns, grid, drawn numbers, rules, spacing)",
+  "pages": 1,
+  "where": [
+   "/how-it-works/"
+  ]
+ },
+ {
+  "loss": "list class \"loop\": its layout (columns, grid, drawn numbers, rules, spacing)",
+  "pages": 1,
+  "where": [
+   "/how-it-works/"
+  ]
+ },
+ {
+  "loss": "list class \"price-list\": its layout (columns, grid, drawn numbers, rules, spacing)",
+  "pages": 1,
+  "where": [
+   "/prices/"
+  ]
+ },
+ {
+  "loss": "boxed note (div class \"before-you-send\": panel colour with a thick accent rule on the left): now a card",
+  "pages": 1,
+  "where": [
+   "/start/"
+  ]
+ },
+ {
+  "loss": "field attribute autocomplete=\"name\" dropped (name=name)",
+  "pages": 1,
+  "where": [
+   "/start/"
+  ]
+ },
+ {
+  "loss": "field attribute maxlength=\"200\" dropped (name=name)",
+  "pages": 1,
+  "where": [
+   "/start/"
+  ]
+ },
+ {
+  "loss": "server template slot in a field (value=\"{{NAME}}\"): the field can no longer be given back filled in or ticked after an error",
+  "pages": 1,
+  "where": [
+   "/start/"
+  ]
+ },
+ {
+  "loss": "field attribute autocomplete=\"organization\" dropped (name=organisation)",
+  "pages": 1,
+  "where": [
+   "/start/"
+  ]
+ },
+ {
+  "loss": "field attribute maxlength=\"200\" dropped (name=organisation)",
+  "pages": 1,
+  "where": [
+   "/start/"
+  ]
+ },
+ {
+  "loss": "server template slot in a field (value=\"{{ORGANISATION}}\"): the field can no longer be given back filled in or ticked after an error",
+  "pages": 1,
+  "where": [
+   "/start/"
+  ]
+ },
+ {
+  "loss": "hint for the field 'email' was a description (aria-describedby) in a paragraph of its own: now the end of the field's label, so the field's accessible name is longer",
+  "pages": 1,
+  "where": [
+   "/start/"
+  ]
+ },
+ {
+  "loss": "field attribute aria-describedby dropped (name=email)",
+  "pages": 1,
+  "where": [
+   "/start/"
+  ]
+ },
+ {
+  "loss": "field attribute autocomplete=\"email\" dropped (name=email)",
+  "pages": 1,
+  "where": [
+   "/start/"
+  ]
+ },
+ {
+  "loss": "field attribute maxlength=\"320\" dropped (name=email)",
+  "pages": 1,
+  "where": [
+   "/start/"
+  ]
+ },
+ {
+  "loss": "server template slot in a field (value=\"{{EMAIL}}\"): the field can no longer be given back filled in or ticked after an error",
+  "pages": 1,
+  "where": [
+   "/start/"
+  ]
+ },
+ {
+  "loss": "hint for the field 'more' was a description (aria-describedby) in a paragraph of its own: now the end of the field's label, so the field's accessible name is longer",
+  "pages": 1,
+  "where": [
+   "/start/"
+  ]
+ },
+ {
+  "loss": "server template slot in a field (textarea content {{MORE}}): the field can no longer be given back filled in after an error",
+  "pages": 1,
+  "where": [
+   "/start/"
+  ]
+ },
+ {
+  "loss": "field attribute aria-describedby dropped (name=more)",
+  "pages": 1,
+  "where": [
+   "/start/"
+  ]
+ },
+ {
+  "loss": "field attribute maxlength=\"2000\" dropped (name=more)",
+  "pages": 1,
+  "where": [
+   "/start/"
+  ]
+ },
+ {
+  "loss": "field attribute rows=\"3\" dropped (name=more)",
+  "pages": 1,
+  "where": [
+   "/start/"
+  ]
+ },
+ {
+  "loss": "blockquote cite attribute dropped (the source is still linked in the text below it)",
+  "pages": 1,
+  "where": [
+   "/what-is-accessibility/"
+  ]
+ },
+ {
+  "loss": "the <title> text changes: was 'Unremarkable: website design and build', the compiler writes 'Unremarkable'",
+  "pages": 1,
+  "where": [
+   "/"
+  ]
+ },
+ {
+  "loss": "the <title> text changes: was 'Page not found: Unremarkable', the compiler writes 'Page not found — Unremarkable'",
+  "pages": 1,
+  "where": [
+   "/404.html"
+  ]
+ },
+ {
+  "loss": "the <title> text changes: was \"Who's Unremarkable: Unremarkable\", the compiler writes \"Who's Unremarkable — Unremarkable\"",
+  "pages": 1,
+  "where": [
+   "/about/"
+  ]
+ },
+ {
+  "loss": "the <title> text changes: was 'Accessibility statement: Unremarkable', the compiler writes 'Accessibility statement — Unremarkable'",
+  "pages": 1,
+  "where": [
+   "/accessibility/"
+  ]
+ },
+ {
+  "loss": "the <title> text changes: was 'As if: Unremarkable', the compiler writes 'As if — Unremarkable'",
+  "pages": 1,
+  "where": [
+   "/as-if/"
+  ]
+ },
+ {
+  "loss": "the <title> text changes: was 'Fix something on a page: Unremarkable', the compiler writes 'Fix something — Unremarkable'",
+  "pages": 1,
+  "where": [
+   "/fix/"
+  ]
+ },
+ {
+  "loss": "the <title> text changes: was 'Check a fix: Unremarkable', the compiler writes 'Check a fix — Unremarkable'",
+  "pages": 1,
+  "where": [
+   "/fix/owner/"
+  ]
+ },
+ {
+  "loss": "the <title> text changes: was 'Your report: Unremarkable', the compiler writes 'Your report — Unremarkable'",
+  "pages": 1,
+  "where": [
+   "/fix/r/"
+  ]
+ },
+ {
+  "loss": "the <title> text changes: was 'Report sent: Unremarkable', the compiler writes 'Thank you — Unremarkable'",
+  "pages": 1,
+  "where": [
+   "/fix/sent/"
+  ]
+ },
+ {
+  "loss": "the <title> text changes: was 'How it works: Unremarkable', the compiler writes 'How it works — Unremarkable'",
+  "pages": 1,
+  "where": [
+   "/how-it-works/"
+  ]
+ },
+ {
+  "loss": "the <title> text changes: was 'Prices: Unremarkable', the compiler writes 'Prices — Unremarkable'",
+  "pages": 1,
+  "where": [
+   "/prices/"
+  ]
+ },
+ {
+  "loss": "the <title> text changes: was 'Privacy: Unremarkable', the compiler writes 'Privacy — Unremarkable'",
+  "pages": 1,
+  "where": [
+   "/privacy/"
+  ]
+ },
+ {
+  "loss": "the <title> text changes: was 'Questions: Unremarkable', the compiler writes 'Questions — Unremarkable'",
+  "pages": 1,
+  "where": [
+   "/questions/"
+  ]
+ },
+ {
+  "loss": "the <title> text changes: was 'Start a website: Unremarkable', the compiler writes 'Start a website — Unremarkable'",
+  "pages": 1,
+  "where": [
+   "/start/"
+  ]
+ },
+ {
+  "loss": "the <title> text changes: was 'What would happen next: Unremarkable', the compiler writes 'What would happen next — Unremarkable'",
+  "pages": 1,
+  "where": [
+   "/start/sent/"
+  ]
+ },
+ {
+  "loss": "the <title> text changes: was 'What is web accessibility?: Unremarkable', the compiler writes 'What is web accessibility? — Unremarkable'",
+  "pages": 1,
+  "where": [
+   "/what-is-accessibility/"
+  ]
+ },
+ {
+  "loss": "the <title> text changes: was 'A worked example: Unremarkable', the compiler writes 'A worked example — Unremarkable'",
+  "pages": 1,
+  "where": [
+   "/worked-example/"
+  ]
+ },
+ {
+  "loss": "nav item 'Start' is a link on this page in the original; the compiler marks it as the current page (no link), because the page is inside that section",
+  "pages": 1,
+  "where": [
+   "/start/sent/"
+  ]
+ },
+ {
+  "loss": "file not carried into the rebuild (the compiler writes only pages, their pictures, its stylesheet and its manifest): _headers",
+  "pages": 1,
+  "where": [
+   "site"
+  ]
+ },
+ {
+  "loss": "file not carried into the rebuild (the compiler writes only pages, their pictures, its stylesheet and its manifest): about/index.md",
+  "pages": 1,
+  "where": [
+   "site"
+  ]
+ },
+ {
+  "loss": "file not carried into the rebuild (the compiler writes only pages, their pictures, its stylesheet and its manifest): accessibility/index.md",
+  "pages": 1,
+  "where": [
+   "site"
+  ]
+ },
+ {
+  "loss": "file not carried into the rebuild (the compiler writes only pages, their pictures, its stylesheet and its manifest): as-if/index.md",
+  "pages": 1,
+  "where": [
+   "site"
+  ]
+ },
+ {
+  "loss": "file not carried into the rebuild (the compiler writes only pages, their pictures, its stylesheet and its manifest): brand/favicon.svg",
+  "pages": 1,
+  "where": [
+   "site"
+  ]
+ },
+ {
+  "loss": "file not carried into the rebuild (the compiler writes only pages, their pictures, its stylesheet and its manifest): brand/unremarkable-wordmark-black.svg",
+  "pages": 1,
+  "where": [
+   "site"
+  ]
+ },
+ {
+  "loss": "file not carried into the rebuild (the compiler writes only pages, their pictures, its stylesheet and its manifest): brand/unremarkable-wordmark-dark.svg",
+  "pages": 1,
+  "where": [
+   "site"
+  ]
+ },
+ {
+  "loss": "file not carried into the rebuild (the compiler writes only pages, their pictures, its stylesheet and its manifest): brand/unremarkable-wordmark-white.svg",
+  "pages": 1,
+  "where": [
+   "site"
+  ]
+ },
+ {
+  "loss": "file not carried into the rebuild (the compiler writes only pages, their pictures, its stylesheet and its manifest): brand/unremarkable-wordmark.svg",
+  "pages": 1,
+  "where": [
+   "site"
+  ]
+ },
+ {
+  "loss": "file not carried into the rebuild (the compiler writes only pages, their pictures, its stylesheet and its manifest): favicon.svg",
+  "pages": 1,
+  "where": [
+   "site"
+  ]
+ },
+ {
+  "loss": "file not carried into the rebuild (the compiler writes only pages, their pictures, its stylesheet and its manifest): fonts/OFL.txt",
+  "pages": 1,
+  "where": [
+   "site"
+  ]
+ },
+ {
+  "loss": "file not carried into the rebuild (the compiler writes only pages, their pictures, its stylesheet and its manifest): fonts/fraunces-latin-400-italic.woff2",
+  "pages": 1,
+  "where": [
+   "site"
+  ]
+ },
+ {
+  "loss": "file not carried into the rebuild (the compiler writes only pages, their pictures, its stylesheet and its manifest): fonts/fraunces-latin-900-normal.woff2",
+  "pages": 1,
+  "where": [
+   "site"
+  ]
+ },
+ {
+  "loss": "file not carried into the rebuild (the compiler writes only pages, their pictures, its stylesheet and its manifest): how-it-works/index.md",
+  "pages": 1,
+  "where": [
+   "site"
+  ]
+ },
+ {
+  "loss": "file not carried into the rebuild (the compiler writes only pages, their pictures, its stylesheet and its manifest): index.md",
+  "pages": 1,
+  "where": [
+   "site"
+  ]
+ },
+ {
+  "loss": "file not carried into the rebuild (the compiler writes only pages, their pictures, its stylesheet and its manifest): llms-full.txt",
+  "pages": 1,
+  "where": [
+   "site"
+  ]
+ },
+ {
+  "loss": "file not carried into the rebuild (the compiler writes only pages, their pictures, its stylesheet and its manifest): llms.txt",
+  "pages": 1,
+  "where": [
+   "site"
+  ]
+ },
+ {
+  "loss": "file not carried into the rebuild (the compiler writes only pages, their pictures, its stylesheet and its manifest): pictures/charli-head.webp",
+  "pages": 1,
+  "where": [
+   "site"
+  ]
+ },
+ {
+  "loss": "file not carried into the rebuild (the compiler writes only pages, their pictures, its stylesheet and its manifest): prices/index.md",
+  "pages": 1,
+  "where": [
+   "site"
+  ]
+ },
+ {
+  "loss": "file not carried into the rebuild (the compiler writes only pages, their pictures, its stylesheet and its manifest): privacy/index.md",
+  "pages": 1,
+  "where": [
+   "site"
+  ]
+ },
+ {
+  "loss": "file not carried into the rebuild (the compiler writes only pages, their pictures, its stylesheet and its manifest): questions/index.md",
+  "pages": 1,
+  "where": [
+   "site"
+  ]
+ },
+ {
+  "loss": "file not carried into the rebuild (the compiler writes only pages, their pictures, its stylesheet and its manifest): robots.txt",
+  "pages": 1,
+  "where": [
+   "site"
+  ]
+ },
+ {
+  "loss": "file not carried into the rebuild (the compiler writes only pages, their pictures, its stylesheet and its manifest): sitemap.xml",
+  "pages": 1,
+  "where": [
+   "site"
+  ]
+ },
+ {
+  "loss": "file not carried into the rebuild (the compiler writes only pages, their pictures, its stylesheet and its manifest): start/index.md",
+  "pages": 1,
+  "where": [
+   "site"
+  ]
+ },
+ {
+  "loss": "file not carried into the rebuild (the compiler writes only pages, their pictures, its stylesheet and its manifest): styles.css",
+  "pages": 1,
+  "where": [
+   "site"
+  ]
+ },
+ {
+  "loss": "file not carried into the rebuild (the compiler writes only pages, their pictures, its stylesheet and its manifest): what-is-accessibility/index.md",
+  "pages": 1,
+  "where": [
+   "site"
+  ]
+ },
+ {
+  "loss": "file not carried into the rebuild (the compiler writes only pages, their pictures, its stylesheet and its manifest): worked-example/index.md",
+  "pages": 1,
+  "where": [
+   "site"
+  ]
+ }
+]

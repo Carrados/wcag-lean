@@ -1,0 +1,4714 @@
+{
+ "name": "Unremarkable",
+ "lang": "en-GB",
+ "nav": [
+  {
+   "text": "Accessibility statement",
+   "href": "/accessibility/"
+  },
+  {
+   "text": "Home",
+   "href": "/"
+  },
+  {
+   "text": "How it works",
+   "href": "/how-it-works/"
+  },
+  {
+   "text": "Prices",
+   "href": "/prices/"
+  },
+  {
+   "text": "About",
+   "href": "/about/"
+  },
+  {
+   "text": "Start",
+   "href": "/start/"
+  }
+ ],
+ "footer": [
+  {
+   "image": {
+    "decorative": true,
+    "height": 70,
+    "src": "/pictures/trainer.svg",
+    "width": 120
+   }
+  },
+  {
+   "p": [
+    "This site is Unremarkable"
+   ]
+  },
+  {
+   "p": [
+    "Licensed under ",
+    {
+     "href": "https://creativecommons.org/licenses/by-sa/4.0/",
+     "link": [
+      "Creative Commons Attribution-ShareAlike 4.0"
+     ]
+    }
+   ]
+  },
+  {
+   "p": [
+    "Built to ",
+    {
+     "href": "https://zeroinformationcasualty.org/",
+     "link": [
+      "Zero Information Casualty v1.7"
+     ]
+    }
+   ]
+  },
+  {
+   "p": [
+    "For agents: ",
+    {
+     "href": "/llms.txt",
+     "link": [
+      "llms.txt"
+     ]
+    }
+   ]
+  },
+  {
+   "p": [
+    {
+     "href": "/privacy/",
+     "link": [
+      "Privacy"
+     ]
+    }
+   ]
+  }
+ ],
+ "pages": [
+  {
+   "path": "/",
+   "title": "Unremarkable",
+   "description": "Unremarkable designs, builds and looks after websites for the people who use them and the agents they send, tested by ear, owned by you, and changed by intention-based publishing.",
+   "blocks": [
+    {
+     "card": [
+      {
+       "p": [
+        {
+         "strong": [
+          "Design fiction"
+         ]
+        },
+        {
+         "br": true
+        },
+        " Unremarkable is written as if it were a business. It isn't taking work yet.",
+        {
+         "br": true
+        },
+        " ",
+        {
+         "link": [
+          "What that means"
+         ],
+         "href": "/as-if/"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "p": [
+      "Websites for the people who use them, and the agents they send."
+     ]
+    },
+    {
+     "p": [
+      "People come to your website to do something: find an answer, choose a service, book a place. Increasingly, they send an agent to do it for them. We design, build and look after websites for both."
+     ]
+    },
+    {
+     "p": [
+      "We start with your organisation and what people come to you to achieve. Then we build a distinctive site that makes your offer clear and helps them get things done, however they arrive. Every design is tested by ear, by someone who uses a screen reader every day."
+     ]
+    },
+    {
+     "p": [
+      {
+       "link": [
+        "Start a website"
+       ],
+       "href": "/start/"
+      }
+     ]
+    },
+    {
+     "list": [
+      [
+       {
+        "p": [
+         {
+          "strong": [
+           "AAA"
+          ]
+         },
+         " contrast on every word, in light and dark"
+        ]
+       }
+      ],
+      [
+       {
+        "p": [
+         {
+          "strong": [
+           "0"
+          ]
+         },
+         " cookies, so no cookie banner"
+        ]
+       }
+      ],
+      [
+       {
+        "p": [
+         {
+          "strong": [
+           "0"
+          ]
+         },
+         " lines of JavaScript"
+        ]
+       }
+      ],
+      [
+       {
+        "p": [
+         {
+          "strong": [
+           "By ear"
+          ]
+         },
+         " every kind of page heard with a screen reader before it goes live"
+        ]
+       }
+      ]
+     ],
+     "ordered": false
+    },
+    {
+     "h": 2,
+     "content": [
+      "Our work"
+     ],
+     "anchor": "our-work"
+    },
+    {
+     "p": [
+      "These are our own sites: working publications where we develop and use the approach we offer here. We depend on them ourselves, and what we build gets used on them first."
+     ]
+    },
+    {
+     "list": [
+      [
+       {
+        "card": [
+         {
+          "p": [
+           {
+            "link": [
+             "blind-ant.com"
+            ],
+            "href": "https://blind-ant.com/"
+           }
+          ]
+         },
+         {
+          "image": {
+           "src": "/pictures/work-blind-ant.webp",
+           "alt": "A white card describing the Blind Ant logo in words.",
+           "width": 640,
+           "height": 400
+          }
+         },
+         {
+          "p": [
+           "A making practice that publishes often: design fiction, stories, games and apps. Its pieces are published from an in-tray, twice a day, by its own agent, the one Cloud Dancer is modelled on, and the worked example is one of its jobs."
+          ]
+         }
+        ]
+       }
+      ],
+      [
+       {
+        "card": [
+         {
+          "p": [
+           {
+            "link": [
+             "carrados.com"
+            ],
+            "href": "https://carrados.com/"
+           }
+          ]
+         },
+         {
+          "image": {
+           "src": "/pictures/work-carrados.webp",
+           "alt": "The Carrados logo, a letter C with an eye inside it, on cream.",
+           "width": 640,
+           "height": 400
+          }
+         },
+         {
+          "p": [
+           "Writing about AI and blindness that has to be accountable for its evidence: the frameworks, the Papers and The Blind AI, with a desk and an address of its own for each of its writers."
+          ]
+         }
+        ]
+       }
+      ],
+      [
+       {
+        "card": [
+         {
+          "p": [
+           {
+            "link": [
+             "charli-jo.com"
+            ],
+            "href": "https://charli-jo.com/"
+           }
+          ]
+         },
+         {
+          "image": {
+           "src": "/pictures/work-charli-jo.webp",
+           "alt": "Dark green headings on cream, starting with Charli-Jo Tyrer.",
+           "width": 640,
+           "height": 400
+          }
+         },
+         {
+          "p": [
+           "A practice in accessible service design for people and the agents they send. Its principle and method began as Word documents and are now kept as the pages themselves."
+          ]
+         }
+        ]
+       }
+      ],
+      [
+       {
+        "card": [
+         {
+          "p": [
+           {
+            "link": [
+             "charli.info"
+            ],
+            "href": "https://charli.info/"
+           }
+          ]
+         },
+         {
+          "image": {
+           "src": "/pictures/work-charli.webp",
+           "alt": "Deep purple headings on white, starting with The CharliVerse.",
+           "width": 640,
+           "height": 400
+          }
+         },
+         {
+          "p": [
+           "The front door of the CharliVerse, a shared fictional world, and CharliPedia, its memory: an encyclopaedia people and agents can read, with a connector that lets compatible AI tools look things up directly."
+          ]
+         }
+        ]
+       }
+      ],
+      [
+       {
+        "card": [
+         {
+          "p": [
+           {
+            "link": [
+             "Zero Information Casualty"
+            ],
+            "href": "https://zeroinformationcasualty.org/"
+           }
+          ]
+         },
+         {
+          "image": {
+           "src": "/pictures/work-zeroinformationcasualty.webp",
+           "alt": "The title, Zero Information Casualty v1.7, in dark green.",
+           "width": 640,
+           "height": 400
+          }
+         },
+         {
+          "p": [
+           "The web standard every one of these sites is built to, published on a site built to it."
+          ]
+         }
+        ]
+       }
+      ]
+     ],
+     "ordered": true
+    },
+    {
+     "card": [
+      {
+       "h": 2,
+       "content": [
+        "The rule"
+       ],
+       "anchor": "the-rule"
+      },
+      {
+       "p": [
+        "Unremarkable has one rule, and it overrides every other: ",
+        {
+         "strong": [
+          "it never is."
+         ]
+        }
+       ]
+      },
+      {
+       "p": [
+        "Every site we make has to impress everyone who meets it, whether they see it, hear it through a screen reader, feel it in braille or send an agent to fetch it for them. A site that dazzles the eye and stumbles in a screen reader isn't impressive. It's half finished."
+       ]
+      }
+     ]
+    },
+    {
+     "h": 2,
+     "content": [
+      "How we build"
+     ],
+     "anchor": "how-we-build"
+    },
+    {
+     "list": [
+      [
+       {
+        "p": [
+         {
+          "strong": [
+           "Built for people who hear the web."
+          ]
+         },
+         " Not run through a checker and declared done. Every kind of page in your design is listened to before it goes live, every change is made within that design, and the design is heard again every month."
+        ]
+       }
+      ],
+      [
+       {
+        "p": [
+         {
+          "strong": [
+           "Built for the agents people send."
+          ]
+         },
+         " Every page has a Markdown version, and every site has an llms.txt, so an AI agent sent by a person gets what that person would, from the menu to the footer."
+        ]
+       }
+      ],
+      [
+       {
+        "p": [
+         {
+          "strong": [
+           "Built to a standard."
+          ]
+         },
+         " ",
+         {
+          "link": [
+           "Zero Information Casualty v1.7"
+          ],
+          "href": "https://zeroinformationcasualty.org/"
+         },
+         " means nothing published is lost on its way to any reader."
+        ]
+       }
+      ],
+      [
+       {
+        "p": [
+         {
+          "strong": [
+           "No plugins to patch."
+          ]
+         },
+         " Plain pages served fast from the edge on Cloudflare: no plugins to update, no database to break into, and not a line of JavaScript needed to read a word."
+        ]
+       }
+      ],
+      [
+       {
+        "p": [
+         {
+          "strong": [
+           "Yours, all of it."
+          ]
+         },
+         " Your site, code, domain and hosting account belong to you. You pay the running costs directly, and we work inside your accounts."
+        ]
+       }
+      ],
+      [
+       {
+        "p": [
+         {
+          "strong": [
+           "Leave with everything."
+          ]
+         },
+         " If you stop, your site stays live, and you keep everything another developer, or an agent you trust, needs to carry on."
+        ]
+       }
+      ]
+     ],
+     "ordered": false
+    },
+    {
+     "card": [
+      {
+       "h": 2,
+       "content": [
+        "Intention-based publishing"
+       ],
+       "anchor": "intention-based-publishing"
+      },
+      {
+       "p": [
+        "Looking after your site is just as straightforward. Send us what you want changed: an email, a document, a flyer or some photographs. We prepare the change on a private copy of your site. Open it on your own device, see how it works, and tell us to publish it or change it again. No editor to learn."
+       ]
+      },
+      {
+       "list": [
+        [
+         {
+          "image": {
+           "src": "/pictures/cloud-dancer.svg",
+           "alt": "A smiling cloud with arms and legs, kicking up one foot as it dances.",
+           "width": 240,
+           "height": 220
+          }
+         },
+         {
+          "p": [
+           {
+            "strong": [
+             "Cloud Dancer"
+            ]
+           },
+           " is our publishing agent. It prepares the changes you ask for."
+          ]
+         }
+        ],
+        [
+         {
+          "image": {
+           "src": "/pictures/phix.svg",
+           "alt": "A round, smiling character holding a spanner, with a sparkle beside it.",
+           "width": 240,
+           "height": 220
+          }
+         },
+         {
+          "p": [
+           {
+            "strong": [
+             "Phix"
+            ]
+           },
+           " (said \"fix\") is our fixing agent. It looks into the problems your visitors report."
+          ]
+         }
+        ]
+       ],
+       "ordered": false
+      },
+      {
+       "p": [
+        "Both are built on Claude. We run the service and stand behind the work."
+       ]
+      },
+      {
+       "p": [
+        {
+         "link": [
+          "See a real publishing job"
+         ],
+         "href": "/worked-example/"
+        }
+       ]
+      },
+      {
+       "p": [
+        {
+         "link": [
+          "How it works"
+         ],
+         "href": "/how-it-works/"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "h": 2,
+     "content": [
+      "This site is Unremarkable"
+     ],
+     "anchor": "this-site-is-unremarkable"
+    },
+    {
+     "p": [
+      "When you find those four words at the foot of a page, the site is ours. Hold it to the rule. Below them is a link, \"Fix something on this page\". Use it, and Phix will look into it, and we will put it right."
+     ]
+    },
+    {
+     "card": [
+      {
+       "h": 2,
+       "content": [
+        "Start here"
+       ],
+       "anchor": "start-here"
+      },
+      {
+       "p": [
+        "We believe the web is moving from competing for attention towards fulfilling intentions. Unremarkable helps you serve the people who visit and the agents they send."
+       ]
+      },
+      {
+       "p": [
+        "Tell us what people come to you to do. That is where we start."
+       ]
+      },
+      {
+       "p": [
+        {
+         "link": [
+          "Start a website"
+         ],
+         "href": "/start/"
+        }
+       ]
+      },
+      {
+       "p": [
+        {
+         "link": [
+          "See the prices"
+         ],
+         "href": "/prices/"
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "footer": [
+    {
+     "image": {
+      "src": "/pictures/trainer.svg",
+      "decorative": true,
+      "width": 120,
+      "height": 70
+     }
+    },
+    {
+     "p": [
+      "This site is Unremarkable",
+      {
+       "br": true
+      },
+      " ",
+      {
+       "link": [
+        "Fix something on this page"
+       ],
+       "href": "/fix/?page=https%3A%2F%2Funremarkable.me%2F"
+      }
+     ]
+    },
+    {
+     "p": [
+      "Licensed under ",
+      {
+       "link": [
+        "Creative Commons Attribution-ShareAlike 4.0"
+       ],
+       "href": "https://creativecommons.org/licenses/by-sa/4.0/"
+      }
+     ]
+    },
+    {
+     "p": [
+      "Built to ",
+      {
+       "link": [
+        "Zero Information Casualty v1.7"
+       ],
+       "href": "https://zeroinformationcasualty.org/"
+      }
+     ]
+    },
+    {
+     "p": [
+      "For agents: ",
+      {
+       "link": [
+        "llms.txt"
+       ],
+       "href": "/llms.txt"
+      }
+     ]
+    },
+    {
+     "p": [
+      {
+       "link": [
+        "Privacy"
+       ],
+       "href": "/privacy/"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "path": "/404.html",
+   "title": "Page not found",
+   "description": "There is no page at this address on unremarkable.me.",
+   "blocks": [
+    {
+     "card": [
+      {
+       "p": [
+        {
+         "strong": [
+          "Design fiction"
+         ]
+        },
+        {
+         "br": true
+        },
+        " Unremarkable is written as if it were a business. It isn't taking work yet.",
+        {
+         "br": true
+        },
+        " ",
+        {
+         "link": [
+          "What that means"
+         ],
+         "href": "/as-if/"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "p": [
+      "There's no page at this address."
+     ]
+    },
+    {
+     "p": [
+      "It may have moved, or the address may have a typing mistake in it."
+     ]
+    },
+    {
+     "p": [
+      {
+       "link": [
+        "Go to the home page"
+       ],
+       "href": "/"
+      }
+     ]
+    },
+    {
+     "p": [
+      "If a link on one of our pages brought you here, please tell us which one, so we can fix it."
+     ]
+    },
+    {
+     "p": [
+      {
+       "link": [
+        "Fix something"
+       ],
+       "href": "/fix/"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "path": "/about/",
+   "title": "Who's Unremarkable",
+   "description": "Charli-Jo Tyrer builds Unremarkable's websites, hears every page with a screen reader, and stands behind every change its agents make.",
+   "blocks": [
+    {
+     "card": [
+      {
+       "p": [
+        {
+         "strong": [
+          "Design fiction"
+         ]
+        },
+        {
+         "br": true
+        },
+        " Unremarkable is written as if it were a business. It isn't taking work yet.",
+        {
+         "br": true
+        },
+        " ",
+        {
+         "link": [
+          "What that means"
+         ],
+         "href": "/as-if/"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "figure": {
+      "src": "/pictures/charli-full.webp",
+      "alt": "Charli, smiling, in a sunny coffee shop, in a pink shirt and pink trainers.",
+      "width": 370,
+      "height": 900
+     },
+     "caption": [
+      "Charli. Photo tidied up with AI."
+     ]
+    },
+    {
+     "p": [
+      "I'm ",
+      {
+       "link": [
+        "Charli-Jo Tyrer"
+       ],
+       "href": "https://charli-jo.com/"
+      },
+      ", Charli for short. I build Unremarkable's websites, and I use a screen reader every day."
+     ]
+    },
+    {
+     "p": [
+      "That's why every page I build is heard before it goes live. I read it with my screen reader from top to bottom, move by headings and tab through the links. Listening is the strictest test a page can face: nothing can hide behind how it looks. A page that makes sense by ear makes sense by eye too. Most websites are made by eye and checked for accessibility at the end, if at all. Mine start with the ear."
+     ]
+    },
+    {
+     "h": 2,
+     "content": [
+      "How I work"
+     ],
+     "anchor": "how-i-work"
+    },
+    {
+     "p": [
+      "I decide, and agents build. Claude writes the code. Cloud Dancer, our publishing agent, makes the changes you ask for, and Phix (said \"fix\"), our fixing agent, looks into the problems your visitors report. Both work on a private copy of your site, and nothing goes live until you say so."
+     ]
+    },
+    {
+     "p": [
+      "I stand behind every change they make. If something goes wrong, it's mine to put right."
+     ]
+    },
+    {
+     "p": [
+      "Charli"
+     ]
+    },
+    {
+     "h": 2,
+     "content": [
+      "What I've built"
+     ],
+     "anchor": "what-ive-built"
+    },
+    {
+     "p": [
+      "Every site listed under ",
+      {
+       "link": [
+        "Our work"
+       ],
+       "href": "/#our-work"
+      },
+      " is mine, and this one too. Each ends with \"Fix something on this page\", and I read what comes back."
+     ]
+    },
+    {
+     "h": 2,
+     "content": [
+      "Hear what I hear"
+     ],
+     "anchor": "hear-what-i-hear"
+    },
+    {
+     "p": [
+      "This is what NVDA, my screen reader, said as I read this page from top to bottom on 10 November 2026, at 14:03. The page has changed a little since, so some lines differ from what you'll hear now. It's how I check every page before it goes live. A recording is on its way, so you'll be able to hear it too."
+     ]
+    },
+    {
+     "card": [
+      {
+       "p": [
+        "What NVDA said, line by line"
+       ]
+      },
+      {
+       "list": [
+        [
+         {
+          "p": [
+           "same page link Skip to main content"
+          ]
+         }
+        ],
+        [
+         {
+          "p": [
+           "banner landmark visited link Unremarkable"
+          ]
+         }
+        ],
+        [
+         {
+          "p": [
+           "Main navigation landmark list with 6 items link Accessibility statement"
+          ]
+         }
+        ],
+        [
+         {
+          "p": [
+           "visited link Home"
+          ]
+         }
+        ],
+        [
+         {
+          "p": [
+           "visited link How it works"
+          ]
+         }
+        ],
+        [
+         {
+          "p": [
+           "visited link Prices"
+          ]
+         }
+        ],
+        [
+         {
+          "p": [
+           "current page About"
+          ]
+         }
+        ],
+        [
+         {
+          "p": [
+           "visited link Start"
+          ]
+         }
+        ],
+        [
+         {
+          "p": [
+           "out of list main landmark heading level 1 Who's Unremarkable"
+          ]
+         }
+        ],
+        [
+         {
+          "p": [
+           "Design fiction"
+          ]
+         }
+        ],
+        [
+         {
+          "p": [
+           "Unremarkable is written as if it were a business. It isn't taking work yet."
+          ]
+         }
+        ],
+        [
+         {
+          "p": [
+           "link What that means"
+          ]
+         }
+        ],
+        [
+         {
+          "p": [
+           "figure graphic Charli, smiling, in a sunny coffee shop, in a pink shirt and pink trainers."
+          ]
+         }
+        ],
+        [
+         {
+          "p": [
+           "caption Charli. Photo tidied up with AI."
+          ]
+         }
+        ],
+        [
+         {
+          "p": [
+           "out of caption out of figure I'm Charli. I build Unremarkable's websites, and I use a screen reader every day."
+          ]
+         }
+        ],
+        [
+         {
+          "p": [
+           "That's why every page I build is heard before it goes live. I listen to it the way many of the"
+          ]
+         }
+        ],
+        [
+         {
+          "p": [
+           "people who use it will: reading from top to bottom, moving by headings, tabbing through the links."
+          ]
+         }
+        ],
+        [
+         {
+          "p": [
+           "Most websites are made by eye and checked for accessibility at the end, if at all. Mine start with"
+          ]
+         }
+        ],
+        [
+         {
+          "p": [
+           "the ear."
+          ]
+         }
+        ],
+        [
+         {
+          "p": [
+           "heading level 2 How I work"
+          ]
+         }
+        ],
+        [
+         {
+          "p": [
+           "I decide, and agents build. Claude writes the code. Cloud Dancer, our publishing agent, makes the"
+          ]
+         }
+        ],
+        [
+         {
+          "p": [
+           "changes you ask for, and Phix (said \"fix\"), our fixing agent, looks into the problems your visitors"
+          ]
+         }
+        ],
+        [
+         {
+          "p": [
+           "report. Both work on a private copy of your site, and nothing goes live until you say so."
+          ]
+         }
+        ],
+        [
+         {
+          "p": [
+           "I stand behind every change they make. If something goes wrong, it's mine to put right."
+          ]
+         }
+        ],
+        [
+         {
+          "p": [
+           "Charli"
+          ]
+         }
+        ],
+        [
+         {
+          "p": [
+           "heading level 2 What I've built"
+          ]
+         }
+        ],
+        [
+         {
+          "p": [
+           "Every site listed under link Our work is mine, and this one too. Each ends with \"Fix something on this"
+          ]
+         }
+        ],
+        [
+         {
+          "p": [
+           "page\", and I read what comes back."
+          ]
+         }
+        ],
+        [
+         {
+          "p": [
+           "heading level 2 Hear what I hear"
+          ]
+         }
+        ],
+        [
+         {
+          "p": [
+           "This is what NVDA, my screen reader, said as I read this page from top to bottom on 10 November"
+          ]
+         }
+        ],
+        [
+         {
+          "p": [
+           "2026, when its heading was still \"Who's behind Unremarkable\". It's how I check every page before it"
+          ]
+         }
+        ],
+        [
+         {
+          "p": [
+           "goes live. A recording is on its way, so you'll be able to hear it too."
+          ]
+         }
+        ],
+        [
+         {
+          "p": [
+           "button collapsed What NVDA said, line by line"
+          ]
+         }
+        ],
+        [
+         {
+          "p": [
+           "heading level 2 Talk to me"
+          ]
+         }
+        ],
+        [
+         {
+          "p": [
+           "Tell me what people come to you to do. That is where we start."
+          ]
+         }
+        ],
+        [
+         {
+          "p": [
+           "visited link Start a website"
+          ]
+         }
+        ],
+        [
+         {
+          "p": [
+           "content info landmark This site is Unremarkable"
+          ]
+         }
+        ],
+        [
+         {
+          "p": [
+           "link Fix something on this page"
+          ]
+         }
+        ],
+        [
+         {
+          "p": [
+           "Licensed under link Creative Commons Attribution-ShareAlike 4.0"
+          ]
+         }
+        ],
+        [
+         {
+          "p": [
+           "Built to link Zero Information Casualty v1.7"
+          ]
+         }
+        ],
+        [
+         {
+          "p": [
+           "For agents: link llms.txt"
+          ]
+         }
+        ]
+       ],
+       "ordered": true
+      }
+     ]
+    },
+    {
+     "h": 2,
+     "content": [
+      "Talk to me"
+     ],
+     "anchor": "talk-to-me"
+    },
+    {
+     "p": [
+      "Tell me what people come to you to do. That is where we start."
+     ]
+    },
+    {
+     "p": [
+      {
+       "link": [
+        "Start a website"
+       ],
+       "href": "/start/"
+      }
+     ]
+    },
+    {
+     "p": [
+      "Want to talk about this idea first? Email me at ",
+      {
+       "link": [
+        "hey@unremarkable.me"
+       ],
+       "href": "mailto:hey@unremarkable.me"
+      },
+      ". Unremarkable isn't taking work yet, so this is for talking, not buying."
+     ]
+    }
+   ],
+   "footer": [
+    {
+     "image": {
+      "src": "/pictures/trainer.svg",
+      "decorative": true,
+      "width": 120,
+      "height": 70
+     }
+    },
+    {
+     "p": [
+      "This site is Unremarkable",
+      {
+       "br": true
+      },
+      " ",
+      {
+       "link": [
+        "Fix something on this page"
+       ],
+       "href": "/fix/?page=https%3A%2F%2Funremarkable.me%2Fabout%2F"
+      }
+     ]
+    },
+    {
+     "p": [
+      "Licensed under ",
+      {
+       "link": [
+        "Creative Commons Attribution-ShareAlike 4.0"
+       ],
+       "href": "https://creativecommons.org/licenses/by-sa/4.0/"
+      }
+     ]
+    },
+    {
+     "p": [
+      "Built to ",
+      {
+       "link": [
+        "Zero Information Casualty v1.7"
+       ],
+       "href": "https://zeroinformationcasualty.org/"
+      }
+     ]
+    },
+    {
+     "p": [
+      "For agents: ",
+      {
+       "link": [
+        "llms.txt"
+       ],
+       "href": "/llms.txt"
+      }
+     ]
+    },
+    {
+     "p": [
+      {
+       "link": [
+        "Privacy"
+       ],
+       "href": "/privacy/"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "path": "/accessibility/",
+   "title": "Accessibility statement",
+   "description": "How unremarkable.me is built to Zero Information Casualty v1.7, and how AI agents are served.",
+   "blocks": [
+    {
+     "card": [
+      {
+       "p": [
+        {
+         "strong": [
+          "Design fiction"
+         ]
+        },
+        {
+         "br": true
+        },
+        " Unremarkable is written as if it were a business. It isn't taking work yet.",
+        {
+         "br": true
+        },
+        " ",
+        {
+         "link": [
+          "What that means"
+         ],
+         "href": "/as-if/"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "p": [
+      "An accessibility statement is where most sites admit what they couldn't manage. Ours is built to ",
+      {
+       "link": [
+        "Zero Information Casualty version 1.7"
+       ],
+       "href": "https://zeroinformationcasualty.org/"
+      },
+      ", so that nobody, whether reading directly, using assistive technology or sending an agent, loses access to anything published here."
+     ]
+    },
+    {
+     "p": [
+      "New to the subject? ",
+      {
+       "link": [
+        "What is web accessibility?"
+       ],
+       "href": "/what-is-accessibility/"
+      },
+      " explains it, in the words of the W3C Web Accessibility Initiative and our own."
+     ]
+    },
+    {
+     "h": 2,
+     "content": [
+      "How it is built"
+     ],
+     "anchor": "how-it-is-built"
+    },
+    {
+     "list": [
+      [
+       {
+        "p": [
+         "Every page is plain, static HTML. No content depends on JavaScript, and the site uses none."
+        ]
+       }
+      ],
+      [
+       {
+        "p": [
+         "Each page has one main heading, headings in order, landmark regions and a skip link to the main content."
+        ]
+       }
+      ],
+      [
+       {
+        "p": [
+         "Text sizes are relative, so the site respects your browser's text size and zoom."
+        ]
+       }
+      ],
+      [
+       {
+        "p": [
+         "All text meets WCAG AAA contrast, at least 7:1, in both the light scheme and the dark scheme, which follows your system setting. If your system asks for more contrast, secondary text and dividing lines change to the full text colour. Measured on 8 November 2026: body text 16.2:1 and 16.8:1, secondary text 9.4:1 and 9.9:1, the berry accent 9.0:1 and 9.7:1."
+        ]
+       }
+      ],
+      [
+       {
+        "p": [
+         "Nothing moves, so there is nothing to switch off for reduced motion."
+        ]
+       }
+      ]
+     ],
+     "ordered": false
+    },
+    {
+     "h": 2,
+     "content": [
+      "Standards and testing"
+     ],
+     "anchor": "standards-and-testing"
+    },
+    {
+     "p": [
+      "The site aims to meet WCAG 2.2 at level AA as a baseline, alongside Zero Information Casualty v1.7, and is tested with a screen reader as it changes."
+     ]
+    },
+    {
+     "p": [
+      "This is a statement of how the site is built and what it aims for, not a claim of certified conformance. No independent audit has been carried out."
+     ]
+    },
+    {
+     "p": [
+      "This statement was last reviewed on 10 November 2026."
+     ]
+    },
+    {
+     "h": 2,
+     "content": [
+      "Found and fixed"
+     ],
+     "anchor": "found-and-fixed"
+    },
+    {
+     "list": [
+      [
+       {
+        "p": [
+         {
+          "strong": [
+           "7 November 2026: numbers read twice."
+          ]
+         },
+         " The list of work was numbered by the stylesheet, so VoiceOver read each number as well as the item's place in the list. It is now a real numbered list, and the numbers you can see are hidden from screen readers."
+        ]
+       }
+      ],
+      [
+       {
+        "p": [
+         {
+          "strong": [
+           "7 November 2026: a link to the page you were on."
+          ]
+         },
+         " On the home page, the name at the top linked to the home page and repeated the heading below it. It was removed."
+        ]
+       }
+      ],
+      [
+       {
+        "p": [
+         {
+          "strong": [
+           "9 November 2026: an email box nobody could fill in."
+          ]
+         },
+         " The fix form showed the owner's address in a read-only email field, straight after saying it doesn't ask who you are. It is now a sentence saying where reports go. Found in a review by another AI, Codex."
+        ]
+       }
+      ],
+      [
+       {
+        "p": [
+         {
+          "strong": [
+           "9 November 2026: one way of reading."
+          ]
+         },
+         " The fix form let you choose only one way of reading the page, though many people use a screen reader with braille, or a magnifier with the keyboard. You can now choose all that apply. Found in the same review."
+        ]
+       }
+      ],
+      [
+       {
+        "p": [
+         {
+          "strong": [
+           "9 November 2026: a link to the page you were on, in the menu."
+          ]
+         },
+         " The current page was a link to itself, so NVDA said \"same page link, current page\". It is still named as the current page, but is no longer a link. Found by listening to a sister site."
+        ]
+       }
+      ],
+      [
+       {
+        "p": [
+         {
+          "strong": [
+           "9 November 2026: \"Design fiction\" said twice."
+          ]
+         },
+         " The note under each heading was a landmark named Design fiction that began with those words. It is now a plain note. Found the same way."
+        ]
+       }
+      ],
+      [
+       {
+        "p": [
+         {
+          "strong": [
+           "9 November 2026: columns that could overflow."
+          ]
+         },
+         " With text enlarged on a narrow screen, the \"How we build\" columns could be wider than the page. They now shrink to fit. Found in the same review."
+        ]
+       }
+      ],
+      [
+       {
+        "p": [
+         {
+          "strong": [
+           "10 November 2026: a comma on its own."
+          ]
+         },
+         " On the home page, NVDA read \"Cloud Dancer\" and then the comma after it separately, because the comma came straight after the bold name. Phix had the same problem. Both sentences now start with the name and carry straight on. Found by listening to the redesigned home page with NVDA."
+        ]
+       }
+      ],
+      [
+       {
+        "p": [
+         {
+          "strong": [
+           "10 November 2026: a colon after a link."
+          ]
+         },
+         " On the home page, the colon after the link to Zero Information Casualty was read on its own. The sentence now starts with the link. Found the same way."
+        ]
+       }
+      ],
+      [
+       {
+        "p": [
+         {
+          "strong": [
+           "10 November 2026: a picture described in two halves."
+          ]
+         },
+         " On the About page, NVDA split the photo's description across two lines and said \"graphic\" before each half. The description is now short enough to be read in one go. Found by listening to the page with NVDA, reading through and tabbing."
+        ]
+       }
+      ],
+      [
+       {
+        "p": [
+         {
+          "strong": [
+           "10 November 2026: an address box you didn't need."
+          ]
+         },
+         " The fix form showed the address of the page you came from in a text field, already filled in. On iPhone, VoiceOver stopped on it and spelled out the address, and nobody needed to change it. It is now a sentence saying which page the report is about. You're only asked for an address if we don't know it."
+        ]
+       }
+      ]
+     ],
+     "ordered": false
+    },
+    {
+     "h": 2,
+     "content": [
+      "Reporting a problem"
+     ],
+     "anchor": "reporting-a-problem"
+    },
+    {
+     "p": [
+      "Every page has a link at the foot, \"Fix something on this page\", to a short form that already knows which page you were on. You can also use it for any site Unremarkable built."
+     ]
+    },
+    {
+     "p": [
+      "When you send a report, you get a link to its own page. It shows what you sent and where it stands, and once the fix is live it asks whether it works for you. You can answer there, so we never need your email address. Reports are read first by Phix (said \"fix\"), our fixing agent, built on Claude, and the site's owner decides every fix that goes live. The link ends in a long random key; anyone who has it can see the report, and nobody else can."
+     ]
+    },
+    {
+     "p": [
+      "The form doesn't ask who you are. We keep what you write, the page's address, how you were reading the page if you tell us, and your browser and device as your browser reports them. We don't keep your name, your email address or your IP address. Reports are used only to fix the sites, and to learn what to get right on the next one. Each report is deleted 12 months after it is sent, and the ",
+      {
+       "link": [
+        "privacy page"
+       ],
+       "href": "/privacy/"
+      },
+      " says how to have yours deleted sooner."
+     ]
+    },
+    {
+     "p": [
+      "The Start form, for starting a website, keeps nothing while Unremarkable is design fiction: what you write is checked and thrown away."
+     ]
+    },
+    {
+     "h": 2,
+     "content": [
+      "For agents"
+     ],
+     "anchor": "for-agents"
+    },
+    {
+     "p": [
+      "Agents acting for a person are welcome on every public page. There is a summary for agents at ",
+      {
+       "link": [
+        "llms.txt"
+       ],
+       "href": "/llms.txt"
+      },
+      ", the full text of the site in one file at ",
+      {
+       "link": [
+        "llms-full.txt"
+       ],
+       "href": "/llms-full.txt"
+      },
+      ", and a Markdown version of every page alongside it. All of them are generated from the pages you are reading when the site is built, not maintained by hand."
+     ]
+    },
+    {
+     "p": [
+      "The site's permissions for search indexing and model training are declared separately in its ",
+      {
+       "link": [
+        "robots.txt file"
+       ],
+       "href": "/robots.txt"
+      },
+      "."
+     ]
+    }
+   ],
+   "footer": [
+    {
+     "image": {
+      "src": "/pictures/trainer.svg",
+      "decorative": true,
+      "width": 120,
+      "height": 70
+     }
+    },
+    {
+     "p": [
+      "This site is Unremarkable",
+      {
+       "br": true
+      },
+      " ",
+      {
+       "link": [
+        "Fix something on this page"
+       ],
+       "href": "/fix/?page=https%3A%2F%2Funremarkable.me%2Faccessibility%2F"
+      }
+     ]
+    },
+    {
+     "p": [
+      "Licensed under ",
+      {
+       "link": [
+        "Creative Commons Attribution-ShareAlike 4.0"
+       ],
+       "href": "https://creativecommons.org/licenses/by-sa/4.0/"
+      }
+     ]
+    },
+    {
+     "p": [
+      "Built to ",
+      {
+       "link": [
+        "Zero Information Casualty v1.7"
+       ],
+       "href": "https://zeroinformationcasualty.org/"
+      }
+     ]
+    },
+    {
+     "p": [
+      "For agents: ",
+      {
+       "link": [
+        "llms.txt"
+       ],
+       "href": "/llms.txt"
+      }
+     ]
+    },
+    {
+     "p": [
+      {
+       "link": [
+        "Privacy"
+       ],
+       "href": "/privacy/"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "path": "/as-if/",
+   "title": "As if",
+   "description": "Unremarkable is written as if it were a business. This is the standard that keeps that honest.",
+   "blocks": [
+    {
+     "card": [
+      {
+       "p": [
+        {
+         "strong": [
+          "Design fiction"
+         ]
+        },
+        {
+         "br": true
+        },
+        " Unremarkable is written as if it were a business. It isn't taking work yet.",
+        {
+         "br": true
+        },
+        " ",
+        {
+         "link": [
+          "What that means"
+         ],
+         "href": "/as-if/"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "p": [
+      "This site is written as if Unremarkable were a business. It isn't one yet."
+     ]
+    },
+    {
+     "p": [
+      "Unremarkable is real: it is the name at the foot of every site listed under \"Our work\" on the home page, and those sites are real. What isn't real yet is the business those pages describe, a studio that designs, builds and looks after websites for organisations. This site works that business out by building it properly before it exists. That is design fiction, and this page is its standard."
+     ]
+    },
+    {
+     "h": 2,
+     "content": [
+      "Who runs it"
+     ],
+     "anchor": "who-runs-it"
+    },
+    {
+     "p": [
+      "Unremarkable is run by ",
+      {
+       "link": [
+        "Charli-Jo Tyrer"
+       ],
+       "href": "https://charli-jo.com/"
+      },
+      ", who answers for everything on this site and everything its agents do."
+     ]
+    },
+    {
+     "p": [
+      "Want to talk about this idea? Email ",
+      {
+       "link": [
+        "hey@unremarkable.me"
+       ],
+       "href": "mailto:hey@unremarkable.me"
+      },
+      ". A person reads every email."
+     ]
+    },
+    {
+     "h": 2,
+     "content": [
+      "The As If standard"
+     ],
+     "anchor": "the-as-if-standard"
+    },
+    {
+     "list": [
+      [
+       {
+        "p": [
+         {
+          "strong": [
+           "Inside, everything is done for real."
+          ]
+         },
+         " Prices, terms and the way in are written as the real business would write them, and built to the same standard as everything else Unremarkable makes. Unremarkable never is, even when it is pretending."
+        ]
+       }
+      ],
+      [
+       {
+        "p": [
+         {
+          "strong": [
+           "Outside, every page says so."
+          ]
+         },
+         " Directly under each page's main heading, in the same words and the same place, a note says this is design fiction and that Unremarkable isn't taking work yet. It is part of the page, never small print, so a screen reader reaches it straight after the heading."
+        ]
+       }
+      ],
+      [
+       {
+        "p": [
+         {
+          "strong": [
+           "Nobody is misled."
+          ]
+         },
+         " Anything that would take something from you, your name, your email address or your money, tells you first that the business isn't trading, and keeps nothing until it is."
+        ]
+       }
+      ],
+      [
+       {
+        "p": [
+         {
+          "strong": [
+           "Agents are told too."
+          ]
+         },
+         " The site's llms.txt and the Markdown version of every page carry the same note, so an agent sent to hire Unremarkable reports back accurately."
+        ]
+       }
+      ]
+     ],
+     "ordered": true
+    },
+    {
+     "h": 2,
+     "content": [
+      "What is real here"
+     ],
+     "anchor": "what-is-real-here"
+    },
+    {
+     "list": [
+      [
+       {
+        "p": [
+         "The sites listed under \"Our work\" on the home page, each built to Zero Information Casualty and tested with a screen reader."
+        ]
+       }
+      ],
+      [
+       {
+        "p": [
+         "The \"Fix something on this page\" link on every page. A person reads every report, and fixes go live."
+        ]
+       }
+      ],
+      [
+       {
+        "p": [
+         "The accessibility statement, which describes this site as it actually is."
+        ]
+       }
+      ],
+      [
+       {
+        "p": [
+         "The ",
+         {
+          "link": [
+           "privacy page"
+          ],
+          "href": "/privacy/"
+         },
+         ", which says what the fix form keeps and for how long."
+        ]
+       }
+      ],
+      [
+       {
+        "p": [
+         "The email address, ",
+         {
+          "link": [
+           "hey@unremarkable.me"
+          ],
+          "href": "mailto:hey@unremarkable.me"
+         },
+         "."
+        ]
+       }
+      ],
+      [
+       {
+        "p": [
+         "The worked example: a real job done for blind-ant.com by Blind Ant's publishing agent, the one Cloud Dancer is modelled on, with its receipt."
+        ]
+       }
+      ]
+     ],
+     "ordered": false
+    },
+    {
+     "h": 2,
+     "content": [
+      "What is not real yet"
+     ],
+     "anchor": "what-is-not-real-yet"
+    },
+    {
+     "list": [
+      [
+       {
+        "p": [
+         "The prices and the terms. They are worked out with care, but nobody can buy them."
+        ]
+       }
+      ],
+      [
+       {
+        "p": [
+         "The \"Start\" form. It works, checks what you write and shows you what would happen next, but it keeps nothing and sends nothing."
+        ]
+       }
+      ],
+      [
+       {
+        "p": [
+         "The in-tray for clients' sites, with a private copy before anything goes live. Blind Ant's publishing already runs from an in-tray on its own, twice a day, in live mode: that is the worked example. The version with a private copy for a client is designed, not built."
+        ]
+       }
+      ]
+     ],
+     "ordered": false
+    },
+    {
+     "h": 2,
+     "content": [
+      "When it becomes real"
+     ],
+     "anchor": "when-it-becomes-real"
+    },
+    {
+     "p": [
+      "This page will say so and give the date. The note will come off every page, and the Start form will begin keeping what you send, with a privacy notice that says exactly what, before you send it."
+     ]
+    }
+   ],
+   "footer": [
+    {
+     "image": {
+      "src": "/pictures/trainer.svg",
+      "decorative": true,
+      "width": 120,
+      "height": 70
+     }
+    },
+    {
+     "p": [
+      "This site is Unremarkable",
+      {
+       "br": true
+      },
+      " ",
+      {
+       "link": [
+        "Fix something on this page"
+       ],
+       "href": "/fix/?page=https%3A%2F%2Funremarkable.me%2Fas-if%2F"
+      }
+     ]
+    },
+    {
+     "p": [
+      "Licensed under ",
+      {
+       "link": [
+        "Creative Commons Attribution-ShareAlike 4.0"
+       ],
+       "href": "https://creativecommons.org/licenses/by-sa/4.0/"
+      }
+     ]
+    },
+    {
+     "p": [
+      "Built to ",
+      {
+       "link": [
+        "Zero Information Casualty v1.7"
+       ],
+       "href": "https://zeroinformationcasualty.org/"
+      }
+     ]
+    },
+    {
+     "p": [
+      "For agents: ",
+      {
+       "link": [
+        "llms.txt"
+       ],
+       "href": "/llms.txt"
+      }
+     ]
+    },
+    {
+     "p": [
+      {
+       "link": [
+        "Privacy"
+       ],
+       "href": "/privacy/"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "path": "/fix/",
+   "title": "Fix something",
+   "description": "Report a problem with a page on a site Unremarkable built, so it can be fixed.",
+   "blocks": [
+    {
+     "card": [
+      {
+       "p": [
+        {
+         "strong": [
+          "Design fiction"
+         ]
+        },
+        {
+         "br": true
+        },
+        " Unremarkable is written as if it were a business. It isn't taking work yet.",
+        {
+         "br": true
+        },
+        " ",
+        {
+         "link": [
+          "What that means"
+         ],
+         "href": "/as-if/"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "p": [
+      "Tell us what went wrong, and we'll fix it."
+     ]
+    },
+    {
+     "p": [
+      "{{ERROR}}"
+     ]
+    },
+    {
+     "p": [
+      "We don't ask who you are and we don't keep your IP address. Please don't put personal details in your report. ",
+      {
+       "link": [
+        "What we keep, and for how long"
+       ],
+       "href": "/privacy/"
+      },
+      "."
+     ]
+    },
+    {
+     "p": [
+      "{{PAGE_FIELD}}"
+     ]
+    },
+    {
+     "p": [
+      "How were you reading the page? (optional, choose any that apply)"
+     ]
+    },
+    {
+     "p": [
+      "Your report goes to the site's owner, who fixes the problem and tests the fix. When you send it, you get a link to your report's own page, so you can see when it's fixed and tell us whether it works for you."
+     ]
+    },
+    {
+     "form": {
+      "action": "/fix/",
+      "method": "post",
+      "fields": [
+       {
+        "kind": "textarea",
+        "label": "What happened? What you were doing, and what went wrong. Required.",
+        "name": "what",
+        "required": true
+       },
+       {
+        "kind": "textarea",
+        "label": "What did you expect? (optional)",
+        "name": "expected"
+       },
+       {
+        "kind": "checkbox",
+        "label": "Reading the screen",
+        "name": "reading-by-eye"
+       },
+       {
+        "kind": "checkbox",
+        "label": "A screen reader",
+        "name": "reading-screen-reader"
+       },
+       {
+        "kind": "checkbox",
+        "label": "Magnification or zoom",
+        "name": "reading-magnifier"
+       },
+       {
+        "kind": "checkbox",
+        "label": "Voice control",
+        "name": "reading-voice"
+       },
+       {
+        "kind": "checkbox",
+        "label": "Keyboard only",
+        "name": "reading-keyboard"
+       },
+       {
+        "kind": "checkbox",
+        "label": "Switch access",
+        "name": "reading-switch"
+       },
+       {
+        "kind": "checkbox",
+        "label": "A braille display",
+        "name": "reading-braille"
+       },
+       {
+        "kind": "checkbox",
+        "label": "An AI agent",
+        "name": "reading-agent"
+       },
+       {
+        "kind": "checkbox",
+        "label": "Something else",
+        "name": "reading-other"
+       },
+       {
+        "kind": "text",
+        "label": "Anything more about your setup? (optional) For example, \"VoiceOver on iPhone\" or \"NVDA with Firefox\". We read your browser and device from the request, so you needn't type those.",
+        "name": "setup"
+       }
+      ],
+      "submit": "Send report"
+     }
+    }
+   ]
+  },
+  {
+   "path": "/fix/owner/",
+   "title": "Check a fix",
+   "description": "A fix made by Phix, waiting for the owner to publish or reject it.",
+   "blocks": [
+    {
+     "card": [
+      {
+       "p": [
+        {
+         "strong": [
+          "Design fiction"
+         ]
+        },
+        {
+         "br": true
+        },
+        " Unremarkable is written as if it were a business. It isn't taking work yet.",
+        {
+         "br": true
+        },
+        " ",
+        {
+         "link": [
+          "What that means"
+         ],
+         "href": "/as-if/"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "p": [
+      "{{OWNER}}"
+     ]
+    }
+   ]
+  },
+  {
+   "path": "/fix/r/",
+   "title": "Your report",
+   "description": "A report about a page on a site Unremarkable built, and where it stands.",
+   "blocks": [
+    {
+     "card": [
+      {
+       "p": [
+        {
+         "strong": [
+          "Design fiction"
+         ]
+        },
+        {
+         "br": true
+        },
+        " Unremarkable is written as if it were a business. It isn't taking work yet.",
+        {
+         "br": true
+        },
+        " ",
+        {
+         "link": [
+          "What that means"
+         ],
+         "href": "/as-if/"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "p": [
+      "{{REPORT}}"
+     ]
+    }
+   ]
+  },
+  {
+   "path": "/fix/sent/",
+   "title": "Thank you",
+   "description": "Your report about a page has been saved, with its own link so you can follow it.",
+   "blocks": [
+    {
+     "card": [
+      {
+       "p": [
+        {
+         "strong": [
+          "Design fiction"
+         ]
+        },
+        {
+         "br": true
+        },
+        " Unremarkable is written as if it were a business. It isn't taking work yet.",
+        {
+         "br": true
+        },
+        " ",
+        {
+         "link": [
+          "What that means"
+         ],
+         "href": "/as-if/"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "p": [
+      "Your report is saved."
+     ]
+    },
+    {
+     "p": [
+      "We don't ask for your email. Instead, your report has its own page, where you can follow it."
+     ]
+    },
+    {
+     "p": [
+      "{{LINK}} {{BACK}}"
+     ]
+    }
+   ]
+  },
+  {
+   "path": "/how-it-works/",
+   "title": "How it works",
+   "description": "How Unremarkable builds a website: a conversation, accounts in your name, design, testing by ear, and a site you change by saying what you want.",
+   "blocks": [
+    {
+     "card": [
+      {
+       "p": [
+        {
+         "strong": [
+          "Design fiction"
+         ]
+        },
+        {
+         "br": true
+        },
+        " Unremarkable is written as if it were a business. It isn't taking work yet.",
+        {
+         "br": true
+        },
+        " ",
+        {
+         "link": [
+          "What that means"
+         ],
+         "href": "/as-if/"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "p": [
+      "You tell us what people come to you to do. We build the website that lets them do it."
+     ]
+    },
+    {
+     "h": 2,
+     "content": [
+      "From first conversation to live"
+     ],
+     "anchor": "from-first-conversation-to-live"
+    },
+    {
+     "list": [
+      [
+       {
+        "p": [
+         {
+          "strong": [
+           "A conversation."
+          ]
+         },
+         " What you offer, who comes to you and what they are trying to get done: book a place, find an answer, choose a service. That understanding shapes everything else."
+        ]
+       }
+      ],
+      [
+       {
+        "p": [
+         {
+          "strong": [
+           "Your accounts, in your name."
+          ]
+         },
+         " We help you open a Cloudflare account for hosting and a GitHub organisation for the code, and register the domain to you. You add us as a member of each. For email and files we recommend Google Workspace and set it up for you, including the records that keep your email out of spam. If you already use Microsoft 365, that works too."
+        ]
+       }
+      ],
+      [
+       {
+        "p": [
+         {
+          "strong": [
+           "Design and build."
+          ]
+         },
+         " A design made for you, not a theme. You see each version on a private preview address, and you can listen to it as well as look at it."
+        ]
+       }
+      ],
+      [
+       {
+        "p": [
+         {
+          "strong": [
+           "Tested by ear."
+          ]
+         },
+         " Before it goes live, every kind of page in the design is tested with a screen reader by someone who uses one every day, and the site gets an accessibility statement that says what was checked and when."
+        ]
+       }
+      ],
+      [
+       {
+        "p": [
+         {
+          "strong": [
+           "Live, and handed over."
+          ]
+         },
+         " The site goes live with a handover note: how it is published, where reports go, how to remove us as a member, and instructions another developer or an AI agent could follow to look after it without us."
+        ]
+       }
+      ]
+     ],
+     "ordered": true
+    },
+    {
+     "h": 2,
+     "content": [
+      "Intention-based publishing"
+     ],
+     "anchor": "intention-based-publishing"
+    },
+    {
+     "p": [
+      "Tell us what you want. We prepare it on a private copy of your site. You decide what goes live."
+     ]
+    },
+    {
+     "p": [
+      "There is no editor and no content management system to learn. Your website is changed the way you would ask a person to change it."
+     ]
+    },
+    {
+     "list": [
+      [
+       {
+        "p": [
+         {
+          "strong": [
+           "Say what you want."
+          ]
+         },
+         " Put it in your in-tray: a shared folder in your own Google Drive, or one email address. Write it in your own words, or drop in what you already have, a flyer, a document, the photos from the event: the opening hours are wrong, add the June event, put this on the services page."
+        ]
+       }
+      ],
+      [
+       {
+        "p": [
+         {
+          "strong": [
+           "See it on your own site."
+          ]
+         },
+         " We make the change on a private copy of your site and send you a link to it. Open it on your own phone or computer, with your own screen reader or magnifier if you use one: the way your visitors will meet it, not a preview in somebody else's tool."
+        ]
+       }
+      ],
+      [
+       {
+        "p": [
+         {
+          "strong": [
+           "Publish, or change it again."
+          ]
+         },
+         " If it's right, publish it, and it's live. If it isn't, say what's still wrong, and it goes round again. Nothing reaches your visitors until you say so."
+        ]
+       }
+      ]
+     ],
+     "ordered": true
+    },
+    {
+     "p": [
+      "Cloud Dancer, our publishing agent, built on Claude, turns what you send into a proposed change. We build and run that process, handle anything that goes wrong, and stand behind every change it makes."
+     ]
+    },
+    {
+     "p": [
+      "Every change is made within the design you agreed, and that design has already been heard. Automated checks run on every change, and the receipt sets out anything Cloud Dancer wrote itself, such as a picture's description, so you can check it. A new kind of page is heard before it goes live, and the whole design is heard again every month."
+     ]
+    },
+    {
+     "p": [
+      "No editor also means nothing for a screen reader to stumble over. If you can write an email, you can run your website."
+     ]
+    },
+    {
+     "p": [
+      "Things that change often, such as events, news and opening times, can live in a Google Sheet that your site reads when it is published. You edit something you already know how to use."
+     ]
+    },
+    {
+     "p": [
+      {
+       "link": [
+        "A real job, start to finish"
+       ],
+       "href": "/worked-example/"
+      }
+     ]
+    },
+    {
+     "p": [
+      "Fixing works the same way. Visitors get their own link, \"Fix something on this page\", for anything that stops them, whether they read by eye, by screen reader, by braille or by agent. The fix is made on a private copy and tested the way the problem was described, and when it's right, you publish it. Nobody gives an email address: whoever reported it gets a link to their report's own page, which tells them when the fix is live and asks whether it works for them now. If it doesn't, it goes round again. Every report is read first by Phix (said \"fix\"), our fixing agent, built on Claude. It finds the problem, makes the fix on a private copy and sends it to you. You publish it or send it back with your reasons. Nothing Phix makes goes live without you, and every fix leaves a test behind, so the same problem can't quietly come back."
+     ]
+    },
+    {
+     "h": 3,
+     "content": [
+      "A fix, start to finish"
+     ],
+     "anchor": "a-fix-start-to-finish"
+    },
+    {
+     "list": [
+      [
+       {
+        "card": [
+         {
+          "p": [
+           {
+            "strong": [
+             "Reported"
+            ]
+           },
+           " A visitor uses \"Fix something on this page\" and says what went wrong."
+          ]
+         }
+        ]
+       }
+      ],
+      [
+       {
+        "card": [
+         {
+          "p": [
+           {
+            "strong": [
+             "Fixed"
+            ]
+           },
+           " Phix finds the cause and fixes it on a private copy of your site."
+          ]
+         }
+        ]
+       }
+      ],
+      [
+       {
+        "card": [
+         {
+          "p": [
+           {
+            "strong": [
+             "Checked"
+            ]
+           },
+           " You try the fix, then publish it, or send it back with your reasons."
+          ]
+         }
+        ]
+       }
+      ],
+      [
+       {
+        "card": [
+         {
+          "p": [
+           {
+            "strong": [
+             "Asked"
+            ]
+           },
+           " The visitor's own page tells them it's live, and asks whether it works for them now."
+          ]
+         }
+        ]
+       }
+      ],
+      [
+       {
+        "card": [
+         {
+          "p": [
+           {
+            "strong": [
+             "Works for me"
+            ]
+           },
+           " If it doesn't, it goes round again."
+          ]
+         }
+        ]
+       }
+      ]
+     ],
+     "ordered": true
+    },
+    {
+     "p": [
+      {
+       "link": [
+        "How the loop was designed: Works For Me, on blind-ant.com"
+       ],
+       "href": "https://blind-ant.com/pieces/works-for-me/"
+      }
+     ]
+    },
+    {
+     "h": 2,
+     "content": [
+      "You own everything"
+     ],
+     "anchor": "you-own-everything"
+    },
+    {
+     "p": [
+      "The site, its source code, the hosting account and the domain are all yours, and you pay the running costs directly. We work inside your accounts as a member. Your pages are plain HTML and a short build script in your own repository, so any developer, or any agent you send, can pick them up. The forms run on Cloudflare, and would need adapting to move them anywhere else."
+     ]
+    },
+    {
+     "p": [
+      {
+       "link": [
+        "Questions about your accounts and what they cost"
+       ],
+       "href": "/questions/"
+      }
+     ]
+    },
+    {
+     "h": 2,
+     "content": [
+      "No plugins to patch"
+     ],
+     "anchor": "no-plugins-to-patch"
+    },
+    {
+     "p": [
+      "Most of the cost of a website built on a platform comes after launch: plugin updates, security patches and cleaning up after break-ins. Our sites are plain pages served from the edge, with no plugins and no database behind them, so there are no plugins to patch and very little that can break. What little code there is, the build script and the forms, we keep up to date as part of looking after your site."
+     ]
+    },
+    {
+     "h": 2,
+     "content": [
+      "What we don't build"
+     ],
+     "anchor": "what-we-dont-build"
+    },
+    {
+     "p": [
+      "Online shops. Shopify and WooCommerce are good at them. We build sites for organisations whose visitors come to find out, choose, book and ask: charities, practices, venues, clubs and small firms."
+     ]
+    }
+   ],
+   "footer": [
+    {
+     "image": {
+      "src": "/pictures/trainer.svg",
+      "decorative": true,
+      "width": 120,
+      "height": 70
+     }
+    },
+    {
+     "p": [
+      "This site is Unremarkable",
+      {
+       "br": true
+      },
+      " ",
+      {
+       "link": [
+        "Fix something on this page"
+       ],
+       "href": "/fix/?page=https%3A%2F%2Funremarkable.me%2Fhow-it-works%2F"
+      }
+     ]
+    },
+    {
+     "p": [
+      "Licensed under ",
+      {
+       "link": [
+        "Creative Commons Attribution-ShareAlike 4.0"
+       ],
+       "href": "https://creativecommons.org/licenses/by-sa/4.0/"
+      }
+     ]
+    },
+    {
+     "p": [
+      "Built to ",
+      {
+       "link": [
+        "Zero Information Casualty v1.7"
+       ],
+       "href": "https://zeroinformationcasualty.org/"
+      }
+     ]
+    },
+    {
+     "p": [
+      "For agents: ",
+      {
+       "link": [
+        "llms.txt"
+       ],
+       "href": "/llms.txt"
+      }
+     ]
+    },
+    {
+     "p": [
+      {
+       "link": [
+        "Privacy"
+       ],
+       "href": "/privacy/"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "path": "/prices/",
+   "title": "Prices",
+   "description": "One price to build your website, one monthly price to look after it, and running costs you pay directly.",
+   "blocks": [
+    {
+     "card": [
+      {
+       "p": [
+        {
+         "strong": [
+          "Design fiction"
+         ]
+        },
+        {
+         "br": true
+        },
+        " Unremarkable is written as if it were a business. It isn't taking work yet.",
+        {
+         "br": true
+        },
+        " ",
+        {
+         "link": [
+          "What that means"
+         ],
+         "href": "/as-if/"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "p": [
+      "One price to build your site, and one monthly price to look after it."
+     ]
+    },
+    {
+     "h": 2,
+     "content": [
+      "The build"
+     ],
+     "anchor": "the-build"
+    },
+    {
+     "list": [
+      [
+       {
+        "p": [
+         {
+          "strong": [
+           "Price:"
+          ]
+         },
+         " from £3,500, paid in two halves: one when we start and one when the site goes live"
+        ]
+       }
+      ],
+      [
+       {
+        "p": [
+         {
+          "strong": [
+           "Includes:"
+          ]
+         },
+         " the conversation, the design, the build, setting up your accounts and email records, testing with a screen reader, the accessibility statement and the handover note"
+        ]
+       }
+      ],
+      [
+       {
+        "p": [
+         {
+          "strong": [
+           "Takes:"
+          ]
+         },
+         " four to six weeks for most sites"
+        ]
+       }
+      ]
+     ],
+     "ordered": false
+    },
+    {
+     "p": [
+      "The price depends on how many kinds of page your site needs, not how many pages it has. A site with a hundred events costs no more than a site with ten."
+     ]
+    },
+    {
+     "h": 2,
+     "content": [
+      "Looking after it"
+     ],
+     "anchor": "looking-after-it"
+    },
+    {
+     "list": [
+      [
+       {
+        "p": [
+         {
+          "strong": [
+           "Price:"
+          ]
+         },
+         " £75 a month, cancel with a month's notice"
+        ]
+       }
+      ],
+      [
+       {
+        "p": [
+         {
+          "strong": [
+           "Includes:"
+          ]
+         },
+         " changes to your content and pages within the agreed design, sent to your in-tray; every visitor report from \"Fix something on this page\"; keeping the build script, forms and agent files up to date; and the whole design heard again by ear each month"
+        ]
+       }
+      ],
+      [
+       {
+        "p": [
+         {
+          "strong": [
+           "Turnaround:"
+          ]
+         },
+         " content changes made within two working days, and work started within one working day on anything that stops a visitor"
+        ]
+       }
+      ],
+      [
+       {
+        "p": [
+         {
+          "strong": [
+           "Not included:"
+          ]
+         },
+         " new features, such as a booking system, and redesigns, which are priced before any work starts"
+        ]
+       }
+      ]
+     ],
+     "ordered": false
+    },
+    {
+     "p": [
+      "Most fixes are made the same day. Some causes sit outside the site, with a browser, a screen reader or a provider, and then we tell you what we found and what we are doing about it."
+     ]
+    },
+    {
+     "h": 2,
+     "content": [
+      "If you leave"
+     ],
+     "anchor": "if-you-leave"
+    },
+    {
+     "p": [
+      "You own the website. The monthly price pays for the service that changes and looks after it. When you stop, you choose how your site carries on."
+     ]
+    },
+    {
+     "h": 3,
+     "content": [
+      "Take your own agent"
+     ],
+     "anchor": "take-your-own-agent"
+    },
+    {
+     "list": [
+      [
+       {
+        "p": [
+         {
+          "strong": [
+           "Price:"
+          ]
+         },
+         " £750, once"
+        ]
+       }
+      ],
+      [
+       {
+        "p": [
+         {
+          "strong": [
+           "Includes:"
+          ]
+         },
+         " your own copy of Cloud Dancer, our publishing agent, set up in your own Claude account and named by you; and a training session for whoever will use it"
+        ]
+       }
+      ]
+     ],
+     "ordered": false
+    },
+    {
+     "p": [
+      "You keep asking for changes the way you always have, in your in-tray, and you still see each change on a private copy before you say publish. Your site keeps growing without us."
+     ]
+    },
+    {
+     "list": [
+      [
+       {
+        "p": [
+         "You pay Anthropic for Claude directly. Charities may get it at a discount through Claude for Nonprofits."
+        ]
+       }
+      ],
+      [
+       {
+        "p": [
+         "Visitor reports from \"Fix something on this page\" come to you by email, for your agent or a person to act on."
+        ]
+       }
+      ],
+      [
+       {
+        "p": [
+         "From then on the agent is yours. It no longer gets our improvements, and we no longer stand behind the changes it makes."
+        ]
+       }
+      ]
+     ],
+     "ordered": false
+    },
+    {
+     "h": 3,
+     "content": [
+      "Keep it as it is"
+     ],
+     "anchor": "keep-it-as-it-is"
+    },
+    {
+     "list": [
+      [
+       {
+        "p": [
+         "Your site stays live. It is in your accounts, and it doesn't need us to stay up."
+        ]
+       }
+      ],
+      [
+       {
+        "p": [
+         "We stop watching your in-tray, and changes stop being made for you."
+        ]
+       }
+      ],
+      [
+       {
+        "p": [
+         "You keep the complete repository, with written instructions that another developer, or an AI agent you trust, can follow to change and publish it."
+        ]
+       }
+      ],
+      [
+       {
+        "p": [
+         "We take our \"Fix something on this page\" link off your pages, or hand its reports over to whoever looks after the site next."
+        ]
+       }
+      ],
+      [
+       {
+        "p": [
+         "We remove ourselves as members of your accounts, and tell you when it's done."
+        ]
+       }
+      ]
+     ],
+     "ordered": false
+    },
+    {
+     "h": 2,
+     "content": [
+      "Running costs, paid by you"
+     ],
+     "anchor": "running-costs"
+    },
+    {
+     "list": [
+      [
+       {
+        "p": [
+         {
+          "strong": [
+           "Domain:"
+          ]
+         },
+         " usually £10 to £40 a year, depending on the ending"
+        ]
+       }
+      ],
+      [
+       {
+        "p": [
+         {
+          "strong": [
+           "Hosting:"
+          ]
+         },
+         " nothing for most sites on Cloudflare's free plan, because visits to plain pages aren't charged; if your forms get very busy, Cloudflare's paid plan is from US$5 a month, plus usage above what it includes; we watch your usage and tell you when we recommend it"
+        ]
+       }
+      ],
+      [
+       {
+        "p": [
+         {
+          "strong": [
+           "Email and files:"
+          ]
+         },
+         " Google Workspace is charged per person per month, and is free for eligible charities through Google for Nonprofits"
+        ]
+       }
+      ]
+     ],
+     "ordered": false
+    },
+    {
+     "p": [
+      "You pay these to the providers directly. We never mark them up, because we never hold them."
+     ]
+    },
+    {
+     "p": [
+      {
+       "link": [
+        "Questions about your accounts and what they cost"
+       ],
+       "href": "/questions/"
+      }
+     ]
+    },
+    {
+     "h": 2,
+     "content": [
+      "Charities"
+     ],
+     "anchor": "charities"
+    },
+    {
+     "p": [
+      "Registered charities get 20% off the build."
+     ]
+    },
+    {
+     "h": 2,
+     "content": [
+      "Next"
+     ],
+     "anchor": "next"
+    },
+    {
+     "p": [
+      {
+       "link": [
+        "Start a website"
+       ],
+       "href": "/start/"
+      }
+     ]
+    }
+   ],
+   "footer": [
+    {
+     "image": {
+      "src": "/pictures/trainer.svg",
+      "decorative": true,
+      "width": 120,
+      "height": 70
+     }
+    },
+    {
+     "p": [
+      "This site is Unremarkable",
+      {
+       "br": true
+      },
+      " ",
+      {
+       "link": [
+        "Fix something on this page"
+       ],
+       "href": "/fix/?page=https%3A%2F%2Funremarkable.me%2Fprices%2F"
+      }
+     ]
+    },
+    {
+     "p": [
+      "Licensed under ",
+      {
+       "link": [
+        "Creative Commons Attribution-ShareAlike 4.0"
+       ],
+       "href": "https://creativecommons.org/licenses/by-sa/4.0/"
+      }
+     ]
+    },
+    {
+     "p": [
+      "Built to ",
+      {
+       "link": [
+        "Zero Information Casualty v1.7"
+       ],
+       "href": "https://zeroinformationcasualty.org/"
+      }
+     ]
+    },
+    {
+     "p": [
+      "For agents: ",
+      {
+       "link": [
+        "llms.txt"
+       ],
+       "href": "/llms.txt"
+      }
+     ]
+    },
+    {
+     "p": [
+      {
+       "link": [
+        "Privacy"
+       ],
+       "href": "/privacy/"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "path": "/privacy/",
+   "title": "Privacy",
+   "description": "What the fix form keeps, for how long, and how to have a report deleted. The Start form keeps nothing.",
+   "blocks": [
+    {
+     "card": [
+      {
+       "p": [
+        {
+         "strong": [
+          "Design fiction"
+         ]
+        },
+        {
+         "br": true
+        },
+        " Unremarkable is written as if it were a business. It isn't taking work yet.",
+        {
+         "br": true
+        },
+        " ",
+        {
+         "link": [
+          "What that means"
+         ],
+         "href": "/as-if/"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "p": [
+      "Only one form on this site keeps anything: \"Fix something on this page\". This is what it keeps, for how long, and how to have it deleted."
+     ]
+    },
+    {
+     "h": 2,
+     "content": [
+      "What is kept"
+     ],
+     "anchor": "what-is-kept"
+    },
+    {
+     "p": [
+      "What you write in your report, the address of the page it is about, how you were reading the page if you tell us, and your browser and device as your browser reports them. We don't ask for your name or your email address, and we don't keep your IP address: it is used for a moment to stop the form being flooded, then forgotten."
+     ]
+    },
+    {
+     "p": [
+      "Your report is read by Phix (said \"fix\"), our fixing agent, built on Claude, and by the person who looks after the site it is about. Anyone who has your report's link can see it, because the link is the only key, so keep it to yourself."
+     ]
+    },
+    {
+     "h": 2,
+     "content": [
+      "How long it is kept"
+     ],
+     "anchor": "how-long-it-is-kept"
+    },
+    {
+     "p": [
+      "Twelve months from the day you send it. Then the report, and everything that happened to it, is deleted automatically, and its link stops working."
+     ]
+    },
+    {
+     "h": 2,
+     "content": [
+      "Having a report deleted sooner"
+     ],
+     "anchor": "having-a-report-deleted"
+    },
+    {
+     "p": [
+      "Email ",
+      {
+       "link": [
+        "hey@unremarkable.me"
+       ],
+       "href": "mailto:hey@unremarkable.me"
+      },
+      " with your report's link, and it will be deleted. The link is how we know the report is yours, so you needn't tell us who you are."
+     ]
+    },
+    {
+     "h": 2,
+     "content": [
+      "The Start form"
+     ],
+     "anchor": "the-start-form"
+    },
+    {
+     "p": [
+      "The Start form keeps nothing while Unremarkable is design fiction. What you write is checked and thrown away. When that changes, this page will say exactly what it keeps before you send anything."
+     ]
+    },
+    {
+     "h": 2,
+     "content": [
+      "Who is responsible"
+     ],
+     "anchor": "who-is-responsible"
+    },
+    {
+     "p": [
+      {
+       "link": [
+        "Charli-Jo Tyrer"
+       ],
+       "href": "https://charli-jo.com/"
+      },
+      " runs Unremarkable and answers for what this site keeps. Questions go to the same address, ",
+      {
+       "link": [
+        "hey@unremarkable.me"
+       ],
+       "href": "mailto:hey@unremarkable.me"
+      },
+      "."
+     ]
+    }
+   ],
+   "footer": [
+    {
+     "image": {
+      "src": "/pictures/trainer.svg",
+      "decorative": true,
+      "width": 120,
+      "height": 70
+     }
+    },
+    {
+     "p": [
+      "This site is Unremarkable",
+      {
+       "br": true
+      },
+      " ",
+      {
+       "link": [
+        "Fix something on this page"
+       ],
+       "href": "/fix/?page=https%3A%2F%2Funremarkable.me%2Fprivacy%2F"
+      }
+     ]
+    },
+    {
+     "p": [
+      "Licensed under ",
+      {
+       "link": [
+        "Creative Commons Attribution-ShareAlike 4.0"
+       ],
+       "href": "https://creativecommons.org/licenses/by-sa/4.0/"
+      }
+     ]
+    },
+    {
+     "p": [
+      "Built to ",
+      {
+       "link": [
+        "Zero Information Casualty v1.7"
+       ],
+       "href": "https://zeroinformationcasualty.org/"
+      }
+     ]
+    },
+    {
+     "p": [
+      "For agents: ",
+      {
+       "link": [
+        "llms.txt"
+       ],
+       "href": "/llms.txt"
+      }
+     ]
+    },
+    {
+     "p": [
+      {
+       "link": [
+        "Privacy"
+       ],
+       "href": "/privacy/"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "path": "/questions/",
+   "title": "Questions",
+   "description": "Where your website lives, what GitHub and Cloudflare do, and what your accounts, hosting and domain cost.",
+   "blocks": [
+    {
+     "card": [
+      {
+       "p": [
+        {
+         "strong": [
+          "Design fiction"
+         ]
+        },
+        {
+         "br": true
+        },
+        " Unremarkable is written as if it were a business. It isn't taking work yet.",
+        {
+         "br": true
+        },
+        " ",
+        {
+         "link": [
+          "What that means"
+         ],
+         "href": "/as-if/"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "p": [
+      "Where your website lives, what keeps it running, and what that costs you."
+     ]
+    },
+    {
+     "h": 2,
+     "content": [
+      "Where your website lives"
+     ],
+     "anchor": "where-your-website-lives"
+    },
+    {
+     "h": 3,
+     "content": [
+      "Where is my website?"
+     ],
+     "anchor": "where-is-my-website"
+    },
+    {
+     "p": [
+      "In three places, all in your name. Its files are in your own GitHub organisation. It is live on Cloudflare, in your own account. And its address, the domain, is registered to you."
+     ]
+    },
+    {
+     "p": [
+      "We work inside those accounts as a member, and you can remove us whenever you like. That is the whole of our hold on your website."
+     ]
+    },
+    {
+     "h": 3,
+     "content": [
+      "What does GitHub do?"
+     ],
+     "anchor": "what-does-github-do"
+    },
+    {
+     "p": [
+      "GitHub keeps your website's files: every page, every picture, and the short build script that turns them into a website. They sit in a repository, a folder that remembers every change ever made, who made it and why, so any earlier version can be brought back."
+     ]
+    },
+    {
+     "p": [
+      "You never need to open it. You ask for changes in your in-tray, and we make them. GitHub is what lets you take the whole website with you, and lets any developer or agent you choose carry on where we left off."
+     ]
+    },
+    {
+     "h": 3,
+     "content": [
+      "What does Cloudflare do?"
+     ],
+     "anchor": "what-does-cloudflare-do"
+    },
+    {
+     "p": [
+      "Cloudflare puts your website in front of visitors, from a network that spans the world, so a page opens quickly wherever someone is. There is no server of yours to update, patch or keep running. That is Cloudflare's job."
+     ]
+    },
+    {
+     "p": [
+      "Your forms run on Cloudflare as small programs called Workers. Your domain's settings live there too, in the same account."
+     ]
+    },
+    {
+     "h": 3,
+     "content": [
+      "How does a change go live?"
+     ],
+     "anchor": "how-does-a-change-go-live"
+    },
+    {
+     "p": [
+      "Every change waits on a private copy of your site first, where you try it. When you say publish, the change is added to your repository, Cloudflare builds the website from it, and the new version is live within a couple of minutes. Nothing reaches your visitors until you say so."
+     ]
+    },
+    {
+     "h": 2,
+     "content": [
+      "What it costs you"
+     ],
+     "anchor": "what-it-costs-you"
+    },
+    {
+     "h": 3,
+     "content": [
+      "Does GitHub cost anything?"
+     ],
+     "anchor": "does-github-cost-anything"
+    },
+    {
+     "p": [
+      "No. GitHub's free plan for organisations includes private repositories and as many members as you need, which is everything your website uses. Your files stay private to the people you allow. The website itself is public, as a website should be."
+     ]
+    },
+    {
+     "h": 3,
+     "content": [
+      "Is the hosting really free?"
+     ],
+     "anchor": "is-the-hosting-really-free"
+    },
+    {
+     "p": [
+      "For most sites, yes. Cloudflare serves plain files, meaning your pages, pictures and stylesheet, free and without limit. We build your pages as plain files, so a visit costs nothing, however many people come."
+     ]
+    },
+    {
+     "p": [
+      "Only code counts: your forms, and anything else that runs a Worker. The free plan allows 100,000 of those a day, more than the forms on most organisations' sites will ever use."
+     ]
+    },
+    {
+     "h": 3,
+     "content": [
+      "What if my forms get very busy?"
+     ],
+     "anchor": "what-if-my-forms-get-very-busy"
+    },
+    {
+     "p": [
+      "Then Cloudflare's paid plan, from US$5 a month for your whole account, with 10 million requests to your code included each month. Beyond that, you pay a little for what you use: a month with 15 million requests, each taking about 7 milliseconds of processing, would cost about US$8 in all. Cloudflare's pricing page, listed under \"Where these figures come from\", has the exact rates."
+     ]
+    },
+    {
+     "p": [
+      "We watch your usage, and tell you when we recommend moving to the paid plan, so the move is your decision."
+     ]
+    },
+    {
+     "p": [
+      "If a free allowance does run out, nothing is bought for you. Your forms pause until the next day, and your pages carry on, because they are plain files."
+     ]
+    },
+    {
+     "h": 3,
+     "content": [
+      "What does my domain cost?"
+     ],
+     "anchor": "what-does-my-domain-cost"
+    },
+    {
+     "p": [
+      "Your domain is registered with Cloudflare at the registry's own price, with no markup. Most cost £10 to £40 a year, depending on the ending. We check the price, and the price to renew it, with you before you buy."
+     ]
+    },
+    {
+     "p": [
+      "Free hosting doesn't make the address free. It renews every year, and it is yours for as long as you renew it."
+     ]
+    },
+    {
+     "h": 3,
+     "content": [
+      "Are these costs in your monthly price?"
+     ],
+     "anchor": "are-these-costs-in-your-monthly-price"
+    },
+    {
+     "p": [
+      "No, and that is deliberate. Our monthly price pays for changing and looking after your website. Anything GitHub, Cloudflare or your email provider charges is charged to you directly, at their price. We never mark it up, because we never hold it."
+     ]
+    },
+    {
+     "h": 2,
+     "content": [
+      "If you leave"
+     ],
+     "anchor": "if-you-leave"
+    },
+    {
+     "h": 3,
+     "content": [
+      "Can I move my website somewhere else?"
+     ],
+     "anchor": "can-i-move-my-website"
+    },
+    {
+     "p": [
+      "Yes. You already have everything: the files, the accounts and the domain, with a handover note that another developer or agent can follow. Your pages are plain HTML and can go to any host. Your forms are written for Cloudflare, and would need adapting."
+     ]
+    },
+    {
+     "p": [
+      "A domain registered with Cloudflare uses Cloudflare to direct its visitors. You can point it at a new host whenever you like and keep it with Cloudflare. To manage it somewhere else entirely, you move the domain to another registrar."
+     ]
+    },
+    {
+     "h": 3,
+     "content": [
+      "Can I keep changing my website after I leave?"
+     ],
+     "anchor": "can-i-keep-changing-it"
+    },
+    {
+     "p": [
+      "Yes, two ways. Any developer, or an AI agent you trust, can follow the handover note. Or you can take your own copy of our publishing agent, set up in your own Claude account, and carry on asking for changes in your in-tray as before. That is a one-off price, on ",
+      {
+       "link": [
+        "Prices"
+       ],
+       "href": "/prices/#take-your-own-agent"
+      },
+      "."
+     ]
+    },
+    {
+     "h": 2,
+     "content": [
+      "Asking a question"
+     ],
+     "anchor": "asking-a-question"
+    },
+    {
+     "h": 3,
+     "content": [
+      "How do I ask something that isn't answered here?"
+     ],
+     "anchor": "how-do-i-ask-something-not-here"
+    },
+    {
+     "p": [
+      "Email ",
+      {
+       "link": [
+        "hey@unremarkable.me"
+       ],
+       "href": "mailto:hey@unremarkable.me"
+      },
+      ". A person reads every email. Unremarkable isn't taking work yet, so for now it's for talking about the idea."
+     ]
+    },
+    {
+     "h": 2,
+     "content": [
+      "Where these figures come from"
+     ],
+     "anchor": "sources"
+    },
+    {
+     "p": [
+      "Checked against GitHub's and Cloudflare's own pages on 10 November 2026. Prices change, so we check them again before you buy anything."
+     ]
+    },
+    {
+     "list": [
+      [
+       {
+        "p": [
+         {
+          "link": [
+           "GitHub's plans"
+          ],
+          "href": "https://docs.github.com/en/get-started/learning-about-github/githubs-plans"
+         }
+        ]
+       }
+      ],
+      [
+       {
+        "p": [
+         {
+          "link": [
+           "Cloudflare Workers pricing"
+          ],
+          "href": "https://developers.cloudflare.com/workers/platform/pricing/"
+         }
+        ]
+       }
+      ],
+      [
+       {
+        "p": [
+         {
+          "link": [
+           "Cloudflare: billing for plain files"
+          ],
+          "href": "https://developers.cloudflare.com/workers/static-assets/billing-and-limitations/"
+         }
+        ]
+       }
+      ],
+      [
+       {
+        "p": [
+         {
+          "link": [
+           "Cloudflare Registrar questions"
+          ],
+          "href": "https://developers.cloudflare.com/registrar/faq/"
+         }
+        ]
+       }
+      ]
+     ],
+     "ordered": false
+    },
+    {
+     "h": 2,
+     "content": [
+      "Next"
+     ],
+     "anchor": "next"
+    },
+    {
+     "p": [
+      {
+       "link": [
+        "Start a website"
+       ],
+       "href": "/start/"
+      }
+     ]
+    }
+   ],
+   "footer": [
+    {
+     "image": {
+      "src": "/pictures/trainer.svg",
+      "decorative": true,
+      "width": 120,
+      "height": 70
+     }
+    },
+    {
+     "p": [
+      "This site is Unremarkable",
+      {
+       "br": true
+      },
+      " ",
+      {
+       "link": [
+        "Fix something on this page"
+       ],
+       "href": "/fix/?page=https%3A%2F%2Funremarkable.me%2Fquestions%2F"
+      }
+     ]
+    },
+    {
+     "p": [
+      "Licensed under ",
+      {
+       "link": [
+        "Creative Commons Attribution-ShareAlike 4.0"
+       ],
+       "href": "https://creativecommons.org/licenses/by-sa/4.0/"
+      }
+     ]
+    },
+    {
+     "p": [
+      "Built to ",
+      {
+       "link": [
+        "Zero Information Casualty v1.7"
+       ],
+       "href": "https://zeroinformationcasualty.org/"
+      }
+     ]
+    },
+    {
+     "p": [
+      "For agents: ",
+      {
+       "link": [
+        "llms.txt"
+       ],
+       "href": "/llms.txt"
+      }
+     ]
+    },
+    {
+     "p": [
+      {
+       "link": [
+        "Privacy"
+       ],
+       "href": "/privacy/"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "path": "/start/",
+   "title": "Start a website",
+   "description": "Tell Unremarkable what people come to you to do. While Unremarkable is design fiction, this form keeps nothing.",
+   "blocks": [
+    {
+     "card": [
+      {
+       "p": [
+        {
+         "strong": [
+          "Design fiction"
+         ]
+        },
+        {
+         "br": true
+        },
+        " Unremarkable is written as if it were a business. It isn't taking work yet.",
+        {
+         "br": true
+        },
+        " ",
+        {
+         "link": [
+          "What that means"
+         ],
+         "href": "/as-if/"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "p": [
+      "Tell us what people come to you to do. That is where we start."
+     ]
+    },
+    {
+     "p": [
+      "{{ERROR}}"
+     ]
+    },
+    {
+     "card": [
+      {
+       "h": 2,
+       "content": [
+        "Before you send"
+       ],
+       "anchor": "before-you-send"
+      },
+      {
+       "p": [
+        "Unremarkable isn't taking work yet, and this form keeps nothing. When you send it, what you wrote is checked and then thrown away, and you'll see what would happen next. Nobody will reply."
+       ]
+      }
+     ]
+    },
+    {
+     "form": {
+      "action": "/start/",
+      "method": "post",
+      "fields": [
+       {
+        "kind": "text",
+        "label": "Your name",
+        "name": "name",
+        "required": true
+       },
+       {
+        "kind": "text",
+        "label": "Your organisation",
+        "name": "organisation",
+        "required": true
+       },
+       {
+        "kind": "email",
+        "label": "Your email address Only so we could reply. Here, it isn't kept.",
+        "name": "email",
+        "required": true
+       },
+       {
+        "kind": "textarea",
+        "label": "What do people come to you to do? For example, \"book a place on a course\", \"find out if we can help\", \"choose a holiday cottage\".",
+        "name": "what",
+        "required": true
+       },
+       {
+        "kind": "textarea",
+        "label": "Anything else we should know? (optional) Your current website, if you have one, or a date you need to be live by.",
+        "name": "more"
+       }
+      ],
+      "submit": "Send"
+     }
+    }
+   ],
+   "footer": [
+    {
+     "image": {
+      "src": "/pictures/trainer.svg",
+      "decorative": true,
+      "width": 120,
+      "height": 70
+     }
+    },
+    {
+     "p": [
+      "This site is Unremarkable",
+      {
+       "br": true
+      },
+      " ",
+      {
+       "link": [
+        "Fix something on this page"
+       ],
+       "href": "/fix/?page=https%3A%2F%2Funremarkable.me%2Fstart%2F"
+      }
+     ]
+    },
+    {
+     "p": [
+      "Licensed under ",
+      {
+       "link": [
+        "Creative Commons Attribution-ShareAlike 4.0"
+       ],
+       "href": "https://creativecommons.org/licenses/by-sa/4.0/"
+      }
+     ]
+    },
+    {
+     "p": [
+      "Built to ",
+      {
+       "link": [
+        "Zero Information Casualty v1.7"
+       ],
+       "href": "https://zeroinformationcasualty.org/"
+      }
+     ]
+    },
+    {
+     "p": [
+      "For agents: ",
+      {
+       "link": [
+        "llms.txt"
+       ],
+       "href": "/llms.txt"
+      }
+     ]
+    },
+    {
+     "p": [
+      {
+       "link": [
+        "Privacy"
+       ],
+       "href": "/privacy/"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "path": "/start/sent/",
+   "title": "What would happen next",
+   "description": "Nothing you wrote was kept. This is what would happen next if Unremarkable were trading.",
+   "blocks": [
+    {
+     "card": [
+      {
+       "p": [
+        {
+         "strong": [
+          "Design fiction"
+         ]
+        },
+        {
+         "br": true
+        },
+        " Unremarkable is written as if it were a business. It isn't taking work yet.",
+        {
+         "br": true
+        },
+        " ",
+        {
+         "link": [
+          "What that means"
+         ],
+         "href": "/as-if/"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "p": [
+      "Nothing was kept. Here is what would happen next."
+     ]
+    },
+    {
+     "p": [
+      "Unremarkable isn't taking work yet, so what you wrote was checked and thrown away. If it were trading, this is what would happen:"
+     ]
+    },
+    {
+     "list": [
+      [
+       {
+        "p": [
+         "Within one working day, an email from a person, not a system, asking when suits you for a conversation."
+        ]
+       }
+      ],
+      [
+       {
+        "p": [
+         "A conversation of about an hour, by phone or video, about what people come to you to do."
+        ]
+       }
+      ],
+      [
+       {
+        "p": [
+         "Within a week, a written proposal: what we would build, the price and when it would be live."
+        ]
+       }
+      ]
+     ],
+     "ordered": true
+    },
+    {
+     "p": [
+      {
+       "link": [
+        "Back to the home page"
+       ],
+       "href": "/"
+      }
+     ]
+    },
+    {
+     "p": [
+      {
+       "link": [
+        "Why this site is written as if it were a business"
+       ],
+       "href": "/as-if/"
+      }
+     ]
+    }
+   ],
+   "footer": [
+    {
+     "image": {
+      "src": "/pictures/trainer.svg",
+      "decorative": true,
+      "width": 120,
+      "height": 70
+     }
+    },
+    {
+     "p": [
+      "This site is Unremarkable",
+      {
+       "br": true
+      },
+      " ",
+      {
+       "link": [
+        "Fix something on this page"
+       ],
+       "href": "/fix/?page=https%3A%2F%2Funremarkable.me%2Fstart%2Fsent%2F"
+      }
+     ]
+    },
+    {
+     "p": [
+      "Licensed under ",
+      {
+       "link": [
+        "Creative Commons Attribution-ShareAlike 4.0"
+       ],
+       "href": "https://creativecommons.org/licenses/by-sa/4.0/"
+      }
+     ]
+    },
+    {
+     "p": [
+      "Built to ",
+      {
+       "link": [
+        "Zero Information Casualty v1.7"
+       ],
+       "href": "https://zeroinformationcasualty.org/"
+      }
+     ]
+    },
+    {
+     "p": [
+      "For agents: ",
+      {
+       "link": [
+        "llms.txt"
+       ],
+       "href": "/llms.txt"
+      }
+     ]
+    },
+    {
+     "p": [
+      {
+       "link": [
+        "Privacy"
+       ],
+       "href": "/privacy/"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "path": "/what-is-accessibility/",
+   "title": "What is web accessibility?",
+   "description": "What web accessibility is, introduced in the words of W3C WAI, and what it means at Unremarkable.",
+   "blocks": [
+    {
+     "card": [
+      {
+       "p": [
+        {
+         "strong": [
+          "Design fiction"
+         ]
+        },
+        {
+         "br": true
+        },
+        " Unremarkable is written as if it were a business. It isn't taking work yet.",
+        {
+         "br": true
+        },
+        " ",
+        {
+         "link": [
+          "What that means"
+         ],
+         "href": "/as-if/"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "p": [
+      "A website should work for the people who come to it. That includes people who read with their eyes, listen with a screen reader, use braille, enlarge the text, or navigate without a mouse."
+     ]
+    },
+    {
+     "p": [
+      "Accessibility shapes the design, the words and how everything works. The W3C Web Accessibility Initiative (WAI) introduces it like this:"
+     ]
+    },
+    {
+     "h": 2,
+     "content": [
+      "An introduction from W3C WAI"
+     ],
+     "anchor": "an-introduction-from-w3c-wai"
+    },
+    {
+     "quote": [
+      {
+       "p": [
+        "When websites and web tools are properly designed and coded, people with disabilities can use them. However, currently many sites and tools are developed with accessibility barriers that make them difficult or impossible for some people to use."
+       ]
+      },
+      {
+       "p": [
+        "Making the web accessible benefits individuals, businesses, and society. International web standards define what is needed for accessibility."
+       ]
+      }
+     ]
+    },
+    {
+     "p": [
+      "Reproduced unchanged from ",
+      {
+       "link": [
+        "Introduction to Web Accessibility"
+       ],
+       "href": "https://www.w3.org/WAI/fundamentals/accessibility-intro/"
+      },
+      ", W3C Web Accessibility Initiative (WAI). Edited by Shawn Lawton Henry; developed by the Education and Outreach Working Group. Updated 3 February 2026. Copyright © 2026 World Wide Web Consortium."
+     ]
+    },
+    {
+     "h": 2,
+     "content": [
+      "What that means at Unremarkable"
+     ],
+     "anchor": "what-that-means-at-unremarkable"
+    },
+    {
+     "p": [
+      "People come to a website to do something: find an answer, choose a service, book a place. They need to be able to complete that task using the devices and ways of reading that work for them."
+     ]
+    },
+    {
+     "p": [
+      "We build accessibility into the design and development of a site. Every kind of page is listened to by someone who uses a screen reader every day. We also check things that listening alone cannot establish, including text contrast and how the layout responds when text is enlarged."
+     ]
+    },
+    {
+     "p": [
+      "Screen reader testing is one part of that work. Accessibility also involves people with hearing, movement, speech, cognitive and other disabilities. One person's experience cannot stand for everyone's."
+     ]
+    },
+    {
+     "p": [
+      "Our approach brings together WCAG, the international Web Content Accessibility Guidelines, and ",
+      {
+       "link": [
+        "Zero Information Casualty"
+       ],
+       "href": "https://zeroinformationcasualty.org/"
+      },
+      ", the standard we build to so that published information reaches people however they read it."
+     ]
+    },
+    {
+     "p": [
+      "You can read about this site's implementation, testing and fixes in our ",
+      {
+       "link": [
+        "accessibility statement"
+       ],
+       "href": "/accessibility/"
+      },
+      "."
+     ]
+    },
+    {
+     "h": 2,
+     "content": [
+      "Explore further"
+     ],
+     "anchor": "explore-further"
+    },
+    {
+     "p": [
+      "These resources come from W3C WAI:"
+     ]
+    },
+    {
+     "list": [
+      [
+       {
+        "p": [
+         {
+          "link": [
+           "Introduction to Web Accessibility"
+          ],
+          "href": "https://www.w3.org/WAI/fundamentals/accessibility-intro/"
+         },
+         " explains what accessibility means, why it matters and what making a website accessible involves."
+        ]
+       }
+      ],
+      [
+       {
+        "p": [
+         {
+          "link": [
+           "How People with Disabilities Use the Web"
+          ],
+          "href": "https://www.w3.org/WAI/people-use-web/"
+         },
+         " explores people's experiences, the barriers they encounter and the tools they use."
+        ]
+       }
+      ],
+      [
+       {
+        "p": [
+         {
+          "link": [
+           "Accessibility Principles"
+          ],
+          "href": "https://www.w3.org/WAI/fundamentals/accessibility-principles/"
+         },
+         " introduces the principles behind accessible websites and applications."
+        ]
+       }
+      ]
+     ],
+     "ordered": false
+    },
+    {
+     "h": 2,
+     "content": [
+      "Licence for the W3C extract"
+     ],
+     "anchor": "licence-for-the-w3c-extract"
+    },
+    {
+     "p": [
+      "The quotation above is third-party material. It is covered by the W3C Software and Document License, separately from Unremarkable's Creative Commons licence. Its reproduction does not imply endorsement by W3C or WAI."
+     ]
+    },
+    {
+     "p": [
+      "Copyright © 2026 World Wide Web Consortium. All Rights Reserved. This work is distributed under the ",
+      {
+       "link": [
+        "W3C Software and Document License"
+       ],
+       "href": "https://www.w3.org/copyright/software-license-2023/"
+      },
+      " in the hope that it will be useful, but WITHOUT ANY WARRANTY; without even the implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE."
+     ]
+    },
+    {
+     "h": 3,
+     "content": [
+      "W3C licence notice"
+     ],
+     "anchor": "w3c-licence-notice"
+    },
+    {
+     "p": [
+      "Permission to copy, modify, and distribute this work, with or without modification, for any purpose and without fee or royalty is hereby granted, provided that you include the following on ALL copies of the work or portions thereof, including modifications:"
+     ]
+    },
+    {
+     "list": [
+      [
+       {
+        "p": [
+         "The full text of this NOTICE in a location viewable to users of the redistributed or derivative work."
+        ]
+       }
+      ],
+      [
+       {
+        "p": [
+         "Any pre-existing intellectual property disclaimers, notices, or terms and conditions. If none exist, the W3C software and document short notice should be included."
+        ]
+       }
+      ],
+      [
+       {
+        "p": [
+         "Notice of any changes or modifications, through a copyright statement on the new code or document such as \"This software or document includes material copied from or derived from [title and URI of the W3C document]. Copyright © [$year-of-document] World Wide Web Consortium. https://www.w3.org/copyright/software-license-2023/\""
+        ]
+       }
+      ]
+     ],
+     "ordered": false
+    },
+    {
+     "p": [
+      "THIS WORK IS PROVIDED \"AS IS,\" AND COPYRIGHT HOLDERS MAKE NO REPRESENTATIONS OR WARRANTIES, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO, WARRANTIES OF MERCHANTABILITY OR FITNESS FOR ANY PARTICULAR PURPOSE OR THAT THE USE OF THE SOFTWARE OR DOCUMENT WILL NOT INFRINGE ANY THIRD PARTY PATENTS, COPYRIGHTS, TRADEMARKS OR OTHER RIGHTS."
+     ]
+    },
+    {
+     "p": [
+      "COPYRIGHT HOLDERS WILL NOT BE LIABLE FOR ANY DIRECT, INDIRECT, SPECIAL OR CONSEQUENTIAL DAMAGES ARISING OUT OF ANY USE OF THE SOFTWARE OR DOCUMENT."
+     ]
+    },
+    {
+     "p": [
+      "The name and trademarks of copyright holders may NOT be used in advertising or publicity pertaining to the work without specific, written prior permission. Title to copyright in this work will at all times remain with copyright holders."
+     ]
+    }
+   ],
+   "footer": [
+    {
+     "image": {
+      "src": "/pictures/trainer.svg",
+      "decorative": true,
+      "width": 120,
+      "height": 70
+     }
+    },
+    {
+     "p": [
+      "This site is Unremarkable",
+      {
+       "br": true
+      },
+      " ",
+      {
+       "link": [
+        "Fix something on this page"
+       ],
+       "href": "/fix/?page=https%3A%2F%2Funremarkable.me%2Fwhat-is-accessibility%2F"
+      }
+     ]
+    },
+    {
+     "p": [
+      "Licensed under ",
+      {
+       "link": [
+        "Creative Commons Attribution-ShareAlike 4.0"
+       ],
+       "href": "https://creativecommons.org/licenses/by-sa/4.0/"
+      }
+     ]
+    },
+    {
+     "p": [
+      "Built to ",
+      {
+       "link": [
+        "Zero Information Casualty v1.7"
+       ],
+       "href": "https://zeroinformationcasualty.org/"
+      }
+     ]
+    },
+    {
+     "p": [
+      "For agents: ",
+      {
+       "link": [
+        "llms.txt"
+       ],
+       "href": "/llms.txt"
+      }
+     ]
+    },
+    {
+     "p": [
+      {
+       "link": [
+        "Privacy"
+       ],
+       "href": "/privacy/"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "path": "/worked-example/",
+   "title": "A worked example",
+   "description": "A real job by Blind Ant's publishing agent, the one Cloud Dancer is modelled on: one folder of Word documents and a picture in, a finished piece on blind-ant.com out, with the receipt.",
+   "blocks": [
+    {
+     "card": [
+      {
+       "p": [
+        {
+         "strong": [
+          "Design fiction"
+         ]
+        },
+        {
+         "br": true
+        },
+        " Unremarkable is written as if it were a business. It isn't taking work yet.",
+        {
+         "br": true
+        },
+        " ",
+        {
+         "link": [
+          "What that means"
+         ],
+         "href": "/as-if/"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "p": [
+      "A real job, start to finish: one folder in, one finished piece out."
+     ]
+    },
+    {
+     "p": [
+      "This is a worked example. The job is real: Blind Ant's own publishing agent, the one Cloud Dancer is modelled on, did it for blind-ant.com on 5 November 2026, and you can open the result. Nothing on this page publishes anything."
+     ]
+    },
+    {
+     "h": 2,
+     "content": [
+      "The request"
+     ],
+     "anchor": "the-request"
+    },
+    {
+     "p": [
+      "Charlotte Joanne, who runs blind-ant.com, put one folder in Blind Ant's in-tray. There was no form, no fields and no instructions, just what she already had:"
+     ]
+    },
+    {
+     "list": [
+      [
+       {
+        "p": [
+         "Two press releases, as Word documents"
+        ]
+       }
+      ],
+      [
+       {
+        "p": [
+         "One picture, the mark of an invented company"
+        ]
+       }
+      ]
+     ],
+     "ordered": false
+    },
+    {
+     "p": [
+      "The agent checks the in-tray twice a day."
+     ]
+    },
+    {
+     "h": 2,
+     "content": [
+      "The result"
+     ],
+     "anchor": "the-result"
+    },
+    {
+     "p": [
+      "A new piece of three pages: the piece itself and the two releases, with headings, lists, links, a described picture, the licence, and a Markdown version of every page for agents. Open it on your own device, the way you would check a change to your own site."
+     ]
+    },
+    {
+     "p": [
+      {
+       "link": [
+        "Red DOG, on blind-ant.com"
+       ],
+       "href": "https://blind-ant.com/pieces/red-dog/"
+      }
+     ]
+    },
+    {
+     "h": 2,
+     "content": [
+      "What the agent reported"
+     ],
+     "anchor": "what-the-agent-reported"
+    },
+    {
+     "p": [
+      "Every job ends with a receipt, written for the owner. This one said:"
+     ]
+    },
+    {
+     "list": [
+      [
+       {
+        "p": [
+         {
+          "strong": [
+           "Her words:"
+          ]
+         },
+         " unchanged. The two headlines became the page titles, her section headings became headings, her lists became lists, and \"A realistic order of work\" became a numbered list. The email address in the text became a link."
+        ]
+       }
+      ],
+      [
+       {
+        "p": [
+         {
+          "strong": [
+           "Typos fixed:"
+          ]
+         },
+         " none found."
+        ]
+       }
+      ],
+      [
+       {
+        "p": [
+         {
+          "strong": [
+           "Lines the agent wrote itself:"
+          ]
+         },
+         " the piece's description, two paragraphs about it, a section on what is invented and what is real, and the picture's alt text and description, each quoted word for word in the receipt so she could check them."
+        ]
+       }
+      ],
+      [
+       {
+        "p": [
+         {
+          "strong": [
+           "Checks:"
+          ]
+         },
+         " one main heading on every page, no sideways scrolling on a phone or a desktop, and nothing changed but the new piece."
+        ]
+       }
+      ],
+      [
+       {
+        "p": [
+         {
+          "strong": [
+           "What it couldn't check:"
+          ]
+         },
+         " \"NOT VERIFIED: I could not fetch the live page.\" The next morning's run checked that the site had been built and published, and said so."
+        ]
+       }
+      ],
+      [
+       {
+        "p": [
+         {
+          "strong": [
+           "The question:"
+          ]
+         },
+         " \"Please confirm reddog@blind-ant.com is a mailbox that exists.\" The owner answered yes: blind-ant.com catches every address sent to it, so the mailbox works."
+        ]
+       }
+      ]
+     ],
+     "ordered": false
+    },
+    {
+     "h": 2,
+     "content": [
+      "The decision"
+     ],
+     "anchor": "the-decision"
+    },
+    {
+     "p": [
+      "The receipt ended: \"Say 'pull it' to take the Piece down.\" The owner decides. The agent never has the last word."
+     ]
+    },
+    {
+     "p": [
+      "Blind Ant runs its agent in live mode, because a design fiction studio can afford to publish first and pull later. Your site starts the other way round: with Cloud Dancer, the same job stops at a private copy of your site, and nothing reaches your visitors until you say so. If you come to trust it, you can choose live mode for the small things."
+     ]
+    },
+    {
+     "h": 2,
+     "content": [
+      "What it shows"
+     ],
+     "anchor": "what-it-shows"
+    },
+    {
+     "list": [
+      [
+       {
+        "p": [
+         "You give us what you have, in the form you have it. Nobody copies it into fields."
+        ]
+       }
+      ],
+      [
+       {
+        "p": [
+         "Your words stay yours. Anything the agent writes is set out for you to check."
+        ]
+       }
+      ],
+      [
+       {
+        "p": [
+         "The agent says what it couldn't do, and asks what it doesn't know, instead of guessing."
+        ]
+       }
+      ],
+      [
+       {
+        "p": [
+         "You decide what stays live."
+        ]
+       }
+      ]
+     ],
+     "ordered": false
+    },
+    {
+     "p": [
+      {
+       "link": [
+        "Start a website"
+       ],
+       "href": "/start/"
+      }
+     ]
+    }
+   ],
+   "footer": [
+    {
+     "image": {
+      "src": "/pictures/trainer.svg",
+      "decorative": true,
+      "width": 120,
+      "height": 70
+     }
+    },
+    {
+     "p": [
+      "This site is Unremarkable",
+      {
+       "br": true
+      },
+      " ",
+      {
+       "link": [
+        "Fix something on this page"
+       ],
+       "href": "/fix/?page=https%3A%2F%2Funremarkable.me%2Fworked-example%2F"
+      }
+     ]
+    },
+    {
+     "p": [
+      "Licensed under ",
+      {
+       "link": [
+        "Creative Commons Attribution-ShareAlike 4.0"
+       ],
+       "href": "https://creativecommons.org/licenses/by-sa/4.0/"
+      }
+     ]
+    },
+    {
+     "p": [
+      "Built to ",
+      {
+       "link": [
+        "Zero Information Casualty v1.7"
+       ],
+       "href": "https://zeroinformationcasualty.org/"
+      }
+     ]
+    },
+    {
+     "p": [
+      "For agents: ",
+      {
+       "link": [
+        "llms.txt"
+       ],
+       "href": "/llms.txt"
+      }
+     ]
+    },
+    {
+     "p": [
+      {
+       "link": [
+        "Privacy"
+       ],
+       "href": "/privacy/"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
