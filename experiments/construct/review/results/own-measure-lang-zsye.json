@@ -1,0 +1,114 @@
+{
+ "/ light": {
+  "fonts": {
+   "Liberation Sans": 143,
+   "Inter": 4,
+   "Noto Color Emoji": 32
+  },
+  "stray_pixels": 4027,
+  "stray_in_undecoded_image_boxes": 0,
+  "page_px": [
+   1280,
+   1441
+  ],
+  "undecoded_images": 0,
+  "controls": 2,
+  "names_codepoints": [
+   [
+    "link",
+    "U+0053 U+006B U+0069 U+0070 U+0020 U+0074"
+   ],
+   [
+    "link",
+    "U+0052 U+0075 U+006E U+0020 U+2714"
+   ]
+  ]
+ },
+ "/ dark": {
+  "fonts": {
+   "Liberation Sans": 143,
+   "Inter": 4,
+   "Noto Color Emoji": 32
+  },
+  "stray_pixels": 4805,
+  "stray_in_undecoded_image_boxes": 0,
+  "page_px": [
+   1280,
+   1441
+  ],
+  "undecoded_images": 0,
+  "controls": 2,
+  "names_codepoints": [
+   [
+    "link",
+    "U+0053 U+006B U+0069 U+0070 U+0020 U+0074"
+   ],
+   [
+    "link",
+    "U+0052 U+0075 U+006E U+0020 U+2714"
+   ]
+  ]
+ },
+ "/run/ light": {
+  "fonts": {
+   "Liberation Sans": 95,
+   "Inter": 2,
+   "Noto Color Emoji": 11,
+   "Noto Sans CJK JP": 3,
+   "DejaVu Sans": 9
+  },
+  "stray_pixels": 1177,
+  "stray_in_undecoded_image_boxes": 0,
+  "page_px": [
+   1280,
+   800
+  ],
+  "undecoded_images": 0,
+  "controls": 3,
+  "names_codepoints": [
+   [
+    "link",
+    "U+0053 U+006B U+0069 U+0070 U+0020 U+0074"
+   ],
+   [
+    "link",
+    "U+005A U+0073 U+0079 U+0065 U+0020 U+2600"
+   ],
+   [
+    "link",
+    "U+0048 U+006F U+006D U+0065 U+0020 U+2600"
+   ]
+  ]
+ },
+ "/run/ dark": {
+  "fonts": {
+   "Liberation Sans": 95,
+   "Inter": 2,
+   "Noto Color Emoji": 11,
+   "Noto Sans CJK JP": 3,
+   "DejaVu Sans": 9
+  },
+  "stray_pixels": 752,
+  "stray_in_undecoded_image_boxes": 0,
+  "page_px": [
+   1280,
+   800
+  ],
+  "undecoded_images": 0,
+  "controls": 3,
+  "names_codepoints": [
+   [
+    "link",
+    "U+0053 U+006B U+0069 U+0070 U+0020 U+0074"
+   ],
+   [
+    "link",
+    "U+005A U+0073 U+0079 U+0065 U+0020 U+2600"
+   ],
+   [
+    "link",
+    "U+0048 U+006F U+006D U+0065 U+0020 U+2600"
+   ]
+  ]
+ }
+}

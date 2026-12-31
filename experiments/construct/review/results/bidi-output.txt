@@ -1,0 +1,5 @@
+ACCEPTED: 1 page(s)
+compiled 1 page(s) to /tmp/rv/probes/bidi
+harness: 0 mismatches
+left edge of each link in main, in document order: [['first', 500], ['second', 392], ['third', 308]]
+Tab order: ['Skip to main content', 'first', 'second', 'third', 'BODY', 'Skip to main content']

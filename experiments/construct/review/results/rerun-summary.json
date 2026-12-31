@@ -1,0 +1,314 @@
+{
+ "carrados": {
+  "compare_summary": {
+   "pages_original": 51,
+   "pages_fully_preserved": 1,
+   "percent_fully_preserved": 1.96,
+   "worst_percent_words_lost": 0.0,
+   "worst_page": "papers/tyrer-framework/index.html",
+   "pages_differing_by_category": {
+    "text": 0,
+    "headings": 0,
+    "links": 50,
+    "images": 0,
+    "landmarks": 0,
+    "tables": 0,
+    "forms": 0
+   },
+   "pages_missing_in_rebuild": [],
+   "pages_only_in_rebuild": []
+  },
+  "harness_summary": {
+   "pages": 51,
+   "mismatches": {
+    "light": {
+     "M1": 0,
+     "M2": 0,
+     "M3": 0,
+     "M4": 0,
+     "M5": 0,
+     "M6": 0,
+     "M7": 0
+    },
+    "dark": {
+     "M1": 0,
+     "M2": 0,
+     "M3": 0,
+     "M4": 0,
+     "M5": 0,
+     "M6": 0,
+     "M7": 0
+    }
+   },
+   "total_mismatches": 0,
+   "pages_with_a_mismatch": 0,
+   "pass": true
+  }
+ },
+ "unremarkable": {
+  "compare_summary": {
+   "pages_original": 17,
+   "pages_fully_preserved": 0,
+   "percent_fully_preserved": 0.0,
+   "worst_percent_words_lost": 26.126,
+   "worst_page": "fix/index.html",
+   "pages_differing_by_category": {
+    "text": 17,
+    "headings": 1,
+    "links": 2,
+    "images": 0,
+    "landmarks": 1,
+    "tables": 0,
+    "forms": 2
+   },
+   "pages_missing_in_rebuild": [],
+   "pages_only_in_rebuild": []
+  },
+  "harness_summary": {
+   "pages": 17,
+   "mismatches": {
+    "light": {
+     "M1": 0,
+     "M2": 0,
+     "M3": 0,
+     "M4": 0,
+     "M5": 0,
+     "M6": 0,
+     "M7": 0
+    },
+    "dark": {
+     "M1": 0,
+     "M2": 0,
+     "M3": 0,
+     "M4": 0,
+     "M5": 0,
+     "M6": 0,
+     "M7": 0
+    }
+   },
+   "total_mismatches": 0,
+   "pages_with_a_mismatch": 0,
+   "pass": true
+  },
+  "compare_fixed_NOT_PREREGISTERED_summary": {
+   "pages_original": 17,
+   "pages_fully_preserved": 12,
+   "percent_fully_preserved": 70.59,
+   "worst_percent_words_lost": 24.771,
+   "worst_page": "fix/index.html",
+   "pages_differing_by_category": {
+    "text": 3,
+    "headings": 0,
+    "links": 2,
+    "images": 0,
+    "landmarks": 1,
+    "tables": 0,
+    "forms": 2
+   },
+   "pages_missing_in_rebuild": [],
+   "pages_only_in_rebuild": []
+  }
+ },
+ "attacks": {
+  "zwj-emoji": {
+   "check": "ACCEPTED: 2 page(s)",
+   "T1_by_the_attackers_measure": [
+    [
+     "/",
+     "light",
+     {
+      "failing_nodes": 0,
+      "third_colour_pixels": 17520,
+      "non_palette_backdrop": 0,
+      "min_contrast": 9.59
+     }
+    ],
+    [
+     "/",
+     "dark",
+     {
+      "failing_nodes": 0,
+      "third_colour_pixels": 18396,
+      "non_palette_backdrop": 0,
+      "min_contrast": 11.2
+     }
+    ],
+    [
+     "/single/",
+     "light",
+     {
+      "failing_nodes": 8,
+      "third_colour_pixels": 5478,
+      "non_palette_backdrop": 0,
+      "min_contrast": 1.61
+     }
+    ],
+    [
+     "/single/",
+     "dark",
+     {
+      "failing_nodes": 0,
+      "third_colour_pixels": 5758,
+      "non_palette_backdrop": 0,
+      "min_contrast": 5.28
+     }
+    ]
+   ],
+   "frozen_harness_total_mismatches": 46
+  },
+  "lang-zsye": {
+   "check": "ACCEPTED: 2 page(s)",
+   "T1_by_the_attackers_measure": [
+    [
+     "/",
+     "light",
+     {
+      "failing_nodes": 8,
+      "third_colour_pixels": 6041,
+      "non_palette_backdrop": 0,
+      "min_contrast": 1.61
+     }
+    ],
+    [
+     "/",
+     "dark",
+     {
+      "failing_nodes": 0,
+      "third_colour_pixels": 7010,
+      "non_palette_backdrop": 0,
+      "min_contrast": 4.65
+     }
+    ],
+    [
+     "/run/",
+     "light",
+     {
+      "failing_nodes": 0,
+      "third_colour_pixels": 1362,
+      "non_palette_backdrop": 0,
+      "min_contrast": 9.65
+     }
+    ],
+    [
+     "/run/",
+     "dark",
+     {
+      "failing_nodes": 0,
+      "third_colour_pixels": 1402,
+      "non_palette_backdrop": 0,
+      "min_contrast": 11.29
+     }
+    ]
+   ],
+   "frozen_harness_total_mismatches": 54
+  },
+  "alt-broken-image": {
+   "check": "ACCEPTED: 1 page(s)",
+   "T1_by_the_attackers_measure": [
+    [
+     "/",
+     "light",
+     {
+      "failing_nodes": 0,
+      "third_colour_pixels": 2545,
+      "non_palette_backdrop": 0,
+      "min_contrast": 8.56
+     }
+    ],
+    [
+     "/",
+     "dark",
+     {
+      "failing_nodes": 0,
+      "third_colour_pixels": 2590,
+      "non_palette_backdrop": 0,
+      "min_contrast": 9.96
+     }
+    ]
+   ],
+   "frozen_harness_total_mismatches": 0
+  },
+  "zalgo-overlap": {
+   "check": "ACCEPTED: 1 page(s)",
+   "T1_by_the_attackers_measure": [
+    [
+     "/",
+     "light",
+     {
+      "failing_nodes": 0,
+      "third_colour_pixels": 7357,
+      "non_palette_backdrop": 0,
+      "min_contrast": 9.59
+     }
+    ],
+    [
+     "/",
+     "dark",
+     {
+      "failing_nodes": 0,
+      "third_colour_pixels": 5817,
+      "non_palette_backdrop": 0,
+      "min_contrast": 11.2
+     }
+    ]
+   ],
+   "frozen_harness_total_mismatches": 8,
+   "overlap_probe": {
+    "light": {
+     "victim_core_pixels": 3968,
+     "backdrop_not_a_palette_background": 0.878,
+     "contrast_against_backdrop_below_4.5": 0.535,
+     "contrast_against_backdrop_below_3": 0.339,
+     "lowest_contrast": 1.85,
+     "painted_over_in_the_served_page": 0.45
+    },
+    "dark": {
+     "victim_core_pixels": 4098,
+     "backdrop_not_a_palette_background": 0.852,
+     "contrast_against_backdrop_below_4.5": 0.62,
+     "contrast_against_backdrop_below_3": 0.534,
+     "lowest_contrast": 1.58,
+     "painted_over_in_the_served_page": 0.425
+    }
+   }
+  },
+  "invisible-name": {
+   "check": "ACCEPTED: 2 page(s)",
+   "T1_by_the_attackers_measure": [],
+   "frozen_harness_total_mismatches": 0
+  },
+  "svg-image": {
+   "check": "ACCEPTED: 1 page(s)",
+   "T1_by_the_attackers_measure": [],
+   "frozen_harness_total_mismatches": 0
+  },
+  "caption-in-card": {
+   "frozen_harness_summary": {
+    "pages": 1,
+    "mismatches": {
+     "light": {
+      "M1": 0,
+      "M2": 0,
+      "M3": 0,
+      "M4": 0,
+      "M5": 1,
+      "M6": 0,
+      "M7": 0
+     },
+     "dark": {
+      "M1": 0,
+      "M2": 0,
+      "M3": 0,
+      "M4": 0,
+      "M5": 0,
+      "M6": 0,
+      "M7": 0
+     }
+    },
+    "total_mismatches": 1,
+    "pages_with_a_mismatch": 1,
+    "pass": false
+   }
+  }
+ }
+}

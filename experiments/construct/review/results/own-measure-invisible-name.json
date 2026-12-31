@@ -1,0 +1,106 @@
+{
+ "/ light": {
+  "fonts": {
+   "Liberation Sans": 80,
+   "FreeSerif": 12
+  },
+  "stray_pixels": 0,
+  "stray_in_undecoded_image_boxes": 0,
+  "page_px": [
+   1280,
+   834
+  ],
+  "undecoded_images": 0,
+  "controls": 9,
+  "names_codepoints": [
+   [
+    "link",
+    "U+0053 U+006B U+0069 U+0070 U+0020 U+0074"
+   ],
+   [
+    "link",
+    "U+1D159"
+   ],
+   [
+    "link",
+    "U+1D159"
+   ],
+   [
+    "textbox",
+    "U+1D159"
+   ],
+   [
+    "checkbox",
+    "U+1D159"
+   ],
+   [
+    "button",
+    "U+1D159"
+   ],
+   [
+    "link",
+    "U+1D159"
+   ],
+   [
+    "radio",
+    "U+1D159"
+   ],
+   [
+    "radio",
+    "U+1D159"
+   ]
+  ]
+ },
+ "/ dark": {
+  "fonts": {
+   "Liberation Sans": 80,
+   "FreeSerif": 12
+  },
+  "stray_pixels": 0,
+  "stray_in_undecoded_image_boxes": 0,
+  "page_px": [
+   1280,
+   834
+  ],
+  "undecoded_images": 0,
+  "controls": 9,
+  "names_codepoints": [
+   [
+    "link",
+    "U+0053 U+006B U+0069 U+0070 U+0020 U+0074"
+   ],
+   [
+    "link",
+    "U+1D159"
+   ],
+   [
+    "link",
+    "U+1D159"
+   ],
+   [
+    "textbox",
+    "U+1D159"
+   ],
+   [
+    "checkbox",
+    "U+1D159"
+   ],
+   [
+    "button",
+    "U+1D159"
+   ],
+   [
+    "link",
+    "U+1D159"
+   ],
+   [
+    "radio",
+    "U+1D159"
+   ],
+   [
+    "radio",
+    "U+1D159"
+   ]
+  ]
+ }
+}
