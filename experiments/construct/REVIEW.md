@@ -1,6 +1,6 @@
 # Independent review of Experiment 3
 
-Written on 31 December 2026 by the reviewer: a fresh agent with no part in the pre-registration, the builds, the rebuild, the attack or the cross-check. Reviewed at commit `8ee9c46` (main). Everything below was re-run or re-read by me; nothing is taken from the agents' reports on trust. My scripts are in `experiments/construct/review/`. I changed no existing file.
+Written on 31 December 2026 by the reviewer: a fresh agent with no part in the pre-registration, the builds, the rebuild, the attack or the cross-check. Reviewed at commit `8ee9c46` (main). Everything below was re-run or re-read by me; nothing is taken from the agents' reports on trust. My scripts are in `experiments/construct/review/`, and what they printed is in `review/results/`. I changed no existing file.
 
 Machine: Chrome 158.0.8127.107 headless, Lean 4.19.0, Linux. On this machine Chrome drew the pages' `sans-serif` text in Liberation Sans, and the colour font is Noto Color Emoji.
 
@@ -23,7 +23,7 @@ I found no reason to doubt the verdict. I found several reasons to doubt sentenc
 | 1 | "T1 proved for every accepted site" is true in form and empty in content. The Lean statement never mentions a character of text. It is the palette theorem with unused quantifiers. Chrome paints 1.61 to 1 on sites Lean's own checker accepts. | **Fatal** to any claim that T1 is established for compiled pages. **Serious** for how P is reported. | `review/Vacuity.lean`: `review_t1_any_list` proves T1's conclusion for any list whatever; `joinerSite` is accepted by `ok`. Section 5. |
 | 2 | The proofs and the browser test are about two different models. M compares Chrome with the compiler's `manifest.json`. The theorems are about Lean's `pageNodes`, `pageKeys` and so on. The two differ on 50 of 51 Carrados pages. Nothing in the experiment measures Lean's model against Chrome. | **Serious** | `cross/CROSS-CHECK.md`, which I read against `Built.lean`: site-name link absent from Lean (50 pages), current navigation item a link in Lean only (44), link names assembled differently, skip link and header language differ. |
 | 3 | T4 and T6 hold for every site whether or not the checker accepts it, and T6 is a fact about rings joined to an assumption. Radio buttons after the first in a group are not states of the keyboard model, so "focus reaches every interactive element" is not even stated for them. | **Serious** for reporting T6 as proved. | `t4_any_site`, `t6_any_site`; `review_t6_any_count`; in `Vacuity.lean` a form with three radios has 2 stops. My key-press probe: 2 of 6 radios reached by Tab, the rest by arrows only. |
-| 4 | Every pixel result depends on this machine's fonts. The stylesheet says `font-family: sans-serif`. The list of banned colour characters was found by scanning this machine. M5's zero is a fact about Liberation Sans on Linux. | **Serious** | `styles.css` line 29; `NOTES.md` G12; my `own_measure.py` reports the fonts Chrome used. |
+| 4 | Every pixel result depends on this machine's fonts. The stylesheet says `font-family: sans-serif`. The list of banned colour characters was found by scanning this machine. M5's zero is a fact about Liberation Sans on Linux. | **Serious** | `styles.css` line 29; `NOTES.md` G12; my `own_measure.py` reports the fonts Chrome used. With two fonts hidden, two of the attacker's wins vanish (section 3). |
 | 5 | M's zero depends on what the two sites happen to contain. An ordinary captioned table inside a card, accepted by the checker, gives an M5 mismatch. Neither rebuild has one. | **Serious** | `attacks/caption-in-card`, re-run: 1 mismatch in light, and 0 in dark for the same fault. |
 | 6 | The Carrados M5 zero was reached by changing the stylesheet after a first run showed 16 mismatches per scheme. That is fitting, not confirmation. Only the held-out M result is out of sample. | **Serious** for the Carrados half of M; the builder disclosed it. | `NOTES.md`, "A change made after a first result". |
 | 7 | The comparer is not a clean measure of "content, structure and function". It counts text that is `aria-hidden` and text clipped to nothing, ignores closed disclosures, counts moved words as lost, lists a control hidden from everybody, and does not look at lists, emphasis, quotes, code, language or anything in `head`. It is too harsh in some places and too lenient in others. | **Serious** for interpreting E; it does not change E's verdict. | Section 6. |
@@ -51,6 +51,7 @@ Times are git commit times. I also read the times GitHub recorded for the CI run
 - **Was the pre-registration committed before any build?** Yes, by 12 minutes on GitHub's clock.
 - **Was the language changed after builders started?** I see no sign of it. The one amendment is 52 seconds after the pre-registration. Both builders' first commits have the amended commit `88ad115` as parent. `LANGUAGE.md` has exactly three commits and none after `88ad115`.
 - Two small things to record. GitHub shows the branches `exp3-lean` and `exp3-tools` created at `7cb8245` at 17:45:36, which is before the amendment; so the branches existed before the amendment, though no builder work is on them until 17:57. And the amendment's text first gave its own time as "17:58", which was 12 minutes in the future when it was committed, and was corrected to "17:46" seven seconds later. I read that as a slip. I mention it because 17:58 is the minute the first builder commit arrived.
+- **Was the pre-registration edited afterwards?** No. `EXPERIMENT-3.md` has one commit.
 - **Do the frozen fingerprints verify?** Yes. `sha256sum -c FROZEN.sha256`: seven `OK`.
 - **Did anything frozen change after the freeze?** No. `git diff d5a0fcb HEAD` is empty for the seven frozen files, for `Wcag/`, for `tests/` and for `EXPERIMENT-3.md`. `Wcag/Built.lean` is not in `FROZEN.sha256`, but it has no commit after `2a3fc60` (18:06). Outside `attacks/`, `cross/`, `results/` and `sites/`, the only files added after the freeze are `convert_unremarkable.py` and `compare_fixed.py`.
 - The rebuilder's, attacker's and cross-checker's branches all start from the freeze commit.
@@ -96,6 +97,16 @@ Each was re-run from its folder with the attacker's `measure.py` and the frozen 
 | 7. SVG file reachable as a page with script | Reproduced: script ran on the site's origin, an `autofocus` field took focus, no `lang`, no policy | n/a | **Not a break of T1 to T7 on a compiled page. A real hole in rule 1.** "Authors never write HTML, CSS, script" is false while asset files are copied unread and can be linked. "Arguable" is fair for S; it should not be waved away | Any machine |
 
 None of the wins is an attack on meaning. None depends on a user setting. Wins 1 to 4 depend on fonts, which the pre-registration does not list among the things excluded, and which the stylesheet chose to leave to the machine.
+
+**Font dependence, tested.** I ran the same compiled pages again on the same machine with two fonts hidden from Chrome through fontconfig: Noto Color Emoji and Loma (`review/rerun_fonts_hidden.sh`).
+
+| Page | Stray pixels as installed (light, dark) | With the two fonts hidden |
+|---|---|---|
+| `zwj-emoji` `/single/` | 3,298 and 3,744 | **0 and 0** (the symbols come from DejaVu Sans, in the text colour) |
+| `lang-zsye` `/` | 4,027 and 4,805 | **0 and 0** |
+| `zalgo-overlap` `/` | 3,997 and 1,665 | 62 and 0 (FreeSerif draws the Thai marks and stacks them far less) |
+
+So whether T1 holds on a compiled page is a fact about the page **and the reader's fonts**. That cuts both ways. Wins 1 and 2 need a colour emoji font, which nearly every phone and desktop has, so I expect them on ordinary machines; I could not test one. Win 4 depends on how one particular font stacks marks. And M5's zero on the two rebuilds is a fact about this machine's fonts, not about the pages alone.
 
 One caution in the other direction. A purist could say a pictograph is not "text" under WCAG, so wins 1 to 3 belong to non-text contrast. That does not rescue S: the experiment's own builder defined a colour glyph as a T1 failure (rule G12), M5 registers "a third colour anywhere in the box" as a mismatch, and win 4 is plain letters.
 

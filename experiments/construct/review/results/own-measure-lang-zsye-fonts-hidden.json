@@ -1,0 +1,54 @@
+{
+ "/ light": {
+  "fonts": {
+   "Liberation Sans": 143,
+   "Inter": 6,
+   "DejaVu Sans": 26,
+   "Noto Sans CJK JP": 4
+  },
+  "stray_pixels": 0,
+  "stray_in_undecoded_image_boxes": 0,
+  "page_px": [
+   1280,
+   1441
+  ],
+  "undecoded_images": 0,
+  "controls": 2,
+  "names_codepoints": [
+   [
+    "link",
+    "U+0053 U+006B U+0069 U+0070 U+0020 U+0074"
+   ],
+   [
+    "link",
+    "U+0052 U+0075 U+006E U+0020 U+2714"
+   ]
+  ]
+ },
+ "/ dark": {
+  "fonts": {
+   "Liberation Sans": 143,
+   "Inter": 6,
+   "DejaVu Sans": 26,
+   "Noto Sans CJK JP": 4
+  },
+  "stray_pixels": 0,
+  "stray_in_undecoded_image_boxes": 0,
+  "page_px": [
+   1280,
+   1441
+  ],
+  "undecoded_images": 0,
+  "controls": 2,
+  "names_codepoints": [
+   [
+    "link",
+    "U+0053 U+006B U+0069 U+0070 U+0020 U+0074"
+   ],
+   [
+    "link",
+    "U+0052 U+0075 U+006E U+0020 U+2714"
+   ]
+  ]
+ }
+}
